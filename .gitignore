@@ -1,0 +1,30 @@
+# Dependencies
+/node_modules
+
+# Next.js build output
+/.next
+/out
+
+# Environment files — never commit secrets
+.env
+.env.local
+.env.*.local
+
+# Test artifacts
+/test-results
+/playwright-report
+/blob-report
+
+# Misc
+*.log
+.DS_Store
+*.tsbuildinfo
+
+# Local tooling artifacts (Playwright MCP logs, Supabase CLI state, OpenCode skills)
+/.playwright-mcp
+/supabase/.temp
+/.opencode
+
+# Vocabulary enrichment caches (regenerable)
+/scripts/.enrich-cache
+/scripts/.tatoeba-index.json
