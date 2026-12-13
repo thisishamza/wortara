@@ -2,8 +2,9 @@
 
 A German vocabulary trainer for A1/A2 learners. Words come from real coursebooks
 (*Netzwerk neu* A1/A2, *Mensch* A1), learners practise them in short daily
-sessions backed by the FSRS spaced-repetition algorithm, and their progress is
-tracked per account.
+sessions backed by the FSRS spaced-repetition algorithm, in free-form **study
+sessions** over any scope, and in ten-question **quizzes** — and their progress
+is tracked per account.
 
 Built with **Next.js 15 (App Router)** + **Supabase** + **ts-fsrs**.
 
@@ -28,6 +29,8 @@ Built with **Next.js 15 (App Router)** + **Supabase** + **ts-fsrs**.
 | --- | --- |
 | **Daily session** | `GET /session` starts (or resumes) today's session, picks a balanced mix of new / due / forgotten words, and renders exercises one at a time. |
 | **Exercises** | Flashcard, multiple choice, fill-in-the-blank, article picker, sentence typing — assigned automatically from the data each word actually has (a word with no example sentence never gets a sentence exercise). |
+| **Study session** | `/study` — pick a scope (level → book → chapter) and a word count, then flip through full vocabulary cards and rate each one **Easy / Know it / Hard to recall / Needs review**. Ratings map straight onto FSRS grades, so a study run feeds the same schedule as the daily session. A "hard to recall only" mode replays just the flagged words. |
+| **Quiz** | `/quiz` — a separate tab: pick the same scope, a length (5/10/15/20) and a type (**German → English**, **English → German**, **fill-the-article**), then answer 10 questions scored server-side. Attempts are stored in `quiz_attempts`; the quiz measures recall and never touches FSRS scheduling. |
 | **Scheduling** | Every answer is fed through FSRS (`ts-fsrs`) and persisted to `fsrs_states` + append-only `review_history`. |
 | **Dashboard** | Streak, daily goal, queue counts ("5 reviews due · 3 recovering · 4 new words available"), next session CTA. |
 | **Vocabulary browser** | Search + level/POS filters over the shared word list; every row links to a detail page with mastery dimensions. |
@@ -44,6 +47,7 @@ This is the single most important thing to understand about the schema:
 | | `learning_sessions`, `learning_session_items` |
 | | `user_vocabulary_progress`, `fsrs_states`, `review_history` |
 | | `learning_dimensions`, `daily_study_plans`, `daily_study_activity` |
+| | `quiz_attempts` |
 
 The content layer **has no `user_id`** and **no client write policies**. The app
 reads it; only the server-side scripts below ever write to it (via the service
@@ -89,6 +93,10 @@ The project is already linked to the Supabase project **Wortara**
 | `/dashboard` | protected | Streak, goal, queue, today's due words |
 | `/session` | protected | Starts today's session → redirects to `/session/[sessionId]` |
 | `/session/[sessionId]` | protected | The interactive session player |
+| `/study` | protected | Study setup — scope (level/book/chapter), word count, hard-words mode |
+| `/study/run` | protected | Study card player — reveal, four recall ratings, summary |
+| `/quiz` | protected | Quiz setup + recent attempt history |
+| `/quiz/run` | protected | Quiz player — one question at a time, scored on submit |
 | `/vocabulary` | protected | Searchable shared word list |
 | `/vocabulary/[entryId]` | protected | Word detail + mastery panel |
 | `/progress` | protected | Metrics, distribution, activity log |
@@ -106,6 +114,7 @@ Migrations live in `supabase/migrations/`:
 | `20261207160000_m51_allow_cascade_delete.sql` | Cascade deletes for session teardown |
 | `20261208150000_daily_activity_update_policy.sql` | Allows updating today's activity row |
 | `20261211120000_shared_content_layer.sql` | **Drops `user_id` from `books` / `vocabulary_entries`, adds the global unique index, replaces ownership policies with read-for-everyone policies, drops the import bookkeeping tables** |
+| `20261212150000_quiz_attempts.sql` | `quiz_attempts` table (questions + answers stored server-side on the row), partial unique index for one active attempt per user, RLS: read own, insert own, update own, delete own while `status = 'active'` |
 
 RLS policy shape for the content layer:
 
@@ -150,7 +159,7 @@ their unit tests.
 ## Tests
 
 ```bash
-npm test          # unit tests — node:test over src/lib/**/*.test.ts (66 tests)
+npm test          # unit tests — node:test over src/lib/**/*.test.ts (83 tests)
 npm run lint      # next lint (eslint-config-next)
 npm run build     # production build + type check
 
@@ -161,6 +170,7 @@ npm run test:e2e  # Playwright — see below
 | --- | --- | --- |
 | `src/lib/**/*.test.ts` | `node --test` | nothing — pure functions |
 | `tests/e2e/smoke.spec.ts` | Playwright | a dev server on `:3001` |
+| `tests/e2e/practice-live.spec.ts` | Playwright | dev server **+** `.env` with real credentials; logs in as its own test user and drives a full study run (rating → FSRS → history) and a full quiz (start → answer → score → `quiz_attempts`) |
 | `tests/e2e/m51-live.spec.ts` | Playwright | dev server **+** `.env` with real Supabase credentials; creates and cleans up its own test user and shared content |
 | `tests/integration/*.mjs` | `node` (run manually) | `.env` with real credentials |
 
@@ -185,6 +195,8 @@ src/
 ├── components/
 │   ├── auth/                  Auth aside panel, logout button
 │   ├── learning/session-player.tsx   The interactive session UI
+│   ├── quiz/                  Quiz setup + player
+│   ├── study/                 Study setup + card player
 │   ├── ui/filter-select.tsx   Accessible custom dropdown
 │   └── vocabulary/            Word list + mastery panel
 ├── lib/
@@ -193,6 +205,10 @@ src/
 │   ├── vocabulary/actions.ts  Read-only vocabulary queries
 │   ├── learning/              Session planning, answer checking, mastery,
 │   │                          streaks, FSRS row mapping  (+ engine.test.ts)
+│   ├── practice/actions.ts    Level/book/chapter catalog shared by both setups
+│   ├── study/                 Word selection + rating action  (+ ratings.ts)
+│   ├── quiz/                  Question generator + attempt actions
+│   │                          (+ generator.test.ts)
 │   ├── srs/fsrs.service.ts    ts-fsrs scheduler wrapper
 │   └── csv/ json/ import/     Pure parsing/planning modules used by scripts
 └── types/database.ts          Hand-written Supabase row types

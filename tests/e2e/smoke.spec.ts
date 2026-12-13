@@ -10,6 +10,10 @@ import { expect, test } from "@playwright/test";
 const PROTECTED_ROUTES = [
   "/dashboard",
   "/session",
+  "/study",
+  "/study/run",
+  "/quiz",
+  "/quiz/run",
   "/vocabulary",
   "/vocabulary/any-entry",
   "/progress",

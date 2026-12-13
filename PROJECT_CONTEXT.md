@@ -1,6 +1,6 @@
 # Wortara — project context
 
-> **Where the project stands, and why.** Last updated 2026-12-12.
+> **Where the project stands, and why.** Last updated 2026-12-13.
 > New to the codebase? Read [`README.md`](README.md) first — this file is the
 > "what changed recently and what's left" record.
 
@@ -9,12 +9,15 @@
 ## 1. Current state in one paragraph
 
 Wortara is a working A1/A2 German vocabulary trainer: sign up, start a daily
-session, answer mixed exercise types, and FSRS schedules your next reviews. The
-**content layer is now global** — books, chapters and vocabulary are shared by
+session, answer mixed exercise types, and FSRS schedules your next reviews.
+Alongside it there are now two scoped practice surfaces — a **study session**
+(full vocabulary cards, four recall ratings that map onto FSRS grades) and a
+**quiz** (ten questions, three formats, scored and stored server-side) — see §8.
+The **content layer is now global** — books, chapters and vocabulary are shared by
 every signed-in account and are read-only in the browser — while all learning
-progress stays per user. The app builds cleanly, lints cleanly, all 66 unit tests
-pass, and the shared-content migration is **applied and verified against the live
-Supabase project** (see §4).
+progress stays per user. The app builds cleanly, lints cleanly, all 83 unit tests
+pass, both migrations are **applied against the live Supabase project** (see §4),
+and the study + quiz flows are covered by a live Playwright test.
 
 ---
 
@@ -175,6 +178,13 @@ OCR-garbled lemmas were corrected and re-enriched (92 A1 + 14 A2 sentences
 recovered). Remaining empty fields are mostly lemmas with no Wiktionary page —
 see [`scripts/ENRICHMENT.md`](scripts/ENRICHMENT.md).
 
+### Migration applied — 2026-12-13
+
+`20261212150000_quiz_attempts.sql` (the `quiz_attempts` table for §8) was
+applied by hand in the SQL Editor. Verified from the app afterwards: a live
+Playwright run started a quiz, scored it 10/10, and read the completed row back
+with `status = 'completed'`.
+
 ---
 
 ## 5. Decisions worth remembering
@@ -198,8 +208,12 @@ see [`scripts/ENRICHMENT.md`](scripts/ENRICHMENT.md).
 
 - [x] ~~Apply `supabase/migrations/20261211120000_shared_content_layer.sql`~~
   — applied 2026-12-12, see §4.
+- [x] ~~Apply `supabase/migrations/20261212150000_quiz_attempts.sql`~~
+  — applied 2026-12-13, see §4.
 - [ ] Re-run `npm run test:e2e` against the new schema (the live suite seeds
   content with the service role and exercises the read-only path end to end).
+  `smoke.spec.ts` and `practice-live.spec.ts` are green as of 2026-12-13;
+  `m51-live.spec.ts` still asserts pre-redesign UI text and needs updating.
 - [ ] Optional: the app ships no favicon (`/favicon.ico` requests are filtered
   out in the live e2e test) and no `robots.txt` / `sitemap.xml`.
 - [ ] Optional: `ACCESSIBILITY_AUDIT.md` is a one-off 2026-12-10 WCAG report; it
@@ -218,3 +232,47 @@ see [`scripts/ENRICHMENT.md`](scripts/ENRICHMENT.md).
 | 2026-12-10 | First enrichment pilots applied (50 A1 + 20 A2 rows) |
 | 2026-12-11 | Lemma corrections + full-book enrichment; **shared-content migration written** |
 | 2026-12-12 | Content layer de-linked in app code; dead routes/code/CSS/artifacts removed; README + this file; lint configured; **migration applied to the live project and verified (18/18 checks)**; all checks green |
+| 2026-12-13 | **Study sessions + quizzes built and verified**; `quiz_attempts` migration applied; live e2e for both flows green; README + this file updated |
+
+---
+
+## 8. Study sessions and quizzes (2026-12-13)
+
+Two practice surfaces were added *alongside* the daily session — nothing was
+removed, and `/session` behaves exactly as before.
+
+### Study session (`/study` → `/study/run`)
+
+- Scope picker reuses one shared catalog (`src/lib/practice/actions.ts`):
+  level → book → chapter, plus a word count (5/10/20/50) and a
+  **"hard to recall only"** mode that replays flagged words.
+- The runner shows the full vocabulary card (lemma, meaning, article, plural,
+  example, audio/image when present) and asks for one of four ratings:
+  **Easy / Know it / Hard to recall / Needs review**.
+- Ratings map onto FSRS grades (`Easy→Easy`, `Know it→Good`, `Hard→Hard`,
+  `Needs review→Again`) and go through the same `fsrs_states` +
+  `review_history` + `daily_study_activity` writes as the daily session, with
+  `exercise_type = 'study_card'`. A study run therefore changes tomorrow's
+  queue — that is intentional; the quiz does not.
+
+### Quiz (`/quiz` → `/quiz/run`)
+
+- Same scope picker, plus length (5/10/15/20) and type: **German → English**,
+  **English → German**, **fill-the-article**. `quiz_type` stays extensible so
+  grammar quizzes can be added later.
+- The generator (`src/lib/quiz/generator.ts`) builds the questions; the
+  attempt row stores the ground truth **server-side** at start, the browser
+  only gets a sanitized copy, and submission is re-validated server-side.
+- One active attempt per user (partial unique index); starting a new quiz
+  deletes the stale active one. Attempts never touch FSRS.
+
+### Decisions
+
+1. **Study maps onto FSRS, quiz does not.** Study sessions are recall
+   practice and belong to the schedule; quizzes measure and store a score.
+2. **Quiz attempts are stored** (`quiz_attempts`, migration
+   `20261212150000`) so `/quiz` can show history and the score survives a
+   refresh.
+3. **Nav is Dashboard · Study · Quiz · Vocabulary · Progress.**
+4. `"use server"` files may only export async functions, so shared constants
+   live in plain modules (`src/lib/study/ratings.ts`).

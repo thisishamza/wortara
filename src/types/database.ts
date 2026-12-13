@@ -141,4 +141,23 @@ export interface DailyStudyActivity {
   updated_at: string;
 }
 
+/** One scored (or in-flight) quiz. Questions hold the server-side truth. */
+export interface QuizAttempt {
+  id: string;
+  user_id: string;
+  quiz_type: "vocabulary" | "grammar";
+  scope_level: string | null;
+  book_id: string | null;
+  chapter_id: string | null;
+  status: "active" | "completed";
+  question_count: number;
+  correct_count: number;
+  questions: unknown[];
+  answers: Record<string, string>;
+  started_at: string;
+  completed_at: string | null;
+  created_at: string;
+  updated_at: string;
+}
+
 

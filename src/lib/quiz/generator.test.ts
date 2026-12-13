@@ -1,0 +1,270 @@
+// ============================================================================
+// Wortara — vocabulary quiz generator unit tests
+// Run: node --test src/lib/quiz/generator.test.ts
+// ============================================================================
+
+import test from "node:test";
+import assert from "node:assert/strict";
+
+import {
+  QUIZ_COUNT_DEFAULT,
+  QUIZ_TYPES,
+  buildQuiz,
+  isQuizAnswerCorrect,
+  quizAnswerDisplay,
+  type QuizEntry,
+} from "./generator.ts";
+
+/** Deterministic RNG (mulberry32) so shuffles are reproducible. */
+function seededRandom(seed: number): () => number {
+  let state = seed >>> 0;
+  return () => {
+    state = (state + 0x6d2b79f5) >>> 0;
+    let t = state;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+function entry(overrides: Partial<QuizEntry> & { id: string; lemma: string; meaning: string }): QuizEntry {
+  return {
+    article: null,
+    plural: null,
+    translation: null,
+    pos: null,
+    ...overrides,
+  };
+}
+
+const NOUNS: QuizEntry[] = [
+  entry({ id: "e1", lemma: "Hund", meaning: "dog", article: "der", pos: "noun", plural: "Hunde" }),
+  entry({ id: "e2", lemma: "Katze", meaning: "cat", article: "die", pos: "noun", plural: "Katzen" }),
+  entry({ id: "e3", lemma: "Haus", meaning: "house", article: "das", pos: "noun", plural: "Häuser" }),
+  entry({ id: "e4", lemma: "Mädchen", meaning: "girl", article: "das", pos: "noun" }),
+];
+
+const MIXED: QuizEntry[] = [
+  ...NOUNS,
+  entry({ id: "e5", lemma: "laufen", meaning: "to run", pos: "verb" }),
+  entry({ id: "e6", lemma: "schnell", meaning: "fast", pos: "adjective" }),
+];
+
+// ---------------------------------------------------------------------------
+// Length and identification
+// ---------------------------------------------------------------------------
+
+test("builds the requested number of questions", () => {
+  const { questions } = buildQuiz({ entries: MIXED, count: 10, random: seededRandom(1) });
+  assert.equal(questions.length, MIXED.length);
+  assert.equal(questions.length, 6);
+});
+
+test("question count defaults to 10 and never exceeds the pool", () => {
+  assert.equal(QUIZ_COUNT_DEFAULT, 10);
+  const { questions } = buildQuiz({ entries: NOUNS, random: seededRandom(2) });
+  assert.equal(questions.length, NOUNS.length);
+});
+
+test("question ids are stable and unique", () => {
+  const { questions } = buildQuiz({ entries: MIXED, count: 5, random: seededRandom(3) });
+  assert.deepEqual(
+    questions.map((q) => q.id),
+    ["q1", "q2", "q3", "q4", "q5"],
+  );
+});
+
+test("no entry is used twice in one quiz", () => {
+  const { questions } = buildQuiz({ entries: MIXED, count: 6, random: seededRandom(4) });
+  const ids = questions.map((q) => q.entryId);
+  assert.equal(new Set(ids).size, ids.length);
+});
+
+test("an empty scope produces an empty quiz", () => {
+  const { questions, skipped } = buildQuiz({ entries: [], random: seededRandom(5) });
+  assert.equal(questions.length, 0);
+  assert.equal(skipped, 0);
+});
+
+// ---------------------------------------------------------------------------
+// Question formats
+// ---------------------------------------------------------------------------
+
+test("German → English questions offer four unmarked options", () => {
+  const { questions } = buildQuiz({
+    entries: MIXED,
+    count: 6,
+    types: ["de_en"],
+    random: seededRandom(6),
+  });
+  assert.ok(questions.length > 0);
+  for (const question of questions) {
+    assert.equal(question.type, "de_en");
+    assert.ok(question.options);
+    assert.equal(question.options!.length, 4);
+    assert.ok(question.options!.includes(question.answer));
+    // The correct option must never be marked in a distinguishable way.
+    assert.equal(new Set(question.options!).size, question.options!.length);
+  }
+});
+
+test("German → English prompts carry the article for nouns", () => {
+  const { questions } = buildQuiz({
+    entries: NOUNS,
+    count: 4,
+    types: ["de_en"],
+    random: seededRandom(7),
+  });
+  const withArticle = questions.find((q) => q.entryId === "e1");
+  assert.ok(withArticle);
+  assert.match(withArticle!.prompt, /der Hund/);
+});
+
+test("English → German questions require typed recall with no options", () => {
+  const { questions } = buildQuiz({
+    entries: MIXED,
+    count: 6,
+    types: ["en_de"],
+    random: seededRandom(8),
+  });
+  for (const question of questions) {
+    assert.equal(question.type, "en_de");
+    assert.equal(question.options, null);
+    assert.ok(question.answer.length > 0);
+  }
+});
+
+test("English → German accepts a noun with or without its article", () => {
+  const { questions } = buildQuiz({
+    entries: NOUNS,
+    count: 4,
+    types: ["en_de"],
+    random: seededRandom(9),
+  });
+  const noun = questions.find((q) => q.entryId === "e1");
+  assert.ok(noun);
+  assert.equal(isQuizAnswerCorrect(noun!, "Hund"), true);
+  assert.equal(isQuizAnswerCorrect(noun!, "der Hund"), true);
+  assert.equal(isQuizAnswerCorrect(noun!, "die Hund"), false);
+  assert.equal(isQuizAnswerCorrect(noun!, "Katze"), false);
+});
+
+test("fill-the-article questions only use nouns that have an article", () => {
+  const { questions } = buildQuiz({
+    entries: MIXED,
+    count: 6,
+    types: ["article"],
+    random: seededRandom(10),
+  });
+  assert.ok(questions.length > 0);
+  for (const question of questions) {
+    if (question.type !== "article") {
+      // Non-nouns fall back to a meaning question rather than being dropped.
+      assert.equal(question.type, "de_en");
+      continue;
+    }
+    assert.deepEqual(question.options, ["der", "die", "das"]);
+    assert.ok(["der", "die", "das"].includes(question.answer));
+  }
+  // The verb and adjective never produced an article question.
+  const verb = questions.find((q) => q.entryId === "e5");
+  const adjective = questions.find((q) => q.entryId === "e6");
+  assert.ok(verb);
+  assert.ok(adjective);
+  assert.notEqual(verb!.type, "article");
+  assert.notEqual(adjective!.type, "article");
+});
+
+test("article questions fall back to another format instead of vanishing", () => {
+  const { questions } = buildQuiz({
+    entries: [MIXED[4]!, MIXED[5]!], // verb + adjective only
+    count: 2,
+    types: ["article"],
+    random: seededRandom(11),
+  });
+  assert.equal(questions.length, 2);
+  for (const question of questions) {
+    assert.notEqual(question.type, "article");
+  }
+});
+
+test("mixed preferences rotate across the requested formats", () => {
+  const { questions } = buildQuiz({
+    entries: MIXED,
+    count: 6,
+    types: ["de_en", "en_de", "article"],
+    random: seededRandom(12),
+  });
+  const byType = new Map<string, number>();
+  for (const question of questions) {
+    byType.set(question.type, (byType.get(question.type) ?? 0) + 1);
+  }
+  for (const type of QUIZ_TYPES) {
+    assert.ok((byType.get(type) ?? 0) > 0, `expected at least one ${type} question`);
+  }
+});
+
+// ---------------------------------------------------------------------------
+// Answer validation (server-side truth)
+// ---------------------------------------------------------------------------
+
+test("German → English choice is validated exactly", () => {
+  const { questions } = buildQuiz({
+    entries: NOUNS,
+    count: 4,
+    types: ["de_en"],
+    random: seededRandom(13),
+  });
+  const question = questions[0]!;
+  assert.equal(isQuizAnswerCorrect(question, question.answer), true);
+  assert.equal(isQuizAnswerCorrect(question, `  ${question.answer}  `), true);
+  assert.equal(isQuizAnswerCorrect(question, "definitely not the answer"), false);
+  assert.equal(isQuizAnswerCorrect(question, ""), false);
+});
+
+test("article answers are case-insensitive", () => {
+  const { questions } = buildQuiz({
+    entries: NOUNS,
+    count: 4,
+    types: ["article"],
+    random: seededRandom(14),
+  });
+  const question = questions[0]!;
+  assert.equal(isQuizAnswerCorrect(question, question.answer.toUpperCase()), true);
+  assert.equal(isQuizAnswerCorrect(question, question.answer === "der" ? "die" : "der"), false);
+});
+
+test("answer display shows the article form for nouns", () => {
+  const { questions } = buildQuiz({
+    entries: NOUNS,
+    count: 4,
+    types: ["en_de"],
+    random: seededRandom(15),
+  });
+  const question = questions.find((q) => q.entryId === "e1");
+  assert.ok(question);
+  assert.equal(quizAnswerDisplay(question!), "der Hund");
+});
+
+test("entries without a usable meaning are skipped", () => {
+  const entries = [
+    entry({ id: "x1", lemma: "foo", meaning: "   " }),
+    entry({ id: "x2", lemma: "Bar", meaning: "baz" }),
+  ];
+  const { questions, skipped } = buildQuiz({ entries, count: 5, random: seededRandom(16) });
+  assert.equal(skipped, 1);
+  assert.equal(questions.length, 1);
+  assert.equal(questions[0]!.entryId, "x2");
+});
+
+test("a single-word scope degrades a choice question to typed recall", () => {
+  const { questions } = buildQuiz({
+    entries: [NOUNS[0]!],
+    count: 1,
+    types: ["de_en"],
+    random: seededRandom(17),
+  });
+  assert.equal(questions.length, 1);
+  assert.equal(questions[0]!.type, "en_de");
+  assert.equal(questions[0]!.options, null);
+});
