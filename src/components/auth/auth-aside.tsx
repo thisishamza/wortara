@@ -11,7 +11,7 @@ const POINTS = [
     text: "Spaced repetition that resurfaces tricky words before you forget them.",
   },
   {
-    text: "Daily goals, streaks, and multi-dimension mastery from A1 to B2.",
+    text: "Daily goals, streaks, and multi-dimension mastery from A1 to A2.",
   },
 ];
 
@@ -24,7 +24,7 @@ const SAMPLE_WORDS = [
 export function AuthAside() {
   return (
     <div className="auth-aside">
-      <span className="badge badge-new">A1 – B2 German</span>
+      <span className="badge badge-new">A1 – A2 German</span>
       <h2 className="auth-aside-title">German vocabulary that stays with you.</h2>
       <p className="muted auth-aside-copy">
         Build steady recall through structured sessions, gender awareness, and
