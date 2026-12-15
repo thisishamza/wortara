@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { getUser } from "../../lib/auth/server";
-import { getDashboardData } from "../../lib/learning/actions";
+import { getDashboardData, getProgressViewData } from "../../lib/learning/actions";
+import { lastNDays } from "../../lib/dates/dates";
 
 export const dynamic = "force-dynamic";
 
@@ -8,21 +9,29 @@ function formatDays(count: number): string {
   return `${count} ${count === 1 ? "day" : "days"}`;
 }
 
-function MetricTile({
-  label,
-  value,
-  meta,
-}: {
-  label: string;
-  value: string | number;
-  meta: string;
-}) {
+function plural(count: number, one: string, many: string): string {
+  return `${count} ${count === 1 ? one : many}`;
+}
+
+const fmt = (n: number): string => n.toLocaleString("en-GB");
+
+/** Decorative der / die / das chips: the app's gender colour language. */
+function ArticleChips() {
   return (
-    <div className="surface metric-tile">
-      <span className="metric-label">{label}</span>
-      <span className="metric-value">{value}</span>
-      <span className="metric-meta">{meta}</span>
-    </div>
+    <span className="article-chips" aria-hidden="true">
+      <span className="article-chip article-chip--der">der</span>
+      <span className="article-chip article-chip--die">die</span>
+      <span className="article-chip article-chip--das">das</span>
+    </span>
+  );
+}
+
+function CheckIcon() {
+  return (
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="m5 12 5 5 9-10" />
+    </svg>
   );
 }
 
@@ -43,7 +52,10 @@ export default async function DashboardPage() {
     );
   }
 
-  const result = await getDashboardData();
+  const [result, progress] = await Promise.all([
+    getDashboardData(),
+    getProgressViewData(),
+  ]);
 
   if (!result.ok || !result.data) {
     return (
@@ -65,62 +77,113 @@ export default async function DashboardPage() {
       ? Math.min(100, Math.round((newToday / data.dailyNewTarget) * 100))
       : 0;
 
+  const goalDone = data.today?.goalCompleted ?? false;
+  const reviewsLeft = data.dueReviews + data.forgotten;
+  const newRemaining = goalDone
+    ? 0
+    : Math.min(Math.max(0, data.dailyNewTarget - newToday), data.newAvailable);
+  const hasWork = reviewsLeft + newRemaining > 0;
+
+  // Answers are counted from correct + incorrect so the three figures always
+  // add up (reviewsCompleted counts something different and made them clash).
+  const answered = (data.today?.correct ?? 0) + (data.today?.incorrect ?? 0);
+
+  let headline: string;
+  let subline: string;
+  if (reviewsLeft > 0) {
+    headline = `${plural(reviewsLeft, "review", "reviews")} left`;
+    subline = goalDone
+      ? "Your new words are done. Finish the reviews to close out today."
+      : newRemaining > 0
+        ? `Plus ${plural(newRemaining, "new word", "new words")} to reach today's goal.`
+        : "Finish them to close out today.";
+    if (data.forgotten > 0) {
+      subline += ` Includes ${data.forgotten} recovering.`;
+    }
+  } else if (newRemaining > 0) {
+    headline = `${plural(newRemaining, "new word", "new words")} to go`;
+    subline = "No reviews due. Learn today's new words to reach your goal.";
+  } else {
+    headline = "All caught up";
+    subline = "Nothing due right now. Try a study run or a quiz to keep going.";
+  }
+
+  // Real per-day activity for the last 7 days (from the progress query).
+  const activeDates = new Set(
+    progress.ok && progress.data ? progress.data.recentDays.map((d) => d.date) : [],
+  );
+  const week = lastNDays(7).map((d) => ({ ...d, active: activeDates.has(d.iso) }));
+  const activeThisWeek = week.filter((d) => d.active).length;
+  const masteredPercent =
+    data.totals.studied > 0
+      ? Math.round((data.totals.mastered / data.totals.studied) * 100)
+      : 0;
+
   return (
     <div className="container stack" style={{ gap: 28 }}>
       <header className="editorial-header">
         <h1>Dashboard</h1>
         <p className="muted">
-          Daily spaced repetition for German vocabulary, gender, and recall.
+          {data.activeSession
+            ? "You have a session in progress."
+            : hasWork
+              ? "Here's what is waiting for you today."
+              : "You're all caught up for today."}
         </p>
       </header>
 
       <div className="dash-bento">
         <section className="surface session-panel stack" aria-labelledby="todays-session-heading">
-          <div className="row">
-            <h2 id="todays-session-heading">Today&apos;s session</h2>
-
-            {data.activeSession ? (
-              <a className="btn btn-primary" href={`/session/${data.activeSession.sessionId}`}>
-                Resume session
-              </a>
-            ) : (
-              <StartSessionButton
-                hasWork={data.dueReviews + data.forgotten + data.newAvailable > 0}
-              />
-            )}
-          </div>
+          <h2 id="todays-session-heading" className="card-title">
+            Today&apos;s session
+          </h2>
 
           {data.activeSession ? (
-            <p className="muted">
-              {data.activeSession.answeredItems} of {data.activeSession.totalItems} items answered ·{" "}
-              {data.activeSession.reviewsPlanned} reviews · {data.activeSession.newPlanned} new words
-            </p>
+            <>
+              <div className="stack" style={{ gap: 4 }}>
+                <p className="hero-count">
+                  {data.activeSession.answeredItems} of {data.activeSession.totalItems} answered
+                </p>
+                <p className="muted">
+                  {data.activeSession.reviewsPlanned} reviews ·{" "}
+                  {data.activeSession.newPlanned} new words
+                </p>
+              </div>
+              <div className="session-cta">
+                <a className="btn btn-primary" href={`/session/${data.activeSession.sessionId}`}>
+                  Resume session
+                </a>
+              </div>
+            </>
           ) : (
-            <div className="queue-strip">
-              <span className="queue-item">
-                <strong>{data.dueReviews}</strong> reviews due
-              </span>
-              <span className="queue-sep" aria-hidden="true">·</span>
-              <span className="queue-item">
-                <strong>{data.forgotten}</strong> recovering
-              </span>
-              <span className="queue-sep" aria-hidden="true">·</span>
-              <span className="queue-item">
-                <strong>{data.newAvailable}</strong> new available
-              </span>
-            </div>
+            <>
+              <div className="stack" style={{ gap: 4 }}>
+                <p className="hero-count">{headline}</p>
+                <p className="muted">{subline}</p>
+              </div>
+              <div className="session-cta">
+                {hasWork ? (
+                  <Link className="btn btn-primary" href="/session">
+                    Start session
+                  </Link>
+                ) : (
+                  <Link className="btn btn-secondary" href="/study">
+                    Start a study run
+                  </Link>
+                )}
+              </div>
+            </>
           )}
 
           {data.today ? (
-            <div className="goal-panel stack" style={{ gap: 10 }}>
+            <div className={`goal-panel stack${goalDone ? " is-complete" : ""}`} style={{ gap: 10 }}>
               <div className="row">
                 <span className="goal-heading">
-                  Daily new words: <strong>{newToday}</strong>{" "}
+                  New words: <strong>{newToday}</strong>{" "}
                   <span className="muted">/ {data.dailyNewTarget}</span>
                 </span>
                 <span className="muted goal-breakdown">
-                  {data.today.reviewsCompleted} reviews · {data.today.correct} correct ·{" "}
-                  {data.today.incorrect} missed
+                  {answered} answered · {data.today.correct} correct · {data.today.incorrect} missed
                 </span>
               </div>
 
@@ -130,16 +193,20 @@ export default async function DashboardPage() {
                 aria-valuenow={goalPercent}
                 aria-valuemin={0}
                 aria-valuemax={100}
-                aria-label="Daily goal progress"
+                aria-label="Daily new words progress"
               >
                 <div className="progress-fill" style={{ width: `${goalPercent}%` }} />
               </div>
 
-              <p className="muted" style={{ fontSize: 13 }}>
-                {data.today.goalCompleted
-                  ? "Daily goal complete. Well done."
-                  : "Finish today's new word target to complete your goal."}
-              </p>
+              {goalDone ? (
+                <p className="goal-done">
+                  <CheckIcon /> Daily new-word goal complete. Well done.
+                </p>
+              ) : (
+                <p className="muted" style={{ fontSize: 14 }}>
+                  Finish today&apos;s new word target to complete your goal.
+                </p>
+              )}
             </div>
           ) : (
             <p className="muted">
@@ -148,69 +215,114 @@ export default async function DashboardPage() {
           )}
         </section>
 
-        <aside className="surface streak-panel stack" aria-label="Streak and workspace links">
-          <h2>Consistency</h2>
+        <aside className="surface streak-panel stack" aria-labelledby="streak-heading">
+          <h2 id="streak-heading" className="card-title">
+            Streak
+          </h2>
 
-          <div className="streak-pair">
-            <div className="streak-cell">
-              <span className="streak-figure">{formatDays(data.streak.current)}</span>
-              <span className="muted streak-sub">Current streak</span>
-            </div>
-            <div className="streak-hairline" aria-hidden="true" />
-            <div className="streak-cell">
-              <span className="streak-figure">{formatDays(data.streak.longest)}</span>
-              <span className="muted streak-sub">Longest streak</span>
-            </div>
+          <div className="stack" style={{ gap: 4 }}>
+            <p className="hero-count">{formatDays(data.streak.current)}</p>
+            <p className="muted" style={{ fontSize: 14 }}>
+              Practised on {activeThisWeek} of the last 7 days
+            </p>
           </div>
 
-          <div className="panel-actions">
-            <Link className="btn btn-secondary" href="/vocabulary">
-              Vocabulary
-            </Link>
-            <a className="btn btn-secondary" href="/progress">
-              Progress
-            </a>
+          <div className="streak-week" role="list" aria-label="Activity over the last 7 days">
+            {week.map((d) => (
+              <div
+                key={d.iso}
+                role="listitem"
+                aria-label={`${d.weekday} ${d.day}: ${d.active ? "practised" : "no activity"}`}
+                className={`streak-day${d.active ? " is-active" : ""}${d.isToday ? " is-today" : ""}`}
+              >
+                <span className="streak-dot" aria-hidden="true" />
+                <span className="streak-day-label" aria-hidden="true">
+                  {d.isToday ? "Today" : d.weekday}
+                </span>
+              </div>
+            ))}
           </div>
+
+          <p className="muted streak-sub">Longest streak: {formatDays(data.streak.longest)}</p>
         </aside>
       </div>
 
-      <div className="metrics-grid">
-        <MetricTile
-          label="Vocabulary studied"
-          value={data.totals.studied}
-          meta="Words introduced"
-        />
-        <MetricTile
-          label="Mastered"
-          value={data.totals.mastered}
-          meta={
-            data.totals.studied > 0
-              ? `${Math.round((data.totals.mastered / data.totals.studied) * 100)}% mastery rate`
-              : "Long-term retention"
-          }
-        />
-        <MetricTile
-          label="Weak words"
-          value={data.totals.weak}
-          meta={data.totals.weak > 0 ? "Needs extra repetition" : "None flagged"}
-        />
-        <MetricTile
-          label="Reviews due"
-          value={data.dueReviews}
-          meta={data.dueReviews > 0 ? "Scheduled today" : "All caught up"}
-        />
-      </div>
-    </div>
-  );
-}
+      <div className="practice-grid">
+        <section className="surface practice-card stack" style={{ gap: 10 }} aria-labelledby="study-heading">
+          <div className="card-head">
+            <h2 id="study-heading" className="card-title">
+              Study
+            </h2>
+            <ArticleChips />
+          </div>
+          <p className="muted practice-desc">
+            Flip through cards from any level, book or chapter and rate how well you recall each.
+          </p>
+          <Link className="btn btn-secondary" href="/study">
+            Start studying
+          </Link>
+        </section>
 
-function StartSessionButton({ hasWork }: { hasWork: boolean }) {
-  if (!hasWork) {
-    return <span className="muted" style={{ fontSize: 14 }}>Nothing due right now</span>;
-  }
-  return (
-    <Link className="btn btn-primary" href="/session">
-      Start session
-    </Link>
+        <section className="surface practice-card stack" style={{ gap: 10 }} aria-labelledby="quiz-heading">
+          <div className="card-head">
+            <h2 id="quiz-heading" className="card-title">
+              Quiz
+            </h2>
+            <ArticleChips />
+          </div>
+          <p className="muted practice-desc">
+            Test recall in 5 to 20 questions. Quizzes don&apos;t change your review schedule.
+          </p>
+          <Link className="btn btn-secondary" href="/quiz">
+            Take a quiz
+          </Link>
+        </section>
+      </div>
+
+      <section className="surface stack" aria-labelledby="vocab-heading">
+        <div className="row">
+          <h2 id="vocab-heading" className="card-title">
+            Your vocabulary
+          </h2>
+          <Link className="btn btn-ghost" href="/vocabulary">
+            Browse {fmt(data.newAvailable)} more words
+          </Link>
+        </div>
+
+        <div className="vocab-summary">
+          <div className="vocab-stat">
+            <span className="metric-value">{fmt(data.totals.studied)}</span>
+            <span className="metric-label">Words introduced</span>
+          </div>
+          <div className="vocab-stat">
+            <span className="metric-value">{fmt(data.totals.mastered)}</span>
+            <span className="metric-label">Mastered</span>
+          </div>
+          <div className="vocab-stat">
+            <span className="metric-value">{fmt(data.totals.weak)}</span>
+            <span className="metric-label">
+              {data.totals.weak > 0 ? "Weak words" : "Weak words (none flagged)"}
+            </span>
+          </div>
+        </div>
+
+        <div>
+          <div
+            className="progress-track"
+            role="progressbar"
+            aria-valuenow={masteredPercent}
+            aria-valuemin={0}
+            aria-valuemax={100}
+            aria-label="Share of introduced words mastered"
+          >
+            <div className="progress-fill" style={{ width: `${masteredPercent}%` }} />
+          </div>
+          <p className="hint" style={{ marginTop: 8 }}>
+            {fmt(data.totals.mastered)} of {fmt(data.totals.studied)} words mastered ({masteredPercent}%).
+            A word counts as mastered after repeated correct recalls.
+          </p>
+        </div>
+      </section>
+    </div>
   );
 }

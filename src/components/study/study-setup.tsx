@@ -27,7 +27,7 @@ export function StudySetup({ catalog }: StudySetupProps) {
   const [level, setLevel] = useState("");
   const [bookId, setBookId] = useState("");
   const [chapterId, setChapterId] = useState("");
-  const [limit, setLimit] = useState(10);
+  const [limit, setLimit] = useState(5);
   const [mode, setMode] = useState<StudyMode>("all");
 
   const visibleBooks = useMemo(
@@ -86,8 +86,7 @@ export function StudySetup({ catalog }: StudySetupProps) {
       <header className="editorial-header">
         <h1>Study session</h1>
         <p className="muted">
-          Choose your scope and question count, mixing German to English, English to German, and article questions.
-          Grammar quizzes will arrive later in a separate mode.
+          Flip through German vocabulary cards at your own pace and rate how well you recall each one.
         </p>
       </header>
 

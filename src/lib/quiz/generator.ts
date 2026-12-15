@@ -36,7 +36,7 @@ export const QUIZ_TYPE_HINTS: Record<QuizQuestionType, string> = {
 };
 
 /** Default quiz length; the learner can pick another from this list. */
-export const QUIZ_COUNT_DEFAULT = 10;
+export const QUIZ_COUNT_DEFAULT = 5;
 export const QUIZ_COUNT_OPTIONS = [5, 10, 15, 20];
 
 export const QUIZ_MAX_QUESTIONS = 50;

@@ -1,5 +1,7 @@
+import Link from "next/link";
 import { getUser } from "../../lib/auth/server";
 import { getProgressViewData } from "../../lib/learning/actions";
+import { lastNDays } from "../../lib/dates/dates";
 
 export const dynamic = "force-dynamic";
 
@@ -9,14 +11,72 @@ const dateFormatter = new Intl.DateTimeFormat("en-GB", {
   year: "numeric",
 });
 
-function formatDays(count: number): string {
-  return `${count} ${count === 1 ? "day" : "days"}`;
+const shortDateFormatter = new Intl.DateTimeFormat("en-GB", {
+  day: "numeric",
+  month: "short",
+});
+
+function parseIso(isoDate: string): Date | null {
+  const parsed = new Date(`${isoDate}T00:00:00`);
+  return Number.isNaN(parsed.getTime()) ? null : parsed;
 }
 
 function formatReadableDate(isoDate: string): string {
-  const parsed = new Date(`${isoDate}T00:00:00`);
-  if (Number.isNaN(parsed.getTime())) return isoDate;
-  return dateFormatter.format(parsed);
+  const parsed = parseIso(isoDate);
+  return parsed ? dateFormatter.format(parsed) : isoDate;
+}
+
+function formatShortDate(isoDate: string): string {
+  const parsed = parseIso(isoDate);
+  return parsed ? shortDateFormatter.format(parsed) : isoDate;
+}
+
+function plural(count: number, one: string, many: string): string {
+  return `${count} ${count === 1 ? one : many}`;
+}
+
+function percent(part: number, whole: number, digits = 0): string {
+  if (whole <= 0) return "0%";
+  return `${((part / whole) * 100).toFixed(digits)}%`;
+}
+
+type Day = {
+  date: string;
+  newWords: number;
+  reviews: number;
+  correct: number;
+  incorrect: number;
+  goalCompleted: boolean;
+};
+
+function DayRow({ day }: { day: Day }) {
+  const dayTotal = day.correct + day.incorrect;
+  const dayAcc = dayTotal > 0 ? `${Math.round((day.correct / dayTotal) * 100)}% accuracy` : null;
+
+  return (
+    <li className="activity-row">
+      <div className="activity-date-group">
+        <span className="activity-date">{formatReadableDate(day.date)}</span>
+        {day.goalCompleted ? <span className="badge badge-goal">Goal met</span> : null}
+      </div>
+
+      <div className="activity-metrics">
+        <span>
+          <strong>{day.newWords}</strong> new
+        </span>
+        <span className="queue-sep" aria-hidden="true">·</span>
+        <span>
+          <strong>{day.reviews}</strong> {day.reviews === 1 ? "review" : "reviews"}
+        </span>
+        {dayAcc ? (
+          <>
+            <span className="queue-sep" aria-hidden="true">·</span>
+            <span className="muted">{dayAcc}</span>
+          </>
+        ) : null}
+      </div>
+    </li>
+  );
 }
 
 export default async function ProgressPage() {
@@ -51,54 +111,71 @@ export default async function ProgressPage() {
     );
   }
 
-  const { streak, recentDays, masteryBreakdown } = result.data;
+  const { recentDays, masteryBreakdown } = result.data;
 
-  const totalWords =
-    masteryBreakdown.mastered +
-    masteryBreakdown.learning +
-    masteryBreakdown.weak +
-    masteryBreakdown.notStarted;
-
-  const pct = (count: number) =>
-    totalWords > 0 ? Math.max(count > 0 ? 2 : 0, Math.round((count / totalWords) * 100)) : 0;
-
+  /* ---- 30-day totals ---- */
+  const activeDays = recentDays.length;
+  const goalDays = recentDays.filter((d) => d.goalCompleted).length;
+  const totalNew = recentDays.reduce((acc, d) => acc + d.newWords, 0);
+  const totalReviews = recentDays.reduce((acc, d) => acc + d.reviews, 0);
   const totalCorrect = recentDays.reduce((acc, d) => acc + d.correct, 0);
   const totalIncorrect = recentDays.reduce((acc, d) => acc + d.incorrect, 0);
   const totalAnswered = totalCorrect + totalIncorrect;
-  const accuracyRate =
-    totalAnswered > 0 ? `${Math.round((totalCorrect / totalAnswered) * 100)}%` : "—";
+  const accuracyRate = totalAnswered > 0 ? percent(totalCorrect, totalAnswered) : "—";
+  const reviewsPerActiveDay = activeDays > 0 ? Math.round(totalReviews / activeDays) : 0;
 
-  const activeWords =
+  /* ---- 30-day chart: zero-filled so gaps are visible ---- */
+  const byDate = new Map(recentDays.map((d) => [d.date, d]));
+  const days30 = lastNDays(30).map((d) => ({ ...d, data: byDate.get(d.iso) ?? null }));
+  const chartMax = Math.max(1, ...days30.map((d) => (d.data?.newWords ?? 0) + (d.data?.reviews ?? 0)));
+
+  /* ---- Vocabulary ---- */
+  const introduced =
     masteryBreakdown.mastered + masteryBreakdown.learning + masteryBreakdown.weak;
+  const totalWords = introduced + masteryBreakdown.notStarted;
+
+  const stages = [
+    { key: "mastered", label: "Mastered", count: masteryBreakdown.mastered },
+    { key: "learning", label: "Learning", count: masteryBreakdown.learning },
+    { key: "weak", label: "Weak", count: masteryBreakdown.weak },
+  ] as const;
+
+  const visibleDays = recentDays.slice(0, 7);
+  const earlierDays = recentDays.slice(7);
 
   return (
     <div className="container stack" style={{ gap: 28 }}>
       <header className="editorial-header">
         <h1>Progress</h1>
         <p className="muted">
-          Long-term retention breakdown and daily study consistency across the last 30 days.
+          How you&apos;ve been doing over the last 30 days, and where your vocabulary stands.
+          For what to do today, see the <Link href="/dashboard">dashboard</Link>.
         </p>
       </header>
 
-      {/* Balanced 3-tile summary row */}
-      <div className="progress-summary-grid">
+      {/* 30-day totals */}
+      <div className="metrics-grid">
         <div className="surface metric-tile">
-          <span className="metric-label">Current streak</span>
-          <span className="metric-value">{formatDays(streak.current)}</span>
-          <span className="metric-meta">Longest streak: {formatDays(streak.longest)}</span>
+          <span className="metric-label">Active days</span>
+          <span className="metric-value">{activeDays}</span>
+          <span className="metric-meta">of the last 30 days</span>
         </div>
-
         <div className="surface metric-tile">
-          <span className="metric-label">Words in rotation</span>
-          <span className="metric-value">{activeWords}</span>
+          <span className="metric-label">New words learned</span>
+          <span className="metric-value">{totalNew.toLocaleString("en-GB")}</span>
           <span className="metric-meta">
-            {masteryBreakdown.mastered} mastered · {masteryBreakdown.learning} learning ·{" "}
-            {masteryBreakdown.weak} weak
+            Daily goal met on {plural(goalDays, "day", "days")}
           </span>
         </div>
-
         <div className="surface metric-tile">
-          <span className="metric-label">30-day accuracy</span>
+          <span className="metric-label">Reviews done</span>
+          <span className="metric-value">{totalReviews.toLocaleString("en-GB")}</span>
+          <span className="metric-meta">
+            {activeDays > 0 ? `About ${reviewsPerActiveDay} per active day` : "No reviews yet"}
+          </span>
+        </div>
+        <div className="surface metric-tile">
+          <span className="metric-label">Accuracy</span>
           <span className="metric-value">{accuracyRate}</span>
           <span className="metric-meta">
             {totalAnswered > 0
@@ -108,153 +185,188 @@ export default async function ProgressPage() {
         </div>
       </div>
 
-      {/* Vocabulary distribution stacked bar + legend */}
-{/* Vocabulary distribution */}
-      <section className="surface stack" aria-labelledby="distribution-heading">
+      {/* Daily activity chart */}
+      <section className="surface stack" aria-labelledby="activity-chart-heading">
         <div className="row">
-          <h2 id="distribution-heading">Vocabulary distribution</h2>
+          <h2 id="activity-chart-heading" className="card-title">Daily activity</h2>
+          <div className="chart-legend">
+            <span className="chart-legend-item">
+              <span className="chart-swatch chart-seg--new" aria-hidden="true" />
+              New words
+            </span>
+            <span className="chart-legend-item">
+              <span className="chart-swatch chart-seg--reviews" aria-hidden="true" />
+              Reviews
+            </span>
+            <span className="chart-legend-item">
+              <span className="chart-goal-dot" aria-hidden="true" />
+              Goal met
+            </span>
+          </div>
+        </div>
+
+        {activeDays === 0 ? (
+          <p className="muted">
+            No study activity yet. Complete a session and your days will show up here.
+          </p>
+        ) : (
+          <>
+            <div
+              className="activity-chart"
+              role="img"
+              aria-label={`Bar chart of new words and reviews per day over the last 30 days. ${plural(
+                activeDays,
+                "active day",
+                "active days",
+              )}, ${totalNew} new words and ${totalReviews} reviews in total.`}
+            >
+              {days30.map((d) => {
+                const n = d.data?.newWords ?? 0;
+                const r = d.data?.reviews ?? 0;
+                return (
+                  <div
+                    key={d.iso}
+                    className="chart-col"
+                    title={
+                      d.data
+                        ? `${formatShortDate(d.iso)}: ${n} new, ${plural(r, "review", "reviews")}`
+                        : `${formatShortDate(d.iso)}: no activity`
+                    }
+                  >
+                    {d.data ? (
+                      <div className="chart-stack">
+                        {r > 0 ? (
+                          <span
+                            className="chart-seg chart-seg--reviews"
+                            style={{ height: `${(r / chartMax) * 100}%` }}
+                          />
+                        ) : null}
+                        {n > 0 ? (
+                          <span
+                            className="chart-seg chart-seg--new"
+                            style={{ height: `${(n / chartMax) * 100}%` }}
+                          />
+                        ) : null}
+                      </div>
+                    ) : (
+                      <div className="chart-stack">
+                        <span className="chart-empty" />
+                      </div>
+                    )}
+                    <span
+                      className={d.data?.goalCompleted ? "chart-goal-dot" : "chart-goal-dot is-off"}
+                      aria-hidden="true"
+                    />
+                  </div>
+                );
+              })}
+            </div>
+            <div className="chart-axis" aria-hidden="true">
+              <span>{formatShortDate(days30[0].iso)}</span>
+              <span>{formatShortDate(days30[14].iso)}</span>
+              <span>Today</span>
+            </div>
+          </>
+        )}
+      </section>
+
+      {/* Vocabulary: coverage + stages */}
+      <section className="surface stack" aria-labelledby="vocab-progress-heading">
+        <div className="row">
+          <h2 id="vocab-progress-heading" className="card-title">Vocabulary</h2>
           <span className="muted" style={{ fontSize: 13, fontVariantNumeric: "tabular-nums" }}>
-            {totalWords.toLocaleString("en-GB")} total words
+            {introduced.toLocaleString("en-GB")} of {totalWords.toLocaleString("en-GB")} words
+            introduced ({percent(introduced, totalWords, 1)})
           </span>
         </div>
 
-        <div className="dist-bar" role="img" aria-label="Vocabulary mastery distribution">
-          {masteryBreakdown.mastered > 0 ? (
+        <div
+          className="dist-bar"
+          role="img"
+          aria-label={`${introduced} of ${totalWords} words introduced`}
+        >
+          {introduced > 0 ? (
             <span
               className="dist-seg dist-seg--mastered"
-              style={{ width: `${(masteryBreakdown.mastered / totalWords) * 100}%` }}
-            />
-          ) : null}
-          {masteryBreakdown.learning > 0 ? (
-            <span
-              className="dist-seg dist-seg--learning"
-              style={{ width: `${(masteryBreakdown.learning / totalWords) * 100}%` }}
-            />
-          ) : null}
-          {masteryBreakdown.weak > 0 ? (
-            <span
-              className="dist-seg dist-seg--weak"
-              style={{ width: `${(masteryBreakdown.weak / totalWords) * 100}%` }}
-            />
-          ) : null}
-          {masteryBreakdown.notStarted > 0 ? (
-            <span
-              className="dist-seg dist-seg--new"
-              style={{ width: `${(masteryBreakdown.notStarted / totalWords) * 100}%` }}
+              style={{ width: `${Math.max(1, (introduced / Math.max(totalWords, 1)) * 100)}%` }}
             />
           ) : null}
         </div>
 
-        <div className="dist-breakdown-list">
-          <div className="dist-breakdown-item">
-            <div className="dist-breakdown-head">
-              <span className="dist-dot dist-seg--mastered" aria-hidden="true" />
-              <span className="dist-legend-label">Mastered</span>
-            </div>
-            <div className="dist-breakdown-figures">
-              <strong>{masteryBreakdown.mastered.toLocaleString("en-GB")}</strong>
-              <span className="muted">
-                {totalWords > 0
-                  ? `${((masteryBreakdown.mastered / totalWords) * 100).toFixed(1)}%`
-                  : "0%"}
-              </span>
-            </div>
-          </div>
+        <div className="stack" style={{ gap: 12 }}>
+          <h3>How your {introduced.toLocaleString("en-GB")} introduced words stand</h3>
 
-          <div className="dist-breakdown-item">
-            <div className="dist-breakdown-head">
-              <span className="dist-dot dist-seg--learning" aria-hidden="true" />
-              <span className="dist-legend-label">Learning</span>
-            </div>
-            <div className="dist-breakdown-figures">
-              <strong>{masteryBreakdown.learning.toLocaleString("en-GB")}</strong>
-              <span className="muted">
-                {totalWords > 0
-                  ? `${((masteryBreakdown.learning / totalWords) * 100).toFixed(1)}%`
-                  : "0%"}
-              </span>
-            </div>
-          </div>
+          {introduced === 0 ? (
+            <p className="muted">Introduce some words in a session to see how well they stick.</p>
+          ) : (
+            <>
+              <div
+                className="dist-bar"
+                role="img"
+                aria-label="Introduced words by stage: mastered, learning and weak"
+              >
+                {stages.map((s) =>
+                  s.count > 0 ? (
+                    <span
+                      key={s.key}
+                      className={`dist-seg dist-seg--${s.key}`}
+                      style={{ width: `${(s.count / introduced) * 100}%` }}
+                    />
+                  ) : null,
+                )}
+              </div>
 
-          <div className="dist-breakdown-item">
-            <div className="dist-breakdown-head">
-              <span className="dist-dot dist-seg--weak" aria-hidden="true" />
-              <span className="dist-legend-label">Weak words</span>
-            </div>
-            <div className="dist-breakdown-figures">
-              <strong>{masteryBreakdown.weak.toLocaleString("en-GB")}</strong>
-              <span className="muted">
-                {totalWords > 0
-                  ? `${((masteryBreakdown.weak / totalWords) * 100).toFixed(1)}%`
-                  : "0%"}
-              </span>
-            </div>
-          </div>
-
-          <div className="dist-breakdown-item">
-            <div className="dist-breakdown-head">
-              <span className="dist-dot dist-seg--new" aria-hidden="true" />
-              <span className="dist-legend-label">Not started</span>
-            </div>
-            <div className="dist-breakdown-figures">
-              <strong>{masteryBreakdown.notStarted.toLocaleString("en-GB")}</strong>
-              <span className="muted">
-                {totalWords > 0
-                  ? `${((masteryBreakdown.notStarted / totalWords) * 100).toFixed(1)}%`
-                  : "0%"}
-              </span>
-            </div>
-          </div>
+              <div className="dist-breakdown-list dist-breakdown-list--three">
+                {stages.map((s) => (
+                  <div key={s.key} className="dist-breakdown-item">
+                    <div className="dist-breakdown-head">
+                      <span className={`dist-dot dist-seg--${s.key}`} aria-hidden="true" />
+                      <span className="dist-legend-label">{s.label}</span>
+                    </div>
+                    <div className="dist-breakdown-figures">
+                      <strong>{s.count.toLocaleString("en-GB")}</strong>
+                      <span className="muted">{percent(s.count, introduced, 1)}</span>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </>
+          )}
         </div>
       </section>
-      {/* Activity log */}
+
+      {/* Daily log */}
       <section className="surface stack" aria-labelledby="activity-heading">
         <div className="row">
-          <h2 id="activity-heading">Last 30 days</h2>
-          {recentDays.length > 0 ? (
+          <h2 id="activity-heading" className="card-title">Daily log</h2>
+          {activeDays > 0 ? (
             <span className="muted" style={{ fontSize: 13 }}>
-              {recentDays.length} active {recentDays.length === 1 ? "day" : "days"}
+              {plural(activeDays, "active day", "active days")}
             </span>
           ) : null}
         </div>
 
-        {recentDays.length === 0 ? (
-          <p className="muted">No study activity yet — complete a session to start your streak.</p>
+        {activeDays === 0 ? (
+          <p className="muted">No study activity yet. Complete a session to start your streak.</p>
         ) : (
-          <ul className="activity-list">
-            {recentDays.map((day) => {
-              const dayTotal = day.correct + day.incorrect;
-              const dayAcc =
-                dayTotal > 0 ? `${Math.round((day.correct / dayTotal) * 100)}% accuracy` : null;
+          <>
+            <ul className="activity-list">
+              {visibleDays.map((day) => (
+                <DayRow key={day.date} day={day} />
+              ))}
+            </ul>
 
-              return (
-                <li key={day.date} className="activity-row">
-                  <div className="activity-date-group">
-                    <span className="activity-date">{formatReadableDate(day.date)}</span>
-                    {day.goalCompleted ? (
-                      <span className="badge badge-goal">Goal met</span>
-                    ) : null}
-                  </div>
-
-                  <div className="activity-metrics">
-                    <span>
-                      <strong>{day.newWords}</strong> new
-                    </span>
-                    <span className="queue-sep" aria-hidden="true">·</span>
-                    <span>
-                      <strong>{day.reviews}</strong> reviews
-                    </span>
-                    {dayAcc ? (
-                      <>
-                        <span className="queue-sep" aria-hidden="true">·</span>
-                        <span className="muted">{dayAcc}</span>
-                      </>
-                    ) : null}
-                  </div>
-                </li>
-              );
-            })}
-          </ul>
+            {earlierDays.length > 0 ? (
+              <details className="log-more">
+                <summary>Show {plural(earlierDays.length, "earlier day", "earlier days")}</summary>
+                <ul className="activity-list" style={{ marginTop: 12 }}>
+                  {earlierDays.map((day) => (
+                    <DayRow key={day.date} day={day} />
+                  ))}
+                </ul>
+              </details>
+            ) : null}
+          </>
         )}
       </section>
     </div>
