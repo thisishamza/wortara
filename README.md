@@ -66,6 +66,9 @@ cp .env.example .env.local   # then fill in the Supabase values
 npm run dev
 ```
 
+The dev server also reads `.env` if present, so a single `.env` with the
+Supabase values is enough for local development.
+
 Open `http://localhost:3000`, sign up (or log in), and start from the dashboard.
 
 ---
@@ -222,18 +225,20 @@ session; protected routes redirect to `/login` when signed out.
 
 ### Daily session item planning
 
-For each due/new/forgotten entry, an exercise is chosen from what the data
-supports:
+Entries are partitioned into forgotten (recovering), due reviews and new;
+workload balancing trims the new-word target when there are too many due
+reviews. Each planned item then gets its exercise type from
+`assignExerciseType` in `src/lib/learning/session.ts`:
 
-| Entry has | Exercise |
-| --- | --- |
-| anything | flashcard (self-rated) or recognition / active_recall depending on distractor availability |
-| a noun with an article | article |
-| an example sentence containing the lemma | sentence (lemma masked in the sentence) |
-| audio | audio (falls back to recognition / active_recall) |
+- `new` → flashcard
+- `forgotten` → active_recall, or article when the entry is a noun and the
+  item's index satisfies `index % 3 === 2`
+- `review` → rotation by index over the eligible formats: recognition,
+  active_recall, article (nouns only), sentence (when an example sentence
+  exists), audio (when audio exists), flashcard (fallback)
 
-Degrading always keeps the persisted exercise type equal to the effective
-type, and answer validation matches what the learner was served.
+An entry that cannot support its planned exercise degrades to a supported
+type, and the persisted exercise type is the effective one.
 
 ### Study rating → FSRS
 
@@ -290,23 +295,26 @@ src/
 ├── app/                       App Router pages (routes listed above)
 │   └── layout.tsx             Root layout (nav, fonts, design tokens)
 ├── components/
-│   ├── auth/                  Auth aside panel, logout button
+│   ├── auth/                  auth-aside.tsx, logout-button.tsx
 │   ├── learning/session-player.tsx   The interactive session UI
-│   ├── quiz/                  Quiz setup + player
-│   ├── study/                 Study setup + card player
-│   ├── ui/filter-select.tsx   Accessible custom dropdown
-│   └── vocabulary/           Word list + mastery panel
+│   ├── navigation/nav-links.tsx       Nav links
+│   ├── quiz/                  quiz-setup.tsx, quiz-runner.tsx
+│   ├── study/                 study-setup.tsx, study-runner.tsx
+│   ├── theme/theme-toggle.tsx Theme toggle
+│   ├── ui/                   audio-play-button.tsx, filter-select.tsx
+│   └── vocabulary/           mastery-panel.tsx, vocabulary-list.tsx
 ├── lib/
 │   ├── auth/                 Sign-up / sign-in / sign-out / reset
-│   ├── supabase/server.ts    Cookie-based server client
+│   ├── dates/                dates.ts (7-day windows, local date)
 │   ├── learning/             Session planning, answer checking, mastery,
 │   │                        streaks, FSRS row mapping (+ engine.test.ts)
-│   ├── practice/actions.ts   Level/book/chapter catalog shared by both setups
-│   ├── study/                Word selection + rating action (+ ratings.ts)
+│   ├── practice/             actions.ts (level/book/chapter catalog)
 │   ├── quiz/                 Question generator + attempt actions
 │   │                        (+ generator.test.ts)
-│   ├── srs/fsrs.service.ts   ts-fsrs scheduler wrapper
-│   └── vocabulary/actions.ts Read-only vocabulary queries
+│   ├── srs/                  fsrs.service.ts (ts-fsrs wrapper)
+│   ├── study/                Word selection + rating action (+ ratings.ts)
+│   ├── supabase/             server.ts (cookie-based server client)
+│   └── vocabulary/           Read-only vocabulary queries
 └── types/database.ts         Hand-written Supabase row types
 
 supabase/migrations/           Ordered SQL migrations (source of truth)
