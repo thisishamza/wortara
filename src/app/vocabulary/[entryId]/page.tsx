@@ -66,7 +66,8 @@ export default async function VocabularyDetailPage({
         <div className="word-meaning-strip">
           <span className="meta-key">Meaning</span>
           <p className="word-meaning-primary">{entry.meaning}</p>
-          {entry.translation ? (
+          {entry.translation &&
+          entry.translation.trim().toLowerCase() !== entry.meaning.trim().toLowerCase() ? (
             <p className="muted detail-translation">{entry.translation}</p>
           ) : null}
         </div>

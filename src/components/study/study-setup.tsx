@@ -86,8 +86,8 @@ export function StudySetup({ catalog }: StudySetupProps) {
       <header className="editorial-header">
         <h1>Study session</h1>
         <p className="muted">
-          Work through vocabulary cards at your own pace. Every card shows the full word —
-          article, plural, meaning, example — and you mark how well you recalled it.
+          Choose your scope and question count, mixing German to English, English to German, and article questions.
+          Grammar quizzes will arrive later in a separate mode.
         </p>
       </header>
 
@@ -185,9 +185,6 @@ export function StudySetup({ catalog }: StudySetupProps) {
         <button type="button" className="btn btn-primary" onClick={start}>
           Start studying {limit} words
         </button>
-        <a className="btn btn-secondary" href="/dashboard">
-          Back to dashboard
-        </a>
       </div>
     </div>
   );

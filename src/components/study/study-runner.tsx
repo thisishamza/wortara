@@ -13,6 +13,7 @@ import { useCallback, useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 import { rateStudyWord, type StudyMode, type StudyWord } from "../../lib/study/actions";
 import { STUDY_RATINGS, type StudyRating } from "../../lib/study/ratings";
+import { AudioPlayButton } from "../ui/audio-play-button";
 
 interface StudyRunnerProps {
   words: StudyWord[];
@@ -35,15 +36,12 @@ export function StudyRunner({ words, scopeLabel, mode, scopeQuery }: StudyRunner
   const [revealed, setRevealed] = useState(false);
   const [pending, setPending] = useState(false);
   const [error, setError] = useState<string | null>(null);
-  const [lastLogged, setLastLogged] = useState<{ label: string; due: string | null } | null>(null);
   const [records, setRecords] = useState<RatingRecord[]>([]);
 
   const total = words.length;
   const word = words[index];
-  const isLast = index >= total - 1;
-  // Finished when the last card has been advanced past — not when the last
-  // rating lands, so the "Logged as" confirmation still shows on the final
-  // card, and skipped cards cannot strand the run on the last card.
+  // Finished once the last card has been advanced past. Ratings advance
+  // immediately, so there is no intermediate "next word" step to click.
   const finished = total > 0 && index >= total;
 
   const scopeParams = useMemo(() => new URLSearchParams(scopeQuery), [scopeQuery]);
@@ -64,9 +62,19 @@ export function StudyRunner({ words, scopeLabel, mode, scopeQuery }: StudyRunner
     [],
   );
 
+  const advance = useCallback(() => {
+    setRevealed(false);
+    setError(null);
+    setIndex((prev) => Math.min(prev + 1, total));
+  }, [total]);
+
+  const skip = useCallback(() => {
+    advance();
+  }, [advance]);
+
   const rate = useCallback(
     async (rating: StudyRating) => {
-      if (!word || pending || lastLogged) return;
+      if (!word || pending) return;
       setPending(true);
       setError(null);
 
@@ -78,34 +86,12 @@ export function StudyRunner({ words, scopeLabel, mode, scopeQuery }: StudyRunner
         return;
       }
 
-      const option = STUDY_RATINGS.find((r) => r.value === rating)!;
+      // The rating is the whole interaction: record it and move straight on.
       record(word.id, rating);
-      setLastLogged({
-        label: option.label,
-        due: result.nextDue
-          ? new Date(result.nextDue).toLocaleDateString(undefined, {
-              day: "numeric",
-              month: "short",
-            })
-          : null,
-      });
+      advance();
     },
-    [word, pending, lastLogged, record],
+    [word, pending, record, advance],
   );
-
-  const advance = useCallback(() => {
-    setLastLogged(null);
-    setRevealed(false);
-    setError(null);
-    setIndex((prev) => Math.min(prev + 1, total));
-  }, [total]);
-
-  const skip = useCallback(() => {
-    setLastLogged(null);
-    setRevealed(false);
-    setError(null);
-    setIndex((prev) => Math.min(prev + 1, total));
-  }, [total]);
 
   // ---------------- Summary ----------------
   if (finished) {
@@ -231,10 +217,17 @@ export function StudyRunner({ words, scopeLabel, mode, scopeQuery }: StudyRunner
 
       <div className="surface stack study-card">
         <div className="study-word-stage">
-          <h2 className="study-lemma" lang="de">
-            {word.article ? <span className="detail-article">{word.article}</span> : null}
-            {word.lemma}
-          </h2>
+          <div className="study-lemma-row">
+            <h2 className="study-lemma" lang="de">
+              {word.article ? <span className="detail-article">{word.article}</span> : null}
+              {word.lemma}
+            </h2>
+            <AudioPlayButton
+              src={word.audioUrl}
+              fallbackText={word.lemma}
+              label={`Listen to ${word.lemma}`}
+            />
+          </div>
           {word.plural ? (
             <p className="muted study-plural" lang="de">
               Plural: {word.plural}
@@ -251,8 +244,8 @@ export function StudyRunner({ words, scopeLabel, mode, scopeQuery }: StudyRunner
             <button type="button" className="btn btn-primary" onClick={() => setRevealed(true)}>
               Show answer
             </button>
-            <button type="button" className="btn btn-secondary" onClick={skip}>
-              Skip
+            <button type="button" className="skip-link-btn" onClick={skip}>
+              Skip for now
             </button>
           </div>
         ) : (
@@ -263,7 +256,12 @@ export function StudyRunner({ words, scopeLabel, mode, scopeQuery }: StudyRunner
                 <p className="study-meaning-text">{word.meaning}</p>
               </div>
 
-              {word.translation ? <p className="muted">{word.translation}</p> : null}
+              {/* Most entries carry the same gloss twice; only show a
+                  translation when it adds something to the meaning. */}
+              {word.translation &&
+              word.translation.trim().toLowerCase() !== word.meaning.trim().toLowerCase() ? (
+                <p className="muted">{word.translation}</p>
+              ) : null}
 
               {word.exampleSentence ? (
                 <div className="study-example-box">
@@ -277,88 +275,37 @@ export function StudyRunner({ words, scopeLabel, mode, scopeQuery }: StudyRunner
                   ) : null}
                 </div>
               ) : null}
-
-              <div className="meta-stack">
-                {word.bookTitle || word.chapterTitle ? (
-                  <div className="meta-item">
-                    <span className="meta-key">From</span>
-                    <span className="meta-val">
-                      {[word.bookTitle, word.chapterTitle].filter(Boolean).join(" · ")}
-                    </span>
-                  </div>
-                ) : null}
-              </div>
-
-              {word.audioUrl ? (
-                <div className="audio-fallback">
-                  <audio controls src={word.audioUrl} aria-label="German pronunciation">
-                    Audio not supported by this browser.
-                  </audio>
-                  <p className="hint">
-                    Pronunciation: <span lang="de">{word.lemma}</span>
-                  </p>
-                </div>
-              ) : null}
-
-              {word.imageUrl ? (
-                // eslint-disable-next-line @next/next/no-img-element
-                <img
-                  src={word.imageUrl}
-                  alt={`Illustration for ${word.lemma}`}
-                  className="entry-image"
-                  width={400}
-                  height={300}
-                  loading="lazy"
-                />
-              ) : null}
             </div>
 
-            {!lastLogged ? (
-              <div className="stack" style={{ gap: 10 }}>
-                <p className="muted" style={{ fontSize: 13 }}>
-                  How well did you recall this word?
-                </p>
-                <div className="rating-row">
-                  {STUDY_RATINGS.map((option) => (
-                    <button
-                      key={option.value}
-                      type="button"
-                      className={`btn btn-secondary rating-${option.fsrs.toLowerCase()}`}
-                      disabled={pending}
-                      onClick={() => void rate(option.value)}
-                    >
-                      <span>{option.label}</span>
-                      <span className="rating-hint">{option.hint}</span>
-                    </button>
-                  ))}
-                </div>
-                <div className="row card-actions">
-                  <button type="button" className="btn btn-ghost" onClick={skip} disabled={pending}>
-                    Skip for now
-                  </button>
-                </div>
-              </div>
-            ) : (
-              <div className="stack" style={{ gap: 10 }}>
-                <div className="alert-success" role="status">
-                  Logged as <strong>{lastLogged.label}</strong>
-                  {lastLogged.due ? ` · next review ${lastLogged.due}` : ""}
-                </div>
-                <div className="row">
-                  <span className="muted" style={{ fontSize: 14 }}>
-                    {index + 1} of {total} studied
-                  </span>
+            <div className="stack" style={{ gap: 10 }}>
+              <p className="muted" style={{ fontSize: 13 }}>
+                How well did you recall this word?
+              </p>
+              <div className="rating-row">
+                {STUDY_RATINGS.map((option) => (
                   <button
+                    key={option.value}
                     type="button"
-                    className="btn btn-primary"
-                    onClick={advance}
-                    autoFocus
+                    className={`rating-btn rating-${option.fsrs.toLowerCase()}`}
+                    disabled={pending}
+                    onClick={() => void rate(option.value)}
                   >
-                    {isLast ? "Finish session" : "Next word"}
+                    <span className="rating-btn-label">{option.label}</span>
+                    <span className="rating-btn-hint">{option.hint}</span>
                   </button>
-                </div>
+                ))}
               </div>
-            )}
+              <div className="row card-actions">
+                <button
+                  type="button"
+                  className="skip-link-btn"
+                  onClick={skip}
+                  disabled={pending}
+                >
+                  Skip for now
+                </button>
+              </div>
+            </div>
           </div>
         )}
       </div>

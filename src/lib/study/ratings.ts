@@ -34,10 +34,10 @@ export interface StudyRatingOption {
  *   Needs review→ Again      (did not recall — schedules a near-term repeat)
  */
 export const STUDY_RATINGS: StudyRatingOption[] = [
-  { value: "easy", label: "Easy", hint: "Instant recall", fsrs: "Easy", correct: true },
-  { value: "known", label: "Know it", hint: "Recalled it", fsrs: "Good", correct: true },
+  { value: "easy", label: "Easy", hint: "Instant", fsrs: "Easy", correct: true },
+  { value: "known", label: "Know it", hint: "Recalled", fsrs: "Good", correct: true },
   { value: "hard", label: "Hard to recall", hint: "Took effort", fsrs: "Hard", correct: true },
-  { value: "review", label: "Needs review", hint: "Did not recall", fsrs: "Again", correct: false },
+  { value: "review", label: "Needs review", hint: "Missed", fsrs: "Again", correct: false },
 ];
 
 const STUDY_RATING_VALUES = new Set<string>(STUDY_RATINGS.map((r) => r.value));

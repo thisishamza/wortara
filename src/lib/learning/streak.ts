@@ -1,8 +1,9 @@
 // ============================================================================
 // Wortara — M5 streaks & daily progress (Phase 6)
-// Pure functions. Streak day = configured meaningful daily goal completed.
-// Date strings are YYYY-MM-DD in the learner's saved timezone (caller
-// computes "today" with the user's tz — see localDateInTimeZone).
+// Pure functions. An activity day is any day with at least one answered word
+// (a daily session, a quiz, or a self-paced study card all count). Date
+// strings are YYYY-MM-DD in the learner's saved timezone (caller computes
+// "today" with the user's tz — see localDateInTimeZone).
 // ============================================================================
 
 export interface StreakResult {
@@ -37,17 +38,16 @@ export function addDays(dateStr: string, days: number): string {
 
 /**
  * Compute current and longest streaks from the set of days on which the
- * learner completed their meaningful daily goal.
+ * learner answered at least one word.
  *
- * - Duplicate dates are ignored (one goal-completed record per day; the
- *   DB primary key on (user_id, activity_date) plus upserts prevent
- *   duplicate activity rows and incorrect increments).
- * - If today's goal is not yet complete, the current streak is measured
- *   from yesterday (a partially-done today never breaks a streak).
+ * - Duplicate dates are ignored (one activity row per day; the DB primary
+ *   key on (user_id, activity_date) plus upserts prevent duplicates).
+ * - If today has no activity yet, the current streak is measured from
+ *   yesterday (a day in progress never breaks a streak).
  * - An empty history yields 0/0.
  */
-export function computeStreaks(goalDays: string[], today: string): StreakResult {
-  const days = Array.from(new Set(goalDays)).sort();
+export function computeStreaks(activityDays: string[], today: string): StreakResult {
+  const days = Array.from(new Set(activityDays)).sort();
   if (days.length === 0) return { current: 0, longest: 0 };
 
   // Longest run over consecutive calendar days.

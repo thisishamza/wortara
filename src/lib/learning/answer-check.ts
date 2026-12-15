@@ -108,6 +108,25 @@ export function extractWordInSentence(sentence: string, lemma: string): string |
   return null;
 }
 
+/**
+ * Accepted answers for a fill-in sentence exercise. The blank replaces just
+ * the word, but learners naturally type the whole noun phrase ("der Apfel"),
+ * so both forms are accepted. Also returns the word to display as the answer.
+ */
+export function sentenceAnswerForms(
+  sentence: string | null,
+  lemma: string,
+  article: string | null,
+): { answer: string; forms: string[] } {
+  const extracted = sentence ? extractWordInSentence(sentence, lemma) : null;
+  const answer = extracted ?? lemma;
+  const forms = new Set<string>([lemma, answer]);
+  if (article) {
+    for (const form of Array.from(forms)) forms.add(`${article} ${form}`);
+  }
+  return { answer, forms: Array.from(forms) };
+}
+
 /** Exercise types that only apply to nouns. */
 export function isNoun(pos: string | null | undefined): boolean {
   if (!pos) return false;

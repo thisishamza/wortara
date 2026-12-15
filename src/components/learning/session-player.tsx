@@ -15,6 +15,7 @@ import {
   type ExercisePayload,
 } from "../../lib/learning/actions";
 import type { FSRSRatingName } from "../../lib/learning/types";
+import { AudioPlayButton } from "../ui/audio-play-button";
 
 interface SessionItemView {
   id: string;
@@ -56,12 +57,10 @@ export function SessionPlayer({ sessionId }: { sessionId: string }) {
   const [session, setSession] = useState<SessionView | null>(null);
   const [exercise, setExercise] = useState<ExercisePayload | null>(null);
   const [revealed, setRevealed] = useState(false);
-  const [selectedRating, setSelectedRating] = useState<FSRSRatingName | null>(null);
   const [answer, setAnswer] = useState("");
   const [feedback, setFeedback] = useState<Feedback | null>(null);
   const [pending, setPending] = useState(false);
   const [error, setError] = useState<string | null>(null);
-  const [audioStatus, setAudioStatus] = useState<"verified" | "device" | null>(null);
   const [isDesktop, setIsDesktop] = useState(false);
 
   useEffect(() => {
@@ -102,11 +101,9 @@ export function SessionPlayer({ sessionId }: { sessionId: string }) {
       }
       setExercise(result.exercise);
       setRevealed(false);
-      setSelectedRating(null);
       setAnswer("");
       setFeedback(null);
       setError(null);
-      setAudioStatus(null);
     },
     [loadSession],
   );
@@ -120,42 +117,66 @@ export function SessionPlayer({ sessionId }: { sessionId: string }) {
     async (givenAnswer?: string, selfRating?: FSRSRatingName) => {
       if (!exercise || feedback || pending) return;
       setPending(true);
-      if (selfRating) {
-        setSelectedRating(selfRating);
-      }
       const result = await submitAnswer({
         itemId: exercise.itemId,
         answer: givenAnswer,
         selfRating,
       });
-      setPending(false);
       if (!result.ok) {
+        setPending(false);
+        // A duplicate submit (double click, retry after a partial failure) is
+        // already stored — move on instead of trapping the learner on it.
+        if (result.alreadyAnswered) {
+          void loadNextItem();
+          return;
+        }
         setError(result.error ?? "Could not save your answer.");
         return;
       }
+
+      const updatedSession = session
+        ? {
+            ...session,
+            answeredItems: session.answeredItems + 1,
+            items: session.items.map((i) =>
+              i.id === exercise.itemId
+                ? { ...i, answered: true, correct: result.correct ?? false }
+                : i,
+            ),
+          }
+        : null;
+      if (updatedSession) setSession(updatedSession);
+
+      // A flashcard rating is the whole interaction: there is no answer to
+      // review, so move straight to the next card (or the summary) instead of
+      // showing a "Next word" button.
+      if (exercise.exerciseType === "flashcard") {
+        setFeedback(null);
+        await loadNextItem(updatedSession ?? undefined);
+        setPending(false);
+        return;
+      }
+
+      setPending(false);
       setFeedback({
         correct: result.correct ?? false,
         correctAnswer: result.correctAnswer ?? null,
         explanation: result.explanation,
       });
-      if (session) {
-        setSession({
-          ...session,
-          answeredItems: session.answeredItems + 1,
-          items: session.items.map((i) =>
-            i.id === exercise.itemId
-              ? { ...i, answered: true, correct: result.correct ?? false }
-              : i,
-          ),
-        });
-      }
     },
-    [exercise, feedback, pending, session],
+    [exercise, feedback, pending, session, loadNextItem],
   );
 
   const next = useCallback(() => {
+    // The last answer's feedback stays up until it is dismissed. Dismissing it
+    // completes the run immediately; loading the next exercise here would
+    // flash the old card while the summary is already due.
+    if (session && session.totalItems > 0 && session.answeredItems >= session.totalItems) {
+      setFeedback(null);
+      return;
+    }
     void loadNextItem();
-  }, [loadNextItem]);
+  }, [session, loadNextItem]);
 
   const progress = useMemo(() => {
     if (!session) return { done: 0, total: 0, percent: 0 };
@@ -164,24 +185,24 @@ export function SessionPlayer({ sessionId }: { sessionId: string }) {
     return { done, total, percent: total > 0 ? Math.round((done / total) * 100) : 0 };
   }, [session]);
 
-  if (error && !session) {
-    return (
-      <div className="surface stack">
-        <div className="alert-error" role="alert">
-          {error}
-        </div>
-        <button
-          type="button"
-          className="btn btn-secondary"
-          onClick={() => router.push("/dashboard")}
-        >
-          Back to dashboard
-        </button>
-      </div>
-    );
-  }
-
   if (!session) {
+    if (error) {
+      return (
+        <div className="surface stack">
+          <div className="alert-error" role="alert">
+            {error}
+          </div>
+          <button
+            type="button"
+            className="btn btn-secondary"
+            onClick={() => router.push("/dashboard")}
+          >
+            Back to dashboard
+          </button>
+        </div>
+      );
+    }
+
     return (
       <div className="surface stack">
         <p className="muted">Loading session…</p>
@@ -189,8 +210,16 @@ export function SessionPlayer({ sessionId }: { sessionId: string }) {
     );
   }
 
+  // A session is only complete when nothing is left to answer. While the next
+  // exercise is still loading, `exercise` is null — rendering the completion
+  // screen then made a freshly resumed session look finished at 0 of 10.
+  const allAnswered =
+    session.totalItems > 0 && session.answeredItems >= session.totalItems;
+
   // ---- Session complete ----
-  if (!exercise || session.status === "completed") {
+  // Keep the last answer's feedback on screen until it is dismissed: the
+  // learner must see whether the final word was right before the summary.
+  if ((session.status === "completed" || allAnswered) && !feedback) {
     const correctCount = session.items.filter((i) => i.correct === true).length;
     const incorrectCount = Math.max(0, session.answeredItems - correctCount);
 
@@ -243,6 +272,36 @@ export function SessionPlayer({ sessionId }: { sessionId: string }) {
     );
   }
 
+  if (error) {
+    return (
+      <div className="surface stack">
+        <div className="alert-error" role="alert">
+          {error}
+        </div>
+        <div className="row">
+          <button type="button" className="btn btn-primary" onClick={() => void loadNextItem()}>
+            Try again
+          </button>
+          <button
+            type="button"
+            className="btn btn-secondary"
+            onClick={() => router.push("/dashboard")}
+          >
+            Back to dashboard
+          </button>
+        </div>
+      </div>
+    );
+  }
+
+  if (!exercise) {
+    return (
+      <div className="surface stack">
+        <p className="muted">Loading the next item…</p>
+      </div>
+    );
+  }
+
   const entry = exercise.entry;
   const kindBadge =
     exercise.itemKind === "new"
@@ -283,10 +342,17 @@ export function SessionPlayer({ sessionId }: { sessionId: string }) {
       {exercise.exerciseType === "flashcard" && (
         <div className="surface stack study-card">
           <div className="study-word-stage">
-            <h2 className="study-lemma" lang="de">
-              {entry.article ? <span className="detail-article">{entry.article}</span> : null}
-              {entry.lemma}
-            </h2>
+            <div className="study-lemma-row">
+              <h2 className="study-lemma" lang="de">
+                {entry.article ? <span className="detail-article">{entry.article}</span> : null}
+                {entry.lemma}
+              </h2>
+              <AudioPlayButton
+                src={entry.audioUrl}
+                fallbackText={entry.lemma}
+                label={`Listen to ${entry.lemma}`}
+              />
+            </div>
             {entry.plural ? (
               <p className="muted study-plural" lang="de">
                 Plural: {entry.plural}
@@ -312,7 +378,8 @@ export function SessionPlayer({ sessionId }: { sessionId: string }) {
                   <p className="study-meaning-text">{entry.meaning}</p>
                 </div>
 
-                {entry.translation ? (
+                {entry.translation &&
+                entry.translation.trim().toLowerCase() !== entry.meaning.trim().toLowerCase() ? (
                   <p className="muted">{entry.translation}</p>
                 ) : null}
 
@@ -328,66 +395,27 @@ export function SessionPlayer({ sessionId }: { sessionId: string }) {
                     ) : null}
                   </div>
                 ) : null}
-
-                {entry.audioUrl ? (
-                  <div className="audio-fallback">
-                    <audio controls src={entry.audioUrl} aria-label="German pronunciation">
-                      Audio not supported by this browser.
-                    </audio>
-                    <p className="hint">
-                      Pronunciation: <span lang="de">{entry.lemma}</span>
-                    </p>
-                  </div>
-                ) : null}
-
-                {entry.imageUrl ? (
-                  // eslint-disable-next-line @next/next/no-img-element
-                  <img
-                    src={entry.imageUrl}
-                    alt={`Illustration for ${entry.lemma}`}
-                    className="entry-image"
-                    width={400}
-                    height={300}
-                    loading="lazy"
-                  />
-                ) : null}
               </div>
 
-              {!feedback ? (
-                <div className="stack" style={{ gap: 10 }}>
-                  <p className="muted" style={{ fontSize: 13 }}>
-                    How well did you recall this word?
-                  </p>
-                  <div className="rating-row">
-                    {RATING_ITEMS.map((item) => (
-                      <button
-                        key={item.rating}
-                        type="button"
-                        className={`btn btn-secondary rating-${item.rating.toLowerCase()}`}
-                        disabled={pending}
-                        onClick={() => void submit(undefined, item.rating)}
-                      >
-                        <span>{item.label}</span>
-                        <span className="rating-hint">{item.hint}</span>
-                      </button>
-                    ))}
-                  </div>
+              <div className="stack" style={{ gap: 10 }}>
+                <p className="muted" style={{ fontSize: 13 }}>
+                  {pending ? "Saving your rating…" : "How well did you recall this word?"}
+                </p>
+                <div className="rating-row">
+                  {RATING_ITEMS.map((item) => (
+                    <button
+                      key={item.rating}
+                      type="button"
+                      className={`rating-btn rating-${item.rating.toLowerCase()}`}
+                      disabled={pending}
+                      onClick={() => void submit(undefined, item.rating)}
+                    >
+                      <span className="rating-btn-label">{item.label}</span>
+                      <span className="rating-btn-hint">{item.hint}</span>
+                    </button>
+                  ))}
                 </div>
-              ) : (
-                <div className="row" style={{ paddingTop: 4 }}>
-                  <span className="muted" style={{ fontSize: 14 }}>
-                    Logged as <strong>{selectedRating ?? "Reviewed"}</strong>
-                  </span>
-                  <button
-                    type="button"
-                    className="btn btn-primary"
-                    onClick={next}
-                    autoFocus={isDesktop}
-                  >
-                    {progress.done >= progress.total ? "Finish session" : "Next word"}
-                  </button>
-                </div>
-              )}
+              </div>
             </div>
           )}
         </div>
@@ -398,34 +426,13 @@ export function SessionPlayer({ sessionId }: { sessionId: string }) {
         <div className="surface stack study-card">
           {exercise.exerciseType === "audio" ? (
             <div className="stack">
-              {entry.audioUrl ? (
-                <div className="audio-fallback">
-                  <audio controls src={entry.audioUrl} aria-label="German word audio">
-                    Audio not supported by this browser.
-                  </audio>
-                  <p className="hint">Listen and choose the matching word or meaning.</p>
-                </div>
-              ) : (
-                <div className="audio-fallback">
-                  <button
-                    type="button"
-                    className="btn btn-secondary"
-                    onClick={() => {
-                      const utterance = new SpeechSynthesisUtterance(entry.lemma);
-                      utterance.lang = "de-DE";
-                      window.speechSynthesis.speak(utterance);
-                      setAudioStatus("device");
-                    }}
-                  >
-                    Play pronunciation
-                  </button>
-                  {audioStatus === "device" ? (
-                    <p className="hint">
-                      Device-generated speech — not a verified native recording.
-                    </p>
-                  ) : null}
-                </div>
-              )}
+              <AudioPlayButton
+                src={entry.audioUrl}
+                fallbackText={entry.lemma}
+                label={`Listen to ${entry.lemma}`}
+                variant="pill"
+              />
+              <p className="hint">Listen and choose the matching word or meaning.</p>
             </div>
           ) : null}
 
@@ -496,6 +503,9 @@ export function SessionPlayer({ sessionId }: { sessionId: string }) {
           <p className="sentence-prompt" lang="de">
             {exercise.prompt}
           </p>
+          <p className="muted" style={{ fontSize: 14 }}>
+            {exercise.entry.meaning}
+          </p>
           {!feedback ? (
             <div className="option-list article-options">
               {["der", "die", "das"].map((option) => (
@@ -519,9 +529,19 @@ export function SessionPlayer({ sessionId }: { sessionId: string }) {
         <div className="surface stack study-card">
           <h2>{exercise.prompt}</h2>
           {exercise.maskedSentence ? (
-            <p className="sentence-prompt" lang="de">
-              {exercise.maskedSentence}
-            </p>
+            <>
+              <p className="sentence-prompt" lang="de">
+                {exercise.maskedSentence}
+              </p>
+              {/* A blank like "Ich esse ein _____." is ambiguous without the
+                  English gloss, so always show which word is expected. */}
+              <p className="muted" style={{ fontSize: 14 }}>
+                German for <strong>{exercise.entry.meaning}</strong>
+                {exercise.entry.exampleTranslation ? (
+                  <> · {exercise.entry.exampleTranslation}</>
+                ) : null}
+              </p>
+            </>
           ) : null}
           {!feedback ? (
             <form

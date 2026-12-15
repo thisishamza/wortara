@@ -10,10 +10,19 @@
 // server wrote, never against anything the browser claims.
 //
 // Quizzes do not touch FSRS: they measure, they do not schedule. Study
-// sessions own the spaced-repetition side.
+// sessions own the spaced-repetition side. A completed quiz does feed the
+// mastery record, though: correct answers raise the tested learning dimension
+// and can move a word to "mastered" like any other session.
 // ============================================================================
 
 import { createClient } from "../supabase/server";
+import {
+  ZERO_DIMENSIONS,
+  isMastered,
+  updateDimensionsForExercise,
+  updateProgressCounters,
+  type DimensionScores,
+} from "../learning/mastery";
 import {
   QUIZ_COUNT_DEFAULT,
   QUIZ_MAX_QUESTIONS,
@@ -134,6 +143,180 @@ interface QuizEntryRow {
   translation: string | null;
   pos: string | null;
   example_sentence: string | null;
+}
+
+type DbClient = Awaited<ReturnType<typeof createClient>>;
+
+/** Which learning dimension a quiz format provides evidence for. */
+function quizMasteryExerciseType(type: QuizQuestionType): string {
+  switch (type) {
+    case "de_en":
+      return "recognition";
+    case "en_de":
+      return "active_recall";
+    case "article":
+      return "article";
+  }
+}
+
+/**
+ * Fold a completed quiz into each word's mastery record. Quizzes do not
+ * schedule reviews (that stays with FSRS/daily sessions), but a correct answer
+ * is still evidence of learning: it raises the tested dimension, updates the
+ * success counters, makes the word "introduced", and re-evaluates the mastery
+ * gate so dashboard/progress counts move without waiting for the next session.
+ */
+async function applyQuizMastery(
+  supabase: DbClient,
+  userId: string,
+  questions: QuizQuestion[],
+  correctById: Map<string, boolean>,
+): Promise<string | null> {
+  const entryIds = Array.from(new Set(questions.map((question) => question.entryId)));
+  if (entryIds.length === 0) return null;
+
+  const [entriesRes, progressRes, dimsRes] = await Promise.all([
+    supabase
+      .from("vocabulary_entries")
+      .select("id, pos, article, example_sentence")
+      .in("id", entryIds),
+    supabase
+      .from("user_vocabulary_progress")
+      .select("*")
+      .eq("user_id", userId)
+      .in("vocabulary_entry_id", entryIds),
+    supabase
+      .from("learning_dimensions")
+      .select("*")
+      .eq("user_id", userId)
+      .in("vocabulary_entry_id", entryIds),
+  ]);
+
+  if (entriesRes.error) return entriesRes.error.message;
+  if (progressRes.error) return progressRes.error.message;
+  if (dimsRes.error) return dimsRes.error.message;
+
+  type EntryRow = {
+    id: string;
+    pos: string | null;
+    article: string | null;
+    example_sentence: string | null;
+  };
+  type ProgressRow = {
+    vocabulary_entry_id: string;
+    status: string;
+    introduced_at: string | null;
+    consecutive_correct: number;
+    sessions_successful: number;
+  };
+  type DimsRow = {
+    vocabulary_entry_id: string;
+    recognition: number;
+    active_recall: number;
+    article_knowledge: number;
+    contextual_usage: number;
+  };
+
+  const progressByEntry = new Map(
+    ((progressRes.data ?? []) as ProgressRow[]).map((row) => [row.vocabulary_entry_id, row]),
+  );
+  const dimsByEntry = new Map(
+    ((dimsRes.data ?? []) as DimsRow[]).map((row) => [row.vocabulary_entry_id, row]),
+  );
+
+  const questionsByEntry = new Map<string, QuizQuestion[]>();
+  for (const question of questions) {
+    const bucket = questionsByEntry.get(question.entryId);
+    if (bucket) bucket.push(question);
+    else questionsByEntry.set(question.entryId, [question]);
+  }
+
+  const progressRows: Array<Record<string, unknown>> = [];
+  const dimsRows: Array<Record<string, unknown>> = [];
+  const now = new Date().toISOString();
+
+  for (const entry of (entriesRes.data ?? []) as EntryRow[]) {
+    const entryQuestions = questionsByEntry.get(entry.id) ?? [];
+    if (entryQuestions.length === 0) continue;
+
+    const previous = progressByEntry.get(entry.id);
+    const existingDims = dimsByEntry.get(entry.id);
+    let scores: DimensionScores = existingDims
+      ? {
+          recognition: existingDims.recognition,
+          activeRecall: existingDims.active_recall,
+          articleKnowledge: existingDims.article_knowledge,
+          contextualUsage: existingDims.contextual_usage,
+        }
+      : ZERO_DIMENSIONS;
+    let counters = {
+      consecutiveCorrect: previous?.consecutive_correct ?? 0,
+      sessionsSuccessful: previous?.sessions_successful ?? 0,
+    };
+    let countedThisAttempt = false;
+
+    for (const question of entryQuestions) {
+      const isCorrect = correctById.get(question.id) ?? false;
+      scores = updateDimensionsForExercise(
+        scores,
+        quizMasteryExerciseType(question.type),
+        isCorrect,
+      );
+      // One successful session per quiz attempt, but every answer moves the
+      // current streak.
+      counters = updateProgressCounters(
+        counters,
+        isCorrect,
+        isCorrect && !countedThisAttempt,
+      );
+      if (isCorrect) countedThisAttempt = true;
+    }
+
+    const mastered = isMastered({
+      scores,
+      pos: entry.pos,
+      sessionsSuccessful: counters.sessionsSuccessful,
+      consecutiveCorrect: counters.consecutiveCorrect,
+      hasArticle: Boolean(entry.article),
+      hasExample: Boolean(entry.example_sentence),
+    });
+
+    progressRows.push({
+      user_id: userId,
+      vocabulary_entry_id: entry.id,
+      status:
+        previous && previous.status !== "new" ? previous.status : "learning",
+      introduced_at: previous?.introduced_at ?? now,
+      consecutive_correct: counters.consecutiveCorrect,
+      sessions_successful: counters.sessionsSuccessful,
+      mastered,
+      last_practiced_at: now,
+      updated_at: now,
+    });
+
+    dimsRows.push({
+      user_id: userId,
+      vocabulary_entry_id: entry.id,
+      recognition: scores.recognition,
+      active_recall: scores.activeRecall,
+      article_knowledge: scores.articleKnowledge,
+      contextual_usage: scores.contextualUsage,
+      updated_at: now,
+    });
+  }
+
+  // Dimensions first: if the progress write fails the next answer recomputes
+  // the flag from the stored scores instead of leaving stale counters.
+  if (dimsRows.length > 0) {
+    const { error } = await supabase.from("learning_dimensions").upsert(dimsRows);
+    if (error) return error.message;
+  }
+  if (progressRows.length > 0) {
+    const { error } = await supabase.from("user_vocabulary_progress").upsert(progressRows);
+    if (error) return error.message;
+  }
+
+  return null;
 }
 
 // ---------------------------------------------------------------------------
@@ -317,7 +500,7 @@ export async function submitQuiz(input: {
     };
   });
 
-  const { error: updateError } = await supabase
+  const { data: completedAttempt, error: updateError } = await supabase
     .from("quiz_attempts")
     .update({
       status: "completed",
@@ -328,9 +511,23 @@ export async function submitQuiz(input: {
     })
     .eq("id", attempt.id)
     .eq("user_id", userId)
-    .eq("status", "active");
+    .eq("status", "active")
+    .select("id")
+    .maybeSingle();
 
   if (updateError) return { ok: false, error: updateError.message };
+  // A concurrent submit won the active → completed transition. Do not fold
+  // its answers into mastery a second time.
+  if (!completedAttempt) {
+    return { ok: false, error: "This quiz has already been submitted." };
+  }
+
+  // Fold the answers into mastery after the attempt is safely completed. A
+  // failure here is reported but never discards the scored result: the attempt
+  // is already closed and the next answer self-heals the stored scores.
+  const correctById = new Map(review.map((item) => [item.id, item.correct]));
+  const masteryError = await applyQuizMastery(supabase, userId, questions, correctById);
+  if (masteryError) console.error("quiz mastery update failed:", masteryError);
 
   type Ref = { title: string } | { title: string }[] | null;
   const bookRef = attempt.books as Ref;

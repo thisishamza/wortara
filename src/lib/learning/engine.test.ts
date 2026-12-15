@@ -12,6 +12,7 @@ import {
   checkSpelling,
   isNoun,
   maskWordInSentence,
+  sentenceAnswerForms,
 } from "./answer-check.ts";
 import {
   MASTERY_MIN_SESSIONS,
@@ -75,6 +76,22 @@ test("maskWordInSentence masks lemma with simple inflections", () => {
   assert.ok(masked);
   assert.ok(masked.includes("_____"));
   assert.equal(maskWordInSentence("No verb here.", "entscheiden"), null);
+});
+
+test("sentence answers accept the noun with or without its article", () => {
+  const { answer, forms } = sentenceAnswerForms("Ich esse einen Apfel.", "Apfel", "der");
+  assert.equal(answer, "Apfel");
+  assert.ok(forms.includes("Apfel"));
+  assert.ok(forms.includes("der Apfel"));
+  assert.ok(forms.some((form) => checkSpelling("der Apfel", form)));
+  assert.ok(forms.some((form) => checkSpelling("Apfel", form)));
+  assert.ok(!forms.some((form) => checkSpelling("die Birne", form)));
+});
+
+test("sentence answers fall back to the lemma when it is not in the sentence", () => {
+  const { answer, forms } = sentenceAnswerForms("Ein anderer Satz.", "gehen", null);
+  assert.equal(answer, "gehen");
+  assert.deepEqual(forms, ["gehen"]);
 });
 
 test("isNoun recognises noun POS labels", () => {

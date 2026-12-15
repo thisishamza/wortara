@@ -97,11 +97,18 @@ test("study session: scoped card run with the four recall ratings", async ({ pag
     await expect(page.locator(".study-answer-panel")).toBeVisible();
     await expect(page.locator(".study-meaning-text")).not.toBeEmpty();
 
+    const currentLemma = (await lemma.textContent())?.trim() ?? "";
     await page.getByRole("button", { name: /Know it/ }).click();
-    await expect(page.getByRole("status")).toContainText("Logged as", { timeout: 30_000 });
 
-    const next = page.getByRole("button", { name: i === 4 ? "Finish session" : "Next word" });
-    await next.click();
+    // The rating is the whole interaction: the next card (or the summary on
+    // the last card) appears without a separate "Next word" click.
+    if (i < 4) {
+      await expect(lemma).not.toHaveText(currentLemma, { timeout: 30_000 });
+    } else {
+      await expect(page.getByRole("heading", { name: "Study complete" })).toBeVisible({
+        timeout: 30_000,
+      });
+    }
   }
 
   await expect(page.getByRole("heading", { name: "Study complete" })).toBeVisible({
@@ -145,7 +152,7 @@ test("study session: scoped card run with the four recall ratings", async ({ pag
 
   // ---- "hard to recall" scope on a fresh account has nothing to show ----
   await page.goto("/study/run?limit=5&mode=hard");
-  await expect(page.getByRole("alert")).toContainText("hard to recall", { timeout: 30_000 });
+  await expect(page.locator(".alert-error")).toContainText("hard to recall", { timeout: 30_000 });
   await page.getByRole("link", { name: "Change settings" }).click();
   await expect(page).toHaveURL(/\/study$/, { timeout: 30_000 });
 });
@@ -242,9 +249,9 @@ test("quiz: scoped ten-question run scored server-side", async ({ page }) => {
   await expect(page.getByRole("heading", { name: "Quiz complete" })).toBeVisible({
     timeout: 30_000,
   });
-  await expect(page.locator(".quiz-score-value")).toHaveText("10/10");
-  await expect(page.locator(".quiz-review-item")).toHaveCount(10);
-  await expect(page.locator(".quiz-review-item.is-wrong")).toHaveCount(0);
+  await expect(page.locator(".quiz-score-number")).toHaveText("10/10");
+  await expect(page.locator(".review-row")).toHaveCount(10);
+  await expect(page.locator(".review-status-icon.is-incorrect")).toHaveCount(0);
 
   const { data: done, error: doneErr } = await admin
     .from("quiz_attempts")

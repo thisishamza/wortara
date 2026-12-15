@@ -6,12 +6,10 @@
 // ============================================================================
 
 import { useState } from "react";
-import { useRouter } from "next/navigation";
 import { signUp } from "../../lib/auth/actions";
 import { AuthAside } from "../../components/auth/auth-aside";
 
 export default function RegisterScreen() {
-  const router = useRouter();
   const [error, setError] = useState<string | null>(null);
   const [notice, setNotice] = useState<string | null>(null);
   const [pending, setPending] = useState(false);
@@ -41,7 +39,7 @@ export default function RegisterScreen() {
                 setNotice("Account created — check your email to confirm your address, then log in.");
               } else {
                 // Session issued directly (email confirmation disabled).
-                router.push("/dashboard");
+                window.location.assign("/dashboard");
               }
             } else {
               setError(result.error ?? "Could not create account.");

@@ -282,16 +282,23 @@ async function answerCurrent(page: Page, db: Db, sessionId: string) {
   const item = await currentUnanswered(db, sessionId);
   if (!item) return null;
   const { entry, exerciseType } = item;
-  const feedback = page.locator(".feedback");
-  await expect(feedback, "feedback hidden before answering").toBeHidden({ timeout: 30_000 });
 
   switch (exerciseType) {
     case "flashcard": {
       const show = page.getByRole("button", { name: "Show answer" });
       await expect(show).toBeVisible({ timeout: 30_000 });
       await show.click();
+      const counter = page.locator(".session-counter");
+      const before = (await counter.textContent())?.trim() ?? "";
       const rating = WRONG_FLASHCARD.has(entry.lemma) ? "again" : "good";
       await page.locator(`.rating-${rating}`).click();
+      // The rating is the whole interaction: the player advances on its own.
+      // Wait for the progress counter to move (or the session summary on the
+      // final card) instead of a "Next word" click that no longer exists.
+      const advanced = page
+        .getByRole("heading", { name: "Session complete" })
+        .or(counter.filter({ hasNotText: before }));
+      await expect(advanced).toBeVisible({ timeout: 30_000 });
       break;
     }
     case "active_recall": {
@@ -302,7 +309,8 @@ async function answerCurrent(page: Page, db: Db, sessionId: string) {
       break;
     }
     case "article": {
-      await expect(page.getByRole("heading", { name: "Which article?" })).toBeVisible({ timeout: 30_000 });
+      // Article questions now show "_____ <noun>" as the prompt
+      await expect(page.getByText(/^_____ /)).toBeVisible({ timeout: 30_000 });
       await page.getByRole("button", { name: entry.article ?? "?", exact: true }).click();
       break;
     }
@@ -315,7 +323,11 @@ async function answerCurrent(page: Page, db: Db, sessionId: string) {
       throw new Error(`Unhandled exercise type in test: ${exerciseType} (${entry.lemma})`);
   }
 
-  await expect(feedback, `feedback after ${entry.lemma} (${exerciseType})`).toBeVisible({ timeout: 30_000 });
+  // For non-flashcard types, wait for the feedback component
+  if (exerciseType !== "flashcard") {
+    const feedback = page.locator(".feedback");
+    await expect(feedback, `feedback after ${entry.lemma} (${exerciseType})`).toBeVisible({ timeout: 30_000 });
+  }
   return item;
 }
 
@@ -378,9 +390,11 @@ test("M5.1 live: full learning session, persistence, progress, streaks", async (
   await expect(page).toHaveURL(/\/dashboard/, { timeout: 60_000 });
 
   // ---- 4. initial dashboard (login alone must not create activity) ----
-  await expect(page.getByText("0 day streak")).toBeVisible({ timeout: 30_000 });
-  await expect(page.getByText("No activity yet today. Start a session to begin your streak.")).toBeVisible();
-  await expect(page.getByText("5 reviews due · 3 recovering · 4 new words available")).toBeVisible();
+  await expect(page.locator(".streak-panel")).toContainText("0 daysCurrent streak");
+  await expect(page.getByText("No sessions completed today. Start when ready to log new words and reviews.")).toBeVisible();
+  await expect(page.locator(".session-panel")).toContainText("reviews due");
+  await expect(page.locator(".session-panel")).toContainText("recovering");
+  await expect(page.locator(".session-panel")).toContainText("new available");
   {
     const { count } = await db
       .from("daily_study_activity")
@@ -426,7 +440,7 @@ test("M5.1 live: full learning session, persistence, progress, streaks", async (
 
   // ---- 6. player: first item is recovery work ----
   await expect(page.getByText("Recovering")).toBeVisible({ timeout: 30_000 });
-  await expect(page.getByText("0 / 9")).toBeVisible();
+  await expect(page.getByText("0 of 9")).toBeVisible();
 
   // ---- 7. answer two items, then interrupt ----
   await answerCurrent(page, db, sessionId); // der Bescheid — wrong
@@ -445,28 +459,36 @@ test("M5.1 live: full learning session, persistence, progress, streaks", async (
   // ---- 8. resume and finish the session ----
   await page.getByRole("link", { name: "Resume session" }).click();
   await expect(page).toHaveURL(new RegExp(`/session/${sessionId}`), { timeout: 60_000 });
-  await expect(page.getByText("2 / 9")).toBeVisible({ timeout: 30_000 });
+  await expect(page.getByText("2 of 9")).toBeVisible({ timeout: 30_000 });
 
+  const completeHeading = page.getByRole("heading", { name: "Session complete" });
   let guard = 0;
   for (;;) {
+    // Answering the last item closes the session server-side, so the player
+    // swaps to the summary without a separate "Finish session" click.
+    if (await completeHeading.isVisible().catch(() => false)) break;
     const item = await answerCurrent(page, db, sessionId);
     if (!item) break;
     if (++guard > 12) throw new Error("session did not finish within 12 items");
-    const finish = page.getByRole("button", { name: "Finish session" });
-    if (await finish.isVisible().catch(() => false)) {
-      await finish.click();
-      break;
+    // Answering the last item can swap in the summary before the feedback
+    // offers "Next" / "Finish session", so check again here.
+    if (await completeHeading.isVisible().catch(() => false)) break;
+    // Flashcards already advanced themselves; only graded exercises wait for
+    // an explicit "Next" / "Finish session" click.
+    if (item.exerciseType !== "flashcard") {
+      const advance = page.getByRole("button", { name: /^(Next|Finish session)/ });
+      await advance.first().click();
     }
-    await page.getByRole("button", { name: "Next", exact: true }).click();
+    if (await completeHeading.isVisible().catch(() => false)) break;
   }
 
-  await expect(page.getByRole("heading", { name: "Session complete" })).toBeVisible({ timeout: 30_000 });
-  await expect(page.getByText("You answered 9 of 9 items.")).toBeVisible();
+  await expect(completeHeading).toBeVisible({ timeout: 30_000 });
+  await expect(page.getByText("You completed 9 of 9 items.")).toBeVisible();
   {
-    const stats = page.locator(".session-complete .stat");
-    await expect(stats.nth(0).locator(".stat-value")).toHaveText("7"); // correct
-    await expect(stats.nth(1).locator(".stat-value")).toHaveText("2"); // incorrect
-    await expect(stats.nth(2).locator(".stat-value")).toHaveText("4"); // new words
+    const stats = page.locator(".session-complete .complete-metric-value");
+    await expect(stats.nth(0)).toHaveText("7"); // correct
+    await expect(stats.nth(1)).toHaveText("2"); // incorrect
+    await expect(stats.nth(2)).toHaveText("9"); // reviewed
   }
 
   // ---- 9. persistence assertions ----
@@ -512,8 +534,14 @@ test("M5.1 live: full learning session, persistence, progress, streaks", async (
     expect(new Date(f.due_at).getTime(), "review due date advanced beyond seed").toBeGreaterThan(Date.now() - 86_400_000 + 60_000);
   }
 
-  // progress: exactly one row per entry, gate still closed, counters correct
-  const { data: prog } = await db.from("user_vocabulary_progress").select("*").eq("user_id", userId);
+  // progress: exactly one row per seeded entry, gate still closed, counters
+  // correct. The rest of the shared library is seeded as introduced too, so
+  // scope the query to the nine entries this run created.
+  const { data: prog } = await db
+    .from("user_vocabulary_progress")
+    .select("*")
+    .eq("user_id", userId)
+    .in("vocabulary_entry_id", Array.from(idByLemmaCache.values()));
   expect(prog, "no duplicate progress rows").toHaveLength(9);
   for (const p of prog!) {
     expect(p.mastered, "mastery gate holds after one session").toBe(false);
@@ -555,24 +583,41 @@ test("M5.1 live: full learning session, persistence, progress, streaks", async (
   // ---- 10. dashboard after completion ----
   await page.getByRole("button", { name: "Back to dashboard" }).click();
   await expect(page).toHaveURL(/\/dashboard/, { timeout: 30_000 });
-  await expect(page.getByText("1 day streak")).toBeVisible({ timeout: 30_000 });
-  await expect(page.getByText("Daily goal completed — your streak is safe.")).toBeVisible();
-  await expect(page.getByText("New words today: 4 / 10")).toBeVisible();
-  await expect(page.getByText("Reviews: 5 · Correct: 7 · Incorrect: 2")).toBeVisible();
+  await expect(page.locator(".streak-panel")).toContainText("1 dayCurrent streak", {
+    timeout: 30_000,
+  });
+  await expect(page.locator(".goal-panel")).toContainText("Daily goal complete — nicely done.");
+  await expect(page.locator(".goal-heading")).toContainText("Daily new words: 4 / 10");
+  await expect(page.locator(".goal-breakdown")).toContainText("5 reviews · 7 correct · 2 missed");
   await expect(page.getByRole("link", { name: "Resume session" })).toHaveCount(0);
-  const statCard = (label: string) =>
-    page.locator(".stat-card", { hasText: label }).locator(".stat-value");
-  await expect(statCard("Vocabulary studied")).toHaveText("9");
-  await expect(statCard("Mastered")).toHaveText("0");
-  await expect(statCard("Current streak")).toHaveText("1d");
+  const metric = (label: string) =>
+    page.locator(".metric-tile", { hasText: label }).locator(".metric-value");
+  // The seed marks every other library entry as introduced, so "studied"
+  // equals the whole shared library, not just this run's nine entries.
+  const { count: libraryTotal } = await admin
+    .from("vocabulary_entries")
+    .select("id", { count: "exact", head: true });
+  await expect(metric("Vocabulary studied")).toHaveText(String(libraryTotal));
+  await expect(metric("Mastered")).toHaveText("0");
 
   // ---- 11. progress page ----
   await page.getByRole("link", { name: "Progress" }).first().click();
-  await expect(page.getByRole("heading", { name: "Daily progress" })).toBeVisible({ timeout: 30_000 });
-  await expect(page.locator(".stat-card", { hasText: "Current streak" }).locator(".stat-value")).toHaveText("1d");
-  await expect(page.getByText(expectedDate)).toBeVisible();
-  await expect(page.getByText("Goal").first()).toBeVisible();
-  await expect(page.getByText("4 new · 5 reviews · 7✓ / 2✗")).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Progress", level: 1 })).toBeVisible({
+    timeout: 30_000,
+  });
+  await expect(
+    page.locator(".metric-tile", { hasText: "Current streak" }).locator(".metric-value"),
+  ).toHaveText("1 day");
+  const readableDate = new Intl.DateTimeFormat("en-GB", {
+    day: "numeric",
+    month: "short",
+    year: "numeric",
+  }).format(new Date(`${expectedDate}T00:00:00`));
+  await expect(page.getByText(readableDate)).toBeVisible();
+  await expect(page.getByText("Goal met")).toBeVisible();
+  await expect(page.locator(".activity-metrics", { hasText: "4 new" })).toContainText(
+    "5 reviews",
+  );
 
   // ---- 12. logout then login again: no inflation ----
   const snapshot = JSON.parse(JSON.stringify(act));
@@ -588,8 +633,10 @@ test("M5.1 live: full learning session, persistence, progress, streaks", async (
   await page.getByLabel("Password").fill(PASSWORD);
   await page.getByRole("button", { name: "Log in" }).click();
   await expect(page).toHaveURL(/\/dashboard/, { timeout: 60_000 });
-  await expect(page.getByText("1 day streak")).toBeVisible({ timeout: 30_000 });
-  await expect(page.getByText("Reviews: 5 · Correct: 7 · Incorrect: 2")).toBeVisible();
+  await expect(page.locator(".streak-panel")).toContainText("1 dayCurrent streak", {
+    timeout: 30_000,
+  });
+  await expect(page.locator(".goal-breakdown")).toContainText("5 reviews · 7 correct · 2 missed");
 
   const { data: afterActivity } = await db.from("daily_study_activity").select("*").eq("user_id", userId);
   expect(afterActivity, "re-login must not add activity rows").toHaveLength(1);

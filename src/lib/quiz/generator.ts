@@ -6,7 +6,7 @@
 //
 //   de_en    German → English multiple choice (4 options, unmarked)
 //   en_de    English → German typed recall
-//   article  fill in der / die / das
+//   article  choose der / die / das for a noun (blank before the lemma)
 //
 // Everything here is pure and deterministic given `random`, so the unit tests
 // can assert on it. Grammar quizzes will be a separate generator later —
@@ -17,7 +17,7 @@
 // server re-validates every submission against this data.
 // ============================================================================
 
-import { checkArticle, checkChoice, checkSpelling, isNoun, maskWordInSentence } from "../learning/answer-check.ts";
+import { checkArticle, checkChoice, checkSpelling, isNoun } from "../learning/answer-check.ts";
 
 export type QuizQuestionType = "de_en" | "en_de" | "article";
 
@@ -26,7 +26,7 @@ export const QUIZ_TYPES: QuizQuestionType[] = ["de_en", "en_de", "article"];
 export const QUIZ_TYPE_LABELS: Record<QuizQuestionType, string> = {
   de_en: "German → English",
   en_de: "English → German",
-  article: "Fill the article",
+  article: "Choose the article",
 };
 
 export const QUIZ_TYPE_HINTS: Record<QuizQuestionType, string> = {
@@ -65,7 +65,7 @@ export interface QuizQuestion {
   answer: string;
   /** Every spelling accepted for this question — server-side truth. */
   accepted: string[];
-  /** Supporting line (example sentence, plural, …) or null. */
+  /** Supporting line (example sentence, meaning, …) or null. */
   context: string | null;
 }
 
@@ -102,7 +102,20 @@ function dedupeTypes(types: QuizQuestionType[] | undefined): QuizQuestionType[] 
 
 /** An article question needs a noun that actually has an article. */
 function supportsArticle(entry: QuizEntry): boolean {
-  return isNoun(entry.pos) && entry.article !== null;
+  return isNoun(entry.pos) && Boolean(entry.article?.trim());
+}
+
+/** Whether a selected format can express this entry at all. */
+function supportsType(type: QuizQuestionType, entry: QuizEntry): boolean {
+  switch (type) {
+    case "de_en":
+    case "en_de":
+      return Boolean(entry.lemma?.trim()) && Boolean(entry.meaning?.trim());
+    case "article":
+      return supportsArticle(entry);
+    default:
+      return false;
+  }
 }
 
 function displayLemma(entry: QuizEntry): string {
@@ -126,8 +139,9 @@ function buildDeEn(entry: QuizEntry, pool: QuizEntry[], random: () => number): Q
 
   const distractors = shuffle(meaningPool(pool, meaning), random).slice(0, 3);
   // With no distractor available (single-word scope) a choice question would
-  // be trivially correct — fall back to typed recall instead.
-  if (distractors.length === 0) return buildEnDe(entry);
+  // be trivially correct. Return null so the caller can try another *requested*
+  // format; never silently ignoring the learner's type selection.
+  if (distractors.length === 0) return null;
 
   return {
     id: "",
@@ -158,28 +172,29 @@ function buildEnDe(entry: QuizEntry): QuizQuestion | null {
     options: null,
     answer: lemma,
     accepted,
-    // Only the plural is safe to show here: an example sentence contains the
-    // German answer and would give the question away.
-    context: entry.plural ? `Plural: ${entry.plural}` : null,
+    // English → German must not reveal the plural: it is extra grammar the
+    // learner did not ask for and it visually crowds the answer field.
+    context: null,
   };
 }
 
 function buildArticle(entry: QuizEntry): QuizQuestion | null {
   if (!supportsArticle(entry) || !entry.article) return null;
 
-  const masked = entry.exampleSentence
-    ? maskWordInSentence(entry.exampleSentence, entry.lemma)
-    : null;
+  // Article questions are about the noun itself, never a sentence with the
+  // noun removed: "Ich bin _____." has no noun to attach der/die/das to, so
+  // the blank sits where the article belongs, right before the lemma.
+  const meaning = entry.meaning?.trim();
 
   return {
     id: "",
     type: "article",
     entryId: entry.id,
-    prompt: masked ?? `_____ ${entry.lemma}`,
+    prompt: `_____ ${entry.lemma}`,
     options: ["der", "die", "das"],
     answer: entry.article,
     accepted: [entry.article],
-    context: masked ? null : entry.meaning ? entry.meaning : null,
+    context: meaning || null,
   };
 }
 
@@ -205,11 +220,15 @@ function buildByType(
  * Build a quiz of at most `count` questions.
  *
  * Entries are shuffled, then walked in order; each takes its format from the
- * learner's preference list round-robin. When a format cannot express the
- * entry (an article question for a verb, a choice question with nothing to
- * choose between) the entry falls back to the formats that always work —
- * German→English first, English→German last — rather than being dropped, so
- * the learner still gets their requested quiz length.
+ * learner's preference list round-robin. Entries that cannot express any of
+ * the selected formats are skipped — selecting "choose the article" only ever
+ * produces article questions, never a vocabulary question as a fallback.
+ * Within the selection, an entry may use another requested format when the
+ * preferred one cannot express it.
+ *
+ * Distractors are drawn from the whole usable scope, not just the entries that
+ * became questions, so consecutive questions get fresh option sets instead of
+ * recycling the previous question's answers.
  */
 export function buildQuiz(input: BuildQuizInput): BuiltQuiz {
   const random = input.random ?? Math.random;
@@ -219,22 +238,21 @@ export function buildQuiz(input: BuildQuizInput): BuiltQuiz {
   const usable = input.entries.filter(
     (entry) => Boolean(entry.lemma?.trim()) && Boolean(entry.meaning?.trim()),
   );
-  if (usable.length === 0) {
+  const eligible = usable.filter((entry) => types.some((type) => supportsType(type, entry)));
+  if (eligible.length === 0) {
     return { questions: [], skipped: input.entries.length };
   }
 
-  const picked = shuffle(usable, random).slice(0, count);
+  const picked = shuffle(eligible, random).slice(0, count);
   const questions: QuizQuestion[] = [];
 
   picked.forEach((entry, index) => {
     const preferred = types[index % types.length];
-    const fallbackOrder = (
-      [preferred, ...types, "de_en", "en_de"] as QuizQuestionType[]
-    ).filter((type, i, arr) => arr.indexOf(type) === i);
+    const fallbackOrder = [preferred, ...types.filter((type) => type !== preferred)];
 
     let question: QuizQuestion | null = null;
     for (const type of fallbackOrder) {
-      question = buildByType(type, entry, picked, random);
+      question = buildByType(type, entry, usable, random);
       if (question) break;
     }
 
@@ -244,7 +262,7 @@ export function buildQuiz(input: BuildQuizInput): BuiltQuiz {
 
   // Everything in scope that did not become a question: entries without a
   // usable meaning/lemma, entries beyond the requested length, and entries no
-  // format could express.
+  // requested format could express.
   return { questions, skipped: input.entries.length - questions.length };
 }
 

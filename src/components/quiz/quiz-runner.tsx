@@ -9,7 +9,7 @@
 // what the learner typed or picked.
 // ============================================================================
 
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import {
   getQuizAttempt,
@@ -23,6 +23,8 @@ interface QuizRunnerProps {
   attemptId: string;
 }
 
+type ReviewFilter = "all" | "missed";
+
 export function QuizRunner({ attemptId }: QuizRunnerProps) {
   const router = useRouter();
 
@@ -32,6 +34,8 @@ export function QuizRunner({ attemptId }: QuizRunnerProps) {
   const [pending, setPending] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [result, setResult] = useState<QuizResult | null>(null);
+  const [reviewFilter, setReviewFilter] = useState<ReviewFilter>("all");
+  const advanceTimer = useRef<number | null>(null);
 
   useEffect(() => {
     let cancelled = false;
@@ -64,6 +68,25 @@ export function QuizRunner({ attemptId }: QuizRunnerProps) {
     setAnswers((prev) => ({ ...prev, [questionId]: value }));
   }, []);
 
+  const clearAdvanceTimer = useCallback(() => {
+    if (advanceTimer.current !== null) {
+      window.clearTimeout(advanceTimer.current);
+      advanceTimer.current = null;
+    }
+  }, []);
+
+  // Any manual navigation cancels the pending auto-advance, so a fast click on
+  // "Next" can never skip a question (or leave the old options on screen).
+  const goTo = useCallback(
+    (next: number) => {
+      clearAdvanceTimer();
+      setIndex(Math.max(0, Math.min(total - 1, next)));
+    },
+    [clearAdvanceTimer, total],
+  );
+
+  useEffect(() => clearAdvanceTimer, [clearAdvanceTimer]);
+
   const submit = useCallback(async () => {
     if (pending) return;
     setPending(true);
@@ -76,27 +99,54 @@ export function QuizRunner({ attemptId }: QuizRunnerProps) {
       setError(submitted.error ?? "Could not submit the quiz.");
       return;
     }
+    setReviewFilter("all");
     setResult(submitted.result);
   }, [attemptId, answers, pending]);
 
   // ---------------- Result ----------------
   if (result) {
     const percent = result.total > 0 ? Math.round((result.correct / result.total) * 100) : 0;
+    const missedCount = Math.max(0, result.total - result.correct);
     const scopeLabel = [result.bookTitle, result.chapterTitle, result.level]
       .filter(Boolean)
       .join(" · ");
 
-    return (
-      <div className="stack quiz-shell">
-        <div className="surface stack session-complete">
-          <h1>Quiz complete</h1>
-          <p className="muted">{scopeLabel || "All vocabulary"}</p>
+    const visibleReview =
+      reviewFilter === "missed"
+        ? result.review.filter((item) => !item.correct)
+        : result.review;
 
-          <div className="quiz-score">
-            <span className="quiz-score-value">
+    return (
+      <div className="quiz-result-shell">
+        <section className="surface quiz-summary-card" aria-labelledby="quiz-complete-heading">
+          <div className="stack" style={{ gap: 4 }}>
+            <h1 id="quiz-complete-heading">Quiz complete</h1>
+            <p className="muted" style={{ fontSize: 14 }}>
+              {scopeLabel || "All vocabulary"}
+            </p>
+          </div>
+
+          <div className="quiz-score-hero">
+            <span className="quiz-score-number">
               {result.correct}/{result.total}
             </span>
-            <span className="muted">{percent}% correct</span>
+            <div className="quiz-score-meta">
+              <span>
+                <strong>{percent}%</strong> accuracy
+              </span>
+              <span className="queue-sep" aria-hidden="true">
+                ·
+              </span>
+              <span>
+                <strong>{result.correct}</strong> correct
+              </span>
+              <span className="queue-sep" aria-hidden="true">
+                ·
+              </span>
+              <span>
+                <strong>{missedCount}</strong> missed
+              </span>
+            </div>
           </div>
 
           <div className="complete-actions">
@@ -115,37 +165,145 @@ export function QuizRunner({ attemptId }: QuizRunnerProps) {
               Back to dashboard
             </button>
           </div>
-        </div>
+        </section>
 
         <section className="surface stack" aria-labelledby="review-heading">
-          <h2 id="review-heading">Review</h2>
-          <ol className="quiz-review">
-            {result.review.map((item) => (
-              <li key={item.id} className={`quiz-review-item ${item.correct ? "is-correct" : "is-wrong"}`}>
-                <div className="quiz-review-top">
-                  <span className="quiz-review-mark" aria-hidden="true">
-                    {item.correct ? "✓" : "✕"}
+          <div className="row">
+            <h2 id="review-heading">Review</h2>
+
+            {missedCount > 0 ? (
+              <div
+                className="review-filter-tabs"
+                role="group"
+                aria-label="Filter reviewed questions"
+              >
+                <button
+                  type="button"
+                  className="review-filter-tab"
+                  aria-pressed={reviewFilter === "all"}
+                  onClick={() => setReviewFilter("all")}
+                >
+                  All ({result.total})
+                </button>
+                <button
+                  type="button"
+                  className="review-filter-tab"
+                  aria-pressed={reviewFilter === "missed"}
+                  onClick={() => setReviewFilter("missed")}
+                >
+                  Missed ({missedCount})
+                </button>
+              </div>
+            ) : (
+              <span className="muted" style={{ fontSize: 13 }}>
+                {result.total} {result.total === 1 ? "question" : "questions"}
+              </span>
+            )}
+          </div>
+
+          <ol className="review-list">
+            {visibleReview.map((item) => (
+              <li key={item.id} className="review-row">
+                <div className="review-row-main">
+                  <span
+                    className={`review-status-icon ${
+                      item.correct ? "is-correct" : "is-incorrect"
+                    }`}
+                    aria-label={item.correct ? "Correct" : "Incorrect"}
+                  >
+                    {item.correct ? (
+                      <svg
+                        width="13"
+                        height="13"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        strokeWidth="2.75"
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        aria-hidden="true"
+                      >
+                        <path d="m5 13 4 4L19 7" />
+                      </svg>
+                    ) : (
+                      <svg
+                        width="13"
+                        height="13"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        strokeWidth="2.75"
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        aria-hidden="true"
+                      >
+                        <path d="M18 6 6 18M6 6l12 12" />
+                      </svg>
+                    )}
                   </span>
-                  <span className="quiz-type-badge">{QUIZ_TYPE_LABELS[item.type]}</span>
-                  <span className="sr-only">{item.correct ? "Correct" : "Incorrect"}</span>
+
+                  <div className="review-row-body">
+                    <p
+                      className="review-prompt"
+                      lang={item.type === "article" ? "de" : "en"}
+                    >
+                      {item.prompt}
+                    </p>
+
+                    <div className="review-answer-line">
+                      <span className="review-answer-label">Your answer:</span>
+                      {item.correct ? (
+                        <strong>{item.given.trim() || "Answered"}</strong>
+                      ) : (
+                        <>
+                          <span className="review-answer-wrong">
+                            {item.given.trim() || "Not answered"}
+                          </span>
+                          <span className="review-answer-right">
+                            → {item.answerDisplay}
+                          </span>
+                        </>
+                      )}
+                    </div>
+
+                    {item.context ? (
+                      <p
+                        className="review-context"
+                        lang={item.type === "article" ? "en" : "de"}
+                      >
+                        {item.context}
+                      </p>
+                    ) : null}
+
+                    {item.options && !item.correct ? (
+                      <div className="quiz-review-chips">
+                        {item.options.map((option) => {
+                          const isCorrectOption = option === item.answerDisplay;
+                          const isGivenOption =
+                            !isCorrectOption && option.trim() === item.given.trim();
+                          return (
+                            <span
+                              key={option}
+                              className={`quiz-review-chip ${
+                                isCorrectOption
+                                  ? "is-correct"
+                                  : isGivenOption
+                                    ? "is-wrong"
+                                    : ""
+                              }`}
+                            >
+                              {option}
+                            </span>
+                          );
+                        })}
+                      </div>
+                    ) : null}
+                  </div>
                 </div>
-                <p className="quiz-review-prompt" lang={item.type === "en_de" ? "en" : "de"}>
-                  {item.prompt}
-                </p>
-                {item.options ? (
-                  <p className="muted quiz-review-line">
-                    Options: {item.options.join(" · ")}
-                  </p>
-                ) : null}
-                <p className="quiz-review-line">
-                  Your answer:{" "}
-                  <strong>{item.given.trim() || "— not answered —"}</strong>
-                </p>
-                {!item.correct ? (
-                  <p className="quiz-review-line quiz-review-answer">
-                    Correct answer: <strong>{item.answerDisplay}</strong>
-                  </p>
-                ) : null}
+
+                <div className="review-row-meta">
+                  <span className="review-direction">{QUIZ_TYPE_LABELS[item.type]}</span>
+                </div>
               </li>
             ))}
           </ol>
@@ -157,7 +315,7 @@ export function QuizRunner({ attemptId }: QuizRunnerProps) {
   // ---------------- Loading / error ----------------
   if (error && !questions) {
     return (
-      <div className="surface stack">
+      <div className="surface stack quiz-shell">
         <div className="alert-error" role="alert">
           {error}
         </div>
@@ -170,7 +328,7 @@ export function QuizRunner({ attemptId }: QuizRunnerProps) {
 
   if (!questions || !question) {
     return (
-      <div className="surface stack">
+      <div className="surface stack quiz-shell">
         <p className="muted">Loading quiz…</p>
       </div>
     );
@@ -185,7 +343,11 @@ export function QuizRunner({ attemptId }: QuizRunnerProps) {
     // Advance on the first pick so the quiz keeps its pace; re-selecting a
     // different option on the same question does not jump away.
     if (!isLast && !given) {
-      window.setTimeout(() => setIndex((prev) => Math.min(prev + 1, total)), 260);
+      clearAdvanceTimer();
+      advanceTimer.current = window.setTimeout(() => {
+        advanceTimer.current = null;
+        setIndex((prev) => Math.min(prev + 1, total - 1));
+      }, 260);
     }
   };
 
@@ -195,7 +357,7 @@ export function QuizRunner({ attemptId }: QuizRunnerProps) {
 
       <div className="surface session-topbar">
         <div className="row">
-          <span className="quiz-type-badge">{QUIZ_TYPE_LABELS[question.type]}</span>
+          <span className="review-direction">{QUIZ_TYPE_LABELS[question.type]}</span>
           <span className="session-counter">
             Question {index + 1} of {total} · {answeredCount} answered
           </span>
@@ -219,20 +381,20 @@ export function QuizRunner({ attemptId }: QuizRunnerProps) {
       ) : null}
 
       <div className="surface stack study-card">
-        <h2 className="quiz-prompt" lang={question.type === "en_de" ? "en" : "de"}>
+        <h2 className="quiz-prompt" lang={question.type === "article" ? "de" : "en"}>
           {question.prompt}
         </h2>
         {question.context ? (
-          <p className="muted quiz-context" lang={question.type === "de_en" ? "de" : "en"}>
+          <p className="muted quiz-context" lang={question.type === "article" ? "en" : "de"}>
             {question.context}
           </p>
         ) : null}
 
         {question.options ? (
-          <div className="option-list quiz-options">
+          <div key={question.id} className="option-list quiz-options">
             {question.options.map((option) => (
               <button
-                key={option}
+                key={`${question.id}:${option}`}
                 type="button"
                 className={`btn btn-secondary option ${given === option ? "is-selected" : ""}`}
                 aria-pressed={given === option}
@@ -247,7 +409,7 @@ export function QuizRunner({ attemptId }: QuizRunnerProps) {
             className="stack"
             onSubmit={(e) => {
               e.preventDefault();
-              if (!isLast) setIndex((prev) => Math.min(prev + 1, total));
+              if (!isLast) goTo(index + 1);
             }}
           >
             <div className="field filter-field">
@@ -278,7 +440,7 @@ export function QuizRunner({ attemptId }: QuizRunnerProps) {
         <button
           type="button"
           className="btn btn-secondary"
-          onClick={() => setIndex((prev) => Math.max(0, prev - 1))}
+          onClick={() => goTo(index - 1)}
           disabled={index === 0}
         >
           Previous
@@ -288,7 +450,7 @@ export function QuizRunner({ attemptId }: QuizRunnerProps) {
           <button
             type="button"
             className="btn btn-secondary"
-            onClick={() => setIndex((prev) => Math.min(total - 1, prev + 1))}
+            onClick={() => goTo(index + 1)}
           >
             Skip
           </button>
@@ -307,7 +469,7 @@ export function QuizRunner({ attemptId }: QuizRunnerProps) {
           <button
             type="button"
             className="btn btn-primary"
-            onClick={() => setIndex((prev) => Math.min(total - 1, prev + 1))}
+            onClick={() => goTo(index + 1)}
           >
             Next
           </button>

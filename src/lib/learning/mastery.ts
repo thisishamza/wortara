@@ -15,9 +15,12 @@
 // gradually and require repeated success across sessions.
 //
 // Mastery gate (all required):
-//   - weighted overall score >= 85
+//   - weighted overall score >= 85, renormalised over the dimensions the word
+//     can actually exercise (a noun without a stored article cannot earn
+//     article knowledge; a word without an example sentence cannot earn
+//     contextual usage, so those slots are excluded rather than left at 0)
 //   - sessions_successful >= 3 (distinct sessions with a correct answer)
-//   - every active dimension >= 70
+//   - every applicable dimension >= 70
 //   - consecutive correct answers >= 2
 //
 // Mastery is INDEPENDENT of FSRS scheduling (which lives in fsrs_states).
@@ -121,20 +124,69 @@ export interface MasteryInput {
   pos: string | null | undefined;
   sessionsSuccessful: number;
   consecutiveCorrect: number;
+  /**
+   * Whether article knowledge can actually be exercised for this word (a noun
+   * with a stored article). Defaults to true for callers that only know the
+   * word class.
+   */
+  hasArticle?: boolean;
+  /**
+   * Whether contextual usage can actually be exercised (the word has an
+   * example sentence). Defaults to true.
+   */
+  hasExample?: boolean;
+}
+
+function applicableDimensions(
+  noun: boolean,
+  hasArticle: boolean,
+  hasExample: boolean,
+): (keyof DimensionScores)[] {
+  const dimensions: (keyof DimensionScores)[] = ["recognition", "activeRecall"];
+  if (noun && hasArticle) dimensions.push("articleKnowledge");
+  if (hasExample) dimensions.push("contextualUsage");
+  return dimensions;
+}
+
+/**
+ * Overall score restricted to the dimensions that can be exercised for this
+ * word, renormalised to 0–100. A noun without an article or example can never
+ * fill every weighted slot, so the raw `overallScore` would cap below the
+ * mastery threshold and make mastery impossible.
+ */
+export function applicableOverallScore(
+  scores: DimensionScores,
+  noun: boolean,
+  hasArticle: boolean,
+  hasExample: boolean,
+): number {
+  const weights: Record<keyof DimensionScores, number> = {
+    recognition: noun ? 0.15 : 0.2,
+    activeRecall: noun ? 0.35 : 0.45,
+    articleKnowledge: noun && hasArticle ? 0.2 : 0,
+    contextualUsage: hasExample ? (noun ? 0.3 : 0.35) : 0,
+  };
+  const totalWeight = Object.values(weights).reduce((sum, w) => sum + w, 0);
+  if (totalWeight <= 0) return 0;
+  const weighted = (
+    Object.keys(weights) as (keyof DimensionScores)[]
+  ).reduce((sum, dimension) => sum + scores[dimension] * weights[dimension], 0);
+  return weighted / totalWeight;
 }
 
 /** Whether the mastery gate passes (see header docs). */
 export function isMastered(input: MasteryInput): boolean {
   const noun = isNoun(input.pos);
-  const overall = overallScore(input.scores, noun);
+  const hasArticle = noun && (input.hasArticle ?? true);
+  const hasExample = input.hasExample ?? true;
+  const overall = applicableOverallScore(input.scores, noun, hasArticle, hasExample);
   if (overall < MASTERY_OVERALL_THRESHOLD) return false;
   if (input.sessionsSuccessful < MASTERY_MIN_SESSIONS) return false;
   if (input.consecutiveCorrect < MASTERY_MIN_CONSECUTIVE) return false;
 
-  const activeDimensions: (keyof DimensionScores)[] = noun
-    ? ["recognition", "activeRecall", "articleKnowledge", "contextualUsage"]
-    : ["recognition", "activeRecall", "contextualUsage"];
-  return activeDimensions.every((d) => input.scores[d] >= MASTERY_MIN_DIMENSION);
+  return applicableDimensions(noun, hasArticle, hasExample).every(
+    (d) => input.scores[d] >= MASTERY_MIN_DIMENSION,
+  );
 }
 
 /**

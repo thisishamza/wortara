@@ -18,14 +18,14 @@ import {
   checkArticle,
   checkChoice,
   checkSpelling,
-  extractWordInSentence,
   isNoun,
   maskWordInSentence,
+  sentenceAnswerForms,
 } from "./answer-check";
 import {
   ZERO_DIMENSIONS,
+  applicableOverallScore,
   isMastered,
-  overallScore,
   updateDimensionsForExercise,
   updateProgressCounters,
   type DimensionScores,
@@ -191,7 +191,24 @@ export async function startDailySession(
     .maybeSingle();
 
   if (existing) {
-    return { ok: true, sessionId: existing.id, resumed: true };
+    // A session whose items are all answered is finished even if a failed
+    // write left its status as "active". Close it and start today's run
+    // instead of resuming straight into a completion screen.
+    const { count: openItems } = await supabase
+      .from("learning_session_items")
+      .select("id", { count: "exact", head: true })
+      .eq("session_id", existing.id)
+      .eq("answered", false);
+
+    if ((openItems ?? 0) > 0) {
+      return { ok: true, sessionId: existing.id, resumed: true };
+    }
+
+    await supabase
+      .from("learning_sessions")
+      .update({ status: "completed", updated_at: new Date().toISOString() })
+      .eq("id", existing.id)
+      .eq("user_id", userId);
   }
 
   // Load candidates: entries + progress + FSRS state.
@@ -381,15 +398,30 @@ export async function getSession(
     };
   });
 
+  const answeredItems = mapped.filter((i) => i.answered).length;
+  let status = session.status as "active" | "completed";
+
+  // Self-heal an active session whose items are all answered (an earlier
+  // submission may have failed after the item was marked): resuming it must
+  // not drop the learner on a completion screen with a still-"active" row.
+  if (status === "active" && mapped.length > 0 && answeredItems === mapped.length) {
+    const { error: completeError } = await supabase
+      .from("learning_sessions")
+      .update({ status: "completed", updated_at: new Date().toISOString() })
+      .eq("id", session.id)
+      .eq("user_id", auth.userId!);
+    if (!completeError) status = "completed";
+  }
+
   return {
     ok: true,
     session: {
       id: session.id,
-      status: session.status as "active" | "completed",
+      status,
       sessionDate: session.session_date,
       filters: (session.filters ?? {}) as SessionFilters,
       totalItems: mapped.length,
-      answeredItems: mapped.filter((i) => i.answered).length,
+      answeredItems,
       newPlanned: mapped.filter((i) => i.itemKind === "new").length,
       reviewsPlanned: mapped.filter((i) => i.itemKind !== "new").length,
       items: mapped,
@@ -547,17 +579,14 @@ export async function loadExercise(itemId: string): Promise<{
           },
         };
       }
-      const masked = e.example_sentence
-        ? maskWordInSentence(e.example_sentence, e.lemma)
-        : null;
-      const prompt = masked
-        ? masked
-        : `_____ ${e.lemma}  (${e.meaning})`;
+      // Ask for the article directly in front of the noun. Masking the noun
+      // out of an example sentence produced blanks like "Machen Sie ein
+      // _____." where der/die/das cannot fit (the determiner there is "ein").
       return {
         ok: true,
         exercise: {
           ...base,
-          prompt,
+          prompt: `_____ ${e.lemma}`,
           options: shuffle(["der", "die", "das"]),
         },
       };
@@ -766,13 +795,15 @@ export async function submitAnswer(input: {
       break;
     }
     case "sentence": {
-      const extracted = e.example_sentence
-        ? extractWordInSentence(e.example_sentence, e.lemma)
-        : null;
-      correctAnswer = extracted ?? e.lemma;
-      correct =
-        (extracted !== null && checkSpelling(answer, extracted)) ||
-        checkSpelling(answer, e.lemma);
+      // The blank may not include the article, but learners naturally type
+      // the whole noun phrase ("der Apfel"), so accept both forms.
+      const { answer: expected, forms } = sentenceAnswerForms(
+        e.example_sentence,
+        e.lemma,
+        e.article,
+      );
+      correctAnswer = expected;
+      correct = forms.some((form) => checkSpelling(answer, form));
       if (!correct) {
         explanation = e.example_sentence ?? undefined;
       }
@@ -884,6 +915,8 @@ export async function submitAnswer(input: {
     pos: e.pos,
     sessionsSuccessful: counters.sessionsSuccessful,
     consecutiveCorrect: counters.consecutiveCorrect,
+    hasArticle: Boolean(e.article),
+    hasExample: Boolean(e.example_sentence),
   });
 
   const { error: progressError } = await supabase.from("user_vocabulary_progress").upsert({
@@ -923,27 +956,10 @@ export async function submitAnswer(input: {
     .eq("answered", false);
   if (itemError2) return { ok: false, error: itemError2.message };
 
-  // ---- 8. Daily activity (atomic bump in user's timezone) ----
-  const { data: prefs } = await supabase
-    .from("study_preferences")
-    .select("timezone")
-    .eq("user_id", userId)
-    .maybeSingle();
-  const timezone = prefs?.timezone ?? "UTC";
-  const today = localDateInTimeZone(new Date(), timezone);
-
-  const { error: bumpError } = await supabase.rpc("bump_daily_activity", {
-    p_user_id: userId,
-    p_activity_date: today,
-    p_new_words: item.item_kind === "new" ? 1 : 0,
-    p_reviews: item.item_kind !== "new" ? 1 : 0,
-    p_correct: correct ? 1 : 0,
-    p_incorrect: correct ? 0 : 1,
-    p_reviews_target: sessionRef.reviews_target ?? 0,
-  });
-  if (bumpError) return { ok: false, error: bumpError.message };
-
-  // ---- 9. Session completion + goal bookkeeping ----
+  // ---- 8. Close the session as soon as its last item is answered ----
+  // This runs before the activity bookkeeping below: a later write must never
+  // leave an all-answered session marked "active" (which the dashboard would
+  // offer to resume into a completion screen).
   const { data: remaining } = await supabase
     .from("learning_session_items")
     .select("id")
@@ -961,7 +977,30 @@ export async function submitAnswer(input: {
       .eq("user_id", userId);
   }
 
-  // Goal completion (monotonic: only ever set to true).
+  // ---- 9. Daily activity (atomic bump in user's timezone) ----
+  const { data: prefs } = await supabase
+    .from("study_preferences")
+    .select("timezone")
+    .eq("user_id", userId)
+    .maybeSingle();
+  const timezone = prefs?.timezone ?? "UTC";
+  const today = localDateInTimeZone(new Date(), timezone);
+
+  const { error: bumpError } = await supabase.rpc("bump_daily_activity", {
+    p_user_id: userId,
+    p_activity_date: today,
+    p_new_words: item.item_kind === "new" ? 1 : 0,
+    p_reviews: item.item_kind !== "new" ? 1 : 0,
+    p_correct: correct ? 1 : 0,
+    p_incorrect: correct ? 0 : 1,
+    p_reviews_target: sessionRef.reviews_target ?? 0,
+  });
+  // The item is already answered; failing the whole submission here would
+  // strand the learner on a card the server refuses to accept again. Log and
+  // continue — the study log itself is complete.
+  if (bumpError) console.error("daily activity bump failed:", bumpError.message);
+
+  // ---- 10. Goal bookkeeping ----
   const { data: activity } = await supabase
     .from("daily_study_activity")
     .select("*")
@@ -1057,14 +1096,13 @@ export async function getDashboardData(): Promise<{ ok: boolean; error?: string;
         .limit(1),
       supabase
         .from("daily_study_activity")
-        .select("activity_date")
+        .select("activity_date, correct_count, incorrect_count")
         .eq("user_id", userId)
-        .eq("goal_completed", true)
         .order("activity_date", { ascending: false })
         .limit(400),
       supabase
         .from("learning_sessions")
-        .select("id, status, new_word_target, reviews_target")
+        .select("id, status, session_date, new_word_target, reviews_target")
         .eq("user_id", userId)
         .order("created_at", { ascending: false })
         .limit(1),
@@ -1072,21 +1110,24 @@ export async function getDashboardData(): Promise<{ ok: boolean; error?: string;
         vocabulary_entry_id: string;
         status: string;
         mastered: boolean;
-        consecutive_correct: number;
       }>((from, to) =>
         supabase
           .from("user_vocabulary_progress")
-          .select("vocabulary_entry_id, status, mastered, consecutive_correct")
+          .select("vocabulary_entry_id, status, mastered")
           .eq("user_id", userId)
           .range(from, to),
       ),
-      fetchAllRows<{ vocabulary_entry_id: string; due_at: string | null; lapses: number }>(
-        (from, to) =>
-          supabase
-            .from("fsrs_states")
-            .select("vocabulary_entry_id, due_at, lapses")
-            .eq("user_id", userId)
-            .range(from, to),
+      fetchAllRows<{
+        vocabulary_entry_id: string;
+        due_at: string | null;
+        lapses: number;
+        last_rating: number | null;
+      }>((from, to) =>
+        supabase
+          .from("fsrs_states")
+          .select("vocabulary_entry_id, due_at, lapses, last_rating")
+          .eq("user_id", userId)
+          .range(from, to),
       ),
       // Vocabulary is shared content: "new available" is a property of the
       // whole library, so count the table rather than iterating its rows.
@@ -1102,8 +1143,12 @@ export async function getDashboardData(): Promise<{ ok: boolean; error?: string;
   const today = localDateInTimeZone(new Date(), timezone);
 
   const activity = activityRes.data?.[0] ?? null;
-  const goalDays = (streakRes.data ?? []).map((r) => r.activity_date as string);
-  const streak = computeStreaks(goalDays, today);
+  // Every day with at least one answered word counts toward the streak, so a
+  // self-paced study card or a quiz keeps it alive just like a daily session.
+  const activityDays = (streakRes.data ?? [])
+    .filter((r) => (r.correct_count ?? 0) + (r.incorrect_count ?? 0) > 0)
+    .map((r) => r.activity_date as string);
+  const streak = computeStreaks(activityDays, today);
 
   const progressRows = progressRes.rows;
   const fsrsRows = fsrsRes.rows;
@@ -1135,32 +1180,40 @@ export async function getDashboardData(): Promise<{ ok: boolean; error?: string;
 
   const latestSession = sessionRes.data?.[0] ?? null;
   let activeSession: DailySessionSummary | null = null;
-  if (latestSession && latestSession.status === "active") {
+  // Only today's still-unfinished session can be resumed. An old or fully
+  // answered session must never produce a "Resume session" button that lands
+  // on a completion screen.
+  if (
+    latestSession &&
+    latestSession.status === "active" &&
+    latestSession.session_date === today
+  ) {
     const { data: counts } = await supabase
       .from("learning_session_items")
       .select("answered, item_kind")
       .eq("session_id", latestSession.id);
     const items = counts ?? [];
-    activeSession = {
-      sessionId: latestSession.id,
-      status: "active",
-      totalItems: items.length,
-      answeredItems: items.filter((i) => i.answered).length,
-      newPlanned: items.filter((i) => i.item_kind === "new").length,
-      reviewsPlanned: items.filter((i) => i.item_kind !== "new").length,
-    };
+    const answeredItems = items.filter((i) => i.answered).length;
+    if (items.length > 0 && answeredItems < items.length) {
+      activeSession = {
+        sessionId: latestSession.id,
+        status: "active",
+        totalItems: items.length,
+        answeredItems,
+        newPlanned: items.filter((i) => i.item_kind === "new").length,
+        reviewsPlanned: items.filter((i) => i.item_kind !== "new").length,
+      };
+    }
   }
 
-  // Weak vocabulary: in relearning, or 2+ FSRS lapses, or stuck at 0 consecutive.
+  // Weak vocabulary: in relearning, flagged "Needs review" (FSRS Again), or
+  // 2+ FSRS lapses.
   const weakIds = new Set<string>();
   for (const p of progressRows) {
     if (p.status === "relearning") weakIds.add(p.vocabulary_entry_id);
-    if (p.consecutive_correct === 0 && p.status === "review") {
-      // candidate weak — confirm below via lapses
-    }
   }
   for (const f of fsrsRows) {
-    if (f.lapses >= 2) weakIds.add(f.vocabulary_entry_id);
+    if (f.lapses >= 2 || f.last_rating === 1) weakIds.add(f.vocabulary_entry_id);
   }
 
   const data: DashboardData = {
@@ -1180,9 +1233,13 @@ export async function getDashboardData(): Promise<{ ok: boolean; error?: string;
     newAvailable,
     activeSession,
     totals: {
-      studied: progressRows.length,
+      studied: introduced,
       mastered: progressRows.filter((p) => p.mastered).length,
-      weak: weakIds.size,
+      // Match the progress distribution: a mastered word is never counted as
+      // weak, even if its FSRS lapse history still looks rough.
+      weak: progressRows.filter(
+        (p) => !p.mastered && weakIds.has(p.vocabulary_entry_id),
+      ).length,
     },
     dailyNewTarget: prefs?.daily_new_words_target ?? 10,
   };
@@ -1207,8 +1264,10 @@ export interface ProgressViewData {
   masteryBreakdown: {
     mastered: number;
     learning: number;
-    new: number;
+    /** Introduced words in relearning or with repeated lapses. */
     weak: number;
+    /** Library words the learner has never been shown. */
+    notStarted: number;
   };
 }
 
@@ -1222,7 +1281,7 @@ export async function getProgressViewData(): Promise<{
   const supabase = await createClient();
   const userId = auth.userId!;
 
-  const [prefsRes, activityRes, progressRes, fsrsRes] = await Promise.all([
+  const [prefsRes, activityRes, streakRes, progressRes, fsrsRes, totalRes] = await Promise.all([
     supabase
       .from("study_preferences")
       .select("timezone")
@@ -1234,6 +1293,12 @@ export async function getProgressViewData(): Promise<{
       .eq("user_id", userId)
       .order("activity_date", { ascending: false })
       .limit(30),
+    supabase
+      .from("daily_study_activity")
+      .select("activity_date, correct_count, incorrect_count")
+      .eq("user_id", userId)
+      .order("activity_date", { ascending: false })
+      .limit(400),
     fetchAllRows<{ vocabulary_entry_id: string; status: string; mastered: boolean }>(
       (from, to) =>
         supabase
@@ -1242,22 +1307,34 @@ export async function getProgressViewData(): Promise<{
           .eq("user_id", userId)
           .range(from, to),
     ),
-    fetchAllRows<{ vocabulary_entry_id: string; lapses: number }>((from, to) =>
+    fetchAllRows<{
+      vocabulary_entry_id: string;
+      lapses: number;
+      last_rating: number | null;
+    }>((from, to) =>
       supabase
         .from("fsrs_states")
-        .select("vocabulary_entry_id, lapses")
+        .select("vocabulary_entry_id, lapses, last_rating")
         .eq("user_id", userId)
         .range(from, to),
     ),
+    // The library is shared content: "not started" is a property of the whole
+    // table, not of the learner's progress rows, which only exist for words
+    // they have already answered.
+    supabase.from("vocabulary_entries").select("id", { count: "exact", head: true }),
   ]);
 
+  if (streakRes.error) return { ok: false, error: streakRes.error.message };
   if (progressRes.error) return { ok: false, error: progressRes.error };
   if (fsrsRes.error) return { ok: false, error: fsrsRes.error };
+  if (totalRes.error) return { ok: false, error: totalRes.error.message };
 
   const timezone = prefsRes.data?.timezone ?? "UTC";
   const today = localDateInTimeZone(new Date(), timezone);
-  const goalDays = (activityRes.data ?? [])
-    .filter((a) => a.goal_completed)
+  // Streak = consecutive days with at least one answered word (sessions,
+  // quizzes and self-paced study cards all bump the activity row).
+  const activityDays = (streakRes.data ?? [])
+    .filter((a) => (a.correct_count ?? 0) + (a.incorrect_count ?? 0) > 0)
     .map((a) => a.activity_date as string);
 
   const progressRows = progressRes.rows;
@@ -1266,13 +1343,27 @@ export async function getProgressViewData(): Promise<{
     if (p.status === "relearning") weakIds.add(p.vocabulary_entry_id);
   }
   for (const f of fsrsRes.rows) {
-    if (f.lapses >= 2) weakIds.add(f.vocabulary_entry_id);
+    if (f.lapses >= 2 || f.last_rating === 1) weakIds.add(f.vocabulary_entry_id);
   }
+
+  // A distribution must partition the library: mastered, weak, learning and
+  // not-started never overlap, and together they equal the vocabulary total.
+  const introducedIds = new Set(
+    progressRows
+      .filter((p) => p.status !== "new")
+      .map((p) => p.vocabulary_entry_id),
+  );
+  const masteredCount = progressRows.filter((p) => p.mastered).length;
+  const weakCount = progressRows.filter(
+    (p) => !p.mastered && weakIds.has(p.vocabulary_entry_id),
+  ).length;
+  const learningCount = Math.max(0, introducedIds.size - masteredCount - weakCount);
+  const notStartedCount = Math.max(0, (totalRes.count ?? 0) - introducedIds.size);
 
   return {
     ok: true,
     data: {
-      streak: computeStreaks(goalDays, today),
+      streak: computeStreaks(activityDays, today),
       recentDays: (activityRes.data ?? []).map((a) => ({
         date: a.activity_date,
         reviews: a.reviews_completed,
@@ -1282,10 +1373,10 @@ export async function getProgressViewData(): Promise<{
         goalCompleted: a.goal_completed,
       })),
       masteryBreakdown: {
-        mastered: progressRows.filter((p) => p.mastered).length,
-        learning: progressRows.filter((p) => !p.mastered && p.status !== "new").length,
-        new: progressRows.filter((p) => p.status === "new").length,
-        weak: weakIds.size,
+        mastered: masteredCount,
+        learning: learningCount,
+        weak: weakCount,
+        notStarted: notStartedCount,
       },
     },
   };
@@ -1302,6 +1393,10 @@ export async function getEntryMastery(vocabularyEntryId: string): Promise<{
     scores: DimensionScores;
     overall: number;
     noun: boolean;
+    /** Whether article knowledge is a dimension this word can exercise. */
+    hasArticle: boolean;
+    /** Whether contextual usage is a dimension this word can exercise. */
+    hasExample: boolean;
     mastered: boolean;
     sessionsSuccessful: number;
     consecutiveCorrect: number;
@@ -1335,7 +1430,7 @@ export async function getEntryMastery(vocabularyEntryId: string): Promise<{
       .maybeSingle(),
     supabase
       .from("vocabulary_entries")
-      .select("pos")
+      .select("pos, article, example_sentence")
       .eq("id", vocabularyEntryId)
       .maybeSingle(),
     supabase
@@ -1357,16 +1452,43 @@ export async function getEntryMastery(vocabularyEntryId: string): Promise<{
       }
     : ZERO_DIMENSIONS;
   const noun = isNoun(entryRes.data.pos);
+  const hasArticle = Boolean(entryRes.data.article);
+  const hasExample = Boolean(entryRes.data.example_sentence);
+  const sessionsSuccessful = progressRes.data?.sessions_successful ?? 0;
+  const consecutiveCorrect = progressRes.data?.consecutive_correct ?? 0;
+  const mastered = isMastered({
+    scores,
+    pos: entryRes.data.pos,
+    sessionsSuccessful,
+    consecutiveCorrect,
+    hasArticle,
+    hasExample,
+  });
+
+  // Self-heal rows written before the mastery gate accounted for words that
+  // cannot exercise every dimension (no article / no example sentence).
+  if (progressRes.data && progressRes.data.mastered !== mastered) {
+    await supabase
+      .from("user_vocabulary_progress")
+      .update({ mastered, updated_at: new Date().toISOString() })
+      .eq("user_id", userId)
+      .eq("vocabulary_entry_id", vocabularyEntryId);
+  }
 
   return {
     ok: true,
     data: {
       scores,
-      overall: Math.round(overallScore(scores, noun) * 10) / 10,
+      overall:
+        Math.round(
+          applicableOverallScore(scores, noun, hasArticle, hasExample) * 10,
+        ) / 10,
       noun,
-      mastered: progressRes.data?.mastered ?? false,
-      sessionsSuccessful: progressRes.data?.sessions_successful ?? 0,
-      consecutiveCorrect: progressRes.data?.consecutive_correct ?? 0,
+      hasArticle,
+      hasExample,
+      mastered,
+      sessionsSuccessful,
+      consecutiveCorrect,
       nextDue: fsrsRes.data?.due_at ?? null,
       reviews: (historyRes.data ?? []).length,
     },

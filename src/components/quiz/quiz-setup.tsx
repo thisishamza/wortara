@@ -107,8 +107,8 @@ export function QuizSetup({ catalog }: QuizSetupProps) {
       <header className="editorial-header">
         <h1>Vocabulary quiz</h1>
         <p className="muted">
-          {count} questions, scoped the way you choose. German→English, English→German and
-          article questions mixed together — grammar quizzes arrive separately later.
+          Choose your scope and question count, mixing German to English,
+           English to German, and article questions. Grammar quizzes will arrive later in a separate mode.         
         </p>
       </header>
 
@@ -193,8 +193,9 @@ export function QuizSetup({ catalog }: QuizSetupProps) {
           })}
         </div>
         <p className="hint">
-          Types rotate through the quiz. At least one must stay selected — nouns get the
-          article questions, so other words fall back to meaning questions.
+          Types rotate through the quiz. At least one must stay selected. Article questions
+          only use nouns that have an article — other words are skipped rather than turned
+          into a different question type.
         </p>
       </section>
 
@@ -213,9 +214,6 @@ export function QuizSetup({ catalog }: QuizSetupProps) {
         >
           {pending ? "Starting quiz…" : `Start ${count}-question quiz`}
         </button>
-        <a className="btn btn-secondary" href="/dashboard">
-          Back to dashboard
-        </a>
       </div>
     </div>
   );

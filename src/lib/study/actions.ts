@@ -17,10 +17,11 @@ import { cardToRowValues, rowToCard, stateToText } from "../learning/fsrs-store"
 import {
   ZERO_DIMENSIONS,
   isMastered,
-  updateDimensionsForExercise,
+  updateDimension,
   updateProgressCounters,
   type DimensionScores,
 } from "../learning/mastery";
+import { isNoun } from "../learning/answer-check";
 import { localDateInTimeZone } from "../learning/streak";
 import { isStudyRating, studyRatingOption, type StudyRating } from "./ratings";
 
@@ -275,7 +276,7 @@ export async function rateStudyWord(input: {
 
   const { data: entry, error: entryError } = await supabase
     .from("vocabulary_entries")
-    .select("id, lemma, pos")
+    .select("id, lemma, pos, article, example_sentence")
     .eq("id", input.entryId)
     .maybeSingle();
   if (entryError) return { ok: false, error: entryError.message };
@@ -307,7 +308,31 @@ export async function rateStudyWord(input: {
   const progressRow = progressRes.data;
   const dimsRow = dimsRes.data;
 
-  // ---- 2. FSRS: the label IS the grade (see ratings.ts) ----
+  // ---- 2. "Already correct today" must be measured before this rating is
+  // written to review_history, otherwise the current row always matches. ----
+  const { data: prefs } = await supabase
+    .from("study_preferences")
+    .select("timezone")
+    .eq("user_id", userId)
+    .maybeSingle();
+  const timezone = prefs?.timezone ?? "UTC";
+  const today = localDateInTimeZone(new Date(), timezone);
+
+  const { data: lastCorrect } = await supabase
+    .from("review_history")
+    .select("reviewed_at")
+    .eq("user_id", userId)
+    .eq("vocabulary_entry_id", entry.id)
+    .eq("correctness", true)
+    .order("reviewed_at", { ascending: false })
+    .limit(1)
+    .maybeSingle();
+
+  const correctEarlierToday =
+    lastCorrect !== null &&
+    localDateInTimeZone(new Date(lastCorrect.reviewed_at), timezone) === today;
+
+  // ---- 3. FSRS: the label IS the grade (see ratings.ts) ----
   const card = rowToCard(fsrsRow as never);
   const { nextCard, log } = fsrsService.applyManualReview({
     card,
@@ -323,7 +348,7 @@ export async function rateStudyWord(input: {
   });
   if (fsrsUpsertError) return { ok: false, error: fsrsUpsertError.message };
 
-  // ---- 3. Append-only history (exercise_type distinguishes study cards) ----
+  // ---- 4. Append-only history (exercise_type distinguishes study cards) ----
   const { error: historyError } = await supabase.from("review_history").insert({
     user_id: userId,
     vocabulary_entry_id: entry.id,
@@ -339,7 +364,7 @@ export async function rateStudyWord(input: {
   });
   if (historyError) return { ok: false, error: historyError.message };
 
-  // ---- 4. Mastery dimensions + progress counters ----
+  // ---- 5. Mastery dimensions + progress counters ----
   const prevScores: DimensionScores = dimsRow
     ? {
         recognition: dimsRow.recognition,
@@ -348,31 +373,20 @@ export async function rateStudyWord(input: {
         contextualUsage: dimsRow.contextual_usage,
       }
     : ZERO_DIMENSIONS;
-  const nextScores = updateDimensionsForExercise(prevScores, "flashcard", correct);
 
-  // sessions_successful counts distinct days with a correct recall (a study
-  // session has no session row, so "already correct today" is the guard).
-  const { data: prefs } = await supabase
-    .from("study_preferences")
-    .select("timezone")
-    .eq("user_id", userId)
-    .maybeSingle();
-  const timezone = prefs?.timezone ?? "UTC";
-  const today = localDateInTimeZone(new Date(), timezone);
+  // A study card is a holistic recall check, so a successful rating is
+  // evidence for every dimension the word can exercise. Previously only
+  // active recall moved, which made it mathematically impossible to reach
+  // the mastery gate from study sessions alone. A miss only resets active
+  // recall so it never erases article/context work built elsewhere.
+  const dimensions: (keyof DimensionScores)[] = ["recognition", "activeRecall"];
+  if (isNoun(entry.pos) && entry.article) dimensions.push("articleKnowledge");
+  if (entry.example_sentence) dimensions.push("contextualUsage");
 
-  const { data: lastCorrect } = await supabase
-    .from("review_history")
-    .select("reviewed_at")
-    .eq("user_id", userId)
-    .eq("vocabulary_entry_id", entry.id)
-    .eq("correct", true)
-    .order("reviewed_at", { ascending: false })
-    .limit(1)
-    .maybeSingle();
-
-  const correctEarlierToday =
-    lastCorrect !== null &&
-    localDateInTimeZone(new Date(lastCorrect.reviewed_at), timezone) === today;
+  let nextScores = prevScores;
+  for (const dimension of correct ? dimensions : (["activeRecall"] as (keyof DimensionScores)[])) {
+    nextScores = updateDimension(nextScores, dimension, correct);
+  }
 
   const counters = updateProgressCounters(
     {
@@ -388,6 +402,8 @@ export async function rateStudyWord(input: {
     pos: entry.pos,
     sessionsSuccessful: counters.sessionsSuccessful,
     consecutiveCorrect: counters.consecutiveCorrect,
+    hasArticle: Boolean(entry.article),
+    hasExample: Boolean(entry.example_sentence),
   });
 
   const { error: progressError } = await supabase.from("user_vocabulary_progress").upsert({
@@ -414,7 +430,7 @@ export async function rateStudyWord(input: {
   });
   if (dimsError) return { ok: false, error: dimsError.message };
 
-  // ---- 5. Daily activity: a study card counts as one reviewed word ----
+  // ---- 6. Daily activity: a study card counts as one reviewed word ----
   const { error: bumpError } = await supabase.rpc("bump_daily_activity", {
     p_user_id: userId,
     p_activity_date: today,

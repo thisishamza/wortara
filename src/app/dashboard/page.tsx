@@ -137,8 +137,8 @@ export default async function DashboardPage() {
 
               <p className="muted" style={{ fontSize: 13 }}>
                 {data.today.goalCompleted
-                  ? "Daily goal complete — your streak is intact."
-                  : "Finish today's new word target to preserve your streak."}
+                  ? "Daily goal complete. Well done."
+                  : "Finish today's new word target to complete your goal."}
               </p>
             </div>
           ) : (

@@ -13,7 +13,7 @@ export default defineConfig({
   retries: 0,
   reporter: "list",
   use: {
-    baseURL: process.env.WORTARA_BASE_URL ?? "http://localhost:3001",
+    baseURL: process.env.WORTARA_BASE_URL ?? "http://localhost:3000",
     browserName: "chromium",
     headless: true,
   },

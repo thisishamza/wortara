@@ -56,8 +56,8 @@ export default async function ProgressPage() {
   const totalWords =
     masteryBreakdown.mastered +
     masteryBreakdown.learning +
-    masteryBreakdown.new +
-    masteryBreakdown.weak;
+    masteryBreakdown.weak +
+    masteryBreakdown.notStarted;
 
   const pct = (count: number) =>
     totalWords > 0 ? Math.max(count > 0 ? 2 : 0, Math.round((count / totalWords) * 100)) : 0;
@@ -68,7 +68,8 @@ export default async function ProgressPage() {
   const accuracyRate =
     totalAnswered > 0 ? `${Math.round((totalCorrect / totalAnswered) * 100)}%` : "—";
 
-  const activeWords = masteryBreakdown.mastered + masteryBreakdown.learning;
+  const activeWords =
+    masteryBreakdown.mastered + masteryBreakdown.learning + masteryBreakdown.weak;
 
   return (
     <div className="container stack" style={{ gap: 28 }}>
@@ -91,7 +92,8 @@ export default async function ProgressPage() {
           <span className="metric-label">Words in rotation</span>
           <span className="metric-value">{activeWords}</span>
           <span className="metric-meta">
-            {masteryBreakdown.mastered} mastered · {masteryBreakdown.learning} learning
+            {masteryBreakdown.mastered} mastered · {masteryBreakdown.learning} learning ·{" "}
+            {masteryBreakdown.weak} weak
           </span>
         </div>
 
@@ -107,10 +109,11 @@ export default async function ProgressPage() {
       </div>
 
       {/* Vocabulary distribution stacked bar + legend */}
+{/* Vocabulary distribution */}
       <section className="surface stack" aria-labelledby="distribution-heading">
         <div className="row">
           <h2 id="distribution-heading">Vocabulary distribution</h2>
-          <span className="muted" style={{ fontSize: 13 }}>
+          <span className="muted" style={{ fontSize: 13, fontVariantNumeric: "tabular-nums" }}>
             {totalWords.toLocaleString("en-GB")} total words
           </span>
         </div>
@@ -119,53 +122,91 @@ export default async function ProgressPage() {
           {masteryBreakdown.mastered > 0 ? (
             <span
               className="dist-seg dist-seg--mastered"
-              style={{ width: `${pct(masteryBreakdown.mastered)}%` }}
+              style={{ width: `${(masteryBreakdown.mastered / totalWords) * 100}%` }}
             />
           ) : null}
           {masteryBreakdown.learning > 0 ? (
             <span
               className="dist-seg dist-seg--learning"
-              style={{ width: `${pct(masteryBreakdown.learning)}%` }}
+              style={{ width: `${(masteryBreakdown.learning / totalWords) * 100}%` }}
             />
           ) : null}
           {masteryBreakdown.weak > 0 ? (
             <span
               className="dist-seg dist-seg--weak"
-              style={{ width: `${pct(masteryBreakdown.weak)}%` }}
+              style={{ width: `${(masteryBreakdown.weak / totalWords) * 100}%` }}
             />
           ) : null}
-          {masteryBreakdown.new > 0 ? (
+          {masteryBreakdown.notStarted > 0 ? (
             <span
               className="dist-seg dist-seg--new"
-              style={{ width: `${pct(masteryBreakdown.new)}%` }}
+              style={{ width: `${(masteryBreakdown.notStarted / totalWords) * 100}%` }}
             />
           ) : null}
         </div>
 
-        <div className="dist-legend">
-          <div className="dist-legend-item">
-            <span className="dist-dot dist-seg--mastered" aria-hidden="true" />
-            <span className="dist-legend-label">Mastered</span>
-            <strong>{masteryBreakdown.mastered}</strong>
+        <div className="dist-breakdown-list">
+          <div className="dist-breakdown-item">
+            <div className="dist-breakdown-head">
+              <span className="dist-dot dist-seg--mastered" aria-hidden="true" />
+              <span className="dist-legend-label">Mastered</span>
+            </div>
+            <div className="dist-breakdown-figures">
+              <strong>{masteryBreakdown.mastered.toLocaleString("en-GB")}</strong>
+              <span className="muted">
+                {totalWords > 0
+                  ? `${((masteryBreakdown.mastered / totalWords) * 100).toFixed(1)}%`
+                  : "0%"}
+              </span>
+            </div>
           </div>
-          <div className="dist-legend-item">
-            <span className="dist-dot dist-seg--learning" aria-hidden="true" />
-            <span className="dist-legend-label">Learning</span>
-            <strong>{masteryBreakdown.learning}</strong>
+
+          <div className="dist-breakdown-item">
+            <div className="dist-breakdown-head">
+              <span className="dist-dot dist-seg--learning" aria-hidden="true" />
+              <span className="dist-legend-label">Learning</span>
+            </div>
+            <div className="dist-breakdown-figures">
+              <strong>{masteryBreakdown.learning.toLocaleString("en-GB")}</strong>
+              <span className="muted">
+                {totalWords > 0
+                  ? `${((masteryBreakdown.learning / totalWords) * 100).toFixed(1)}%`
+                  : "0%"}
+              </span>
+            </div>
           </div>
-          <div className="dist-legend-item">
-            <span className="dist-dot dist-seg--weak" aria-hidden="true" />
-            <span className="dist-legend-label">Weak words</span>
-            <strong>{masteryBreakdown.weak}</strong>
+
+          <div className="dist-breakdown-item">
+            <div className="dist-breakdown-head">
+              <span className="dist-dot dist-seg--weak" aria-hidden="true" />
+              <span className="dist-legend-label">Weak words</span>
+            </div>
+            <div className="dist-breakdown-figures">
+              <strong>{masteryBreakdown.weak.toLocaleString("en-GB")}</strong>
+              <span className="muted">
+                {totalWords > 0
+                  ? `${((masteryBreakdown.weak / totalWords) * 100).toFixed(1)}%`
+                  : "0%"}
+              </span>
+            </div>
           </div>
-          <div className="dist-legend-item">
-            <span className="dist-dot dist-seg--new" aria-hidden="true" />
-            <span className="dist-legend-label">Not started</span>
-            <strong>{masteryBreakdown.new}</strong>
+
+          <div className="dist-breakdown-item">
+            <div className="dist-breakdown-head">
+              <span className="dist-dot dist-seg--new" aria-hidden="true" />
+              <span className="dist-legend-label">Not started</span>
+            </div>
+            <div className="dist-breakdown-figures">
+              <strong>{masteryBreakdown.notStarted.toLocaleString("en-GB")}</strong>
+              <span className="muted">
+                {totalWords > 0
+                  ? `${((masteryBreakdown.notStarted / totalWords) * 100).toFixed(1)}%`
+                  : "0%"}
+              </span>
+            </div>
           </div>
         </div>
       </section>
-
       {/* Activity log */}
       <section className="surface stack" aria-labelledby="activity-heading">
         <div className="row">

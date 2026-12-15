@@ -57,12 +57,14 @@ function QuizHistory({ attempts }: { attempts: QuizAttemptSummary[] }) {
   return (
     <section className="surface stack" aria-labelledby="history-heading">
       <h2 id="history-heading">Recent quizzes</h2>
-      <ul className="quiz-history">
+      <ul className="activity-list">
         {attempts.map((attempt) => {
           const scope = [attempt.chapterTitle, attempt.bookTitle, attempt.level]
             .filter(Boolean)
             .join(" · ");
-          const percent = attempt.total > 0 ? Math.round((attempt.correct / attempt.total) * 100) : 0;
+          const percent =
+            attempt.total > 0 ? Math.round((attempt.correct / attempt.total) * 100) : 0;
+
           return (
             <li key={attempt.id} className="quiz-history-row">
               <span className="quiz-history-score">
@@ -72,8 +74,8 @@ function QuizHistory({ attempts }: { attempts: QuizAttemptSummary[] }) {
                 <span className="muted">{percent}%</span>
               </span>
               <span className="quiz-history-scope">{scope || "All vocabulary"}</span>
-              <time className="muted" dateTime={attempt.createdAt}>
-                {new Date(attempt.createdAt).toLocaleDateString(undefined, {
+              <time className="muted quiz-history-date" dateTime={attempt.createdAt}>
+                {new Date(attempt.createdAt).toLocaleDateString("en-GB", {
                   day: "numeric",
                   month: "short",
                   year: "numeric",

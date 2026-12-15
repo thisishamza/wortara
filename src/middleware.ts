@@ -34,11 +34,22 @@ export async function updateSession(request: NextRequest) {
 
   const pathname = request.nextUrl.pathname;
   const publicPaths = ["/login", "/register", "/forgot-password"];
-  const isProtected = !publicPaths.some((p) => pathname === p || pathname.startsWith(`${p}/`));
+  const isPublicPath = publicPaths.some(
+    (p) => pathname === p || pathname.startsWith(`${p}/`),
+  );
 
-  if (!user && isProtected) {
+  if (!user && !isPublicPath) {
     const url = request.nextUrl.clone();
     url.pathname = "/login";
+    return NextResponse.redirect(url);
+  }
+
+  // A signed-in learner has no use for the auth screens; send them home
+  // instead of leaving them on /login with a valid session.
+  if (user && isPublicPath) {
+    const url = request.nextUrl.clone();
+    url.pathname = "/dashboard";
+    url.search = "";
     return NextResponse.redirect(url);
   }
 

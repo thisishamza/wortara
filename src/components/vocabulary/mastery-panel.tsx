@@ -18,6 +18,8 @@ interface MasteryState {
   };
   overall: number;
   noun: boolean;
+  hasArticle: boolean;
+  hasExample: boolean;
   mastered: boolean;
   sessionsSuccessful: number;
   consecutiveCorrect: number;
@@ -81,6 +83,20 @@ export function MasteryPanel({ entryId }: { entryId: string }) {
     );
   }
 
+  // Only show dimensions the word can actually exercise: a noun without a
+  // stored article, or a word without an example sentence, is not penalised
+  // for a score it can never raise (see the mastery gate).
+  const tiles = [
+    { label: "Recognition", value: state.scores.recognition },
+    { label: "Active recall", value: state.scores.activeRecall },
+    ...(state.noun && state.hasArticle
+      ? [{ label: "Article knowledge", value: state.scores.articleKnowledge }]
+      : []),
+    ...(state.hasExample
+      ? [{ label: "Contextual usage", value: state.scores.contextualUsage }]
+      : []),
+  ];
+
   return (
     <section className="surface stack" aria-labelledby="mastery-panel-heading">
       <div className="row">
@@ -92,15 +108,12 @@ export function MasteryPanel({ entryId }: { entryId: string }) {
 
       <div
         className={`mastery-dimensions-grid ${
-          state.noun ? "is-noun-grid" : "is-standard-grid"
+          tiles.length === 3 ? "is-standard-grid" : "is-noun-grid"
         }`}
       >
-        <DimensionTile label="Recognition" value={state.scores.recognition} />
-        <DimensionTile label="Active recall" value={state.scores.activeRecall} />
-        {state.noun ? (
-          <DimensionTile label="Article knowledge" value={state.scores.articleKnowledge} />
-        ) : null}
-        <DimensionTile label="Contextual usage" value={state.scores.contextualUsage} />
+        {tiles.map((tile) => (
+          <DimensionTile key={tile.label} label={tile.label} value={tile.value} />
+        ))}
       </div>
 
       <div className="mastery-stats-bar">

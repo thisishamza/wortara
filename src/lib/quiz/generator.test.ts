@@ -158,40 +158,60 @@ test("fill-the-article questions only use nouns that have an article", () => {
   });
   assert.ok(questions.length > 0);
   for (const question of questions) {
-    if (question.type !== "article") {
-      // Non-nouns fall back to a meaning question rather than being dropped.
-      assert.equal(question.type, "de_en");
-      continue;
-    }
+    // Article-only means article-only: no vocabulary question fallback.
+    assert.equal(question.type, "article");
     assert.deepEqual(question.options, ["der", "die", "das"]);
     assert.ok(["der", "die", "das"].includes(question.answer));
   }
-  // The verb and adjective never produced an article question.
+  // Only the nouns produced a question; the verb and adjective were skipped.
+  assert.equal(questions.length, NOUNS.length);
   const verb = questions.find((q) => q.entryId === "e5");
   const adjective = questions.find((q) => q.entryId === "e6");
-  assert.ok(verb);
-  assert.ok(adjective);
-  assert.notEqual(verb!.type, "article");
-  assert.notEqual(adjective!.type, "article");
+  assert.equal(verb, undefined);
+  assert.equal(adjective, undefined);
 });
 
-test("article questions fall back to another format instead of vanishing", () => {
+test("article questions ask about the noun, not a gapped sentence", () => {
+  const entries: QuizEntry[] = [
+    { ...NOUNS[0]!, exampleSentence: "Der Hund bellt laut." },
+    { ...NOUNS[1]!, exampleSentence: "Die Katze schläft." },
+  ];
   const { questions } = buildQuiz({
+    entries,
+    count: 2,
+    types: ["article"],
+    random: seededRandom(16),
+  });
+
+  assert.equal(questions.length, 2);
+  for (const question of questions) {
+    assert.equal(question.type, "article");
+    // The blank belongs where the article goes, directly before the noun.
+    assert.match(question.prompt, /^_____ \S+/);
+    const lemma = entries.find((e) => e.id === question.entryId)!.lemma;
+    assert.ok(question.prompt.endsWith(lemma));
+    // A sentence with the noun removed would leave nothing to choose for.
+    assert.ok(!question.prompt.includes("bellt"));
+    assert.ok(!question.prompt.includes("schläft"));
+    assert.equal(question.context, entries.find((e) => e.id === question.entryId)!.meaning);
+  }
+});
+
+test("article-only selection never falls back to another format", () => {
+  const { questions, skipped } = buildQuiz({
     entries: [MIXED[4]!, MIXED[5]!], // verb + adjective only
     count: 2,
     types: ["article"],
     random: seededRandom(11),
   });
-  assert.equal(questions.length, 2);
-  for (const question of questions) {
-    assert.notEqual(question.type, "article");
-  }
+  assert.equal(questions.length, 0);
+  assert.equal(skipped, 2);
 });
 
 test("mixed preferences rotate across the requested formats", () => {
   const { questions } = buildQuiz({
-    entries: MIXED,
-    count: 6,
+    entries: NOUNS,
+    count: 4,
     types: ["de_en", "en_de", "article"],
     random: seededRandom(12),
   });
@@ -201,6 +221,41 @@ test("mixed preferences rotate across the requested formats", () => {
   }
   for (const type of QUIZ_TYPES) {
     assert.ok((byType.get(type) ?? 0) > 0, `expected at least one ${type} question`);
+  }
+});
+
+test("distractors come from the whole scope, not only the chosen questions", () => {
+  const entries = Array.from({ length: 20 }, (_, index) =>
+    entry({
+      id: `pool-${index}`,
+      lemma: `Wort${index}`,
+      meaning: `meaning ${index}`,
+    }),
+  );
+  const { questions } = buildQuiz({
+    entries,
+    count: 5,
+    types: ["de_en"],
+    random: seededRandom(21),
+  });
+  assert.equal(questions.length, 5);
+  const distinctOptions = new Set(questions.flatMap((question) => question.options ?? []));
+  // A pool built only from the five chosen entries can contain at most five
+  // distinct meanings — exactly the option bleeding this guards against.
+  assert.ok(distinctOptions.size > 5);
+});
+
+test("English → German questions do not show the plural", () => {
+  const { questions } = buildQuiz({
+    entries: NOUNS,
+    count: 4,
+    types: ["en_de"],
+    random: seededRandom(22),
+  });
+  assert.ok(questions.length > 0);
+  for (const question of questions) {
+    assert.equal(question.type, "en_de");
+    assert.equal(question.context, null);
   }
 });
 
@@ -257,11 +312,22 @@ test("entries without a usable meaning are skipped", () => {
   assert.equal(questions[0]!.entryId, "x2");
 });
 
-test("a single-word scope degrades a choice question to typed recall", () => {
-  const { questions } = buildQuiz({
+test("a single-word de_en-only scope cannot invent a choice question", () => {
+  const { questions, skipped } = buildQuiz({
     entries: [NOUNS[0]!],
     count: 1,
     types: ["de_en"],
+    random: seededRandom(17),
+  });
+  assert.equal(questions.length, 0);
+  assert.equal(skipped, 1);
+});
+
+test("a single-word scope may use another selected format", () => {
+  const { questions } = buildQuiz({
+    entries: [NOUNS[0]!],
+    count: 1,
+    types: ["de_en", "en_de"],
     random: seededRandom(17),
   });
   assert.equal(questions.length, 1);
