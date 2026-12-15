@@ -24,3 +24,11 @@
 /.playwright-mcp
 /supabase/.temp
 /.opencode
+
+# OpenNext
+.open-next
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
