@@ -8,9 +8,7 @@
     "start": "next start",
     "lint": "next lint",
     "test": "node --test \"src/lib/**/*.test.ts\"",
-    "test:e2e": "playwright test",
-    "seed:netzwerk": "node scripts/seed-netzwerk.mjs",
-    "enrich:vocabulary": "node scripts/enrich-vocabulary.mjs"
+    "test:e2e": "playwright test"
   },
   "dependencies": {
     "@supabase/ssr": "^0.6.1",

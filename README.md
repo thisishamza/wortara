@@ -1,10 +1,9 @@
 # Wortara
 
 A German vocabulary trainer for A1/A2 learners. Words come from real coursebooks
-(*Netzwerk neu* A1/A2, *Mensch* A1), learners practise them in short daily
-sessions backed by the FSRS spaced-repetition algorithm, in free-form **study
-sessions** over any scope, and in ten-question **quizzes** — and their progress
-is tracked per account.
+(*Netzwerk neu* A1/A2), learners practise them in short daily sessions backed by
+the FSRS spaced-repetition algorithm, in free-form **study sessions** over any
+scope, and in **quizzes** — and their progress is tracked per account.
 
 Built with **Next.js 15 (App Router)** + **Supabase** + **ts-fsrs**.
 
@@ -14,9 +13,11 @@ Built with **Next.js 15 (App Router)** + **Supabase** + **ts-fsrs**.
 
 - [What it does](#what-it-does)
 - [Quick start](#quick-start)
+- [Configuration](#configuration)
 - [Routes](#routes)
 - [Data model & RLS](#data-model--rls)
-- [Content pipeline](#content-pipeline)
+- [Features in detail](#features-in-detail)
+- [Flows](#flows)
 - [Tests](#tests)
 - [Project structure](#project-structure)
 - [Design tokens](#design-tokens)
@@ -28,13 +29,13 @@ Built with **Next.js 15 (App Router)** + **Supabase** + **ts-fsrs**.
 | Area | Behaviour |
 | --- | --- |
 | **Daily session** | `GET /session` starts (or resumes) today's session, picks a balanced mix of new / due / forgotten words, and renders exercises one at a time. |
-| **Exercises** | Flashcard, multiple choice, fill-in-the-blank, article picker, sentence typing — assigned automatically from the data each word actually has (a word with no example sentence never gets a sentence exercise). |
-| **Study session** | `/study` — pick a scope (level → book → chapter) and a word count, then flip through full vocabulary cards and rate each one **Easy / Know it / Hard to recall / Needs review**. Ratings map straight onto FSRS grades, so a study run feeds the same schedule as the daily session. A "hard to recall only" mode replays just the flagged words. |
-| **Quiz** | `/quiz` — a separate tab: pick the same scope, a length (5/10/15/20) and a type (**German → English**, **English → German**, **fill-the-article**), then answer 10 questions scored server-side. Attempts are stored in `quiz_attempts`; the quiz measures recall and never touches FSRS scheduling. |
+| **Exercises** | Flashcard (self-rated), multiple choice, fill-in-the-blank, article picker, sentence completion, audio — assigned from what each word actually has (a word with no example sentence never gets a sentence exercise). |
+| **Study session** | `/study` — pick a scope (level → book → chapter) and a word count, then flip through full vocabulary cards and rate each one **Easy / Know it / Hard to recall / Needs review**. Ratings map straight onto FSRS grades, so a study run feeds the same schedule as the daily session. A "hard to recall only" mode replays just the flagged words. A rating advances to the next card immediately. |
+| **Quiz** | `/quiz` — pick the same scope, a length (5/10/15/20) and the types (**German → English**, **English → German**, **fill-the-article**), then answer the questions one at a time; choice questions advance on the first pick. Attempts are stored in `quiz_attempts`; the quiz measures recall and never touches FSRS scheduling. |
 | **Scheduling** | Every answer is fed through FSRS (`ts-fsrs`) and persisted to `fsrs_states` + append-only `review_history`. |
-| **Dashboard** | Streak, daily goal, queue counts ("5 reviews due · 3 recovering · 4 new words available"), next session CTA. |
+| **Dashboard** | Streak, daily goal, queue counts, today's activity. |
 | **Vocabulary browser** | Search + level/POS filters over the shared word list; every row links to a detail page with mastery dimensions. |
-| **Progress** | Metrics, CEFR level distribution, activity log. |
+| **Progress** | Metrics, CEFR level distribution, per-day activity log. |
 | **Auth** | Email/password sign-up, login, password reset. Session is refreshed in middleware; everything except `/login`, `/register` and `/forgot-password` requires a session. |
 
 ### Shared content vs. per-user state
@@ -49,10 +50,11 @@ This is the single most important thing to understand about the schema:
 | | `learning_dimensions`, `daily_study_plans`, `daily_study_activity` |
 | | `quiz_attempts` |
 
-The content layer **has no `user_id`** and **no client write policies**. The app
-reads it; only the server-side scripts below ever write to it (via the service
-role key, which bypasses RLS). There is deliberately no "add word", "edit word",
-"create book" or "import CSV" UI.
+The content layer **has no `user_id`** and no client write policies. The app
+reads it; the service-role key bypasses RLS. There is deliberately no "add
+word", "edit word", "create book" or "import CSV" UI. To provision content,
+apply the SQL in `supabase/migrations/` with the service role (for example
+`npx supabase db push`).
 
 ---
 
@@ -64,23 +66,26 @@ cp .env.example .env.local   # then fill in the Supabase values
 npm run dev
 ```
 
-`.env` / `.env.local`:
+Open `http://localhost:3000`, sign up (or log in), and start from the dashboard.
+
+---
+
+## Configuration
+
+`.env.local`:
 
 | Variable | Purpose |
 | --- | --- |
 | `NEXT_PUBLIC_SUPABASE_URL` | Project URL |
-| `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` | Anon/publishable key — used by the app and the read-only tests |
+| `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` | Anon/publishable key — used by the app and the tests |
 | `NEXT_PUBLIC_SITE_URL` | Canonical site URL (auth redirects) |
-| `SUPABASE_SERVICE_ROLE_KEY` | **Server-side content writes only** — seeding and enrichment. Never expose to the browser, never commit. |
+| `SUPABASE_SERVICE_ROLE_KEY` | **Server-side content writes only** — never expose to the browser, never commit. |
 
 Supabase schema is applied from `supabase/migrations/` in filename order:
 
 ```bash
 npx supabase db push
 ```
-
-The project is already linked to the Supabase project **Wortara**
-(`xcdmjohlgfufbrzudmzm`).
 
 ---
 
@@ -90,7 +95,7 @@ The project is already linked to the Supabase project **Wortara**
 | --- | --- | --- |
 | `/` | public | Redirects to `/dashboard` when signed in, `/login` otherwise |
 | `/login`, `/register`, `/forgot-password` | public | Auth forms |
-| `/dashboard` | protected | Streak, goal, queue, today's due words |
+| `/dashboard` | protected | Streak, goal, queue counts, today's due words |
 | `/session` | protected | Starts today's session → redirects to `/session/[sessionId]` |
 | `/session/[sessionId]` | protected | The interactive session player |
 | `/study` | protected | Study setup — scope (level/book/chapter), word count, hard-words mode |
@@ -115,6 +120,7 @@ Migrations live in `supabase/migrations/`:
 | `20261208150000_daily_activity_update_policy.sql` | Allows updating today's activity row |
 | `20261211120000_shared_content_layer.sql` | **Drops `user_id` from `books` / `vocabulary_entries`, adds the global unique index, replaces ownership policies with read-for-everyone policies, drops the import bookkeeping tables** |
 | `20261212150000_quiz_attempts.sql` | `quiz_attempts` table (questions + answers stored server-side on the row), partial unique index for one active attempt per user, RLS: read own, insert own, update own, delete own while `status = 'active'` |
+| `20261215120000_fix_corrupt_question_text.sql` | Repairs a row that stored a Swedish example sentence for the German word `null` |
 
 RLS policy shape for the content layer:
 
@@ -129,37 +135,131 @@ Row types are hand-maintained in `src/types/database.ts` — regenerate with
 
 ---
 
-## Content pipeline
+## Features in detail
 
-Content is seeded and enriched offline, then pushed with the service role key.
+### Daily session
 
-```bash
-# Seed books/chapters/words from a Wortara JSON vocabulary export
-SUPABASE_SERVICE_ROLE_KEY=... node scripts/seed-netzwerk.mjs export.json
+`GET /session` plans today's session from your progress: new words due for
+introduction, reviews that came due, and forgotten (recovering) words. Workload
+balancing trims the new-word target when there are too many reviews due.
+Exercises are chosen from what each entry actually has:
 
-# Dry run: look up example sentences, articles, plurals, audio; write a patch
-node scripts/enrich-vocabulary.mjs --limit 50
+- **flashcard** — recall the meaning of a word; four self-ratings (Again /
+  Hard / Good / Easy) map onto FSRS grades.
+- **recognition** — pick the right meaning from distractors.
+- **active_recall** — type the German word for a meaning.
+- **article** — pick `der` / `die` / `das` for a noun that has an article.
+- **sentence** — complete the stored example sentence with the lemma masked
+  out; if the lemma does not occur in the sentence, it degrades to a
+  recognition question in context.
+- **audio** — listen (when the entry has audio) and answer; degrades to
+  recognition or active recall when audio is missing.
 
-# Apply the patch
-SUPABASE_SERVICE_ROLE_KEY=... node scripts/enrich-vocabulary.mjs --limit 50 --apply
+An entry that cannot support its planned exercise degrades to a supported
+type, and the persisted exercise type is the effective one.
 
-# Build the local Tatoeba index used for fast full-book enrichment
-node scripts/build-tatoeba-index.mjs /tmp/deu_sentences.tsv /tmp/eng_sentences.tsv /tmp/links.csv
-```
+Flashcard ratings advance straight to the next item; graded exercises show
+feedback and a "Next" action.
 
-Full enrichment documentation, scoring rules and known limitations:
-**[`scripts/ENRICHMENT.md`](scripts/ENRICHMENT.md)**.
+### Study session
 
-JSON → rows parsing lives in `src/lib/json/parse.ts`, and book/chapter planning
-in `src/lib/import/plan.ts`. Both are pure modules shared by the scripts and
-their unit tests.
+`/study` lets you pick a scope (level, book, chapter), a word count and a mode
+(`all` or `hard to recall only`). `/study/run` shows one full vocabulary card
+at a time: reveal shows the meaning, optional translation and example
+sentence, then you rate recall with **Easy / Know it / Hard to recall /
+Needs review**. Each rating is written through FSRS before the next card is
+shown, and the run ends on a summary with per-rating counts.
+
+### Quiz
+
+`/quiz` lets you pick a scope, a question count (5/10/15/20) and which types to
+include. Three formats exist:
+
+- **German → English** (multiple choice of meanings; the correct option is
+  unmarked)
+- **English → German** (typed recall; a noun is accepted with or without its
+  article)
+- **fill-the-article** (choose `der` / `die` / `das` for a noun that has an
+  article)
+
+Type selection is strict:
+
+- choosing only "fill-the-article" produces only article questions;
+- entries that cannot express a requested format are skipped, not re-typed;
+- English → German prompts never show the plural or any example sentence;
+- German → English questions show the stored example sentence (when present)
+  as a supporting line; article questions show the meaning.
+
+Choice questions advance as soon as an option is picked; typed questions need
+a "Next question" action. The last question shows "Submit quiz", which sends
+all answers; correctness is re-validated server-side against the persisted
+question set.
+
+Quiz attempts are stored in `quiz_attempts` (questions + answers on the row)
+and can be reviewed after submission.
+
+### Vocabulary browser
+
+`/vocabulary` lists the shared entries with search and filters (level, book,
+chapter, pos). `/vocabulary/[entryId]` shows the entry details plus mastery
+dimensions for that word.
+
+### Progress
+
+`/progress` shows totals (mastered / learning / weak / not started), the
+distribution bar, and the per-day activity log for the last days. The
+dashboard adds the streak, the daily goal (new words target), and the queue
+counts (reviews due, forgotten, new words available).
+
+### Auth
+
+Email/password sign-up, login, password reset. A middleware refreshes the
+session; protected routes redirect to `/login` when signed out.
+
+---
+
+## Flows
+
+### Daily session item planning
+
+For each due/new/forgotten entry, an exercise is chosen from what the data
+supports:
+
+| Entry has | Exercise |
+| --- | --- |
+| anything | flashcard (self-rated) or recognition / active_recall depending on distractor availability |
+| a noun with an article | article |
+| an example sentence containing the lemma | sentence (lemma masked in the sentence) |
+| audio | audio (falls back to recognition / active_recall) |
+
+Degrading always keeps the persisted exercise type equal to the effective
+type, and answer validation matches what the learner was served.
+
+### Study rating → FSRS
+
+A study rating (`easy` → Easy, `known` → Good, `hard` → Hard, `review` →
+Again) is submitted through `rateStudyWord`, which writes the FSRS state,
+progress counters and (for new words) the daily activity, then the player
+moves to the next card immediately.
+
+### Quiz build and scoring
+
+`buildQuiz` shuffles the scoped entries, walks them in order, and gives each
+question its preferred format from the requested type list (round-robin),
+falling back to another *requested* format only when the preferred one
+cannot express the entry. Entries that cannot express any requested format
+are skipped. Distractors for choice questions are drawn from the whole
+usable scope, so consecutive questions do not reuse the previous options.
+Answers are validated server-side (`isQuizAnswerCorrect`); the review list
+shows the given answer, the correct answer and the options for missed
+multiple-choice questions.
 
 ---
 
 ## Tests
 
 ```bash
-npm test          # unit tests — node:test over src/lib/**/*.test.ts (83 tests)
+npm test          # unit tests — node:test over src/lib/**/*.test.ts
 npm run lint      # next lint (eslint-config-next)
 npm run build     # production build + type check
 
@@ -169,10 +269,9 @@ npm run test:e2e  # Playwright — see below
 | Suite | Runner | Needs |
 | --- | --- | --- |
 | `src/lib/**/*.test.ts` | `node --test` | nothing — pure functions |
-| `tests/e2e/smoke.spec.ts` | Playwright | a dev server on `:3001` |
-| `tests/e2e/practice-live.spec.ts` | Playwright | dev server **+** `.env` with real credentials; logs in as its own test user and drives a full study run (rating → FSRS → history) and a full quiz (start → answer → score → `quiz_attempts`) |
-| `tests/e2e/m51-live.spec.ts` | Playwright | dev server **+** `.env` with real Supabase credentials; creates and cleans up its own test user and shared content |
-| `tests/integration/*.mjs` | `node` (run manually) | `.env` with real credentials |
+| `tests/e2e/smoke.spec.ts` | Playwright | a dev server on `:3000` |
+| `tests/e2e/practice-live.spec.ts` | Playwright | dev server **and** `.env` with real credentials; logs in as its own test user and drives a full study run (rating → FSRS → history) and a full quiz (start → answer → score → `quiz_attempts`) |
+| `tests/e2e/m51-live.spec.ts` | Playwright | dev server **and** `.env` with real Supabase credentials; creates and cleans up its own test user and shared content |
 
 Playwright runs against an already-running dev server:
 
@@ -189,33 +288,29 @@ npm run test:e2e            # terminal 2
 src/
 ├── middleware.ts              Session refresh + protected-route redirect
 ├── app/                       App Router pages (routes listed above)
-│   ├── layout.tsx             Header, nav, logout
-│   ├── globals.css            All styling + design tokens
-│   └── …                      one folder per route
+│   └── layout.tsx             Root layout (nav, fonts, design tokens)
 ├── components/
 │   ├── auth/                  Auth aside panel, logout button
 │   ├── learning/session-player.tsx   The interactive session UI
 │   ├── quiz/                  Quiz setup + player
 │   ├── study/                 Study setup + card player
 │   ├── ui/filter-select.tsx   Accessible custom dropdown
-│   └── vocabulary/            Word list + mastery panel
+│   └── vocabulary/           Word list + mastery panel
 ├── lib/
-│   ├── auth/                  Sign-up / sign-in / sign-out / reset
-│   ├── supabase/server.ts     Cookie-based server client
-│   ├── vocabulary/actions.ts  Read-only vocabulary queries
-│   ├── learning/              Session planning, answer checking, mastery,
-│   │                          streaks, FSRS row mapping  (+ engine.test.ts)
-│   ├── practice/actions.ts    Level/book/chapter catalog shared by both setups
-│   ├── study/                 Word selection + rating action  (+ ratings.ts)
-│   ├── quiz/                  Question generator + attempt actions
-│   │                          (+ generator.test.ts)
-│   ├── srs/fsrs.service.ts    ts-fsrs scheduler wrapper
-│   └── csv/ json/ import/     Pure parsing/planning modules used by scripts
-└── types/database.ts          Hand-written Supabase row types
+│   ├── auth/                 Sign-up / sign-in / sign-out / reset
+│   ├── supabase/server.ts    Cookie-based server client
+│   ├── learning/             Session planning, answer checking, mastery,
+│   │                        streaks, FSRS row mapping (+ engine.test.ts)
+│   ├── practice/actions.ts   Level/book/chapter catalog shared by both setups
+│   ├── study/                Word selection + rating action (+ ratings.ts)
+│   ├── quiz/                 Question generator + attempt actions
+│   │                        (+ generator.test.ts)
+│   ├── srs/fsrs.service.ts   ts-fsrs scheduler wrapper
+│   └── vocabulary/actions.ts Read-only vocabulary queries
+└── types/database.ts         Hand-written Supabase row types
 
 supabase/migrations/           Ordered SQL migrations (source of truth)
-scripts/                       Seed + enrichment tooling, ENRICHMENT.md
-tests/e2e/  tests/integration/ Browser and live-database tests
+tests/e2e/                     Browser tests (smoke, practice-live, m51-live)
 ```
 
 ---
@@ -223,14 +318,14 @@ tests/e2e/  tests/integration/ Browser and live-database tests
 ## Design tokens
 
 Everything visual is driven by CSS custom properties declared in the `:root`
-block at the top of `src/app/globals.css` — palette, semantic roles, radii,
-shadows, motion and typography. Components consume the semantic roles
+block at the top of `src/app/globals.css` — palette, semantic roles,
+radii, shadows, motion and typography. Components consume the semantic roles
 (`--background`, `--foreground`, `--primary-text`, `--muted`, `--border`, …)
 rather than raw colours, so a retheme is a token change.
 
-Typography is Geist for both headings and body, injected as `--font-sans` by
-`next/font` in `src/app/layout.tsx` and referenced by `--font-heading` /
+Typography is Geist for both headings and body, injected in
+`src/app/layout.tsx` and referenced via `--font-sans`, `--font-heading`,
 `--font-body`.
 
-Dark mode is supported through `color-scheme: light dark` and a `prefers-color-scheme`
-block; `prefers-reduced-motion` disables transitions.
+Dark mode is supported through `color-scheme: light dark` and a
+`prefers-color-scheme` block.

@@ -24,7 +24,3 @@
 /.playwright-mcp
 /supabase/.temp
 /.opencode
-
-# Vocabulary enrichment caches (regenerable)
-/scripts/.enrich-cache
-/scripts/.tatoeba-index.json

@@ -4,8 +4,8 @@
 // Wortara — Vocabulary Server Actions (read-only)
 // Vocabulary is shared content: every signed-in user reads the same rows and
 // no client write is allowed (RLS grants SELECT only). Content is created and
-// maintained server-side through scripts/seed-netzwerk.mjs and
-// scripts/enrich-vocabulary.mjs, which use the service-role key.
+// maintained through the service-role key (RLS bypass), via the SQL in
+// supabase/migrations/ and direct row updates.
 // ============================================================================
 
 import { createClient } from "../supabase/server";
