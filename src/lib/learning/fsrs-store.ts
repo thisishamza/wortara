@@ -84,12 +84,24 @@ export function rowToCard(row: FSRSStateRow | null): Card {
   };
 }
 
+/** Numeric FSRS grade (1..4) used by the persisted columns. */
+export const RATING_NUMBER: Record<FSRSRatingName, number> = {
+  Again: 1,
+  Hard: 2,
+  Good: 3,
+  Easy: 4,
+};
+
+export function ratingToNumber(rating: FSRSRatingName): number {
+  return RATING_NUMBER[rating];
+}
+
 /** Persist a Card + rating into upsert values for fsrs_states. */
 export function cardToRowValues(
   card: Card,
   rating: FSRSRatingName,
 ): Partial<FSRSStateRow> {
-  const ratingValue = { Again: 1, Hard: 2, Good: 3, Easy: 4 }[rating];
+  const ratingValue = ratingToNumber(rating);
   return {
     status: stateToText(card.state),
     stability: card.stability,

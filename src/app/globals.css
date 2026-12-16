@@ -367,9 +367,10 @@ ul {
 
 .btn-ghost {
   background: transparent;
-  border-color: transparent;
   color: var(--muted-foreground);
-  box-shadow: none;
+  border-color: var(--border);
+  box-shadow: var(--shadow-clay-sm);
+
 }
 
 .btn-ghost:hover {
@@ -839,7 +840,7 @@ select.input::-ms-expand {
   padding: 10px 20px;
   display: flex;
   align-items: center;
-  gap: 20px;
+  gap: 16px;
   flex-wrap: wrap;
 }
 
@@ -872,7 +873,7 @@ select.input::-ms-expand {
 
 .site-nav {
   display: flex;
-  gap: 4px;
+  gap: 2px;
   flex-wrap: wrap;
   flex: 1;
 }
@@ -881,7 +882,7 @@ select.input::-ms-expand {
   color: var(--muted-foreground);
   text-decoration: none;
   font: 600 15px/1 var(--font-body);
-  padding: 8px 14px;
+  padding: 8px 10px;
   border-radius: var(--radius-button);
   cursor: pointer;
   transition:
@@ -912,7 +913,7 @@ select.input::-ms-expand {
 
 .header-email {
   font-size: 14px;
-  max-width: 200px;
+  max-width: 160px;
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
@@ -1964,6 +1965,13 @@ main#main {
   gap: 10px;
 }
 
+.session-topbar-left {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
 .session-counter {
   font-size: 14px;
   font-weight: 600;
@@ -2975,6 +2983,23 @@ main#main {
   .container,
   .site-header-inner {
     max-width: 100%;
+  }
+}
+
+@media (max-width: 1000px) {
+  .header-email {
+    display: none;
+  }
+}
+
+@media (max-width: 830px) and (min-width: 769px) {
+  .site-header-inner {
+    row-gap: 0;
+  }
+
+  .site-nav {
+    order: 3;
+    flex: 1 1 100%;
   }
 }
 

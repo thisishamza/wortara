@@ -16,6 +16,9 @@ import {
 } from "../../lib/learning/actions";
 import type { FSRSRatingName } from "../../lib/learning/types";
 import { AudioPlayButton } from "../ui/audio-play-button";
+import { CompleteMetrics } from "../ui/complete-metrics";
+import { SessionTopbar } from "../ui/session-topbar";
+import { WordCard } from "./word-card";
 
 interface SessionItemView {
   id: string;
@@ -233,20 +236,13 @@ export function SessionPlayer({ sessionId }: { sessionId: string }) {
           </p>
         </div>
 
-        <div className="complete-metrics">
-          <div className="complete-metric">
-            <span className="complete-metric-value">{correctCount}</span>
-            <span className="complete-metric-label">Correct</span>
-          </div>
-          <div className="complete-metric">
-            <span className="complete-metric-value">{incorrectCount}</span>
-            <span className="complete-metric-label">Incorrect</span>
-          </div>
-          <div className="complete-metric">
-            <span className="complete-metric-value">{session.answeredItems}</span>
-            <span className="complete-metric-label">Reviewed</span>
-          </div>
-        </div>
+        <CompleteMetrics
+          metrics={[
+            { value: correctCount, label: "Correct" },
+            { value: incorrectCount, label: "Incorrect" },
+            { value: session.answeredItems, label: "Reviewed" },
+          ]}
+        />
 
         <p className="muted" style={{ fontSize: 13 }}>
           Your next review intervals are scheduled automatically with FSRS.
@@ -314,23 +310,11 @@ export function SessionPlayer({ sessionId }: { sessionId: string }) {
     <div className="stack session-shell">
       <h1 className="sr-only">Practice session</h1>
 
-      <div className="surface session-topbar">
-        <div className="row">
-          <span className={`badge badge-${exercise.itemKind}`}>{kindBadge}</span>
-          <span className="session-counter">
-            {progress.done} of {progress.total} · {progress.percent}%
-          </span>
-        </div>
-        <div
-          className="progress-track"
-          role="progressbar"
-          aria-valuenow={progress.percent}
-          aria-valuemin={0}
-          aria-valuemax={100}
-        >
-          <div className="progress-fill" style={{ width: `${progress.percent}%` }} />
-        </div>
-      </div>
+      <SessionTopbar
+        left={<span className={`badge badge-${exercise.itemKind}`}>{kindBadge}</span>}
+        counter={`${progress.done} of ${progress.total} · ${progress.percent}%`}
+        percent={progress.percent}
+      />
 
       {error ? (
         <div className="alert-error" role="alert">
@@ -340,85 +324,20 @@ export function SessionPlayer({ sessionId }: { sessionId: string }) {
 
       {/* ---------------- Flashcard ---------------- */}
       {exercise.exerciseType === "flashcard" && (
-        <div className="surface stack study-card">
-          <div className="study-word-stage">
-            <div className="study-lemma-row">
-              <h2 className="study-lemma" lang="de">
-                {entry.article ? <span className="detail-article">{entry.article}</span> : null}
-                {entry.lemma}
-              </h2>
-              <AudioPlayButton
-                src={entry.audioUrl}
-                fallbackText={entry.lemma}
-                label={`Listen to ${entry.lemma}`}
-              />
-            </div>
-            {entry.plural ? (
-              <p className="muted study-plural" lang="de">
-                Plural: {entry.plural}
-              </p>
-            ) : null}
-          </div>
-
-          {!revealed ? (
-            <div className="study-reveal-row">
-              <button
-                type="button"
-                className="btn btn-primary"
-                onClick={() => setRevealed(true)}
-              >
-                Show answer
-              </button>
-            </div>
-          ) : (
-            <div className="stack">
-              <div className="study-answer-panel stack">
-                <div>
-                  <span className="meta-key">Meaning</span>
-                  <p className="study-meaning-text">{entry.meaning}</p>
-                </div>
-
-                {entry.translation &&
-                entry.translation.trim().toLowerCase() !== entry.meaning.trim().toLowerCase() ? (
-                  <p className="muted">{entry.translation}</p>
-                ) : null}
-
-                {entry.exampleSentence ? (
-                  <div className="study-example-box">
-                    <p className="example-quote" lang="de">
-                      {entry.exampleSentence}
-                    </p>
-                    {entry.exampleTranslation ? (
-                      <p className="muted" style={{ fontSize: 13, marginTop: 4 }}>
-                        {entry.exampleTranslation}
-                      </p>
-                    ) : null}
-                  </div>
-                ) : null}
-              </div>
-
-              <div className="stack" style={{ gap: 10 }}>
-                <p className="muted" style={{ fontSize: 13 }}>
-                  {pending ? "Saving your rating…" : "How well did you recall this word?"}
-                </p>
-                <div className="rating-row">
-                  {RATING_ITEMS.map((item) => (
-                    <button
-                      key={item.rating}
-                      type="button"
-                      className={`rating-btn rating-${item.rating.toLowerCase()}`}
-                      disabled={pending}
-                      onClick={() => void submit(undefined, item.rating)}
-                    >
-                      <span className="rating-btn-label">{item.label}</span>
-                      <span className="rating-btn-hint">{item.hint}</span>
-                    </button>
-                  ))}
-                </div>
-              </div>
-            </div>
-          )}
-        </div>
+        <WordCard
+          word={entry}
+          revealed={revealed}
+          onReveal={() => setRevealed(true)}
+          ratings={RATING_ITEMS.map((item) => ({
+            key: item.rating,
+            label: item.label,
+            hint: item.hint,
+            tone: item.rating.toLowerCase(),
+            onSelect: () => void submit(undefined, item.rating),
+          }))}
+          pending={pending}
+          ratingPrompt={pending ? "Saving your rating…" : "How well did you recall this word?"}
+        />
       )}
 
       {/* ---------------- Multiple choice (recognition / audio) ---------------- */}
