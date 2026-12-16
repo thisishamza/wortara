@@ -65,15 +65,15 @@ export default async function RootLayout({
             ) : null}
             {user ? (
               <div className="header-auth">
-                <ThemeToggle />
                 <span className="muted header-email">{user.email}</span>
                 <LogoutButton />
+                <ThemeToggle />
               </div>
             ) : (
               <div className="header-auth">
-                <ThemeToggle />
                 <a className="nav-link" href="/login">Log in</a>
                 <a className="btn btn-primary nav-cta" href="/register">Create account</a>
+                <ThemeToggle />
               </div>
             )}
           </div>
