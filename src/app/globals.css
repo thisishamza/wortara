@@ -931,39 +931,24 @@ select.input::-ms-expand {
 }
 
 .theme-toggle {
-  display: inline-flex;
-  align-items: center;
-  gap: 2px;
-  padding: 3px;
-  background: var(--muted);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-button);
-}
-
-.theme-toggle-btn {
-  width: 34px;
-  height: 36px;
-  border: 0;
-  border-radius: 7px;
-  background: transparent;
-  color: var(--muted-foreground);
+  width: 40px;
+  height: 40px;
+  flex: 0 0 auto;
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  background: var(--muted);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-button);
+  color: var(--muted-foreground);
   cursor: pointer;
   transition:
     background-color var(--duration-fast) var(--ease-clay),
     color var(--duration-fast) var(--ease-clay);
 }
 
-.theme-toggle-btn:hover {
+.theme-toggle:hover {
   color: var(--foreground);
-}
-
-.theme-toggle-btn[aria-pressed="true"] {
-  background: var(--card);
-  color: var(--primary-text);
-  box-shadow: var(--shadow-clay-sm);
 }
 
 main#main {
