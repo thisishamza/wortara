@@ -19,9 +19,9 @@ const fmt = (n: number): string => n.toLocaleString("en-GB");
 function ArticleChips() {
   return (
     <span className="article-chips" aria-hidden="true">
-      <span className="article-chip article-chip--der">der</span>
+      {/* <span className="article-chip article-chip--der">der</span>
       <span className="article-chip article-chip--die">die</span>
-      <span className="article-chip article-chip--das">das</span>
+      <span className="article-chip article-chip--das">das</span> */}
     </span>
   );
 }
@@ -112,7 +112,7 @@ export default async function DashboardPage() {
   const activeDates = new Set(
     progress.ok && progress.data ? progress.data.recentDays.map((d) => d.date) : [],
   );
-  const week = lastNDays(7).map((d) => ({ ...d, active: activeDates.has(d.iso) }));
+  const week = lastNDays(7, data.timezone).map((d) => ({ ...d, active: activeDates.has(d.iso) }));
   const activeThisWeek = week.filter((d) => d.active).length;
   const masteredPercent =
     data.totals.studied > 0

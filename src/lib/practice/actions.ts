@@ -10,6 +10,7 @@
 // ============================================================================
 
 import { createClient } from "../supabase/server";
+import { requireUserId } from "../auth/server";
 
 export interface PracticeChapter {
   id: string;
@@ -48,11 +49,9 @@ export async function getPracticeCatalog(): Promise<{
   error?: string;
   catalog?: PracticeCatalog;
 }> {
+  const auth = await requireUserId();
+  if (auth.error) return { ok: false, error: auth.error };
   const supabase = await createClient();
-  const {
-    data: { user },
-  } = await supabase.auth.getUser();
-  if (!user) return { ok: false, error: "Authentication required" };
 
   const [booksRes, totalRes, ...levelCounts] = await Promise.all([
     supabase

@@ -9,6 +9,7 @@
 // ============================================================================
 
 import { createClient } from "../supabase/server";
+import { requireUserId } from "../auth/server";
 import type { VocabularyEntry } from "../../types/database";
 
 export interface ListVocabularyEntriesParams {
@@ -24,14 +25,9 @@ export interface ListVocabularyEntriesParams {
 export async function listVocabularyEntries(
   params: ListVocabularyEntriesParams,
 ): Promise<{ ok: boolean; error?: string; entries?: VocabularyEntry[]; count?: number }> {
+  const auth = await requireUserId();
+  if (auth.error) return { ok: false, error: auth.error };
   const supabase = await createClient();
-  const {
-    data: { user },
-  } = await supabase.auth.getUser();
-
-  if (!user) {
-    return { ok: false, error: "Authentication required" };
-  }
 
   let query = supabase
     .from("vocabulary_entries")
@@ -85,14 +81,9 @@ export async function getVocabularyEntry(entryId: string): Promise<{
   bookTitle?: string | null;
   chapterTitle?: string | null;
 }> {
+  const auth = await requireUserId();
+  if (auth.error) return { ok: false, error: auth.error };
   const supabase = await createClient();
-  const {
-    data: { user },
-  } = await supabase.auth.getUser();
-
-  if (!user) {
-    return { ok: false, error: "Authentication required" };
-  }
 
   const { data, error } = await supabase
     .from("vocabulary_entries")

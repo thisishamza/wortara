@@ -12,10 +12,15 @@
 // ============================================================================
 
 import { createClient } from "../supabase/server";
-import { fsrsService } from "../srs/fsrs.service";
-import { cardToRowValues, rowToCard, stateToText } from "../learning/fsrs-store";
+import { requireUserId } from "../auth/server";
+import { fetchAllRows } from "../supabase/paging";
+import { shuffle } from "../shuffle";
 import {
-  ZERO_DIMENSIONS,
+  dimensionScoresFromRow,
+  loadReviewState,
+  saveReview,
+} from "../learning/review-store";
+import {
   isMastered,
   updateDimension,
   updateProgressCounters,
@@ -79,43 +84,6 @@ export interface StudyWordsResult {
 // Helpers
 // ---------------------------------------------------------------------------
 
-const ROW_PAGE_SIZE = 1000;
-
-/** PostgREST silently caps responses at 1000 rows — page through explicitly. */
-async function fetchAllRows<T>(
-  makeQuery: (
-    from: number,
-    to: number,
-  ) => PromiseLike<{ data: T[] | null; error: { message: string } | null }>,
-): Promise<{ rows: T[]; error?: string }> {
-  const rows: T[] = [];
-  for (let from = 0; ; from += ROW_PAGE_SIZE) {
-    const { data, error } = await makeQuery(from, from + ROW_PAGE_SIZE - 1);
-    if (error) return { rows, error: error.message };
-    rows.push(...(data ?? []));
-    if ((data?.length ?? 0) < ROW_PAGE_SIZE) break;
-  }
-  return { rows };
-}
-
-/** Fisher–Yates, so card order varies between runs of the same scope. */
-function shuffle<T>(items: T[]): T[] {
-  const arr = [...items];
-  for (let i = arr.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [arr[i], arr[j]] = [arr[j], arr[i]];
-  }
-  return arr;
-}
-
-async function requireUserId(): Promise<{ userId: string; error?: undefined } | { userId?: undefined; error: string }> {
-  const supabase = await createClient();
-  const {
-    data: { user },
-  } = await supabase.auth.getUser();
-  if (!user) return { error: "Authentication required" };
-  return { userId: user.id };
-}
 
 interface DbEntryRow {
   id: string;
@@ -283,30 +251,7 @@ export async function rateStudyWord(input: {
   if (!entry) return { ok: false, error: "Vocabulary entry not found." };
 
   // ---- 1. Scheduling + mastery state ----
-  const [fsrsRes, progressRes, dimsRes] = await Promise.all([
-    supabase
-      .from("fsrs_states")
-      .select("*")
-      .eq("user_id", userId)
-      .eq("vocabulary_entry_id", entry.id)
-      .maybeSingle(),
-    supabase
-      .from("user_vocabulary_progress")
-      .select("*")
-      .eq("user_id", userId)
-      .eq("vocabulary_entry_id", entry.id)
-      .maybeSingle(),
-    supabase
-      .from("learning_dimensions")
-      .select("*")
-      .eq("user_id", userId)
-      .eq("vocabulary_entry_id", entry.id)
-      .maybeSingle(),
-  ]);
-
-  const fsrsRow = fsrsRes.data;
-  const progressRow = progressRes.data;
-  const dimsRow = dimsRes.data;
+  const { fsrsRow, progressRow, dimsRow } = await loadReviewState(supabase, userId, entry.id);
 
   // ---- 2. "Already correct today" must be measured before this rating is
   // written to review_history, otherwise the current row always matches. ----
@@ -332,47 +277,8 @@ export async function rateStudyWord(input: {
     lastCorrect !== null &&
     localDateInTimeZone(new Date(lastCorrect.reviewed_at), timezone) === today;
 
-  // ---- 3. FSRS: the label IS the grade (see ratings.ts) ----
-  const card = rowToCard(fsrsRow as never);
-  const { nextCard, log } = fsrsService.applyManualReview({
-    card,
-    reviewed: new Date(),
-    rating: option.fsrs,
-  });
-
-  const { error: fsrsUpsertError } = await supabase.from("fsrs_states").upsert({
-    user_id: userId,
-    vocabulary_entry_id: entry.id,
-    ...cardToRowValues(nextCard, option.fsrs),
-    updated_at: new Date().toISOString(),
-  });
-  if (fsrsUpsertError) return { ok: false, error: fsrsUpsertError.message };
-
-  // ---- 4. Append-only history (exercise_type distinguishes study cards) ----
-  const { error: historyError } = await supabase.from("review_history").insert({
-    user_id: userId,
-    vocabulary_entry_id: entry.id,
-    exercise_type: "study_card",
-    correctness: correct,
-    fsrs_rating: { Again: 1, Hard: 2, Good: 3, Easy: 4 }[option.fsrs],
-    fsrs_state: log.state,
-    stability: log.stability,
-    difficulty: log.difficulty,
-    scheduled_days: log.scheduled_days,
-    due_at: log.due.toISOString(),
-    reviewed_at: new Date().toISOString(),
-  });
-  if (historyError) return { ok: false, error: historyError.message };
-
-  // ---- 5. Mastery dimensions + progress counters ----
-  const prevScores: DimensionScores = dimsRow
-    ? {
-        recognition: dimsRow.recognition,
-        activeRecall: dimsRow.active_recall,
-        articleKnowledge: dimsRow.article_knowledge,
-        contextualUsage: dimsRow.contextual_usage,
-      }
-    : ZERO_DIMENSIONS;
+  // ---- 3. Mastery dimensions + progress counters ----
+  const prevScores = dimensionScoresFromRow(dimsRow);
 
   // A study card is a holistic recall check, so a successful rating is
   // evidence for every dimension the word can exercise. Previously only
@@ -406,31 +312,25 @@ export async function rateStudyWord(input: {
     hasExample: Boolean(entry.example_sentence),
   });
 
-  const { error: progressError } = await supabase.from("user_vocabulary_progress").upsert({
-    user_id: userId,
-    vocabulary_entry_id: entry.id,
-    status: stateToText(nextCard.state),
-    introduced_at: progressRow?.introduced_at ?? new Date().toISOString(),
-    consecutive_correct: counters.consecutiveCorrect,
-    sessions_successful: counters.sessionsSuccessful,
+  // ---- 4. Persist schedule, history, progress and dimensions ----
+  const { nextCard, error: saveError } = await saveReview({
+    supabase,
+    userId,
+    entryId: entry.id,
+    exerciseType: "study_card",
+    correct,
+    rating: option.fsrs,
+    fsrsRow,
+    progressRow,
+    nextScores,
+    counters,
     mastered,
-    last_practiced_at: new Date().toISOString(),
-    updated_at: new Date().toISOString(),
   });
-  if (progressError) return { ok: false, error: progressError.message };
+  if (saveError || !nextCard) {
+    return { ok: false, error: saveError ?? "Could not save the review." };
+  }
 
-  const { error: dimsError } = await supabase.from("learning_dimensions").upsert({
-    user_id: userId,
-    vocabulary_entry_id: entry.id,
-    recognition: nextScores.recognition,
-    active_recall: nextScores.activeRecall,
-    article_knowledge: nextScores.articleKnowledge,
-    contextual_usage: nextScores.contextualUsage,
-    updated_at: new Date().toISOString(),
-  });
-  if (dimsError) return { ok: false, error: dimsError.message };
-
-  // ---- 6. Daily activity: a study card counts as one reviewed word ----
+  // ---- 5. Daily activity: a study card counts as one reviewed word ----
   const { error: bumpError } = await supabase.rpc("bump_daily_activity", {
     p_user_id: userId,
     p_activity_date: today,

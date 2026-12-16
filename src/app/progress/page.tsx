@@ -126,7 +126,10 @@ export default async function ProgressPage() {
 
   /* ---- 30-day chart: zero-filled so gaps are visible ---- */
   const byDate = new Map(recentDays.map((d) => [d.date, d]));
-  const days30 = lastNDays(30).map((d) => ({ ...d, data: byDate.get(d.iso) ?? null }));
+  const days30 = lastNDays(30, result.data.timezone).map((d) => ({
+    ...d,
+    data: byDate.get(d.iso) ?? null,
+  }));
   const chartMax = Math.max(1, ...days30.map((d) => (d.data?.newWords ?? 0) + (d.data?.reviews ?? 0)));
 
   /* ---- Vocabulary ---- */

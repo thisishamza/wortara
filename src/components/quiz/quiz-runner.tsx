@@ -18,6 +18,7 @@ import {
   type QuizResult,
 } from "../../lib/quiz/actions";
 import { QUIZ_TYPE_LABELS } from "../../lib/quiz/generator";
+import { SessionTopbar } from "../ui/session-topbar";
 
 interface QuizRunnerProps {
   attemptId: string;
@@ -355,24 +356,12 @@ export function QuizRunner({ attemptId }: QuizRunnerProps) {
     <div className="stack quiz-shell">
       <h1 className="sr-only">Vocabulary quiz</h1>
 
-      <div className="surface session-topbar">
-        <div className="row">
-          <span className="review-direction">{QUIZ_TYPE_LABELS[question.type]}</span>
-          <span className="session-counter">
-            Question {index + 1} of {total} · {answeredCount} answered
-          </span>
-        </div>
-        <div
-          className="progress-track"
-          role="progressbar"
-          aria-valuenow={percent}
-          aria-valuemin={0}
-          aria-valuemax={100}
-          aria-label="Quiz progress"
-        >
-          <div className="progress-fill" style={{ width: `${percent}%` }} />
-        </div>
-      </div>
+      <SessionTopbar
+        left={<span className="review-direction">{QUIZ_TYPE_LABELS[question.type]}</span>}
+        counter={`Question ${index + 1} of ${total} · ${answeredCount} answered`}
+        percent={percent}
+        ariaLabel="Quiz progress"
+      />
 
       {error ? (
         <div className="alert-error" role="alert">

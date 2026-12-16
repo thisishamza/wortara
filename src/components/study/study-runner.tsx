@@ -13,7 +13,9 @@ import { useCallback, useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 import { rateStudyWord, type StudyMode, type StudyWord } from "../../lib/study/actions";
 import { STUDY_RATINGS, type StudyRating } from "../../lib/study/ratings";
-import { AudioPlayButton } from "../ui/audio-play-button";
+import { WordCard } from "../learning/word-card";
+import { SessionTopbar } from "../ui/session-topbar";
+import { CompleteMetrics } from "../ui/complete-metrics";
 
 interface StudyRunnerProps {
   words: StudyWord[];
@@ -110,24 +112,19 @@ export function StudyRunner({ words, scopeLabel, mode, scopeQuery }: StudyRunner
           {total} {total === 1 ? "card" : "cards"} studied in {scopeLabel}.
         </p>
 
-        <div className="complete-metrics">
-          <div className="complete-metric">
-            <span className="complete-metric-value">{recalled}</span>
-            <span className="complete-metric-label">Recalled</span>
-          </div>
-          <div className="complete-metric">
-            <span className="complete-metric-value">
-              {counts.find((c) => c.value === "hard")?.count ?? 0}
-            </span>
-            <span className="complete-metric-label">Hard to recall</span>
-          </div>
-          <div className="complete-metric">
-            <span className="complete-metric-value">
-              {counts.find((c) => c.value === "review")?.count ?? 0}
-            </span>
-            <span className="complete-metric-label">Needs review</span>
-          </div>
-        </div>
+        <CompleteMetrics
+          metrics={[
+            { value: recalled, label: "Recalled" },
+            {
+              value: counts.find((c) => c.value === "hard")?.count ?? 0,
+              label: "Hard to recall",
+            },
+            {
+              value: counts.find((c) => c.value === "review")?.count ?? 0,
+              label: "Needs review",
+            },
+          ]}
+        />
 
         <div className="rating-breakdown">
           {counts.map((option) => (
@@ -187,27 +184,19 @@ export function StudyRunner({ words, scopeLabel, mode, scopeQuery }: StudyRunner
     <div className="stack session-shell">
       <h1 className="sr-only">Study session</h1>
 
-      <div className="surface session-topbar">
-        <div className="row">
-          <span className={`badge ${mode === "hard" ? "badge-hard" : "badge-new"}`}>
-            {mode === "hard" ? "Hard to recall" : "Study"}
-          </span>
-          <span className="muted scope-label">{scopeLabel}</span>
-          <span className="session-counter">
-            {index + 1} of {total} · {percent}%
-          </span>
-        </div>
-        <div
-          className="progress-track"
-          role="progressbar"
-          aria-valuenow={percent}
-          aria-valuemin={0}
-          aria-valuemax={100}
-          aria-label="Study progress"
-        >
-          <div className="progress-fill" style={{ width: `${percent}%` }} />
-        </div>
-      </div>
+      <SessionTopbar
+        left={
+          <>
+            <span className={`badge ${mode === "hard" ? "badge-hard" : "badge-new"}`}>
+              {mode === "hard" ? "Hard to recall" : "Study"}
+            </span>
+            <span className="muted scope-label">{scopeLabel}</span>
+          </>
+        }
+        counter={`${index + 1} of ${total} · ${percent}%`}
+        percent={percent}
+        ariaLabel="Study progress"
+      />
 
       {error ? (
         <div className="alert-error" role="alert">
@@ -215,100 +204,27 @@ export function StudyRunner({ words, scopeLabel, mode, scopeQuery }: StudyRunner
         </div>
       ) : null}
 
-      <div className="surface stack study-card">
-        <div className="study-word-stage">
-          <div className="study-lemma-row">
-            <h2 className="study-lemma" lang="de">
-              {word.article ? <span className="detail-article">{word.article}</span> : null}
-              {word.lemma}
-            </h2>
-            <AudioPlayButton
-              src={word.audioUrl}
-              fallbackText={word.lemma}
-              label={`Listen to ${word.lemma}`}
-            />
-          </div>
-          {word.plural ? (
-            <p className="muted study-plural" lang="de">
-              Plural: {word.plural}
-            </p>
-          ) : null}
+      <WordCard
+        word={word}
+        revealed={revealed}
+        onReveal={() => setRevealed(true)}
+        onSkip={skip}
+        tags={
           <div className="word-tags">
             {word.pos ? <span className="entry-pos">{word.pos}</span> : null}
             {word.level ? <span className="entry-level">{word.level}</span> : null}
           </div>
-        </div>
-
-        {!revealed ? (
-          <div className="study-reveal-row">
-            <button type="button" className="btn btn-primary" onClick={() => setRevealed(true)}>
-              Show answer
-            </button>
-            <button type="button" className="skip-link-btn" onClick={skip}>
-              Skip for now
-            </button>
-          </div>
-        ) : (
-          <div className="stack">
-            <div className="study-answer-panel stack">
-              <div>
-                <span className="meta-key">Meaning</span>
-                <p className="study-meaning-text">{word.meaning}</p>
-              </div>
-
-              {/* Most entries carry the same gloss twice; only show a
-                  translation when it adds something to the meaning. */}
-              {word.translation &&
-              word.translation.trim().toLowerCase() !== word.meaning.trim().toLowerCase() ? (
-                <p className="muted">{word.translation}</p>
-              ) : null}
-
-              {word.exampleSentence ? (
-                <div className="study-example-box">
-                  <p className="example-quote" lang="de">
-                    {word.exampleSentence}
-                  </p>
-                  {word.exampleTranslation ? (
-                    <p className="muted" style={{ fontSize: 13, marginTop: 4 }}>
-                      {word.exampleTranslation}
-                    </p>
-                  ) : null}
-                </div>
-              ) : null}
-            </div>
-
-            <div className="stack" style={{ gap: 10 }}>
-              <p className="muted" style={{ fontSize: 13 }}>
-                How well did you recall this word?
-              </p>
-              <div className="rating-row">
-                {STUDY_RATINGS.map((option) => (
-                  <button
-                    key={option.value}
-                    type="button"
-                    className={`rating-btn rating-${option.fsrs.toLowerCase()}`}
-                    disabled={pending}
-                    onClick={() => void rate(option.value)}
-                  >
-                    <span className="rating-btn-label">{option.label}</span>
-                    <span className="rating-btn-hint">{option.hint}</span>
-                  </button>
-                ))}
-              </div>
-              <div className="row card-actions">
-                <button
-                  type="button"
-                  className="skip-link-btn"
-                  onClick={skip}
-                  disabled={pending}
-                >
-                  Skip for now
-                </button>
-              </div>
-            </div>
-          </div>
-        )}
-      </div>
+        }
+        ratings={STUDY_RATINGS.map((option) => ({
+          key: option.value,
+          label: option.label,
+          hint: option.hint,
+          tone: option.fsrs.toLowerCase(),
+          onSelect: () => void rate(option.value),
+        }))}
+        pending={pending}
+        ratingPrompt="How well did you recall this word?"
+      />
     </div>
   );
 }

@@ -16,8 +16,13 @@
 // ============================================================================
 
 import { createClient } from "../supabase/server";
+import { requireUserId } from "../auth/server";
+import { fetchAllRows } from "../supabase/paging";
 import {
-  ZERO_DIMENSIONS,
+  dimensionScoresFromRow,
+  type SupabaseClient,
+} from "../learning/review-store";
+import {
   isMastered,
   updateDimensionsForExercise,
   updateProgressCounters,
@@ -86,32 +91,6 @@ export interface QuizAttemptSummary {
 // Helpers
 // ---------------------------------------------------------------------------
 
-const ROW_PAGE_SIZE = 1000;
-
-async function fetchAllRows<T>(
-  makeQuery: (
-    from: number,
-    to: number,
-  ) => PromiseLike<{ data: T[] | null; error: { message: string } | null }>,
-): Promise<{ rows: T[]; error?: string }> {
-  const rows: T[] = [];
-  for (let from = 0; ; from += ROW_PAGE_SIZE) {
-    const { data, error } = await makeQuery(from, from + ROW_PAGE_SIZE - 1);
-    if (error) return { rows, error: error.message };
-    rows.push(...(data ?? []));
-    if ((data?.length ?? 0) < ROW_PAGE_SIZE) break;
-  }
-  return { rows };
-}
-
-async function requireUserId(): Promise<{ userId: string; error?: undefined } | { userId?: undefined; error: string }> {
-  const supabase = await createClient();
-  const {
-    data: { user },
-  } = await supabase.auth.getUser();
-  if (!user) return { error: "Authentication required" };
-  return { userId: user.id };
-}
 
 function sanitize(question: QuizQuestion): PublicQuizQuestion {
   return {
@@ -145,7 +124,11 @@ interface QuizEntryRow {
   example_sentence: string | null;
 }
 
-type DbClient = Awaited<ReturnType<typeof createClient>>;
+type Ref = { title: string } | { title: string }[] | null;
+
+function pickTitle(ref: Ref): string | null {
+  return Array.isArray(ref) ? ref[0]?.title ?? null : ref?.title ?? null;
+}
 
 /** Which learning dimension a quiz format provides evidence for. */
 function quizMasteryExerciseType(type: QuizQuestionType): string {
@@ -167,7 +150,7 @@ function quizMasteryExerciseType(type: QuizQuestionType): string {
  * gate so dashboard/progress counts move without waiting for the next session.
  */
 async function applyQuizMastery(
-  supabase: DbClient,
+  supabase: SupabaseClient,
   userId: string,
   questions: QuizQuestion[],
   correctById: Map<string, boolean>,
@@ -241,14 +224,7 @@ async function applyQuizMastery(
 
     const previous = progressByEntry.get(entry.id);
     const existingDims = dimsByEntry.get(entry.id);
-    let scores: DimensionScores = existingDims
-      ? {
-          recognition: existingDims.recognition,
-          activeRecall: existingDims.active_recall,
-          articleKnowledge: existingDims.article_knowledge,
-          contextualUsage: existingDims.contextual_usage,
-        }
-      : ZERO_DIMENSIONS;
+    let scores: DimensionScores = dimensionScoresFromRow(existingDims);
     let counters = {
       consecutiveCorrect: previous?.consecutive_correct ?? 0,
       sessionsSuccessful: previous?.sessions_successful ?? 0,
@@ -529,11 +505,6 @@ export async function submitQuiz(input: {
   const masteryError = await applyQuizMastery(supabase, userId, questions, correctById);
   if (masteryError) console.error("quiz mastery update failed:", masteryError);
 
-  type Ref = { title: string } | { title: string }[] | null;
-  const bookRef = attempt.books as Ref;
-  const chapterRef = attempt.chapters as Ref;
-  const pick = (ref: Ref) => (Array.isArray(ref) ? ref[0]?.title ?? null : ref?.title ?? null);
-
   return {
     ok: true,
     result: {
@@ -541,8 +512,8 @@ export async function submitQuiz(input: {
       correct,
       total: questions.length,
       level: attempt.scope_level,
-      bookTitle: pick(bookRef),
-      chapterTitle: pick(chapterRef),
+      bookTitle: pickTitle(attempt.books as Ref),
+      chapterTitle: pickTitle(attempt.chapters as Ref),
       review,
     },
   };
@@ -591,10 +562,8 @@ export async function listQuizAttempts(limit = 10): Promise<{
       correct: row.correct_count,
       total: row.question_count,
       level: row.scope_level,
-      bookTitle: Array.isArray(row.books) ? row.books[0]?.title ?? null : row.books?.title ?? null,
-      chapterTitle: Array.isArray(row.chapters)
-        ? row.chapters[0]?.title ?? null
-        : row.chapters?.title ?? null,
+      bookTitle: pickTitle(row.books),
+      chapterTitle: pickTitle(row.chapters),
     })),
   };
 }

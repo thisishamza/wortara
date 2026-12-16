@@ -7,13 +7,16 @@
 // ============================================================================
 
 import { createClient } from "../supabase/server";
-import { fsrsService } from "../srs/fsrs.service";
+import { requireUserId } from "../auth/server";
+import { fetchAllRows } from "../supabase/paging";
+import { shuffle } from "../shuffle";
+import { deriveRating, rowToCard } from "./fsrs-store";
 import {
-  cardToRowValues,
-  deriveRating,
-  rowToCard,
-  stateToText,
-} from "./fsrs-store";
+  dimensionScoresFromRow,
+  loadReviewState,
+  saveReview,
+  type SupabaseClient,
+} from "./review-store";
 import {
   checkArticle,
   checkChoice,
@@ -23,7 +26,6 @@ import {
   sentenceAnswerForms,
 } from "./answer-check";
 import {
-  ZERO_DIMENSIONS,
   applicableOverallScore,
   isMastered,
   updateDimensionsForExercise,
@@ -114,49 +116,6 @@ interface DbEntry {
   image_url: string | null;
 }
 
-// PostgREST caps every response at 1000 rows (db-max-rows) and does so
-// silently. The shared vocabulary library (2,800+ rows) and a heavy learner's
-// progress both exceed that, so any query that must see *every* row pages
-// through explicitly — otherwise due-review, weak-word and "new available"
-// counts are computed from an arbitrary 1000-row slice of the table.
-const ROW_PAGE_SIZE = 1000;
-
-interface PagedRows<T> {
-  rows: T[];
-  error?: string;
-}
-
-async function fetchAllRows<T>(
-  makeQuery: (
-    from: number,
-    to: number,
-  ) => PromiseLike<{ data: T[] | null; error: { message: string } | null }>,
-): Promise<PagedRows<T>> {
-  const rows: T[] = [];
-  for (let from = 0; ; from += ROW_PAGE_SIZE) {
-    const { data, error } = await makeQuery(from, from + ROW_PAGE_SIZE - 1);
-    if (error) return { rows, error: error.message };
-    rows.push(...(data ?? []));
-    if ((data?.length ?? 0) < ROW_PAGE_SIZE) break;
-  }
-  return { rows };
-}
-
-async function requireUserId(): Promise<{ userId: string; error?: undefined } | { userId?: undefined; error: string }> {
-  const supabase = await createClient();
-  const { data: { user } } = await supabase.auth.getUser();
-  if (!user) return { error: "Authentication required" };
-  return { userId: user.id };
-}
-
-function shuffle<T>(items: T[]): T[] {
-  const arr = [...items];
-  for (let i = arr.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [arr[i], arr[j]] = [arr[j], arr[i]];
-  }
-  return arr;
-}
 
 // ---------------------------------------------------------------------------
 // Phase 2 — daily session start / resume
@@ -508,6 +467,24 @@ export async function loadExercise(itemId: string): Promise<{
     return shuffle(meanings).slice(0, 3);
   };
 
+  // Fallback payloads for when an exercise cannot be served as planned.
+  const degrade = (prompt = `Type the German word for “${e.meaning}”`) => ({
+    ok: true,
+    exercise: {
+      ...base,
+      exerciseType: "active_recall" as const,
+      prompt,
+    },
+  });
+  const choice = (prompt: string, distractors: string[]) => ({
+    ok: true,
+    exercise: {
+      ...base,
+      prompt,
+      options: shuffle([e.meaning, ...distractors]),
+    },
+  });
+
   // Build the payload; when an exercise must degrade (e.g. too few entries
   // for distractors, noun without article), persist the effective type so
   // answer validation matches what the learner was served.
@@ -516,172 +493,101 @@ export async function loadExercise(itemId: string): Promise<{
     error?: string;
     exercise?: ExercisePayload;
   }> => {
-  switch (exerciseType) {
-    case "flashcard": {
-      return {
-        ok: true,
-        exercise: {
-          ...base,
-          prompt: `Recall the meaning of “${e.lemma}”`,
-          front: { lemma: e.lemma, article: e.article, plural: e.plural },
-          back: {
-            meaning: e.meaning,
-            translation: e.translation,
-            exampleSentence: e.example_sentence,
-            exampleTranslation: e.example_translation,
-            audioUrl: e.audio_url,
-            imageUrl: e.image_url,
+    switch (exerciseType) {
+      case "flashcard": {
+        return {
+          ok: true,
+          exercise: {
+            ...base,
+            prompt: `Recall the meaning of “${e.lemma}”`,
+            front: { lemma: e.lemma, article: e.article, plural: e.plural },
+            back: {
+              meaning: e.meaning,
+              translation: e.translation,
+              exampleSentence: e.example_sentence,
+              exampleTranslation: e.example_translation,
+              audioUrl: e.audio_url,
+              imageUrl: e.image_url,
+            },
           },
-        },
-      };
-    }
-    case "recognition": {
-      const distractors = await loadDistractors(e.meaning);
-      if (distractors.length === 0) {
+        };
+      }
+      case "recognition": {
+        const distractors = await loadDistractors(e.meaning);
         // Not enough entries for multiple choice — degrade to active recall.
-        return {
-          ok: true,
-          exercise: {
-            ...base,
-            exerciseType: "active_recall",
-            prompt: `Type the German word for “${e.meaning}”`,
-          },
-        };
+        if (distractors.length === 0) return degrade();
+        const articlePrefix = e.article ? `${e.article} ` : "";
+        return choice(`What does “${articlePrefix}${e.lemma}” mean?`, distractors);
       }
-      const articlePrefix = e.article ? `${e.article} ` : "";
-      return {
-        ok: true,
-        exercise: {
-          ...base,
-          prompt: `What does “${articlePrefix}${e.lemma}” mean?`,
-          options: shuffle([e.meaning, ...distractors]),
-        },
-      };
-    }
-    case "active_recall": {
-      return {
-        ok: true,
-        exercise: {
-          ...base,
-          prompt: `Type the German word for “${e.meaning}”`,
-        },
-      };
-    }
-    case "article": {
-      if (!isNoun(e.pos) || !e.article) {
+      case "active_recall":
+        return degrade();
+      case "article": {
         // Non-nouns never get article practice — degrade to active recall.
+        if (!isNoun(e.pos) || !e.article) return degrade();
+        // Ask for the article directly in front of the noun. Masking the noun
+        // out of an example sentence produced blanks like "Machen Sie ein
+        // _____." where der/die/das cannot fit (the determiner there is "ein").
         return {
           ok: true,
           exercise: {
             ...base,
-            exerciseType: "active_recall",
-            prompt: `Type the German word for “${e.meaning}”`,
+            prompt: `_____ ${e.lemma}`,
+            options: shuffle(["der", "die", "das"]),
           },
         };
       }
-      // Ask for the article directly in front of the noun. Masking the noun
-      // out of an example sentence produced blanks like "Machen Sie ein
-      // _____." where der/die/das cannot fit (the determiner there is "ein").
-      return {
-        ok: true,
-        exercise: {
-          ...base,
-          prompt: `_____ ${e.lemma}`,
-          options: shuffle(["der", "die", "das"]),
-        },
-      };
-    }
-    case "sentence": {
-      if (!e.example_sentence) {
-        return {
-          ok: true,
-          exercise: {
-            ...base,
-            exerciseType: "active_recall",
-            prompt: `Type the German word for “${e.meaning}”`,
-          },
-        };
-      }
-      const masked = maskWordInSentence(e.example_sentence, e.lemma);
-      if (masked) {
-        return {
-          ok: true,
-          exercise: {
-            ...base,
-            prompt: "Complete the sentence:",
-            maskedSentence: masked,
-          },
-        };
-      }
-      // Lemma does not occur in the stored sentence: use it as context for a
-      // recognition question (no generated examination content).
-      const distractors = await loadDistractors(e.meaning);
-      if (distractors.length === 0) {
-        return {
-          ok: true,
-          exercise: {
-            ...base,
-            exerciseType: "active_recall",
-            prompt: `Type the German word for “${e.meaning}” (context: ${e.example_sentence})`,
-          },
-        };
-      }
-      return {
-        ok: true,
-        exercise: {
-          ...base,
-          exerciseType: "recognition",
-          prompt: `In context — “${e.example_sentence}” — what does “${e.lemma}” mean?`,
-          options: shuffle([e.meaning, ...distractors]),
-        },
-      };
-    }
-    case "audio": {
-      if (!e.audio_url) {
-        const noAudioDistractors = await loadDistractors(e.meaning);
-        if (noAudioDistractors.length === 0) {
+      case "sentence": {
+        if (!e.example_sentence) return degrade();
+        const masked = maskWordInSentence(e.example_sentence, e.lemma);
+        if (masked) {
           return {
             ok: true,
             exercise: {
               ...base,
-              exerciseType: "active_recall",
-              prompt: `Type the German word for “${e.meaning}”`,
+              prompt: "Complete the sentence:",
+              maskedSentence: masked,
             },
           };
+        }
+        // Lemma does not occur in the stored sentence: use it as context for a
+        // recognition question (no generated examination content).
+        const distractors = await loadDistractors(e.meaning);
+        if (distractors.length === 0) {
+          return degrade(
+            `Type the German word for “${e.meaning}” (context: ${e.example_sentence})`,
+          );
         }
         return {
           ok: true,
           exercise: {
             ...base,
             exerciseType: "recognition",
-            prompt: `What does “${e.lemma}” mean?`,
-            options: shuffle([e.meaning, ...noAudioDistractors]),
+            prompt: `In context — “${e.example_sentence}” — what does “${e.lemma}” mean?`,
+            options: shuffle([e.meaning, ...distractors]),
           },
         };
       }
-      const distractors = await loadDistractors(e.meaning);
-      if (distractors.length === 0) {
-        return {
-          ok: true,
-          exercise: {
-            ...base,
-            exerciseType: "active_recall",
-            prompt: "Listen, then type what you heard.",
-          },
-        };
+      case "audio": {
+        if (!e.audio_url) {
+          const noAudioDistractors = await loadDistractors(e.meaning);
+          if (noAudioDistractors.length === 0) return degrade();
+          return {
+            ok: true,
+            exercise: {
+              ...base,
+              exerciseType: "recognition",
+              prompt: `What does “${e.lemma}” mean?`,
+              options: shuffle([e.meaning, ...noAudioDistractors]),
+            },
+          };
+        }
+        const distractors = await loadDistractors(e.meaning);
+        if (distractors.length === 0) return degrade("Listen, then type what you heard.");
+        return choice("Listen and choose the meaning:", distractors);
       }
-      return {
-        ok: true,
-        exercise: {
-          ...base,
-          prompt: "Listen and choose the meaning:",
-          options: shuffle([e.meaning, ...distractors]),
-        },
-      };
+      default:
+        return { ok: false, error: `Unknown exercise type: ${exerciseType}` };
     }
-    default:
-      return { ok: false, error: `Unknown exercise type: ${exerciseType}` };
-  }
   };
 
   const result = await build();
@@ -814,33 +720,10 @@ export async function submitAnswer(input: {
   }
 
   // ---- 2. Load scheduling state, progress, dimensions ----
-  const [fsrsRes, progressRes, dimsRes] = await Promise.all([
-    supabase
-      .from("fsrs_states")
-      .select("*")
-      .eq("user_id", userId)
-      .eq("vocabulary_entry_id", e.id)
-      .maybeSingle(),
-    supabase
-      .from("user_vocabulary_progress")
-      .select("*")
-      .eq("user_id", userId)
-      .eq("vocabulary_entry_id", e.id)
-      .maybeSingle(),
-    supabase
-      .from("learning_dimensions")
-      .select("*")
-      .eq("user_id", userId)
-      .eq("vocabulary_entry_id", e.id)
-      .maybeSingle(),
-  ]);
+  const { fsrsRow, progressRow, dimsRow } = await loadReviewState(supabase, userId, e.id);
 
-  const fsrsRow = fsrsRes.data;
-  const progressRow = progressRes.data;
-  const dimsRow = dimsRes.data;
-
-  // ---- 3. Determine FSRS rating and update scheduling state ----
-  const card = rowToCard(fsrsRow as never);
+  // ---- 3. Determine FSRS rating ----
+  const card = rowToCard(fsrsRow);
   const rating = deriveRating({
     exerciseType,
     correct,
@@ -848,49 +731,15 @@ export async function submitAnswer(input: {
     cardState: card.state,
     consecutiveCorrect: progressRow?.consecutive_correct ?? 0,
   });
-  const { nextCard, log } = fsrsService.applyManualReview({
-    card,
-    reviewed: new Date(),
-    rating,
-  });
 
-  const rowValues = cardToRowValues(nextCard, rating);
-  const { error: fsrsUpsertError } = await supabase.from("fsrs_states").upsert({
-    user_id: userId,
-    vocabulary_entry_id: e.id,
-    ...rowValues,
-    updated_at: new Date().toISOString(),
-  });
-  if (fsrsUpsertError) return { ok: false, error: fsrsUpsertError.message };
+  // ---- 4. Learning dimensions (mastery — separate from FSRS) ----
+  const nextScores = updateDimensionsForExercise(
+    dimensionScoresFromRow(dimsRow),
+    exerciseType,
+    correct,
+  );
 
-  // ---- 4. Append-only review history (full FSRS log) ----
-  const { error: historyError } = await supabase.from("review_history").insert({
-    user_id: userId,
-    vocabulary_entry_id: e.id,
-    exercise_type: exerciseType,
-    correctness: correct,
-    fsrs_rating: { Again: 1, Hard: 2, Good: 3, Easy: 4 }[rating],
-    fsrs_state: log.state,
-    stability: log.stability,
-    difficulty: log.difficulty,
-    scheduled_days: log.scheduled_days,
-    due_at: log.due.toISOString(),
-    reviewed_at: new Date().toISOString(),
-  });
-  if (historyError) return { ok: false, error: historyError.message };
-
-  // ---- 5. Learning dimensions (mastery — separate from FSRS) ----
-  const prevScores: DimensionScores = dimsRow
-    ? {
-        recognition: dimsRow.recognition,
-        activeRecall: dimsRow.active_recall,
-        articleKnowledge: dimsRow.article_knowledge,
-        contextualUsage: dimsRow.contextual_usage,
-      }
-    : ZERO_DIMENSIONS;
-  const nextScores = updateDimensionsForExercise(prevScores, exerciseType, correct);
-
-  // ---- 6. Progress counters + mastery gate ----
+  // ---- 5. Progress counters + mastery gate ----
   const firstCorrectInSession = !(await supabase
     .from("learning_session_items")
     .select("id")
@@ -919,29 +768,23 @@ export async function submitAnswer(input: {
     hasExample: Boolean(e.example_sentence),
   });
 
-  const { error: progressError } = await supabase.from("user_vocabulary_progress").upsert({
-    user_id: userId,
-    vocabulary_entry_id: e.id,
-    status: stateToText(nextCard.state),
-    introduced_at: progressRow?.introduced_at ?? new Date().toISOString(),
-    consecutive_correct: counters.consecutiveCorrect,
-    sessions_successful: counters.sessionsSuccessful,
+  // ---- 6. Persist schedule, history, progress and dimensions ----
+  const { nextCard, error: saveError } = await saveReview({
+    supabase,
+    userId,
+    entryId: e.id,
+    exerciseType,
+    correct,
+    rating,
+    fsrsRow,
+    progressRow,
+    nextScores,
+    counters,
     mastered,
-    last_practiced_at: new Date().toISOString(),
-    updated_at: new Date().toISOString(),
   });
-  if (progressError) return { ok: false, error: progressError.message };
-
-  const { error: dimsError } = await supabase.from("learning_dimensions").upsert({
-    user_id: userId,
-    vocabulary_entry_id: e.id,
-    recognition: nextScores.recognition,
-    active_recall: nextScores.activeRecall,
-    article_knowledge: nextScores.articleKnowledge,
-    contextual_usage: nextScores.contextualUsage,
-    updated_at: new Date().toISOString(),
-  });
-  if (dimsError) return { ok: false, error: dimsError.message };
+  if (saveError || !nextCard) {
+    return { ok: false, error: saveError ?? "Could not save the review." };
+  }
 
   // ---- 7. Mark item answered ----
   const { error: itemError2 } = await supabase
@@ -1050,10 +893,135 @@ export async function submitAnswer(input: {
 }
 
 // ---------------------------------------------------------------------------
+// Shared learner state (dashboard + progress)
+// ---------------------------------------------------------------------------
+
+interface ProgressRow {
+  vocabulary_entry_id: string;
+  status: string;
+  mastered: boolean;
+}
+
+interface FsrsRow {
+  vocabulary_entry_id: string;
+  due_at: string | null;
+  lapses: number;
+  last_rating: number | null;
+}
+
+interface ActivityRow {
+  activity_date: string;
+  reviews_completed: number;
+  new_words_introduced: number;
+  correct_count: number;
+  incorrect_count: number;
+  goal_completed: boolean;
+}
+
+interface LearnerSnapshot {
+  timezone: string;
+  dailyNewTarget: number;
+  today: string;
+  recentActivity: ActivityRow[];
+  activityDays: string[];
+  progressRows: ProgressRow[];
+  fsrsRows: FsrsRow[];
+  totalWords: number;
+}
+
+/**
+ * Load the learner's progress/FSRS rows, activity and preferences.
+ * Progress and FSRS are paged because the library and a heavy learner's rows
+ * exceed the PostgREST 1000-row cap.
+ */
+async function loadLearnerSnapshot(
+  supabase: SupabaseClient,
+  userId: string,
+  recentActivityLimit: number,
+): Promise<{ error?: string; snapshot?: LearnerSnapshot }> {
+  const [prefsRes, activityRes, streakRes, progressRes, fsrsRes, totalRes] =
+    await Promise.all([
+      supabase
+        .from("study_preferences")
+        .select("daily_new_words_target, timezone")
+        .eq("user_id", userId)
+        .maybeSingle(),
+      supabase
+        .from("daily_study_activity")
+        .select("*")
+        .eq("user_id", userId)
+        .order("activity_date", { ascending: false })
+        .limit(recentActivityLimit),
+      supabase
+        .from("daily_study_activity")
+        .select("activity_date, correct_count, incorrect_count")
+        .eq("user_id", userId)
+        .order("activity_date", { ascending: false })
+        .limit(400),
+      fetchAllRows<ProgressRow>((from, to) =>
+        supabase
+          .from("user_vocabulary_progress")
+          .select("vocabulary_entry_id, status, mastered")
+          .eq("user_id", userId)
+          .range(from, to),
+      ),
+      fetchAllRows<FsrsRow>((from, to) =>
+        supabase
+          .from("fsrs_states")
+          .select("vocabulary_entry_id, due_at, lapses, last_rating")
+          .eq("user_id", userId)
+          .range(from, to),
+      ),
+      // Vocabulary is shared content: totals are a property of the whole
+      // library, so count the table rather than iterating its rows.
+      supabase.from("vocabulary_entries").select("id", { count: "exact", head: true }),
+    ]);
+
+  if (streakRes.error) return { error: streakRes.error.message };
+  if (progressRes.error) return { error: progressRes.error };
+  if (fsrsRes.error) return { error: fsrsRes.error };
+  if (totalRes.error) return { error: totalRes.error.message };
+
+  const timezone = prefsRes.data?.timezone ?? "UTC";
+  const today = localDateInTimeZone(new Date(), timezone);
+  // Every day with at least one answered word counts toward the streak, so a
+  // self-paced study card or a quiz keeps it alive just like a daily session.
+  const activityDays = (streakRes.data ?? [])
+    .filter((r) => (r.correct_count ?? 0) + (r.incorrect_count ?? 0) > 0)
+    .map((r) => r.activity_date as string);
+
+  return {
+    snapshot: {
+      timezone,
+      dailyNewTarget: prefsRes.data?.daily_new_words_target ?? 10,
+      today,
+      recentActivity: (activityRes.data ?? []) as ActivityRow[],
+      activityDays,
+      progressRows: progressRes.rows,
+      fsrsRows: fsrsRes.rows,
+      totalWords: totalRes.count ?? 0,
+    },
+  };
+}
+
+/** Weak vocabulary: in relearning, flagged "Needs review" (FSRS Again), or 2+ lapses. */
+function weakEntryIds(progressRows: ProgressRow[], fsrsRows: FsrsRow[]): Set<string> {
+  const weakIds = new Set<string>();
+  for (const p of progressRows) {
+    if (p.status === "relearning") weakIds.add(p.vocabulary_entry_id);
+  }
+  for (const f of fsrsRows) {
+    if (f.lapses >= 2 || f.last_rating === 1) weakIds.add(f.vocabulary_entry_id);
+  }
+  return weakIds;
+}
+
+// ---------------------------------------------------------------------------
 // Phase 6/7 — dashboard data
 // ---------------------------------------------------------------------------
 
 export interface DashboardData {
+  timezone: string;
   today: {
     date: string;
     reviewsCompleted: number;
@@ -1081,77 +1049,21 @@ export async function getDashboardData(): Promise<{ ok: boolean; error?: string;
   const supabase = await createClient();
   const userId = auth.userId!;
 
-  const [prefsRes, activityRes, streakRes, sessionRes, progressRes, fsrsRes, totalRes] =
-    await Promise.all([
-      supabase
-        .from("study_preferences")
-        .select("daily_new_words_target, timezone")
-        .eq("user_id", userId)
-        .maybeSingle(),
-      supabase
-        .from("daily_study_activity")
-        .select("*")
-        .eq("user_id", userId)
-        .order("activity_date", { ascending: false })
-        .limit(1),
-      supabase
-        .from("daily_study_activity")
-        .select("activity_date, correct_count, incorrect_count")
-        .eq("user_id", userId)
-        .order("activity_date", { ascending: false })
-        .limit(400),
-      supabase
-        .from("learning_sessions")
-        .select("id, status, session_date, new_word_target, reviews_target")
-        .eq("user_id", userId)
-        .order("created_at", { ascending: false })
-        .limit(1),
-      fetchAllRows<{
-        vocabulary_entry_id: string;
-        status: string;
-        mastered: boolean;
-      }>((from, to) =>
-        supabase
-          .from("user_vocabulary_progress")
-          .select("vocabulary_entry_id, status, mastered")
-          .eq("user_id", userId)
-          .range(from, to),
-      ),
-      fetchAllRows<{
-        vocabulary_entry_id: string;
-        due_at: string | null;
-        lapses: number;
-        last_rating: number | null;
-      }>((from, to) =>
-        supabase
-          .from("fsrs_states")
-          .select("vocabulary_entry_id, due_at, lapses, last_rating")
-          .eq("user_id", userId)
-          .range(from, to),
-      ),
-      // Vocabulary is shared content: "new available" is a property of the
-      // whole library, so count the table rather than iterating its rows.
-      supabase.from("vocabulary_entries").select("id", { count: "exact", head: true }),
-    ]);
+  const { error: snapshotError, snapshot } = await loadLearnerSnapshot(supabase, userId, 1);
+  if (snapshotError || !snapshot) {
+    return { ok: false, error: snapshotError ?? "Could not load learner state." };
+  }
+  const { today, progressRows, fsrsRows, totalWords } = snapshot;
 
-  if (progressRes.error) return { ok: false, error: progressRes.error };
-  if (fsrsRes.error) return { ok: false, error: fsrsRes.error };
-  if (totalRes.error) return { ok: false, error: totalRes.error.message };
+  const { data: sessionRows } = await supabase
+    .from("learning_sessions")
+    .select("id, status, session_date, new_word_target, reviews_target")
+    .eq("user_id", userId)
+    .order("created_at", { ascending: false })
+    .limit(1);
 
-  const prefs = prefsRes.data;
-  const timezone = prefs?.timezone ?? "UTC";
-  const today = localDateInTimeZone(new Date(), timezone);
-
-  const activity = activityRes.data?.[0] ?? null;
-  // Every day with at least one answered word counts toward the streak, so a
-  // self-paced study card or a quiz keeps it alive just like a daily session.
-  const activityDays = (streakRes.data ?? [])
-    .filter((r) => (r.correct_count ?? 0) + (r.incorrect_count ?? 0) > 0)
-    .map((r) => r.activity_date as string);
-  const streak = computeStreaks(activityDays, today);
-
-  const progressRows = progressRes.rows;
-  const fsrsRows = fsrsRes.rows;
+  const activity = snapshot.recentActivity[0] ?? null;
+  const streak = computeStreaks(snapshot.activityDays, today);
 
   // Session planning snapshot for "today's session overview".
   const fsrsByEntry = new Map(fsrsRows.map((r) => [r.vocabulary_entry_id, r]));
@@ -1176,9 +1088,9 @@ export async function getDashboardData(): Promise<{ ok: boolean; error?: string;
       dueReviews += 1;
     }
   }
-  const newAvailable = Math.max(0, (totalRes.count ?? 0) - introduced);
+  const newAvailable = Math.max(0, totalWords - introduced);
 
-  const latestSession = sessionRes.data?.[0] ?? null;
+  const latestSession = sessionRows?.[0] ?? null;
   let activeSession: DailySessionSummary | null = null;
   // Only today's still-unfinished session can be resumed. An old or fully
   // answered session must never produce a "Resume session" button that lands
@@ -1206,17 +1118,10 @@ export async function getDashboardData(): Promise<{ ok: boolean; error?: string;
     }
   }
 
-  // Weak vocabulary: in relearning, flagged "Needs review" (FSRS Again), or
-  // 2+ FSRS lapses.
-  const weakIds = new Set<string>();
-  for (const p of progressRows) {
-    if (p.status === "relearning") weakIds.add(p.vocabulary_entry_id);
-  }
-  for (const f of fsrsRows) {
-    if (f.lapses >= 2 || f.last_rating === 1) weakIds.add(f.vocabulary_entry_id);
-  }
+  const weakIds = weakEntryIds(progressRows, fsrsRows);
 
   const data: DashboardData = {
+    timezone: snapshot.timezone,
     today: activity
       ? {
           date: activity.activity_date,
@@ -1241,7 +1146,7 @@ export async function getDashboardData(): Promise<{ ok: boolean; error?: string;
         (p) => !p.mastered && weakIds.has(p.vocabulary_entry_id),
       ).length,
     },
-    dailyNewTarget: prefs?.daily_new_words_target ?? 10,
+    dailyNewTarget: snapshot.dailyNewTarget,
   };
 
   return { ok: true, data };
@@ -1252,6 +1157,7 @@ export async function getDashboardData(): Promise<{ ok: boolean; error?: string;
 // ---------------------------------------------------------------------------
 
 export interface ProgressViewData {
+  timezone: string;
   streak: { current: number; longest: number };
   recentDays: Array<{
     date: string;
@@ -1281,70 +1187,12 @@ export async function getProgressViewData(): Promise<{
   const supabase = await createClient();
   const userId = auth.userId!;
 
-  const [prefsRes, activityRes, streakRes, progressRes, fsrsRes, totalRes] = await Promise.all([
-    supabase
-      .from("study_preferences")
-      .select("timezone")
-      .eq("user_id", userId)
-      .maybeSingle(),
-    supabase
-      .from("daily_study_activity")
-      .select("*")
-      .eq("user_id", userId)
-      .order("activity_date", { ascending: false })
-      .limit(30),
-    supabase
-      .from("daily_study_activity")
-      .select("activity_date, correct_count, incorrect_count")
-      .eq("user_id", userId)
-      .order("activity_date", { ascending: false })
-      .limit(400),
-    fetchAllRows<{ vocabulary_entry_id: string; status: string; mastered: boolean }>(
-      (from, to) =>
-        supabase
-          .from("user_vocabulary_progress")
-          .select("vocabulary_entry_id, status, mastered")
-          .eq("user_id", userId)
-          .range(from, to),
-    ),
-    fetchAllRows<{
-      vocabulary_entry_id: string;
-      lapses: number;
-      last_rating: number | null;
-    }>((from, to) =>
-      supabase
-        .from("fsrs_states")
-        .select("vocabulary_entry_id, lapses, last_rating")
-        .eq("user_id", userId)
-        .range(from, to),
-    ),
-    // The library is shared content: "not started" is a property of the whole
-    // table, not of the learner's progress rows, which only exist for words
-    // they have already answered.
-    supabase.from("vocabulary_entries").select("id", { count: "exact", head: true }),
-  ]);
-
-  if (streakRes.error) return { ok: false, error: streakRes.error.message };
-  if (progressRes.error) return { ok: false, error: progressRes.error };
-  if (fsrsRes.error) return { ok: false, error: fsrsRes.error };
-  if (totalRes.error) return { ok: false, error: totalRes.error.message };
-
-  const timezone = prefsRes.data?.timezone ?? "UTC";
-  const today = localDateInTimeZone(new Date(), timezone);
-  // Streak = consecutive days with at least one answered word (sessions,
-  // quizzes and self-paced study cards all bump the activity row).
-  const activityDays = (streakRes.data ?? [])
-    .filter((a) => (a.correct_count ?? 0) + (a.incorrect_count ?? 0) > 0)
-    .map((a) => a.activity_date as string);
-
-  const progressRows = progressRes.rows;
-  const weakIds = new Set<string>();
-  for (const p of progressRows) {
-    if (p.status === "relearning") weakIds.add(p.vocabulary_entry_id);
+  const { error: snapshotError, snapshot } = await loadLearnerSnapshot(supabase, userId, 30);
+  if (snapshotError || !snapshot) {
+    return { ok: false, error: snapshotError ?? "Could not load learner state." };
   }
-  for (const f of fsrsRes.rows) {
-    if (f.lapses >= 2 || f.last_rating === 1) weakIds.add(f.vocabulary_entry_id);
-  }
+  const { today, progressRows, fsrsRows, totalWords } = snapshot;
+  const weakIds = weakEntryIds(progressRows, fsrsRows);
 
   // A distribution must partition the library: mastered, weak, learning and
   // not-started never overlap, and together they equal the vocabulary total.
@@ -1358,13 +1206,14 @@ export async function getProgressViewData(): Promise<{
     (p) => !p.mastered && weakIds.has(p.vocabulary_entry_id),
   ).length;
   const learningCount = Math.max(0, introducedIds.size - masteredCount - weakCount);
-  const notStartedCount = Math.max(0, (totalRes.count ?? 0) - introducedIds.size);
+  const notStartedCount = Math.max(0, totalWords - introducedIds.size);
 
   return {
     ok: true,
     data: {
-      streak: computeStreaks(activityDays, today),
-      recentDays: (activityRes.data ?? []).map((a) => ({
+      timezone: snapshot.timezone,
+      streak: computeStreaks(snapshot.activityDays, today),
+      recentDays: snapshot.recentActivity.map((a) => ({
         date: a.activity_date,
         reviews: a.reviews_completed,
         newWords: a.new_words_introduced,
@@ -1442,15 +1291,7 @@ export async function getEntryMastery(vocabularyEntryId: string): Promise<{
 
   if (!entryRes.data) return { ok: false, error: "Entry not found." };
 
-  const dims = dimsRes.data;
-  const scores: DimensionScores = dims
-    ? {
-        recognition: dims.recognition,
-        activeRecall: dims.active_recall,
-        articleKnowledge: dims.article_knowledge,
-        contextualUsage: dims.contextual_usage,
-      }
-    : ZERO_DIMENSIONS;
+  const scores: DimensionScores = dimensionScoresFromRow(dimsRes.data);
   const noun = isNoun(entryRes.data.pos);
   const hasArticle = Boolean(entryRes.data.article);
   const hasExample = Boolean(entryRes.data.example_sentence);
