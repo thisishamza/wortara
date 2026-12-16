@@ -212,7 +212,9 @@ dimensions for that word.
 `/progress` shows totals (mastered / learning / weak / not started), the
 distribution bar, and the per-day activity log for the last days. The
 dashboard adds the streak, the daily goal (new words target), and the queue
-counts (reviews due, forgotten, new words available).
+counts (reviews due, forgotten, new words available). The dashboard 7-day grid
+and the progress 30-day chart use the learner's timezone from
+`study_preferences`, so they match the daily activity rows.
 
 ### Auth
 
@@ -276,7 +278,7 @@ npm run test:e2e  # Playwright — see below
 | `src/lib/**/*.test.ts` | `node --test` | nothing — pure functions |
 | `tests/e2e/smoke.spec.ts` | Playwright | a dev server on `:3000` |
 | `tests/e2e/practice-live.spec.ts` | Playwright | dev server **and** `.env` with real credentials; logs in as its own test user and drives a full study run (rating → FSRS → history) and a full quiz (start → answer → score → `quiz_attempts`) |
-| `tests/e2e/m51-live.spec.ts` | Playwright | dev server **and** `.env` with real Supabase credentials; creates and cleans up its own test user and shared content |
+| `tests/e2e/complete-flows.spec.ts` | Playwright | dev server **and** `.env` with a fixed test account; drives daily session, study run, quiz, vocabulary search, word detail, progress and a mastery drive from start to finish |
 
 Playwright runs against an already-running dev server:
 
@@ -289,6 +291,18 @@ npm run test:e2e            # terminal 2
 
 ## Project structure
 
+Shared code lives in small modules, so server actions and session runners do
+not duplicate it:
+
+- `src/lib/supabase/paging.ts` — `fetchAllRows` pages through queries that
+exceed the 1,000-row PostgREST cap.
+- `src/lib/shuffle.ts` — one array shuffle helper.
+- `src/lib/auth/server.ts` — `requireUserId` for server actions.
+- `src/lib/learning/review-store.ts` — shared FSRS state load and review save
+  (FSRS state → review history → progress → mastery dimensions).
+- `src/components/ui/session-topbar.tsx`, `complete-metrics.tsx` and
+  `src/components/learning/word-card.tsx` — shared session UI.
+
 ```
 src/
 ├── middleware.ts              Session refresh + protected-route redirect
@@ -296,29 +310,35 @@ src/
 │   └── layout.tsx             Root layout (nav, fonts, design tokens)
 ├── components/
 │   ├── auth/                  auth-aside.tsx, logout-button.tsx
-│   ├── learning/session-player.tsx   The interactive session UI
+│   ├── learning/              session-player.tsx (session UI),
+│   │                          word-card.tsx (shared flip card)
 │   ├── navigation/nav-links.tsx       Nav links
 │   ├── quiz/                  quiz-setup.tsx, quiz-runner.tsx
 │   ├── study/                 study-setup.tsx, study-runner.tsx
 │   ├── theme/theme-toggle.tsx Theme toggle
-│   ├── ui/                   audio-play-button.tsx, filter-select.tsx
+│   ├── ui/                    audio-play-button.tsx, filter-select.tsx,
+│   │                          session-topbar.tsx, complete-metrics.tsx
 │   └── vocabulary/           mastery-panel.tsx, vocabulary-list.tsx
 ├── lib/
-│   ├── auth/                 Sign-up / sign-in / sign-out / reset
-│   ├── dates/                dates.ts (7-day windows, local date)
+│   ├── auth/                 Sign-up / sign-in / sign-out / reset,
+│   │                        server.ts (requireUserId)
+│   ├── dates/                dates.ts (timezone-aware day windows)
 │   ├── learning/             Session planning, answer checking, mastery,
-│   │                        streaks, FSRS row mapping (+ engine.test.ts)
+│   │                        streaks, FSRS row mapping, review-store.ts
+│   │                        (shared review save) (+ engine.test.ts)
 │   ├── practice/             actions.ts (level/book/chapter catalog)
 │   ├── quiz/                 Question generator + attempt actions
 │   │                        (+ generator.test.ts)
 │   ├── srs/                  fsrs.service.ts (ts-fsrs wrapper)
 │   ├── study/                Word selection + rating action (+ ratings.ts)
-│   ├── supabase/             server.ts (cookie-based server client)
+│   ├── supabase/             server.ts (cookie-based server client),
+│   │                        paging.ts (fetchAllRows)
+│   ├── shuffle.ts            Shared array shuffle
 │   └── vocabulary/           Read-only vocabulary queries
 └── types/database.ts         Hand-written Supabase row types
 
 supabase/migrations/           Ordered SQL migrations (source of truth)
-tests/e2e/                     Browser tests (smoke, practice-live, m51-live)
+tests/e2e/                     Browser tests (smoke, practice-live, complete-flows)
 ```
 
 ---

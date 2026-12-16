@@ -1,6 +1,6 @@
 # Wortara — project context
 
-> **Where the project stands, and why.** Last updated 2026-12-15.
+> **Where the project stands, and why.** Last updated 2026-12-17.
 > New to the codebase? Read [`README.md`](README.md) first — this file is the
 > "what changed recently and what's left" record.
 
@@ -21,6 +21,9 @@ English → German prompts never show the plural or an example sentence,
 German → English prompts show the example sentence where present) and made
 flashcard ratings advance immediately in the daily session player. The app
 builds, lints and passes all unit tests; the live Playwright suites are green.
+A refactor pass (2026-12-17) moved shared helpers and session UI pieces into
+shared modules, made the day charts timezone-aware, and fixed header nav
+wrap and the study topbar layout at narrow widths — see §9.
 
 ---
 
@@ -190,6 +193,7 @@ the import tooling that used them no longer exists.
 | 2026-12-12 | Content layer de-linked in app code; dead routes/code/CSS/artifacts removed; **migration applied to the live project and verified (18/18 checks)** |
 | 2026-12-13 | **Study sessions + quizzes built and verified**; `quiz_attempts` migration applied; live e2e for both flows green |
 | 2026-12-15 | Cleanup: removed seed/import scripts and their parsing libs, removed scratch tests, cleaned leftover DB data (M51 book, orphan entries, test account); quiz generator strictness + study auto-advance fixes; corrupted `null` row repaired via migration; README + this file rewritten |
+| 2026-12-17 | Refactor pass: shared action helpers + session UI components, timezone-aware day charts, header and study topbar UI fixes; `complete-flows` e2e spec added; shipped on branch `refactor/shared-helpers-and-ui-fixes` (PR #1) |
 
 ---
 
@@ -248,3 +252,57 @@ and `/session` behaves exactly as before.
 3. **Nav is Dashboard · Study · Quiz · Vocabulary · Progress.**
 4. `"use server"` files may only export async functions, so shared constants
    live in plain modules (e.g. `src/lib/study/ratings.ts`).
+
+---
+
+## 9. Refactor and UI fixes (2026-12-17, PR #1)
+
+Branch `refactor/shared-helpers-and-ui-fixes`, base `main`.
+
+### Shared code
+
+- `src/lib/supabase/paging.ts` — `fetchAllRows` (pages past the 1,000-row
+  PostgREST cap). Every action file now imports it instead of keeping a copy.
+- `src/lib/shuffle.ts` — one `shuffle` helper.
+- `src/lib/auth/server.ts` — `requireUserId` for server actions.
+- `src/lib/learning/review-store.ts` — `loadReviewState` and `saveReview`
+  (one `now` per review; write order: `fsrs_states` → `review_history` →
+  `user_vocabulary_progress` → `learning_dimensions`). Used by the daily
+  session, study and quiz actions.
+- `src/lib/learning/fsrs-store.ts` — added `RATING_NUMBER` and
+  `ratingToNumber`.
+- `src/lib/learning/actions.ts` — dashboard and progress share one
+  `loadLearnerSnapshot`; both return `timezone`.
+- `src/lib/dates/dates.ts` — `lastNDays(n, timeZone, now)` uses the learner's
+  timezone, so the dashboard 7-day grid and the progress 30-day chart match
+  the daily activity rows.
+
+### Shared UI
+
+- `src/components/ui/session-topbar.tsx` — label + progress bar for the
+  session, study and quiz runners.
+- `src/components/ui/complete-metrics.tsx` — summary metric row on completion
+  screens.
+- `src/components/learning/word-card.tsx` — the flip/reveal card used by the
+  daily flashcard and the study runner.
+- `session-player.tsx`, `study-runner.tsx`, `quiz-runner.tsx` now use these
+  components.
+
+### UI fixes
+
+- `src/app/globals.css`: tighter header spacing; `.header-email` hidden at
+  ≤1000px; two-row header (brand + auth, then nav) at 769–830px; new
+  `.session-topbar-left` wrapper keeps the topbar label group on the left.
+- Checked in Chrome at widths 1440 → 390 and in dark mode. No horizontal
+  overflow; no nav wrap on desktop; mobile bottom tab bar at ≤768px.
+
+### Tests added
+
+- `tests/e2e/complete-flows.spec.ts` — full playthrough with the fixed test
+  account (`test.local@example.com`): daily session, study run, quiz,
+  vocabulary search, word detail, progress and a mastery drive.
+
+### Checks
+
+`npx tsc --noEmit`, `npm run lint`, and `npm test` (59 pass) were green after
+the changes. The e2e suite was not re-run as part of the commit.
