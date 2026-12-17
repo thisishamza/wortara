@@ -149,6 +149,11 @@ the unique index is per `(book, chapter, lemma)`.
 - `20261215120000_fix_corrupt_question_text.sql` (corrupt `noll` row repair)
   — applied by hand to the live row as well (`lemma = 'null'`,
   `example_sentence = 'Drei minus drei ist null.'`).
+- `20261217170000_backup_vocabulary_entries.sql` — copies
+  `vocabulary_entries` to `vocabulary_entries_backup_20261217`.
+- `20261217180000_fix_vocabulary_content.sql` — Part B content corrections
+  (B-1/B-2/B-3/B-4/B-5/B-6/B-7/B-9). B-8 near-duplicates are left for an
+  editorial pass. Update statements are id-keyed and lemma-guarded.
 
 `src/lib/csv`, `src/lib/json` and `src/lib/import/plan.ts` are **gone**;
 the import tooling that used them no longer exists.
@@ -194,6 +199,7 @@ the import tooling that used them no longer exists.
 | 2026-12-13 | **Study sessions + quizzes built and verified**; `quiz_attempts` migration applied; live e2e for both flows green |
 | 2026-12-15 | Cleanup: removed seed/import scripts and their parsing libs, removed scratch tests, cleaned leftover DB data (M51 book, orphan entries, test account); quiz generator strictness + study auto-advance fixes; corrupted `null` row repaired via migration; README + this file rewritten |
 | 2026-12-17 | Refactor pass: shared action helpers + session UI components, timezone-aware day charts, header and study topbar UI fixes; `complete-flows` e2e spec added; shipped on branch `refactor/shared-helpers-and-ui-fixes` (PR #1) |
+| 2026-12-17 | Onboarding/settings (P0-1), study new-word counting (P0-2), dashboard/nav/study setup fixes (P1-3/P1-4/P1-5), detail badge/quiz/dashboard polish (P1-6/P1-7/P2-8); Part B content-fix migrations written |
 
 ---
 

@@ -28,6 +28,8 @@ const POS_OPTIONS: FilterOption[] = [
   { value: "preposition", label: "Preposition" },
   { value: "pronoun", label: "Pronoun" },
   { value: "conjunction", label: "Conjunction" },
+  { value: "numeral", label: "Numeral" },
+  { value: "phrase", label: "Phrase" },
   { value: "other", label: "Other" },
 ];
 
