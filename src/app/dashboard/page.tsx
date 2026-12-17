@@ -178,7 +178,7 @@ export default async function DashboardPage() {
               <div className="session-cta">
                 {hasWork ? (
                   <Link className="btn btn-primary" href="/session">
-                    Start session
+                    Start today&apos;s session
                   </Link>
                 ) : (
                   <Link className="btn btn-secondary" href="/study">
@@ -285,7 +285,7 @@ export default async function DashboardPage() {
             Flip through cards from any level, book or chapter and rate how well you recall each.
           </p>
           <Link className="btn btn-secondary" href="/study">
-            Start studying
+            Or study freely
           </Link>
         </section>
 
@@ -300,7 +300,7 @@ export default async function DashboardPage() {
             Test recall in 5 to 20 questions. Quizzes don&apos;t change your review schedule.
           </p>
           <Link className="btn btn-secondary" href="/quiz">
-            Take a quiz
+            Test yourself
           </Link>
         </section>
       </div>
