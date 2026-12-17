@@ -2439,6 +2439,16 @@ main#main {
   border-color: var(--color-border-strong);
 }
 
+.mode-card:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.mode-card:disabled:hover {
+  background: var(--card);
+  border-color: var(--border);
+}
+
 .mode-card.is-selected {
   background: rgba(15, 118, 110, 0.06);
   border-color: var(--primary);

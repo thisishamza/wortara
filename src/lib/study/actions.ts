@@ -218,6 +218,69 @@ export async function getStudyWords(
 }
 
 // ---------------------------------------------------------------------------
+// Scope stats (hard-to-recall count for the setup screen)
+// ---------------------------------------------------------------------------
+
+export async function getStudyHardCount(
+  input: StudyScope,
+): Promise<{ ok: boolean; error?: string; hardCount?: number }> {
+  const auth = await requireUserId();
+  if (auth.error) return { ok: false, error: auth.error };
+  const supabase = await createClient();
+  const userId = auth.userId!;
+
+  const [entriesRes, progressRes, fsrsRes] = await Promise.all([
+    fetchAllRows<{ id: string }>((from, to) => {
+      let query = supabase.from("vocabulary_entries").select("id").range(from, to);
+      if (input.level) query = query.eq("level", input.level);
+      if (input.bookId) query = query.eq("book_id", input.bookId);
+      if (input.chapterId) query = query.eq("chapter_id", input.chapterId);
+      return query;
+    }),
+    fetchAllRows<{ vocabulary_entry_id: string; status: string }>((from, to) =>
+      supabase
+        .from("user_vocabulary_progress")
+        .select("vocabulary_entry_id, status")
+        .eq("user_id", userId)
+        .range(from, to),
+    ),
+    fetchAllRows<{
+      vocabulary_entry_id: string;
+      lapses: number;
+      last_rating: number | null;
+    }>((from, to) =>
+      supabase
+        .from("fsrs_states")
+        .select("vocabulary_entry_id, lapses, last_rating")
+        .eq("user_id", userId)
+        .range(from, to),
+    ),
+  ]);
+
+  if (entriesRes.error) return { ok: false, error: entriesRes.error };
+  if (progressRes.error) return { ok: false, error: progressRes.error };
+  if (fsrsRes.error) return { ok: false, error: fsrsRes.error };
+
+  const progressByEntry = new Map(progressRes.rows.map((p) => [p.vocabulary_entry_id, p.status]));
+  const fsrsByEntry = new Map(fsrsRes.rows.map((r) => [r.vocabulary_entry_id, r]));
+
+  let hardCount = 0;
+  for (const entry of entriesRes.rows) {
+    const progressStatus = progressByEntry.get(entry.id);
+    const introduced = progressStatus !== undefined && progressStatus !== "new";
+    if (!introduced) continue;
+    const fsrs = fsrsByEntry.get(entry.id);
+    const lapses = fsrs?.lapses ?? 0;
+    const lastRating = fsrs?.last_rating ?? null;
+    if (progressStatus === "relearning" || lapses > 0 || lastRating === 1) {
+      hardCount += 1;
+    }
+  }
+
+  return { ok: true, hardCount };
+}
+
+// ---------------------------------------------------------------------------
 // Rating a card
 // ---------------------------------------------------------------------------
 
