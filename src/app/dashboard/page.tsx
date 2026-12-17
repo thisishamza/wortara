@@ -82,6 +82,8 @@ export default async function DashboardPage() {
       : 0;
 
   const goalDone = data.today?.goalCompleted ?? false;
+  const newGoalReached = data.dailyNewTarget > 0 && newToday >= data.dailyNewTarget;
+  const goalPanelComplete = goalDone || newGoalReached;
   const reviewsLeft = data.dueReviews + data.forgotten;
   const newRemaining = goalDone
     ? 0
@@ -154,7 +156,7 @@ export default async function DashboardPage() {
             <>
               <div className="stack" style={{ gap: 4 }}>
                 <p className="hero-count">
-                  {data.activeSession.answeredItems} of {data.activeSession.totalItems} answered
+                  Session progress: {data.activeSession.answeredItems} of {data.activeSession.totalItems}
                 </p>
                 <p className="muted">
                   {data.activeSession.reviewsPlanned} reviews ·{" "}
@@ -188,14 +190,26 @@ export default async function DashboardPage() {
           )}
 
           {data.today ? (
-            <div className={`goal-panel stack${goalDone ? " is-complete" : ""}`} style={{ gap: 10 }}>
+            <div className={`goal-panel stack${goalPanelComplete ? " is-complete" : ""}`} style={{ gap: 10 }}>
               <div className="row">
                 <span className="goal-heading">
-                  New words: <strong>{newToday}</strong>{" "}
-                  <span className="muted">/ {data.dailyNewTarget}</span>
+                  {newGoalReached ? (
+                    <>
+                      New-word goal reached{" "}
+                      <span className="muted">
+                        {newToday} done · goal {data.dailyNewTarget}
+                      </span>
+                    </>
+                  ) : (
+                    <>
+                      New words: <strong>{newToday}</strong>{" "}
+                      <span className="muted">/ {data.dailyNewTarget}</span>
+                    </>
+                  )}
                 </span>
                 <span className="muted goal-breakdown">
-                  {answered} answered · {data.today.correct} correct · {data.today.incorrect} missed
+                  Today: {plural(answered, "answer", "answers")} · {data.today.correct} correct ·{" "}
+                  {data.today.incorrect} missed
                 </span>
               </div>
 
@@ -210,7 +224,7 @@ export default async function DashboardPage() {
                 <div className="progress-fill" style={{ width: `${goalPercent}%` }} />
               </div>
 
-              {goalDone ? (
+              {goalPanelComplete ? (
                 <p className="goal-done">
                   <CheckIcon /> Daily new-word goal complete. Well done.
                 </p>
