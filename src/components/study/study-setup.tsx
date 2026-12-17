@@ -9,11 +9,11 @@
 // render the cards server-side with no client loading flash.
 // ============================================================================
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 import { FilterSelect, type FilterOption } from "../ui/filter-select";
 import type { PracticeCatalog } from "../../lib/practice/actions";
-import type { StudyMode } from "../../lib/study/actions";
+import { getStudyHardCount, type StudyMode } from "../../lib/study/actions";
 
 const WORD_COUNT_OPTIONS = [5, 10, 20, 30, 50];
 
@@ -33,6 +33,25 @@ export function StudySetup({ catalog, defaultLevel = "" }: StudySetupProps) {
   const [chapterId, setChapterId] = useState("");
   const [limit, setLimit] = useState(5);
   const [mode, setMode] = useState<StudyMode>("all");
+  const [hardCount, setHardCount] = useState<number | null>(null);
+
+  useEffect(() => {
+    let cancelled = false;
+    setHardCount(null);
+    void getStudyHardCount({
+      level: level || undefined,
+      bookId: bookId || undefined,
+      chapterId: chapterId || undefined,
+    }).then((result) => {
+      if (cancelled) return;
+      const count = result.ok ? (result.hardCount ?? 0) : 0;
+      setHardCount(count);
+      if (count === 0) setMode("all");
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [level, bookId, chapterId]);
 
   const visibleBooks = useMemo(
     () => catalog.books.filter((book) => !level || book.level === level),
@@ -74,6 +93,10 @@ export function StudySetup({ catalog, defaultLevel = "" }: StudySetupProps) {
     : level
       ? (catalog.levels.find((l) => l.value === level)?.wordCount ?? catalog.totalWords)
       : catalog.totalWords;
+
+  const hardWordsLabel = `${hardCount ?? 0} ${hardCount === 1 ? "word" : "words"}`;
+  const hardLimit = Math.min(limit, hardCount ?? 0);
+  const startCount = mode === "hard" ? hardLimit : limit;
 
   const start = () => {
     const params = new URLSearchParams();
@@ -151,8 +174,9 @@ export function StudySetup({ catalog, defaultLevel = "" }: StudySetupProps) {
           ))}
         </div>
         <p className="hint">
-          You will see up to {limit} cards
-          {wordsInScope > 0 ? `, starting with the ${mode === "hard" ? "hardest" : "newest"} words in this scope` : ""}.
+          {mode === "hard"
+            ? `You will see up to ${hardLimit} hard-to-recall ${hardLimit === 1 ? "card" : "cards"} (shuffled).`
+            : `You will see up to ${limit} cards: new words first, then due reviews, then learned words (shuffled in each group).`}
         </p>
       </section>
 
@@ -174,19 +198,34 @@ export function StudySetup({ catalog, defaultLevel = "" }: StudySetupProps) {
             type="button"
             className={`mode-card ${mode === "hard" ? "is-selected" : ""}`}
             aria-pressed={mode === "hard"}
+            disabled={hardCount === 0 || hardCount === null}
             onClick={() => setMode("hard")}
           >
-            <span className="mode-title">Hard to recall only</span>
+            <span className="mode-title">
+              Hard to recall only
+              {hardCount !== null ? ` (${hardWordsLabel})` : ""}
+            </span>
             <span className="muted mode-desc">
               Just the words you marked “Needs review” or struggled with.
             </span>
           </button>
         </div>
+        {hardCount === 0 ? (
+          <p className="hint">
+            No hard-to-recall words in this scope yet. Study a few cards and mark the tricky ones
+            “Needs review” or “Hard to recall”.
+          </p>
+        ) : null}
       </section>
 
       <div className="setup-actions">
-        <button type="button" className="btn btn-primary" onClick={start}>
-          Start studying {limit} words
+        <button
+          type="button"
+          className="btn btn-primary"
+          onClick={start}
+          disabled={mode === "hard" && (hardCount === null || hardCount === 0)}
+        >
+          Start studying {startCount} {startCount === 1 ? "word" : "words"}
         </button>
       </div>
     </div>

@@ -30,6 +30,7 @@ export interface DimensionRow {
 }
 
 export interface ProgressRow {
+  status: string;
   introduced_at: string | null;
   consecutive_correct: number;
   sessions_successful: number;
