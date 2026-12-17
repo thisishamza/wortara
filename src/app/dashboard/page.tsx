@@ -120,10 +120,10 @@ export default async function DashboardPage() {
   );
   const week = lastNDays(7, data.timezone).map((d) => ({ ...d, active: activeDates.has(d.iso) }));
   const activeThisWeek = week.filter((d) => d.active).length;
-  const masteredPercent =
-    data.totals.studied > 0
-      ? Math.round((data.totals.mastered / data.totals.studied) * 100)
-      : 0;
+  const hasStudied = data.totals.studied > 0;
+  const masteredPercent = hasStudied
+    ? Math.round((data.totals.mastered / data.totals.studied) * 100)
+    : 0;
 
   return (
     <div className="container stack" style={{ gap: 28 }}>
@@ -269,7 +269,9 @@ export default async function DashboardPage() {
             ))}
           </div>
 
-          <p className="muted streak-sub">Longest streak: {formatDays(data.streak.longest)}</p>
+          {hasStudied ? (
+            <p className="muted streak-sub">Longest streak: {formatDays(data.streak.longest)}</p>
+          ) : null}
         </aside>
       </div>
 
@@ -311,7 +313,7 @@ export default async function DashboardPage() {
             Your vocabulary
           </h2>
           <Link className="btn btn-ghost" href="/vocabulary">
-            Browse {fmt(data.newAvailable)} more words
+            Browse vocabulary
           </Link>
         </div>
 
@@ -332,22 +334,26 @@ export default async function DashboardPage() {
           </div>
         </div>
 
-        <div>
-          <div
-            className="progress-track"
-            role="progressbar"
-            aria-valuenow={masteredPercent}
-            aria-valuemin={0}
-            aria-valuemax={100}
-            aria-label="Share of introduced words mastered"
-          >
-            <div className="progress-fill" style={{ width: `${masteredPercent}%` }} />
+        {hasStudied ? (
+          <div>
+            <div
+              className="progress-track"
+              role="progressbar"
+              aria-valuenow={masteredPercent}
+              aria-valuemin={0}
+              aria-valuemax={100}
+              aria-label="Share of introduced words mastered"
+            >
+              <div className="progress-fill" style={{ width: `${masteredPercent}%` }} />
+            </div>
+            <p className="hint" style={{ marginTop: 8 }}>
+              {fmt(data.totals.mastered)} of {fmt(data.totals.studied)} words mastered ({masteredPercent}%).
+              A word counts as mastered after repeated correct recalls.
+            </p>
           </div>
-          <p className="hint" style={{ marginTop: 8 }}>
-            {fmt(data.totals.mastered)} of {fmt(data.totals.studied)} words mastered ({masteredPercent}%).
-            A word counts as mastered after repeated correct recalls.
-          </p>
-        </div>
+        ) : (
+          <p className="hint">Start your first session to see mastery progress.</p>
+        )}
       </section>
     </div>
   );
