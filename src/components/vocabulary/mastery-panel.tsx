@@ -97,12 +97,18 @@ export function MasteryPanel({ entryId }: { entryId: string }) {
       : []),
   ];
 
+  const notStarted = state.reviews === 0;
+
   return (
     <section className="surface stack" aria-labelledby="mastery-panel-heading">
       <div className="row">
         <h2 id="mastery-panel-heading">Mastery</h2>
-        <span className={`badge ${state.mastered ? "badge-mastered" : "badge-learning"}`}>
-          {state.mastered ? "Mastered" : "Learning"}
+        <span
+          className={`badge ${
+            state.mastered ? "badge-mastered" : notStarted ? "" : "badge-learning"
+          }`}
+        >
+          {state.mastered ? "Mastered" : notStarted ? "Not started" : "Learning"}
         </span>
       </div>
 
