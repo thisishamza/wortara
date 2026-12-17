@@ -139,6 +139,14 @@ create policy "vocabulary_entries_select_all" on public.vocabulary_entries
 Row types are hand-maintained in `src/types/database.ts` — regenerate with
 `supabase gen types typescript` after future schema changes.
 
+The Part B content corrections live in the three migrations dated 2026-12-17:
+`20261217170000_backup_vocabulary_entries.sql` saves
+`vocabulary_entries_backup_20261217` (RLS on, no policies), and
+`20261217180000_fix_vocabulary_content.sql` plus
+`20261217190000_fix_remaining_examples.sql` apply id-keyed, lemma-guarded
+updates for corrupted lemmas, plurals, verb forms, examples and `pos` values.
+B-8 near-duplicates are left for a manual editorial pass.
+
 ---
 
 ## Features in detail
