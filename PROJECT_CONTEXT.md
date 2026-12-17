@@ -149,6 +149,18 @@ the unique index is per `(book, chapter, lemma)`.
 - `20261215120000_fix_corrupt_question_text.sql` (corrupt `noll` row repair)
   — applied by hand to the live row as well (`lemma = 'null'`,
   `example_sentence = 'Drei minus drei ist null.'`).
+- `20261217170000_backup_vocabulary_entries.sql` — copies
+  `vocabulary_entries` to `vocabulary_entries_backup_20261217`.
+- `20261217180000_fix_vocabulary_content.sql` — Part B content corrections
+  (B-1/B-2/B-3/B-4/B-5/B-6/B-7/B-9). B-8 near-duplicates are left for an
+  editorial pass. Update statements are id-keyed and lemma-guarded.
+- `20261217190000_fix_remaining_examples.sql` — replaces the old typo in 39
+  example sentences after the B-1/B-2/B-3 lemma renames.
+
+**Content correction scripts:** the Part B fixes are stored as migrations
+`20261217170000..20261217190000` (backup table, content corrections, remaining
+examples). All are applied to the live project. The backup copy is
+`public.vocabulary_entries_backup_20261217`.
 
 `src/lib/csv`, `src/lib/json` and `src/lib/import/plan.ts` are **gone**;
 the import tooling that used them no longer exists.
@@ -194,6 +206,7 @@ the import tooling that used them no longer exists.
 | 2026-12-13 | **Study sessions + quizzes built and verified**; `quiz_attempts` migration applied; live e2e for both flows green |
 | 2026-12-15 | Cleanup: removed seed/import scripts and their parsing libs, removed scratch tests, cleaned leftover DB data (M51 book, orphan entries, test account); quiz generator strictness + study auto-advance fixes; corrupted `null` row repaired via migration; README + this file rewritten |
 | 2026-12-17 | Refactor pass: shared action helpers + session UI components, timezone-aware day charts, header and study topbar UI fixes; `complete-flows` e2e spec added; shipped on branch `refactor/shared-helpers-and-ui-fixes` (PR #1) |
+| 2026-12-17 | Onboarding/settings (P0-1), study new-word counting (P0-2), dashboard/nav/study setup fixes (P1-3/P1-4/P1-5), detail badge/quiz/dashboard polish (P1-6/P1-7/P2-8); Part B content-fix migrations written, applied to the live project and spot-checked in the browser (B-8 left for editorial review) |
 
 ---
 
@@ -214,8 +227,9 @@ and `/session` behaves exactly as before.
   `Needs review→Again`) and go through the same `fsrs_states` +
   `review_history` + `daily_study_activity` writes as the daily session, with
   `exercise_type = 'study_card'`. A card that had no progress row or was still
-  `new` counts as a new word in daily activity; other cards count as reviews. A study run therefore changes tomorrow's
-  queue — that is intentional; the quiz does not.
+  `new` counts as a new word in daily activity; other cards count as reviews.
+  A study run therefore changes tomorrow's queue — that is intentional; the
+  quiz does not.
 - **A flashcard rating advances immediately** to the next card (or the
   summary on the last card); there is no "Next word" step. Graded exercises
   still show feedback and a "Next" action.

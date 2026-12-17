@@ -124,6 +124,9 @@ Migrations live in `supabase/migrations/`:
 | `20261211120000_shared_content_layer.sql` | **Drops `user_id` from `books` / `vocabulary_entries`, adds the global unique index, replaces ownership policies with read-for-everyone policies, drops the import bookkeeping tables** |
 | `20261212150000_quiz_attempts.sql` | `quiz_attempts` table (questions + answers stored server-side on the row), partial unique index for one active attempt per user, RLS: read own, insert own, update own, delete own while `status = 'active'` |
 | `20261215120000_fix_corrupt_question_text.sql` | Repairs a row that stored a Swedish example sentence for the German word `null` |
+| `20261217170000_backup_vocabulary_entries.sql` | Copies `vocabulary_entries` to `vocabulary_entries_backup_20261217` before Part B content fixes |
+| `20261217180000_fix_vocabulary_content.sql` | Part B content corrections: corrupted lemmas, plurals, verb forms, placeholder/mismatched examples and `pos` values |
+| `20261217190000_fix_remaining_examples.sql` | Replaces the old typo in 39 example sentences after the B-1/B-2/B-3 lemma renames |
 
 RLS policy shape for the content layer:
 
@@ -135,6 +138,14 @@ create policy "vocabulary_entries_select_all" on public.vocabulary_entries
 
 Row types are hand-maintained in `src/types/database.ts` — regenerate with
 `supabase gen types typescript` after future schema changes.
+
+The Part B content corrections live in the three migrations dated 2026-12-17:
+`20261217170000_backup_vocabulary_entries.sql` saves
+`vocabulary_entries_backup_20261217` (RLS on, no policies), and
+`20261217180000_fix_vocabulary_content.sql` plus
+`20261217190000_fix_remaining_examples.sql` apply id-keyed, lemma-guarded
+updates for corrupted lemmas, plurals, verb forms, examples and `pos` values.
+B-8 near-duplicates are left for a manual editorial pass.
 
 ---
 
