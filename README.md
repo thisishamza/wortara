@@ -126,6 +126,7 @@ Migrations live in `supabase/migrations/`:
 | `20261215120000_fix_corrupt_question_text.sql` | Repairs a row that stored a Swedish example sentence for the German word `null` |
 | `20261217170000_backup_vocabulary_entries.sql` | Copies `vocabulary_entries` to `vocabulary_entries_backup_20261217` before Part B content fixes |
 | `20261217180000_fix_vocabulary_content.sql` | Part B content corrections: corrupted lemmas, plurals, verb forms, placeholder/mismatched examples and `pos` values |
+| `20261217190000_fix_remaining_examples.sql` | Replaces the old typo in 39 example sentences after the B-1/B-2/B-3 lemma renames |
 
 RLS policy shape for the content layer:
 
