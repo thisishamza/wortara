@@ -1,6 +1,7 @@
 import { redirect } from "next/navigation";
 import { getUser } from "../../lib/auth/server";
 import { getPracticeCatalog } from "../../lib/practice/actions";
+import { getStudyPreferences } from "../../lib/learning/actions";
 import { listQuizAttempts, type QuizAttemptSummary } from "../../lib/quiz/actions";
 import { QuizSetup } from "../../components/quiz/quiz-setup";
 
@@ -13,9 +14,10 @@ export default async function QuizPage() {
   const user = await getUser();
   if (!user) redirect("/login");
 
-  const [catalogResult, attemptsResult] = await Promise.all([
+  const [catalogResult, attemptsResult, preferencesResult] = await Promise.all([
     getPracticeCatalog(),
     listQuizAttempts(8),
+    getStudyPreferences(),
   ]);
 
   if (!catalogResult.ok || !catalogResult.catalog) {
@@ -36,7 +38,12 @@ export default async function QuizPage() {
 
   return (
     <div className="container practice-page">
-      <QuizSetup catalog={catalogResult.catalog} />
+      <QuizSetup
+        catalog={catalogResult.catalog}
+        defaultLevel={
+          preferencesResult.ok ? preferencesResult.preferences?.currentCefrLevel : undefined
+        }
+      />
       <QuizHistory attempts={attemptsResult.attempts ?? []} />
     </div>
   );

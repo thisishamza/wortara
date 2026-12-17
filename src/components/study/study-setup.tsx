@@ -19,12 +19,16 @@ const WORD_COUNT_OPTIONS = [5, 10, 20, 30, 50];
 
 interface StudySetupProps {
   catalog: PracticeCatalog;
+  /** Learner's saved CEFR level (P0-1 onboarding/settings). */
+  defaultLevel?: string;
 }
 
-export function StudySetup({ catalog }: StudySetupProps) {
+export function StudySetup({ catalog, defaultLevel = "" }: StudySetupProps) {
   const router = useRouter();
 
-  const [level, setLevel] = useState("");
+  const [level, setLevel] = useState(() =>
+    catalog.levels.some((l) => l.value === defaultLevel) ? defaultLevel : "",
+  );
   const [bookId, setBookId] = useState("");
   const [chapterId, setChapterId] = useState("");
   const [limit, setLimit] = useState(5);

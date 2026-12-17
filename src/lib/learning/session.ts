@@ -27,6 +27,8 @@ export interface SessionCandidate {
 export interface PlanSessionInput {
   candidates: SessionCandidate[];
   newWordTarget: number;
+  /** Learner's saved CEFR level: new words at this level come first. */
+  currentLevel?: string | null;
   filters?: SessionFilters;
   now?: Date;
 }
@@ -61,9 +63,15 @@ function applyFilters(candidates: SessionCandidate[], filters?: SessionFilters):
  */
 const LEVEL_ORDER = ["A1", "A2", "B1", "B2", "C1"];
 
-function levelRank(level: string | null): number {
+function levelRank(level: string | null, currentLevel?: string | null): number {
   const idx = level ? LEVEL_ORDER.indexOf(level) : -1;
-  return idx === -1 ? LEVEL_ORDER.length : idx;
+  if (idx === -1) return LEVEL_ORDER.length * 10 + 1;
+  const currentIdx = currentLevel ? LEVEL_ORDER.indexOf(currentLevel) : -1;
+  if (currentIdx === -1) return idx;
+  if (idx === currentIdx) return 0;
+  // Lower levels (recovering foundations) before higher levels.
+  if (idx < currentIdx) return idx + 1;
+  return 100 + idx;
 }
 
 function byOldestDue(a: SessionCandidate, b: SessionCandidate): number {
@@ -107,13 +115,16 @@ export function planSession(input: PlanSessionInput): SessionPlan {
     (c) => c.progressStatus === null || c.progressStatus === "new",
   );
 
-  // Mixed-level ordering for new words: current level (highest count first),
-  // then lower levels, then higher levels — via rank distance from A2 default
-  // is not knowable here, so sort by level rank ascending (A1 recovery first)
-  // while keeping stable order within a level.
+  // Mixed-level ordering for new words: the learner's saved level first, then
+  // lower levels (A1 recovery) and higher levels, keeping stable order within
+  // a level. Without a saved level, sort by level rank ascending.
   const newWords = fresh
     .map((c, index) => ({ c, index }))
-    .sort((a, b) => levelRank(a.c.level) - levelRank(b.c.level) || a.index - b.index)
+    .sort(
+      (a, b) =>
+        levelRank(a.c.level, input.currentLevel) -
+          levelRank(b.c.level, input.currentLevel) || a.index - b.index,
+    )
     .map((x) => x.c);
 
   const reviewsDue = dueReviews.length + forgotten.length;

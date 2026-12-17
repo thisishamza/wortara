@@ -1,6 +1,7 @@
 import { redirect } from "next/navigation";
 import { getUser } from "../../lib/auth/server";
 import { getPracticeCatalog } from "../../lib/practice/actions";
+import { getStudyPreferences } from "../../lib/learning/actions";
 import { StudySetup } from "../../components/study/study-setup";
 
 export const dynamic = "force-dynamic";
@@ -13,7 +14,10 @@ export default async function StudyPage() {
   const user = await getUser();
   if (!user) redirect("/login");
 
-  const result = await getPracticeCatalog();
+  const [result, preferencesResult] = await Promise.all([
+    getPracticeCatalog(),
+    getStudyPreferences(),
+  ]);
 
   if (!result.ok || !result.catalog) {
     return (
@@ -33,7 +37,12 @@ export default async function StudyPage() {
 
   return (
     <div className="container practice-page">
-      <StudySetup catalog={result.catalog} />
+      <StudySetup
+        catalog={result.catalog}
+        defaultLevel={
+          preferencesResult.ok ? preferencesResult.preferences?.currentCefrLevel : undefined
+        }
+      />
     </div>
   );
 }

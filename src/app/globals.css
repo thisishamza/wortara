@@ -770,9 +770,9 @@ select.input::-ms-expand {
 
 .container {
   width: 100%;
-  max-width: 1040px;
+  max-width: 1200px;
   margin: 0 auto;
-  padding: 32px 20px 72px;
+  padding: 32px 24px 72px;
 }
 
 .stack {
@@ -835,9 +835,9 @@ select.input::-ms-expand {
 }
 
 .site-header-inner {
-  max-width: 1040px;
+  max-width: 1200px;
   margin: 0 auto;
-  padding: 10px 20px;
+  padding: 10px 24px;
   display: flex;
   align-items: center;
   gap: 16px;
@@ -931,39 +931,24 @@ select.input::-ms-expand {
 }
 
 .theme-toggle {
-  display: inline-flex;
-  align-items: center;
-  gap: 2px;
-  padding: 3px;
-  background: var(--muted);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-button);
-}
-
-.theme-toggle-btn {
-  width: 34px;
-  height: 36px;
-  border: 0;
-  border-radius: 7px;
-  background: transparent;
-  color: var(--muted-foreground);
+  width: 40px;
+  height: 40px;
+  flex: 0 0 auto;
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  background: var(--muted);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-button);
+  color: var(--muted-foreground);
   cursor: pointer;
   transition:
     background-color var(--duration-fast) var(--ease-clay),
     color var(--duration-fast) var(--ease-clay);
 }
 
-.theme-toggle-btn:hover {
+.theme-toggle:hover {
   color: var(--foreground);
-}
-
-.theme-toggle-btn[aria-pressed="true"] {
-  background: var(--card);
-  color: var(--primary-text);
-  box-shadow: var(--shadow-clay-sm);
 }
 
 main#main {
@@ -979,6 +964,16 @@ main#main {
   grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
   gap: 20px;
   align-items: stretch;
+}
+
+@media (min-width: 1200px) {
+  .dash-bento {
+    gap: 24px;
+  }
+
+  .practice-grid {
+    gap: 24px;
+  }
 }
 
 .session-panel,
@@ -3005,7 +3000,7 @@ main#main {
 
 @media (max-width: 900px) {
   .dash-bento {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .metrics-grid {
@@ -3137,7 +3132,7 @@ main#main {
   .complete-metrics,
   .mode-grid,
   .auth-samples {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .entry-row {
@@ -3181,6 +3176,15 @@ main#main {
   .dist-breakdown-list,
   .dist-breakdown-list--three {
     grid-template-columns: 1fr;
+  }
+
+  .streak-week {
+    gap: 4px;
+  }
+
+  .streak-day {
+    flex: 1;
+    min-width: 0;
   }
 }
 
