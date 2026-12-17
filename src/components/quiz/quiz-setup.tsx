@@ -24,12 +24,16 @@ import {
 
 interface QuizSetupProps {
   catalog: PracticeCatalog;
+  /** Learner's saved CEFR level (P0-1 onboarding/settings). */
+  defaultLevel?: string;
 }
 
-export function QuizSetup({ catalog }: QuizSetupProps) {
+export function QuizSetup({ catalog, defaultLevel = "" }: QuizSetupProps) {
   const router = useRouter();
 
-  const [level, setLevel] = useState("");
+  const [level, setLevel] = useState(() =>
+    catalog.levels.some((l) => l.value === defaultLevel) ? defaultLevel : "",
+  );
   const [bookId, setBookId] = useState("");
   const [chapterId, setChapterId] = useState("");
   const [count, setCount] = useState(QUIZ_COUNT_DEFAULT);

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { redirect } from "next/navigation";
 import { getUser } from "../../lib/auth/server";
 import { getDashboardData, getProgressViewData } from "../../lib/learning/actions";
 import { lastNDays } from "../../lib/dates/dates";
@@ -71,6 +72,9 @@ export default async function DashboardPage() {
   }
 
   const { data } = result;
+  if (!data.hasPreferences) {
+    redirect("/onboarding");
+  }
   const newToday = data.today?.newWordsIntroduced ?? 0;
   const goalPercent =
     data.dailyNewTarget > 0
@@ -122,13 +126,21 @@ export default async function DashboardPage() {
   return (
     <div className="container stack" style={{ gap: 28 }}>
       <header className="editorial-header">
-        <h1>Dashboard</h1>
+        <div className="row">
+          <h1>Dashboard</h1>
+          <Link className="btn btn-secondary" href="/settings">
+            Settings
+          </Link>
+        </div>
         <p className="muted">
           {data.activeSession
             ? "You have a session in progress."
             : hasWork
               ? "Here's what is waiting for you today."
               : "You're all caught up for today."}
+        </p>
+        <p className="hint">
+          Level {data.currentCefrLevel} · {data.dailyNewTarget} new words per day
         </p>
       </header>
 

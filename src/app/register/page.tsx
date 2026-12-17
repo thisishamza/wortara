@@ -39,7 +39,7 @@ export default function RegisterScreen() {
                 setNotice("Account created — check your email to confirm your address, then log in.");
               } else {
                 // Session issued directly (email confirmation disabled).
-                window.location.assign("/dashboard");
+                window.location.assign("/onboarding");
               }
             } else {
               setError(result.error ?? "Could not create account.");

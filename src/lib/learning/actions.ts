@@ -33,6 +33,13 @@ import {
   type DimensionScores,
 } from "./mastery";
 import { planSession, type SessionCandidate } from "./session";
+import {
+  CEFR_LEVEL_OPTIONS,
+  DAILY_GOAL_OPTIONS,
+  DEFAULT_STUDY_PREFERENCES,
+  isValidTimeZone,
+  type StudyPreferences,
+} from "./preferences";
 import { computeStreaks, isDailyGoalCompleted, localDateInTimeZone } from "./streak";
 import type { ExerciseType, FSRSRatingName, ItemKind, SessionFilters } from "./types";
 
@@ -235,6 +242,7 @@ export async function startDailySession(
   const plan = planSession({
     candidates,
     newWordTarget: newTarget,
+    currentLevel: prefs?.current_cefr_level ?? null,
     filters,
   });
 
@@ -921,6 +929,8 @@ interface ActivityRow {
 interface LearnerSnapshot {
   timezone: string;
   dailyNewTarget: number;
+  currentCefrLevel: string;
+  hasPreferences: boolean;
   today: string;
   recentActivity: ActivityRow[];
   activityDays: string[];
@@ -943,7 +953,7 @@ async function loadLearnerSnapshot(
     await Promise.all([
       supabase
         .from("study_preferences")
-        .select("daily_new_words_target, timezone")
+        .select("daily_new_words_target, timezone, current_cefr_level")
         .eq("user_id", userId)
         .maybeSingle(),
       supabase
@@ -994,6 +1004,8 @@ async function loadLearnerSnapshot(
     snapshot: {
       timezone,
       dailyNewTarget: prefsRes.data?.daily_new_words_target ?? 10,
+      currentCefrLevel: prefsRes.data?.current_cefr_level ?? DEFAULT_STUDY_PREFERENCES.currentCefrLevel,
+      hasPreferences: prefsRes.data !== null,
       today,
       recentActivity: (activityRes.data ?? []) as ActivityRow[],
       activityDays,
@@ -1022,6 +1034,9 @@ function weakEntryIds(progressRows: ProgressRow[], fsrsRows: FsrsRow[]): Set<str
 
 export interface DashboardData {
   timezone: string;
+  dailyNewTarget: number;
+  currentCefrLevel: string;
+  hasPreferences: boolean;
   today: {
     date: string;
     reviewsCompleted: number;
@@ -1040,7 +1055,6 @@ export interface DashboardData {
     mastered: number;
     weak: number;
   };
-  dailyNewTarget: number;
 }
 
 export async function getDashboardData(): Promise<{ ok: boolean; error?: string; data?: DashboardData }> {
@@ -1122,6 +1136,9 @@ export async function getDashboardData(): Promise<{ ok: boolean; error?: string;
 
   const data: DashboardData = {
     timezone: snapshot.timezone,
+    dailyNewTarget: snapshot.dailyNewTarget,
+    currentCefrLevel: snapshot.currentCefrLevel,
+    hasPreferences: snapshot.hasPreferences,
     today: activity
       ? {
           date: activity.activity_date,
@@ -1146,10 +1163,84 @@ export async function getDashboardData(): Promise<{ ok: boolean; error?: string;
         (p) => !p.mastered && weakIds.has(p.vocabulary_entry_id),
       ).length,
     },
-    dailyNewTarget: snapshot.dailyNewTarget,
   };
 
   return { ok: true, data };
+}
+
+// ---------------------------------------------------------------------------
+// Study preferences (onboarding + settings)
+// ---------------------------------------------------------------------------
+
+export async function getStudyPreferences(): Promise<{
+  ok: boolean;
+  error?: string;
+  preferences?: StudyPreferences;
+}> {
+  const auth = await requireUserId();
+  if (auth.error) return { ok: false, error: auth.error };
+  const supabase = await createClient();
+
+  const { data, error } = await supabase
+    .from("study_preferences")
+    .select("current_cefr_level, daily_new_words_target, timezone")
+    .eq("user_id", auth.userId!)
+    .maybeSingle();
+
+  if (error) return { ok: false, error: error.message };
+
+  if (!data) {
+    return { ok: true, preferences: { ...DEFAULT_STUDY_PREFERENCES } };
+  }
+
+  return {
+    ok: true,
+    preferences: {
+      currentCefrLevel: data.current_cefr_level,
+      dailyNewWordsTarget: data.daily_new_words_target,
+      timezone: data.timezone,
+      exists: true,
+    },
+  };
+}
+
+export async function saveStudyPreferences(input: {
+  level: string;
+  dailyNewWordsTarget: number;
+  timezone: string;
+}): Promise<{ ok: boolean; error?: string }> {
+  const auth = await requireUserId();
+  if (auth.error) return { ok: false, error: auth.error };
+  const supabase = await createClient();
+
+  const level = input.level.trim();
+  if (!(CEFR_LEVEL_OPTIONS as readonly string[]).includes(level)) {
+    return { ok: false, error: "Choose a level: A1 or A2." };
+  }
+  if (!(DAILY_GOAL_OPTIONS as readonly number[]).includes(input.dailyNewWordsTarget)) {
+    return { ok: false, error: "Choose 5, 10, 15 or 20 new words per day." };
+  }
+  const timezone = input.timezone.trim();
+  if (!isValidTimeZone(timezone)) {
+    return {
+      ok: false,
+      error: "Enter a valid timezone (for example Europe/Berlin).",
+    };
+  }
+
+  const { error } = await supabase.from("study_preferences").upsert(
+    {
+      user_id: auth.userId!,
+      current_cefr_level: level,
+      daily_new_words_target: input.dailyNewWordsTarget,
+      timezone,
+      updated_at: new Date().toISOString(),
+    },
+    { onConflict: "user_id" },
+  );
+
+  if (error) return { ok: false, error: error.message };
+  return { ok: true };
 }
 
 // ---------------------------------------------------------------------------
