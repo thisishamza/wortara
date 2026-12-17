@@ -246,7 +246,8 @@ type, and the persisted exercise type is the effective one.
 
 A study rating (`easy` → Easy, `known` → Good, `hard` → Hard, `review` →
 Again) is submitted through `rateStudyWord`, which writes the FSRS state,
-progress counters and (for new words) the daily activity, then the player
+progress counters and the daily activity (a card that had no progress row or
+was still `new` counts as a new word, otherwise as a review), then the player
 moves to the next card immediately.
 
 ### Quiz build and scoring

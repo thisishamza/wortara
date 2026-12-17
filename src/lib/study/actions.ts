@@ -252,6 +252,9 @@ export async function rateStudyWord(input: {
 
   // ---- 1. Scheduling + mastery state ----
   const { fsrsRow, progressRow, dimsRow } = await loadReviewState(supabase, userId, entry.id);
+  // Same rule as the daily session: an entry with no progress row, or still
+  // marked "new", counts as a new word; everything else counts as a review.
+  const isNewWord = !progressRow || progressRow.status === "new";
 
   // ---- 2. "Already correct today" must be measured before this rating is
   // written to review_history, otherwise the current row always matches. ----
@@ -330,12 +333,13 @@ export async function rateStudyWord(input: {
     return { ok: false, error: saveError ?? "Could not save the review." };
   }
 
-  // ---- 5. Daily activity: a study card counts as one reviewed word ----
+  // ---- 5. Daily activity: new cards count toward the new-word goal, the
+  // rest count as reviews ----
   const { error: bumpError } = await supabase.rpc("bump_daily_activity", {
     p_user_id: userId,
     p_activity_date: today,
-    p_new_words: 0,
-    p_reviews: 1,
+    p_new_words: isNewWord ? 1 : 0,
+    p_reviews: isNewWord ? 0 : 1,
     p_correct: correct ? 1 : 0,
     p_incorrect: correct ? 0 : 1,
     p_reviews_target: 0,

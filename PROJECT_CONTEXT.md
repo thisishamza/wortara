@@ -213,7 +213,8 @@ and `/session` behaves exactly as before.
 - Ratings map onto FSRS grades (`Easy→Easy`, `Know it→Good`, `Hard→Hard`,
   `Needs review→Again`) and go through the same `fsrs_states` +
   `review_history` + `daily_study_activity` writes as the daily session, with
-  `exercise_type = 'study_card'`. A study run therefore changes tomorrow's
+  `exercise_type = 'study_card'`. A card that had no progress row or was still
+  `new` counts as a new word in daily activity; other cards count as reviews. A study run therefore changes tomorrow's
   queue — that is intentional; the quiz does not.
 - **A flashcard rating advances immediately** to the next card (or the
   summary on the last card); there is no "Next word" step. Graded exercises
