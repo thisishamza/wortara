@@ -435,16 +435,6 @@ export function QuizRunner({ attemptId }: QuizRunnerProps) {
           Previous
         </button>
 
-        {question.options && !isLast ? (
-          <button
-            type="button"
-            className="btn btn-secondary"
-            onClick={() => goTo(index + 1)}
-          >
-            Skip
-          </button>
-        ) : null}
-
         {isLast ? (
           <button
             type="button"
@@ -454,7 +444,7 @@ export function QuizRunner({ attemptId }: QuizRunnerProps) {
           >
             {pending ? "Submitting…" : "Submit quiz"}
           </button>
-        ) : (
+        ) : question.options ? (
           <button
             type="button"
             className="btn btn-primary"
@@ -462,10 +452,10 @@ export function QuizRunner({ attemptId }: QuizRunnerProps) {
           >
             Next
           </button>
-        )}
+        ) : null}
       </div>
 
-      {answeredCount < total ? (
+      {isLast && answeredCount < total ? (
         <p className="hint quiz-hint">
           {total - answeredCount} {total - answeredCount === 1 ? "question" : "questions"} still
           unanswered — they will count as incorrect.
