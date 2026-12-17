@@ -94,6 +94,10 @@ export function StudySetup({ catalog, defaultLevel = "" }: StudySetupProps) {
       ? (catalog.levels.find((l) => l.value === level)?.wordCount ?? catalog.totalWords)
       : catalog.totalWords;
 
+  const hardWordsLabel = `${hardCount ?? 0} ${hardCount === 1 ? "word" : "words"}`;
+  const hardLimit = Math.min(limit, hardCount ?? 0);
+  const startCount = mode === "hard" ? hardLimit : limit;
+
   const start = () => {
     const params = new URLSearchParams();
     if (level) params.set("level", level);
@@ -171,7 +175,7 @@ export function StudySetup({ catalog, defaultLevel = "" }: StudySetupProps) {
         </div>
         <p className="hint">
           {mode === "hard"
-            ? `You will see up to ${Math.min(limit, hardCount ?? 0)} hard-to-recall cards (shuffled).`
+            ? `You will see up to ${hardLimit} hard-to-recall ${hardLimit === 1 ? "card" : "cards"} (shuffled).`
             : `You will see up to ${limit} cards: new words first, then due reviews, then learned words (shuffled in each group).`}
         </p>
       </section>
@@ -199,7 +203,7 @@ export function StudySetup({ catalog, defaultLevel = "" }: StudySetupProps) {
           >
             <span className="mode-title">
               Hard to recall only
-              {hardCount !== null ? ` (${hardCount} ${hardCount === 1 ? "word" : "words"})` : ""}
+              {hardCount !== null ? ` (${hardWordsLabel})` : ""}
             </span>
             <span className="muted mode-desc">
               Just the words you marked “Needs review” or struggled with.
@@ -221,7 +225,7 @@ export function StudySetup({ catalog, defaultLevel = "" }: StudySetupProps) {
           onClick={start}
           disabled={mode === "hard" && (hardCount === null || hardCount === 0)}
         >
-          Start studying {mode === "hard" ? Math.min(limit, hardCount ?? 0) : limit} words
+          Start studying {startCount} {startCount === 1 ? "word" : "words"}
         </button>
       </div>
     </div>
