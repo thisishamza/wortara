@@ -45,6 +45,7 @@ interface SessionView {
 interface Feedback {
   correct: boolean;
   correctAnswer: string | null;
+  userAnswer: string | null;
   explanation?: string;
 }
 
@@ -161,13 +162,15 @@ export function SessionPlayer({ sessionId }: { sessionId: string }) {
       }
 
       setPending(false);
+      const submittedAnswer = (givenAnswer ?? answer ?? "").trim();
       setFeedback({
         correct: result.correct ?? false,
         correctAnswer: result.correctAnswer ?? null,
+        userAnswer: submittedAnswer.length > 0 ? submittedAnswer : null,
         explanation: result.explanation,
       });
     },
-    [exercise, feedback, pending, session, loadNextItem],
+    [answer, exercise, feedback, pending, session, loadNextItem],
   );
 
   const next = useCallback(() => {
@@ -351,7 +354,6 @@ export function SessionPlayer({ sessionId }: { sessionId: string }) {
                 label={`Listen to ${entry.lemma}`}
                 variant="pill"
               />
-              <p className="hint">Listen and choose the matching word or meaning.</p>
             </div>
           ) : null}
 
@@ -506,7 +508,15 @@ export function SessionPlayer({ sessionId }: { sessionId: string }) {
           }`}
         >
           <h3>{feedback.correct ? "Correct" : "Not quite"}</h3>
-          {feedback.correctAnswer ? (
+          {feedback.userAnswer ? (
+            <p>
+              Your answer: <strong>{feedback.userAnswer}</strong>
+            </p>
+          ) : null}
+          {feedback.correctAnswer &&
+          (!feedback.correct ||
+            feedback.correctAnswer.trim().toLowerCase() !==
+              (feedback.userAnswer ?? "").toLowerCase()) ? (
             <p>
               Answer: <strong>{feedback.correctAnswer}</strong>
             </p>

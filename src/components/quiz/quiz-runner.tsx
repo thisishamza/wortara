@@ -276,6 +276,12 @@ export function QuizRunner({ attemptId }: QuizRunnerProps) {
                       </p>
                     ) : null}
 
+                    {item.contextTranslation ? (
+                      <p className="muted" style={{ fontSize: 13 }} lang="en">
+                        {item.contextTranslation}
+                      </p>
+                    ) : null}
+
                     {item.options && !item.correct ? (
                       <div className="quiz-review-chips">
                         {item.options.map((option) => {
@@ -376,6 +382,11 @@ export function QuizRunner({ attemptId }: QuizRunnerProps) {
         {question.context ? (
           <p className="muted quiz-context" lang={question.type === "article" ? "en" : "de"}>
             {question.context}
+          </p>
+        ) : null}
+        {question.contextTranslation ? (
+          <p className="muted quiz-context-translation" lang="en">
+            {question.contextTranslation}
           </p>
         ) : null}
 
