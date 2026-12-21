@@ -18,7 +18,9 @@ import {
   MASTERY_MIN_SESSIONS,
   ZERO_DIMENSIONS,
   dimensionsForExercise,
+  evaluateMastered,
   isMastered,
+  nextWeakFlag,
   overallScore,
   updateDimensionsForExercise,
   updateProgressCounters,
@@ -161,13 +163,98 @@ test("article dimension only updates via article exercise", () => {
 });
 
 test("progress counters reset consecutive on failure and gate sessions", () => {
-  const p1 = updateProgressCounters({ consecutiveCorrect: 2, sessionsSuccessful: 1 }, true, true);
+  const p1 = updateProgressCounters(
+    { consecutiveCorrect: 2, sessionsSuccessful: 1, lastSuccessDate: "2026-12-06" },
+    true,
+    "2026-12-07",
+  );
   assert.equal(p1.consecutiveCorrect, 3);
   assert.equal(p1.sessionsSuccessful, 2);
+  assert.equal(p1.lastSuccessDate, "2026-12-07");
 
-  const p2 = updateProgressCounters({ consecutiveCorrect: 3, sessionsSuccessful: 2 }, false, true);
+  // A second correct answer on the same day does not add a successful session.
+  const p1b = updateProgressCounters(p1, true, "2026-12-07");
+  assert.equal(p1b.consecutiveCorrect, 4);
+  assert.equal(p1b.sessionsSuccessful, 2);
+
+  const p2 = updateProgressCounters(p1, false, "2026-12-07");
   assert.equal(p2.consecutiveCorrect, 0);
   assert.equal(p2.sessionsSuccessful, 2); // failure does not add a successful session
+  assert.equal(p2.lastSuccessDate, "2026-12-07");
+});
+
+test("flashcards raise recognition and active recall", () => {
+  assert.deepEqual(dimensionsForExercise("flashcard"), ["recognition", "activeRecall"]);
+});
+
+test("weak flag: wrong or Hard sets it, two correct in a row clears it", () => {
+  assert.equal(
+    nextWeakFlag({ previousWeak: false, correct: false, consecutiveCorrect: 0, mastered: false }),
+    true,
+  );
+  assert.equal(
+    nextWeakFlag({ previousWeak: false, correct: true, hard: true, consecutiveCorrect: 1, mastered: false }),
+    true,
+  );
+  // One correct answer does not clear an existing flag.
+  assert.equal(
+    nextWeakFlag({ previousWeak: true, correct: true, consecutiveCorrect: 1, mastered: false }),
+    true,
+  );
+  // The second correct answer in a row clears it.
+  assert.equal(
+    nextWeakFlag({ previousWeak: true, correct: true, consecutiveCorrect: 2, mastered: false }),
+    false,
+  );
+  // A mastered word is never weak.
+  assert.equal(
+    nextWeakFlag({ previousWeak: true, correct: true, consecutiveCorrect: 5, mastered: true }),
+    false,
+  );
+});
+
+test("mastered words keep the badge through one miss", () => {
+  const masteredScores = {
+    recognition: 90,
+    activeRecall: 90,
+    articleKnowledge: 90,
+    contextualUsage: 90,
+  };
+  // One miss: consecutive resets to 0, scores fall by 30% on the tested dimension.
+  const afterMiss = updateDimensionsForExercise(masteredScores, "recognition", false);
+  assert.equal(
+    evaluateMastered({
+      scores: afterMiss,
+      pos: "noun",
+      sessionsSuccessful: 5,
+      consecutiveCorrect: 0,
+      wasMastered: true,
+    }),
+    true,
+  );
+  // Not mastered before: the strict gate still applies.
+  assert.equal(
+    evaluateMastered({
+      scores: afterMiss,
+      pos: "noun",
+      sessionsSuccessful: 5,
+      consecutiveCorrect: 0,
+      wasMastered: false,
+    }),
+    false,
+  );
+  // A second miss drops the overall score below the threshold and removes mastery.
+  const afterSecondMiss = updateDimensionsForExercise(afterMiss, "active_recall", false);
+  assert.equal(
+    evaluateMastered({
+      scores: updateDimensionsForExercise(afterSecondMiss, "article", false),
+      pos: "noun",
+      sessionsSuccessful: 5,
+      consecutiveCorrect: 0,
+      wasMastered: true,
+    }),
+    false,
+  );
 });
 
 // ---------------------------------------------------------------------------

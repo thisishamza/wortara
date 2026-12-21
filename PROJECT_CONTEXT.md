@@ -156,6 +156,9 @@ the unique index is per `(book, chapter, lemma)`.
   editorial pass. Update statements are id-keyed and lemma-guarded.
 - `20261217190000_fix_remaining_examples.sql` — replaces the old typo in 39
   example sentences after the B-1/B-2/B-3 lemma renames.
+- `20261221120000_learning_fixes.sql` — adds
+  `user_vocabulary_progress.weak` (stored weak flag, backfilled from the old
+  rule) and `last_success_date` (one successful session per calendar day).
 
 **Content correction scripts:** the Part B fixes are stored as migrations
 `20261217170000..20261217190000` (backup table, content corrections, remaining
@@ -207,6 +210,7 @@ the import tooling that used them no longer exists.
 | 2026-12-15 | Cleanup: removed seed/import scripts and their parsing libs, removed scratch tests, cleaned leftover DB data (M51 book, orphan entries, test account); quiz generator strictness + study auto-advance fixes; corrupted `null` row repaired via migration; README + this file rewritten |
 | 2026-12-17 | Refactor pass: shared action helpers + session UI components, timezone-aware day charts, header and study topbar UI fixes; `complete-flows` e2e spec added; shipped on branch `refactor/shared-helpers-and-ui-fixes` (PR #1) |
 | 2026-12-17 | Onboarding/settings (P0-1), study new-word counting (P0-2), dashboard/nav/study setup fixes (P1-3/P1-4/P1-5), detail badge/quiz/dashboard polish (P1-6/P1-7/P2-8); Part B content-fix migrations written, applied to the live project and spot-checked in the browser (B-8 left for editorial review) |
+| 2026-12-21 | Learning calculation fixes (audit I-1..I-16): stored weak flag + one rule everywhere, unified quiz/study/daily activity + goal + sessions counter, quiz-only words scheduled in daily sessions, wrong-only quiz words not introduced, quiz context question type, mastery hysteresis, completed-session progress, vocabulary weak badge/filter, study "not due yet" label; migration applied; progress page gets a 12-week streak calendar |
 
 ---
 

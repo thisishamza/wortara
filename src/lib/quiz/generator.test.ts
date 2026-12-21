@@ -219,9 +219,41 @@ test("mixed preferences rotate across the requested formats", () => {
   for (const question of questions) {
     byType.set(question.type, (byType.get(question.type) ?? 0) + 1);
   }
-  for (const type of QUIZ_TYPES) {
+  for (const type of ["de_en", "en_de", "article"] as const) {
     assert.ok((byType.get(type) ?? 0) > 0, `expected at least one ${type} question`);
   }
+});
+
+test("context questions fill the blank in the example sentence", () => {
+  const entries = [
+    entry({
+      id: "ctx1",
+      lemma: "Hund",
+      meaning: "dog",
+      article: "der",
+      pos: "noun",
+      exampleSentence: "Der Hund bellt laut.",
+    }),
+  ];
+  const { questions } = buildQuiz({
+    entries,
+    count: 1,
+    types: ["context"],
+    random: seededRandom(18),
+  });
+  assert.equal(questions.length, 1);
+  const question = questions[0]!;
+  assert.equal(question.type, "context");
+  assert.equal(question.prompt, "Complete the sentence:");
+  assert.equal(question.options, null);
+  assert.match(question.context ?? "", /_____/);
+  assert.equal(isQuizAnswerCorrect(question, "Hund"), true);
+  assert.equal(isQuizAnswerCorrect(question, "der Hund"), true);
+  assert.equal(isQuizAnswerCorrect(question, "Katze"), false);
+});
+
+test("all four quiz formats are selectable", () => {
+  assert.deepEqual([...QUIZ_TYPES], ["de_en", "en_de", "article", "context"]);
 });
 
 test("distractors come from the whole scope, not only the chosen questions", () => {

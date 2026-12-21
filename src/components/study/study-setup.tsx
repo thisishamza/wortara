@@ -176,7 +176,7 @@ export function StudySetup({ catalog, defaultLevel = "" }: StudySetupProps) {
         <p className="hint">
           {mode === "hard"
             ? `You will see up to ${hardLimit} hard-to-recall ${hardLimit === 1 ? "card" : "cards"} (shuffled).`
-            : `You will see up to ${limit} cards: new words first, then due reviews, then learned words (shuffled in each group).`}
+            : `You will see up to ${limit} cards: new words first, then due reviews, then learned words that are not due yet (shuffled in each group).`}
         </p>
       </section>
 
@@ -191,7 +191,7 @@ export function StudySetup({ catalog, defaultLevel = "" }: StudySetupProps) {
           >
             <span className="mode-title">Full scope</span>
             <span className="muted mode-desc">
-              New words first, then what is due, then everything already learned.
+              New words first, then what is due, then words that are not due yet.
             </span>
           </button>
           <button
@@ -206,13 +206,13 @@ export function StudySetup({ catalog, defaultLevel = "" }: StudySetupProps) {
               {hardCount !== null ? ` (${hardWordsLabel})` : ""}
             </span>
             <span className="muted mode-desc">
-              Just the words you marked “Needs review” or struggled with.
+              Just the words flagged weak (answered wrong or rated “Hard to recall”).
             </span>
           </button>
         </div>
         {hardCount === 0 ? (
           <p className="hint">
-            No hard-to-recall words in this scope yet. Study a few cards and mark the tricky ones
+            No weak words in this scope yet. Study a few cards and mark the tricky ones
             “Needs review” or “Hard to recall”.
           </p>
         ) : null}

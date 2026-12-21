@@ -34,6 +34,9 @@ export interface ProgressRow {
   introduced_at: string | null;
   consecutive_correct: number;
   sessions_successful: number;
+  mastered?: boolean;
+  weak?: boolean;
+  last_success_date?: string | null;
 }
 
 /** Map a learning_dimensions row onto the in-code score shape. */
@@ -99,6 +102,8 @@ export interface SaveReviewInput {
   nextScores: DimensionScores;
   counters: { consecutiveCorrect: number; sessionsSuccessful: number };
   mastered: boolean;
+  weak: boolean;
+  lastSuccessDate: string | null;
   now?: Date;
 }
 
@@ -121,6 +126,8 @@ export async function saveReview(
     nextScores,
     counters,
     mastered,
+    weak,
+    lastSuccessDate,
   } = input;
   const now = input.now ?? new Date();
   const nowIso = now.toISOString();
@@ -162,6 +169,8 @@ export async function saveReview(
     consecutive_correct: counters.consecutiveCorrect,
     sessions_successful: counters.sessionsSuccessful,
     mastered,
+    weak,
+    last_success_date: lastSuccessDate,
     last_practiced_at: nowIso,
     updated_at: nowIso,
   });

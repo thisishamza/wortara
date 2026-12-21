@@ -213,6 +213,9 @@ export function StudyRunner({ words, scopeLabel, mode, scopeQuery }: StudyRunner
           <div className="word-tags">
             {word.pos ? <span className="entry-pos">{word.pos}</span> : null}
             {word.level ? <span className="entry-level">{word.level}</span> : null}
+            {word.notDueYet ? (
+              <span className="badge badge-hard">Not due yet</span>
+            ) : null}
           </div>
         }
         ratings={STUDY_RATINGS.map((option) => ({
