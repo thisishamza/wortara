@@ -60,6 +60,7 @@ export interface QuizEntry {
   translation: string | null;
   pos: string | null;
   exampleSentence?: string | null;
+  exampleTranslation?: string | null;
 }
 
 export interface QuizQuestion {
@@ -77,6 +78,8 @@ export interface QuizQuestion {
   accepted: string[];
   /** Supporting line (example sentence, meaning, …) or null. */
   context: string | null;
+  /** English translation of the context, when one exists. */
+  contextTranslation: string | null;
 }
 
 export interface BuildQuizInput {
@@ -168,6 +171,7 @@ function buildDeEn(entry: QuizEntry, pool: QuizEntry[], random: () => number): Q
     answer: meaning,
     accepted: [meaning],
     context: entry.exampleSentence ?? null,
+    contextTranslation: null,
   };
 }
 
@@ -191,6 +195,7 @@ function buildEnDe(entry: QuizEntry): QuizQuestion | null {
     // English → German must not reveal the plural: it is extra grammar the
     // learner did not ask for and it visually crowds the answer field.
     context: null,
+    contextTranslation: null,
   };
 }
 
@@ -211,6 +216,7 @@ function buildArticle(entry: QuizEntry): QuizQuestion | null {
     answer: entry.article,
     accepted: [entry.article],
     context: meaning || null,
+    contextTranslation: null,
   };
 }
 
@@ -229,6 +235,7 @@ function buildContext(entry: QuizEntry): QuizQuestion | null {
     answer,
     accepted: forms,
     context: masked,
+    contextTranslation: entry.exampleTranslation?.trim() || null,
   };
 }
 

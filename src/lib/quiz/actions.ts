@@ -64,6 +64,7 @@ export interface PublicQuizQuestion {
   prompt: string;
   options: string[] | null;
   context: string | null;
+  contextTranslation: string | null;
 }
 
 export interface QuizReviewItem extends PublicQuizQuestion {
@@ -105,6 +106,7 @@ function sanitize(question: QuizQuestion): PublicQuizQuestion {
     prompt: question.prompt,
     options: question.options,
     context: question.context,
+    contextTranslation: question.contextTranslation ?? null,
   };
 }
 
@@ -128,6 +130,7 @@ interface QuizEntryRow {
   translation: string | null;
   pos: string | null;
   example_sentence: string | null;
+  example_translation: string | null;
 }
 
 type Ref = { title: string } | { title: string }[] | null;
@@ -356,7 +359,9 @@ export async function startQuiz(config: QuizConfig): Promise<{
   const entriesRes = await fetchAllRows<QuizEntryRow>((from, to) => {
     let query = supabase
       .from("vocabulary_entries")
-      .select("id, lemma, article, plural, meaning, translation, pos, example_sentence")
+      .select(
+        "id, lemma, article, plural, meaning, translation, pos, example_sentence, example_translation",
+      )
       .range(from, to);
     if (config.level) query = query.eq("level", config.level);
     if (config.bookId) query = query.eq("book_id", config.bookId);
@@ -375,6 +380,7 @@ export async function startQuiz(config: QuizConfig): Promise<{
       translation: row.translation,
       pos: row.pos,
       exampleSentence: row.example_sentence,
+      exampleTranslation: row.example_translation,
     })),
     count,
     types,
