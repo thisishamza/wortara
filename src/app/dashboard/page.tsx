@@ -76,18 +76,29 @@ export default async function DashboardPage() {
     redirect("/onboarding");
   }
   const newToday = data.today?.newWordsIntroduced ?? 0;
+  const goalNewTarget = data.goalNewTarget;
+  const goalReviewTarget = data.goalReviewTarget;
+  // One goal target everywhere: today's session plan, or the saved preference
+  // on a study-only day. Review-only days progress by reviews.
   const goalPercent =
-    data.dailyNewTarget > 0
-      ? Math.min(100, Math.round((newToday / data.dailyNewTarget) * 100))
-      : 0;
+    goalNewTarget > 0
+      ? Math.min(100, Math.round((newToday / goalNewTarget) * 100))
+      : goalReviewTarget > 0
+        ? Math.min(
+            100,
+            Math.round(((data.today?.reviewsCompleted ?? 0) / goalReviewTarget) * 100),
+          )
+        : data.today?.goalCompleted
+          ? 100
+          : 0;
 
   const goalDone = data.today?.goalCompleted ?? false;
-  const newGoalReached = data.dailyNewTarget > 0 && newToday >= data.dailyNewTarget;
-  const goalPanelComplete = goalDone || newGoalReached;
+  const newGoalReached = goalNewTarget > 0 && newToday >= goalNewTarget;
+  const goalPanelComplete = goalDone;
   const reviewsLeft = data.dueReviews + data.forgotten;
   const newRemaining = goalDone
     ? 0
-    : Math.min(Math.max(0, data.dailyNewTarget - newToday), data.newAvailable);
+    : Math.min(Math.max(0, goalNewTarget - newToday), data.newAvailable);
   const hasWork = reviewsLeft + newRemaining > 0;
 
   // Answers are counted from correct + incorrect so the three figures always
@@ -169,6 +180,29 @@ export default async function DashboardPage() {
                 </a>
               </div>
             </>
+          ) : data.todaySession?.status === "completed" ? (
+            <>
+              <div className="stack" style={{ gap: 4 }}>
+                <p className="hero-count">
+                  Today&apos;s session: {data.todaySession.answeredItems} of{" "}
+                  {data.todaySession.totalItems} completed
+                </p>
+                <p className="muted">
+                  {hasWork ? `${headline}. ${subline}` : "All caught up for today."}
+                </p>
+              </div>
+              <div className="session-cta">
+                {hasWork ? (
+                  <Link className="btn btn-primary" href="/session">
+                    Start another session
+                  </Link>
+                ) : (
+                  <Link className="btn btn-secondary" href="/study">
+                    Start a study run
+                  </Link>
+                )}
+              </div>
+            </>
           ) : (
             <>
               <div className="stack" style={{ gap: 4 }}>
@@ -193,17 +227,24 @@ export default async function DashboardPage() {
             <div className={`goal-panel stack${goalPanelComplete ? " is-complete" : ""}`} style={{ gap: 10 }}>
               <div className="row">
                 <span className="goal-heading">
-                  {newGoalReached ? (
+                  {goalNewTarget <= 0 ? (
+                    <>
+                      Review day{" "}
+                      <span className="muted">
+                        {data.today.reviewsCompleted} of {goalReviewTarget} reviews done
+                      </span>
+                    </>
+                  ) : newGoalReached ? (
                     <>
                       New-word goal reached{" "}
                       <span className="muted">
-                        {newToday} done · goal {data.dailyNewTarget}
+                        {newToday} done · goal {goalNewTarget}
                       </span>
                     </>
                   ) : (
                     <>
                       New words: <strong>{newToday}</strong>{" "}
-                      <span className="muted">/ {data.dailyNewTarget}</span>
+                      <span className="muted">/ {goalNewTarget}</span>
                     </>
                   )}
                 </span>

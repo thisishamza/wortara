@@ -2,11 +2,12 @@
 // Wortara — vocabulary quiz generator (pure)
 // ----------------------------------------------------------------------------
 // Builds a fixed-length quiz from a scoped slice of the shared vocabulary.
-// Three question formats exist today:
+// Four question formats exist today:
 //
 //   de_en    German → English multiple choice (4 options, unmarked)
 //   en_de    English → German typed recall
 //   article  choose der / die / das for a noun (blank before the lemma)
+//   context  complete the word in its example sentence (typed recall)
 //
 // Everything here is pure and deterministic given `random`, so the unit tests
 // can assert on it. Grammar quizzes will be a separate generator later —
@@ -17,22 +18,31 @@
 // server re-validates every submission against this data.
 // ============================================================================
 
-import { checkArticle, checkChoice, checkSpelling, isNoun } from "../learning/answer-check.ts";
+import {
+  checkArticle,
+  checkChoice,
+  checkSpelling,
+  isNoun,
+  maskWordInSentence,
+  sentenceAnswerForms,
+} from "../learning/answer-check.ts";
 
-export type QuizQuestionType = "de_en" | "en_de" | "article";
+export type QuizQuestionType = "de_en" | "en_de" | "article" | "context";
 
-export const QUIZ_TYPES: QuizQuestionType[] = ["de_en", "en_de", "article"];
+export const QUIZ_TYPES: QuizQuestionType[] = ["de_en", "en_de", "article", "context"];
 
 export const QUIZ_TYPE_LABELS: Record<QuizQuestionType, string> = {
   de_en: "German → English",
   en_de: "English → German",
   article: "Choose the article",
+  context: "Complete the sentence",
 };
 
 export const QUIZ_TYPE_HINTS: Record<QuizQuestionType, string> = {
   de_en: "Pick the right meaning",
   en_de: "Type the German word",
   article: "Choose der, die or das",
+  context: "Fill the blank in an example sentence",
 };
 
 /** Default quiz length; the learner can pick another from this list. */
@@ -113,6 +123,12 @@ function supportsType(type: QuizQuestionType, entry: QuizEntry): boolean {
       return Boolean(entry.lemma?.trim()) && Boolean(entry.meaning?.trim());
     case "article":
       return supportsArticle(entry);
+    case "context":
+      return Boolean(
+        entry.exampleSentence &&
+          entry.lemma &&
+          maskWordInSentence(entry.exampleSentence, entry.lemma),
+      );
     default:
       return false;
   }
@@ -198,6 +214,24 @@ function buildArticle(entry: QuizEntry): QuizQuestion | null {
   };
 }
 
+function buildContext(entry: QuizEntry): QuizQuestion | null {
+  const sentence = entry.exampleSentence;
+  if (!sentence || !entry.lemma) return null;
+  const masked = maskWordInSentence(sentence, entry.lemma);
+  if (!masked) return null;
+  const { answer, forms } = sentenceAnswerForms(sentence, entry.lemma, entry.article);
+  return {
+    id: "",
+    type: "context",
+    entryId: entry.id,
+    prompt: "Complete the sentence:",
+    options: null,
+    answer,
+    accepted: forms,
+    context: masked,
+  };
+}
+
 function buildByType(
   type: QuizQuestionType,
   entry: QuizEntry,
@@ -211,6 +245,8 @@ function buildByType(
       return buildEnDe(entry);
     case "article":
       return buildArticle(entry);
+    case "context":
+      return buildContext(entry);
     default:
       return null;
   }
@@ -281,6 +317,8 @@ export function isQuizAnswerCorrect(question: QuizQuestion, given: string): bool
       return question.accepted.some((candidate) => checkSpelling(value, candidate));
     case "article":
       return checkArticle(value, question.answer);
+    case "context":
+      return question.accepted.some((candidate) => checkSpelling(value, candidate));
     default:
       return false;
   }

@@ -112,7 +112,7 @@ export function QuizSetup({ catalog, defaultLevel = "" }: QuizSetupProps) {
         <h1>Vocabulary quiz</h1>
         <p className="muted">
           Choose your scope and question count, mixing German to English,
-           English to German, and article questions. Grammar quizzes will arrive later in a separate mode.         
+          English to German, article questions and example-sentence questions. Grammar quizzes will arrive later in a separate mode.
         </p>
       </header>
 
@@ -179,7 +179,7 @@ export function QuizSetup({ catalog, defaultLevel = "" }: QuizSetupProps) {
 
       <section className="surface stack" aria-labelledby="quiz-types-heading">
         <h2 id="quiz-types-heading">Question types</h2>
-        <div className="mode-grid mode-grid--three">
+        <div className="mode-grid mode-grid--four">
           {QUIZ_TYPES.map((type) => {
             const selected = types.includes(type);
             return (

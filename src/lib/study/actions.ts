@@ -21,13 +21,15 @@ import {
   saveReview,
 } from "../learning/review-store";
 import {
-  isMastered,
+  evaluateMastered,
+  nextWeakFlag,
   updateDimension,
   updateProgressCounters,
   type DimensionScores,
 } from "../learning/mastery";
 import { isNoun } from "../learning/answer-check";
 import { localDateInTimeZone } from "../learning/streak";
+import { recordDailyActivity } from "../learning/activity";
 import { isStudyRating, studyRatingOption, type StudyRating } from "./ratings";
 
 // ---------------------------------------------------------------------------
@@ -68,8 +70,10 @@ export interface StudyWord {
   isNew: boolean;
   /** FSRS says it is due for review right now. */
   isDue: boolean;
-  /** Flagged as hard to recall (lapsed, relearning, or last rated Again). */
+  /** Flagged weak (stored weak flag: answered wrong or rated "Hard to recall"). */
   isHard: boolean;
+  /** Introduced and the FSRS due date is still in the future. */
+  notDueYet: boolean;
 }
 
 export interface StudyWordsResult {
@@ -127,22 +131,20 @@ export async function getStudyWords(
       if (input.chapterId) query = query.eq("chapter_id", input.chapterId);
       return query;
     }),
-    fetchAllRows<{ vocabulary_entry_id: string; status: string }>((from, to) =>
+    fetchAllRows<{ vocabulary_entry_id: string; status: string; weak: boolean }>((from, to) =>
       supabase
         .from("user_vocabulary_progress")
-        .select("vocabulary_entry_id, status")
+        .select("vocabulary_entry_id, status, weak")
         .eq("user_id", userId)
         .range(from, to),
     ),
     fetchAllRows<{
       vocabulary_entry_id: string;
       due_at: string | null;
-      lapses: number;
-      last_rating: number | null;
     }>((from, to) =>
       supabase
         .from("fsrs_states")
-        .select("vocabulary_entry_id, due_at, lapses, last_rating")
+        .select("vocabulary_entry_id, due_at")
         .eq("user_id", userId)
         .range(from, to),
     ),
@@ -152,16 +154,16 @@ export async function getStudyWords(
   if (progressRes.error) return { ok: false, error: progressRes.error };
   if (fsrsRes.error) return { ok: false, error: fsrsRes.error };
 
-  const progressByEntry = new Map(progressRes.rows.map((p) => [p.vocabulary_entry_id, p.status]));
+  const progressByEntry = new Map(progressRes.rows.map((p) => [p.vocabulary_entry_id, p]));
   const fsrsByEntry = new Map(fsrsRes.rows.map((r) => [r.vocabulary_entry_id, r]));
   const now = Date.now();
 
   const words: StudyWord[] = entriesRes.rows.map((e) => {
-    const progressStatus = progressByEntry.get(e.id);
+    const progress = progressByEntry.get(e.id);
     const fsrs = fsrsByEntry.get(e.id);
-    const introduced = progressStatus !== undefined && progressStatus !== "new";
-    const lapses = fsrs?.lapses ?? 0;
-    const lastRating = fsrs?.last_rating ?? null;
+    const introduced = progress !== undefined && progress.status !== "new";
+    const dueAt = fsrs?.due_at ?? null;
+    const due = !dueAt || Date.parse(dueAt) <= now;
     return {
       id: e.id,
       lemma: e.lemma,
@@ -178,10 +180,9 @@ export async function getStudyWords(
       bookTitle: e.books?.title ?? null,
       chapterTitle: e.chapters?.title ?? null,
       isNew: !introduced,
-      isDue: Boolean(introduced && fsrs?.due_at && Date.parse(fsrs.due_at) <= now),
-      isHard:
-        introduced &&
-        (progressStatus === "relearning" || lapses > 0 || lastRating === 1),
+      isDue: Boolean(introduced && due),
+      isHard: Boolean(introduced && progress?.weak),
+      notDueYet: Boolean(introduced && !due),
     };
   });
 
@@ -203,12 +204,13 @@ export async function getStudyWords(
   }
 
   // Fresh words first (they are the introduction), then what is due now, then
-  // everything already learned — shuffled within each bucket so two runs over
-  // the same scope do not repeat the same order.
+  // words whose FSRS due date is still in the future (shown with a "not due
+  // yet" label so a manual study run can still reach them). Shuffled within
+  // each bucket so two runs over the same scope do not repeat the same order.
   const fresh = shuffle(words.filter((w) => w.isNew));
-  const due = shuffle(words.filter((w) => !w.isNew && w.isDue));
-  const learned = shuffle(words.filter((w) => !w.isNew && !w.isDue));
-  const ordered = [...fresh, ...due, ...learned].slice(0, limit);
+  const due = shuffle(words.filter((w) => w.isDue && !w.isNew));
+  const notDue = shuffle(words.filter((w) => w.notDueYet));
+  const ordered = [...fresh, ...due, ...notDue].slice(0, limit);
 
   if (ordered.length === 0) {
     return { ok: false, error: "No vocabulary matches this scope." };
@@ -229,7 +231,7 @@ export async function getStudyHardCount(
   const supabase = await createClient();
   const userId = auth.userId!;
 
-  const [entriesRes, progressRes, fsrsRes] = await Promise.all([
+  const [entriesRes, progressRes] = await Promise.all([
     fetchAllRows<{ id: string }>((from, to) => {
       let query = supabase.from("vocabulary_entries").select("id").range(from, to);
       if (input.level) query = query.eq("level", input.level);
@@ -237,21 +239,10 @@ export async function getStudyHardCount(
       if (input.chapterId) query = query.eq("chapter_id", input.chapterId);
       return query;
     }),
-    fetchAllRows<{ vocabulary_entry_id: string; status: string }>((from, to) =>
+    fetchAllRows<{ vocabulary_entry_id: string; status: string; weak: boolean }>((from, to) =>
       supabase
         .from("user_vocabulary_progress")
-        .select("vocabulary_entry_id, status")
-        .eq("user_id", userId)
-        .range(from, to),
-    ),
-    fetchAllRows<{
-      vocabulary_entry_id: string;
-      lapses: number;
-      last_rating: number | null;
-    }>((from, to) =>
-      supabase
-        .from("fsrs_states")
-        .select("vocabulary_entry_id, lapses, last_rating")
+        .select("vocabulary_entry_id, status, weak")
         .eq("user_id", userId)
         .range(from, to),
     ),
@@ -259,22 +250,15 @@ export async function getStudyHardCount(
 
   if (entriesRes.error) return { ok: false, error: entriesRes.error };
   if (progressRes.error) return { ok: false, error: progressRes.error };
-  if (fsrsRes.error) return { ok: false, error: fsrsRes.error };
 
-  const progressByEntry = new Map(progressRes.rows.map((p) => [p.vocabulary_entry_id, p.status]));
-  const fsrsByEntry = new Map(fsrsRes.rows.map((r) => [r.vocabulary_entry_id, r]));
+  const progressByEntry = new Map(progressRes.rows.map((p) => [p.vocabulary_entry_id, p]));
 
+  // Same stored weak flag as the dashboard and vocabulary list.
   let hardCount = 0;
   for (const entry of entriesRes.rows) {
-    const progressStatus = progressByEntry.get(entry.id);
-    const introduced = progressStatus !== undefined && progressStatus !== "new";
-    if (!introduced) continue;
-    const fsrs = fsrsByEntry.get(entry.id);
-    const lapses = fsrs?.lapses ?? 0;
-    const lastRating = fsrs?.last_rating ?? null;
-    if (progressStatus === "relearning" || lapses > 0 || lastRating === 1) {
-      hardCount += 1;
-    }
+    const progress = progressByEntry.get(entry.id);
+    if (!progress || progress.status === "new") continue;
+    if (progress.weak) hardCount += 1;
   }
 
   return { ok: true, hardCount };
@@ -319,8 +303,7 @@ export async function rateStudyWord(input: {
   // marked "new", counts as a new word; everything else counts as a review.
   const isNewWord = !progressRow || progressRow.status === "new";
 
-  // ---- 2. "Already correct today" must be measured before this rating is
-  // written to review_history, otherwise the current row always matches. ----
+  // ---- 2. Today in the learner's timezone (for counters + activity) ----
   const { data: prefs } = await supabase
     .from("study_preferences")
     .select("timezone")
@@ -328,20 +311,6 @@ export async function rateStudyWord(input: {
     .maybeSingle();
   const timezone = prefs?.timezone ?? "UTC";
   const today = localDateInTimeZone(new Date(), timezone);
-
-  const { data: lastCorrect } = await supabase
-    .from("review_history")
-    .select("reviewed_at")
-    .eq("user_id", userId)
-    .eq("vocabulary_entry_id", entry.id)
-    .eq("correctness", true)
-    .order("reviewed_at", { ascending: false })
-    .limit(1)
-    .maybeSingle();
-
-  const correctEarlierToday =
-    lastCorrect !== null &&
-    localDateInTimeZone(new Date(lastCorrect.reviewed_at), timezone) === today;
 
   // ---- 3. Mastery dimensions + progress counters ----
   const prevScores = dimensionScoresFromRow(dimsRow);
@@ -360,22 +329,34 @@ export async function rateStudyWord(input: {
     nextScores = updateDimension(nextScores, dimension, correct);
   }
 
+  // One definition for every mode: a successful session is a calendar day
+  // with at least one correct answer for the word.
   const counters = updateProgressCounters(
     {
       consecutiveCorrect: progressRow?.consecutive_correct ?? 0,
       sessionsSuccessful: progressRow?.sessions_successful ?? 0,
+      lastSuccessDate: progressRow?.last_success_date ?? null,
     },
     correct,
-    !correctEarlierToday,
+    today,
   );
 
-  const mastered = isMastered({
+  const mastered = evaluateMastered({
     scores: nextScores,
     pos: entry.pos,
     sessionsSuccessful: counters.sessionsSuccessful,
     consecutiveCorrect: counters.consecutiveCorrect,
     hasArticle: Boolean(entry.article),
     hasExample: Boolean(entry.example_sentence),
+    wasMastered: progressRow?.mastered ?? false,
+  });
+
+  const weak = nextWeakFlag({
+    previousWeak: progressRow?.weak ?? false,
+    correct,
+    hard: option.fsrs === "Hard",
+    consecutiveCorrect: counters.consecutiveCorrect,
+    mastered,
   });
 
   // ---- 4. Persist schedule, history, progress and dimensions ----
@@ -391,23 +372,22 @@ export async function rateStudyWord(input: {
     nextScores,
     counters,
     mastered,
+    weak,
+    lastSuccessDate: counters.lastSuccessDate,
   });
   if (saveError || !nextCard) {
     return { ok: false, error: saveError ?? "Could not save the review." };
   }
 
-  // ---- 5. Daily activity: new cards count toward the new-word goal, the
-  // rest count as reviews ----
-  const { error: bumpError } = await supabase.rpc("bump_daily_activity", {
-    p_user_id: userId,
-    p_activity_date: today,
-    p_new_words: isNewWord ? 1 : 0,
-    p_reviews: isNewWord ? 0 : 1,
-    p_correct: correct ? 1 : 0,
-    p_incorrect: correct ? 0 : 1,
-    p_reviews_target: 0,
+  // ---- 5. Daily activity + goal (shared write path): new cards count toward
+  // the new-word goal, the rest count as reviews ----
+  const activityError = await recordDailyActivity(supabase, userId, timezone, {
+    newWords: isNewWord ? 1 : 0,
+    reviews: isNewWord ? 0 : 1,
+    correct: correct ? 1 : 0,
+    incorrect: correct ? 0 : 1,
   });
-  if (bumpError) return { ok: false, error: bumpError.message };
+  if (activityError) return { ok: false, error: activityError };
 
   return {
     ok: true,

@@ -15,13 +15,17 @@
 // gradually and require repeated success across sessions.
 //
 // Mastery gate (all required):
-//   - weighted overall score >= 85, renormalised over the dimensions the word
+//   - weighted overall score >= 80, renormalised over the dimensions the word
 //     can actually exercise (a noun without a stored article cannot earn
 //     article knowledge; a word without an example sentence cannot earn
 //     contextual usage, so those slots are excluded rather than left at 0)
-//   - sessions_successful >= 3 (distinct sessions with a correct answer)
+//   - sessions_successful >= 3 (distinct days with a correct answer)
 //   - every applicable dimension >= 70
 //   - consecutive correct answers >= 2
+//
+// Hysteresis for an already-mastered word: one miss does not remove the
+// badge. It is removed only when the weighted overall score drops below 80
+// (see evaluateMastered).
 //
 // Mastery is INDEPENDENT of FSRS scheduling (which lives in fsrs_states).
 // The overall score is supplementary; the UI shows dimensions separately.
@@ -30,7 +34,7 @@
 import { isNoun } from "./answer-check.ts";
 
 export const MASTERY_ALPHA = 0.3;
-export const MASTERY_OVERALL_THRESHOLD = 85;
+export const MASTERY_OVERALL_THRESHOLD = 80;
 export const MASTERY_MIN_SESSIONS = 3;
 export const MASTERY_MIN_DIMENSION = 70;
 export const MASTERY_MIN_CONSECUTIVE = 2;
@@ -64,9 +68,10 @@ export function dimensionsForExercise(
     case "sentence":
       return ["contextualUsage"];
     case "flashcard":
-      // Self-rated flashcards count toward active recall (production of the
-      // meaning from memory) — recognition alone is too weak a signal.
-      return ["activeRecall"];
+      // A flashcard asks the learner to recall the meaning from the word
+      // (recognition) and produce it from memory (active recall). Raising
+      // both keeps new daily words progressing toward mastery.
+      return ["recognition", "activeRecall"];
     default:
       return [];
   }
@@ -190,19 +195,81 @@ export function isMastered(input: MasteryInput): boolean {
 }
 
 /**
+ * Mastery gate with hysteresis for words that are already mastered.
+ *
+ * - Not mastered yet: must pass the full gate (`isMastered`).
+ * - Already mastered: the badge survives a single miss. The consecutive and
+ *   per-dimension checks are paused; the badge is lost only when the weighted
+ *   overall score falls below the threshold.
+ */
+export function evaluateMastered(
+  input: MasteryInput & { wasMastered?: boolean },
+): boolean {
+  if (isMastered(input)) return true;
+  if (!input.wasMastered) return false;
+
+  const noun = isNoun(input.pos);
+  const hasArticle = noun && (input.hasArticle ?? true);
+  const hasExample = input.hasExample ?? true;
+  const overall = applicableOverallScore(input.scores, noun, hasArticle, hasExample);
+  if (overall < MASTERY_OVERALL_THRESHOLD) return false;
+  return input.sessionsSuccessful >= MASTERY_MIN_SESSIONS;
+}
+
+/**
  * Update progress counters after an answered item.
- * sessions_successful increments once per session in which the learner got
- * the word right at least once (caller passes hasCorrectInSessionBefore).
+ *
+ * `sessionsSuccessful` increments at most once per local calendar day (the
+ * same rule for daily sessions, study cards and quizzes), tracked by
+ * `lastSuccessDate`. A correct answer on a new day adds one session; a
+ * second correct answer on the same day does not.
  */
 export function updateProgressCounters(
-  previous: { consecutiveCorrect: number; sessionsSuccessful: number },
+  previous: {
+    consecutiveCorrect: number;
+    sessionsSuccessful: number;
+    lastSuccessDate?: string | null;
+  },
   correct: boolean,
-  firstCorrectInSession: boolean,
-): { consecutiveCorrect: number; sessionsSuccessful: number } {
+  today: string,
+): {
+  consecutiveCorrect: number;
+  sessionsSuccessful: number;
+  lastSuccessDate: string | null;
+} {
+  const previousSuccessDate = previous.lastSuccessDate ?? null;
   const consecutiveCorrect = correct ? previous.consecutiveCorrect + 1 : 0;
   const sessionsSuccessful =
-    correct && firstCorrectInSession
+    correct && previousSuccessDate !== today
       ? previous.sessionsSuccessful + 1
       : previous.sessionsSuccessful;
-  return { consecutiveCorrect, sessionsSuccessful };
+  return {
+    consecutiveCorrect,
+    sessionsSuccessful,
+    lastSuccessDate: correct ? today : previousSuccessDate,
+  };
+}
+
+/**
+ * Next value of the stored weak flag (one rule for every surface).
+ *
+ * - A wrong answer, or a "Hard to recall" rating, flags the word weak.
+ * - A normal correct answer clears the flag only after two correct answers in
+ *   a row, so one lucky recall does not hide a weak word.
+ * - A mastered word is never weak.
+ */
+export function nextWeakFlag(input: {
+  previousWeak: boolean;
+  correct: boolean;
+  /** True when the rating was "Hard" / "Hard to recall". */
+  hard?: boolean;
+  /** Consecutive correct answers after this answer. */
+  consecutiveCorrect: number;
+  mastered: boolean;
+}): boolean {
+  if (input.mastered) return false;
+  if (!input.correct) return true;
+  if (input.hard) return true;
+  if (input.consecutiveCorrect >= 2) return false;
+  return input.previousWeak;
 }

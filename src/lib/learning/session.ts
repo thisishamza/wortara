@@ -100,14 +100,16 @@ export function planSession(input: PlanSessionInput): SessionPlan {
 
   const forgottenIds = new Set(forgotten.map((c) => c.vocabularyEntryId));
 
+  // Introduced words with no FSRS row yet (for example words introduced only
+  // through a quiz) have no due date; they count as due now so they enter the
+  // daily schedule instead of disappearing from it.
   const dueReviews = filtered
     .filter(
       (c) =>
         c.progressStatus !== null &&
         c.progressStatus !== "new" &&
         !forgottenIds.has(c.vocabularyEntryId) &&
-        c.dueAt !== null &&
-        Date.parse(c.dueAt) <= now.getTime(),
+        (c.dueAt === null || Date.parse(c.dueAt) <= now.getTime()),
     )
     .sort(byOldestDue);
 

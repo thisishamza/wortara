@@ -66,6 +66,15 @@
   --chart-reviews: #2dab9f;
   --dist-new: #dce7e4;
 
+  /* Streak calendar heat levels (GitHub-style green scale) */
+  --cal-empty: #e8eeed;
+  --cal-l1: #9be9a8;
+  --cal-l2: #40c463;
+  --cal-l3: #30a14e;
+  --cal-l4: #216e39;
+  --cal-goal: #0f2422;
+  --cal-today: #0f766e;
+
   /* ---- Semantic roles (components use these, never raw colours) ---- */
   --background: var(--color-background);
   --foreground: var(--color-foreground);
@@ -145,6 +154,14 @@
   --chart-new: #5eead4;
   --chart-reviews: #1f8f84;
   --dist-new: #2f4a47;
+
+  --cal-empty: #1d3230;
+  --cal-l1: #0e4429;
+  --cal-l2: #006d32;
+  --cal-l3: #26a641;
+  --cal-l4: #39d353;
+  --cal-goal: #e7f3f1;
+  --cal-today: #5eead4;
 
   --shadow-clay-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
   --shadow-md: 0 2px 6px rgba(0, 0, 0, 0.4), 0 10px 24px -10px rgba(0, 0, 0, 0.55);
@@ -742,7 +759,8 @@ select.input::-ms-expand {
   color: var(--primary-text);
 }
 
-.badge-hard {
+.badge-hard,
+.badge-weak {
   background: rgba(217, 119, 6, 0.12);
   color: var(--warning-text);
   border: 1px solid rgba(217, 119, 6, 0.4);
@@ -1085,6 +1103,176 @@ main#main {
 .streak-panel .streak-sub {
   margin-top: auto;
   font-size: 14px;
+}
+
+/* Progress page: year streak calendar (GitHub style) */
+.streak-calendar-wrap {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 4px 2px 6px;
+  scrollbar-width: thin;
+  -webkit-overflow-scrolling: touch;
+}
+
+.streak-calendar {
+  display: grid;
+  grid-template-columns: auto auto;
+  grid-template-areas:
+    "corner months"
+    "weekdays grid";
+  column-gap: 8px;
+  row-gap: 6px;
+  width: max-content;
+}
+
+.cal-months {
+  grid-area: months;
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 12px;
+  column-gap: 4px;
+  height: 16px;
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 16px;
+  color: var(--muted-foreground);
+  white-space: nowrap;
+}
+
+.cal-weekdays {
+  grid-area: weekdays;
+  display: grid;
+  grid-template-rows: repeat(7, 12px);
+  row-gap: 4px;
+  width: 30px;
+  font-size: 11px;
+  line-height: 12px;
+  text-align: right;
+  color: var(--muted-foreground);
+}
+
+.cal-grid {
+  grid-area: grid;
+  display: grid;
+  grid-template-rows: repeat(7, 12px);
+  grid-auto-flow: column;
+  grid-auto-columns: 12px;
+  gap: 4px;
+}
+
+.cal-cell {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  padding: 0;
+  border: 0;
+  border-radius: 3px;
+  background: var(--cal-empty);
+  flex: none;
+  transition: outline-color var(--duration-fast) var(--ease-clay);
+}
+
+.cal-cell--blank {
+  visibility: hidden;
+}
+
+.cal-cell--l0 {
+  background: var(--cal-empty);
+}
+
+.cal-cell--l1 {
+  background: var(--cal-l1);
+}
+
+.cal-cell--l2 {
+  background: var(--cal-l2);
+}
+
+.cal-cell--l3 {
+  background: var(--cal-l3);
+}
+
+.cal-cell--l4 {
+  background: var(--cal-l4);
+}
+
+.cal-grid .cal-cell:not(.cal-cell--blank) {
+  cursor: default;
+}
+
+.cal-grid .cal-cell:not(.cal-cell--blank):hover {
+  outline: 1px solid var(--muted-foreground);
+  outline-offset: 1px;
+}
+
+.cal-cell.is-goal {
+  box-shadow: 0 0 0 1.5px var(--cal-goal);
+}
+
+.cal-cell.is-today {
+  outline: 1px solid var(--cal-today);
+  outline-offset: 2px;
+}
+
+/* Hover tooltip: fixed position so the scroll container cannot clip it. */
+.cal-tooltip {
+  position: fixed;
+  z-index: 60;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  padding: 7px 10px;
+  border-radius: var(--radius-sm);
+  background: var(--cal-goal);
+  color: var(--background);
+  box-shadow: var(--shadow-clay);
+  font-size: 12px;
+  line-height: 1.4;
+  white-space: nowrap;
+  pointer-events: none;
+  transform: translate(-50%, -100%);
+  margin-top: -10px;
+}
+
+.cal-tooltip.is-below {
+  transform: translate(-50%, 0);
+  margin-top: 10px;
+}
+
+.cal-tooltip-date {
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.cal-tooltip-detail {
+  color: var(--background);
+  opacity: 0.75;
+  font-variant-numeric: tabular-nums;
+}
+
+.cal-legend {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--muted-foreground);
+}
+
+.cal-legend .cal-cell {
+  width: 12px;
+  height: 12px;
+}
+
+.cal-legend-goal {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: 14px;
+}
+
+.cal-legend-goal .cal-cell {
+  margin: 1px 2px;
 }
 
 /* Study / Quiz cards */
@@ -2416,6 +2604,10 @@ main#main {
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
+.mode-grid--four {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
 .mode-card {
   display: flex;
   flex-direction: column;
@@ -3017,7 +3209,8 @@ main#main {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .mode-grid--three {
+  .mode-grid--three,
+  .mode-grid--four {
     grid-template-columns: 1fr;
   }
 }

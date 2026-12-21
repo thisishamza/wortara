@@ -9,7 +9,10 @@
 // ============================================================================
 
 import { useCallback, useEffect, useState } from "react";
-import { listVocabularyEntries } from "../../lib/vocabulary/actions";
+import {
+  listVocabularyEntries,
+  type VocabularyUserState,
+} from "../../lib/vocabulary/actions";
 import type { VocabularyEntry } from "../../types/database";
 import { FilterSelect, type FilterOption } from "../ui/filter-select";
 
@@ -33,6 +36,19 @@ const POS_OPTIONS: FilterOption[] = [
   { value: "other", label: "Other" },
 ];
 
+const STATUS_OPTIONS: FilterOption[] = [
+  { value: "", label: "All words" },
+  { value: "weak", label: "Weak" },
+  { value: "learning", label: "Learning" },
+  { value: "mastered", label: "Mastered" },
+];
+
+const STATUS_LABELS: Record<VocabularyUserState, string> = {
+  weak: "Weak",
+  learning: "Learning",
+  mastered: "Mastered",
+};
+
 interface VocabularyListProps {
   initialLevel?: string;
   initialPos?: string;
@@ -44,6 +60,7 @@ interface VocabularyListProps {
 interface ListState {
   entries: VocabularyEntry[];
   count?: number;
+  states?: Record<string, VocabularyUserState>;
   error?: string;
 }
 
@@ -81,6 +98,7 @@ export function VocabularyList({
   const [bookId, setBookId] = useState(initialBookId ?? "");
   const [chapterId, setChapterId] = useState(initialChapterId ?? "");
   const [search, setSearch] = useState(initialSearch ?? "");
+  const [status, setStatus] = useState<VocabularyUserState | "">("");
   const [state, setState] = useState<ListState>({ entries: [] });
   const [loading, setLoading] = useState(false);
   const [offset, setOffset] = useState(0);
@@ -94,12 +112,18 @@ export function VocabularyList({
       bookId: bookId || undefined,
       chapterId: chapterId || undefined,
       search: search || undefined,
+      status: status || undefined,
       limit,
       offset,
     });
-    setState({ entries: result.entries ?? [], count: result.count, error: result.error });
+    setState({
+      entries: result.entries ?? [],
+      count: result.count,
+      states: result.states,
+      error: result.error,
+    });
     setLoading(false);
-  }, [level, pos, bookId, chapterId, search, offset, limit]);
+  }, [level, pos, bookId, chapterId, search, status, offset, limit]);
 
   useEffect(() => {
     void load();
@@ -108,7 +132,7 @@ export function VocabularyList({
   const total = state.count ?? 0;
   const page = Math.floor(offset / limit) + 1;
   const totalPages = Math.max(1, Math.ceil(total / limit));
-  const hasFilters = Boolean(level || pos || bookId || chapterId || search);
+  const hasFilters = Boolean(level || pos || bookId || chapterId || search || status);
 
   if (state.error) {
     return (
@@ -122,6 +146,7 @@ export function VocabularyList({
     setSearch("");
     setLevel("");
     setPos("");
+    setStatus("");
     setBookId("");
     setChapterId("");
     setOffset(0);
@@ -195,6 +220,17 @@ export function VocabularyList({
                 setOffset(0);
               }}
             />
+
+            <FilterSelect
+              id="vocab-status"
+              label="My status"
+              value={status}
+              options={STATUS_OPTIONS}
+              onChange={(nextStatus) => {
+                setStatus(nextStatus as VocabularyUserState | "");
+                setOffset(0);
+              }}
+            />
           </div>
         </div>
         {state.entries.length === 0 ? (
@@ -238,6 +274,13 @@ export function VocabularyList({
                   <span className="entry-side">
                     {entry.pos ? (
                       <span className="entry-pos">{formatPos(entry.pos)}</span>
+                    ) : null}
+                    {state.states?.[entry.id] ? (
+                      <span
+                        className={`badge entry-state badge-${state.states[entry.id]}`}
+                      >
+                        {STATUS_LABELS[state.states[entry.id]]}
+                      </span>
                     ) : null}
                     {entry.level ? (
                       <span className="badge badge-goal entry-level">{entry.level}</span>

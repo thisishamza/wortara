@@ -2,6 +2,7 @@ import Link from "next/link";
 import { getUser } from "../../lib/auth/server";
 import { getProgressViewData } from "../../lib/learning/actions";
 import { lastNDays } from "../../lib/dates/dates";
+import { StreakCalendar } from "../../components/progress/streak-calendar";
 
 export const dynamic = "force-dynamic";
 
@@ -111,7 +112,7 @@ export default async function ProgressPage() {
     );
   }
 
-  const { recentDays, masteryBreakdown } = result.data;
+  const { recentDays, masteryBreakdown, streak, calendarDays } = result.data;
 
   /* ---- 30-day totals ---- */
   const activeDays = recentDays.length;
@@ -131,6 +132,103 @@ export default async function ProgressPage() {
     data: byDate.get(d.iso) ?? null,
   }));
   const chartMax = Math.max(1, ...days30.map((d) => (d.data?.newWords ?? 0) + (d.data?.reviews ?? 0)));
+
+  /* ---- Streak calendar: last 53 weeks (371 days), Mon → Sun rows, GitHub style ---- */
+  const weekdayIndex = (iso: string): number => {
+    const jsDay = new Date(`${iso}T12:00:00Z`).getUTCDay(); // 0 = Sunday
+    return (jsDay + 6) % 7; // 0 = Monday
+  };
+  const monthLabelsShort = [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov",
+    "Dec",
+  ];
+  type CalendarCell = {
+    iso: string;
+    dayNumber: number;
+    active: boolean;
+    goalCompleted: boolean;
+    answers: number;
+    newWords: number;
+    reviews: number;
+    isToday: boolean;
+    level: 0 | 1 | 2 | 3 | 4;
+  };
+  const calendarCells: Array<CalendarCell | null> = [];
+  const firstCalendarDay = calendarDays[0];
+  if (firstCalendarDay) {
+    for (let i = 0; i < weekdayIndex(firstCalendarDay.date); i++) calendarCells.push(null);
+  }
+  const lastCalendarDate = calendarDays[calendarDays.length - 1]?.date ?? "";
+  for (const day of calendarDays) {
+    const answers = day.correct + day.incorrect;
+    const level: 0 | 1 | 2 | 3 | 4 =
+      answers === 0 ? 0 : answers >= 40 ? 4 : answers >= 20 ? 3 : answers >= 10 ? 2 : 1;
+    calendarCells.push({
+      iso: day.date,
+      dayNumber: Number(day.date.slice(8, 10)),
+      active: answers > 0,
+      goalCompleted: day.goalCompleted,
+      answers,
+      newWords: day.newWords,
+      reviews: day.reviews,
+      isToday: day.date === lastCalendarDate,
+      level,
+    });
+  }
+  while (calendarCells.length % 7 !== 0) calendarCells.push(null);
+
+  // Month labels: one above each week column that holds the 1st of a month.
+  // The first column labels its first visible day. Labels that would sit too
+  // close to the previous one are skipped, like GitHub does.
+  const weekCount = calendarCells.length / 7;
+  const monthLabels: Array<{ week: number; label: string }> = [];
+  let lastLabelWeek = -10;
+  for (let week = 0; week < weekCount; week++) {
+    const days = calendarCells.slice(week * 7, week * 7 + 7);
+    const first = days.find((d): d is CalendarCell => d !== null);
+    if (!first) continue;
+    const monthStart = days.find((d): d is CalendarCell => d !== null && d.dayNumber === 1);
+    const marker = week === 0 ? first : monthStart;
+    if (marker && week - lastLabelWeek >= 3) {
+      const parsed = parseIso(marker.iso);
+      monthLabels.push({
+        week,
+        label: parsed ? monthLabelsShort[parsed.getMonth()] : marker.iso.slice(5, 7),
+      });
+      lastLabelWeek = week;
+    }
+  }
+
+  // Tooltip text and grid data for the calendar component.
+  const calendarItems = calendarCells.map((cell) =>
+    cell
+      ? {
+          iso: cell.iso,
+          level: cell.level,
+          goalCompleted: cell.goalCompleted,
+          isToday: cell.isToday,
+          dateLabel: formatReadableDate(cell.iso),
+          detail: cell.active
+            ? `${plural(cell.answers, "answer", "answers")} · ${cell.newWords} new · ${plural(cell.reviews, "review", "reviews")}${cell.goalCompleted ? " · Goal met" : ""}`
+            : "No study",
+        }
+      : null,
+  );
+  const calendarAriaLabel = `Activity calendar for the last year. Current streak: ${plural(
+    streak.current,
+    "day",
+    "days",
+  )}. Longest streak: ${plural(streak.longest, "day", "days")}.`;
 
   /* ---- Vocabulary ---- */
   const introduced =
@@ -187,6 +285,43 @@ export default async function ProgressPage() {
           </span>
         </div>
       </div>
+
+      {/* Streak calendar */}
+      <section className="surface stack" aria-labelledby="streak-calendar-heading">
+        <div className="row">
+          <h2 id="streak-calendar-heading" className="card-title">
+            Streak calendar
+          </h2>
+          <span className="muted" style={{ fontSize: 13, fontVariantNumeric: "tabular-nums" }}>
+            Current streak: <strong>{plural(streak.current, "day", "days")}</strong> · Longest:{" "}
+            <strong>{plural(streak.longest, "day", "days")}</strong>
+          </span>
+        </div>
+
+        <p className="muted" style={{ fontSize: 14 }}>
+          The last year. Each square is one day in your timezone; empty squares are days
+          without study. A ring marks a day where you met the daily goal.
+        </p>
+
+        <StreakCalendar
+          cells={calendarItems}
+          monthLabels={monthLabels}
+          ariaLabel={calendarAriaLabel}
+        />
+
+        <div className="cal-legend" aria-hidden="true">
+          <span>Less</span>
+          <span className="cal-cell cal-cell--l0" />
+          <span className="cal-cell cal-cell--l1" />
+          <span className="cal-cell cal-cell--l2" />
+          <span className="cal-cell cal-cell--l3" />
+          <span className="cal-cell cal-cell--l4" />
+          <span>More</span>
+          <span className="cal-legend-goal">
+            <span className="cal-cell cal-cell--l1 is-goal" /> Goal met
+          </span>
+        </div>
+      </section>
 
       {/* Daily activity chart */}
       <section className="surface stack" aria-labelledby="activity-chart-heading">

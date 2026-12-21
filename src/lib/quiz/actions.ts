@@ -10,9 +10,12 @@
 // server wrote, never against anything the browser claims.
 //
 // Quizzes do not touch FSRS: they measure, they do not schedule. Study
-// sessions own the spaced-repetition side. A completed quiz does feed the
-// mastery record, though: correct answers raise the tested learning dimension
-// and can move a word to "mastered" like any other session.
+// sessions and daily sessions own the spaced-repetition side. A completed
+// quiz does feed the mastery record, today's activity and the daily goal:
+// correct answers raise the tested learning dimension, can move a word to
+// "mastered" like any other session, and answer counts toward the streak.
+// Only a correct answer introduces a new word — a wrong-only word is not
+// marked as introduced.
 // ============================================================================
 
 import { createClient } from "../supabase/server";
@@ -23,11 +26,14 @@ import {
   type SupabaseClient,
 } from "../learning/review-store";
 import {
-  isMastered,
+  evaluateMastered,
+  nextWeakFlag,
   updateDimensionsForExercise,
   updateProgressCounters,
   type DimensionScores,
 } from "../learning/mastery";
+import { recordDailyActivity } from "../learning/activity";
+import { localDateInTimeZone } from "../learning/streak";
 import {
   QUIZ_COUNT_DEFAULT,
   QUIZ_MAX_QUESTIONS,
@@ -139,7 +145,17 @@ function quizMasteryExerciseType(type: QuizQuestionType): string {
       return "active_recall";
     case "article":
       return "article";
+    case "context":
+      return "sentence";
   }
+}
+
+export interface QuizMasterySummary {
+  error?: string;
+  /** Words that were not introduced before this quiz and were answered correctly. */
+  newWordsIntroduced: number;
+  /** Questions on words that were already introduced before this quiz. */
+  reviewsCompleted: number;
 }
 
 /**
@@ -148,15 +164,18 @@ function quizMasteryExerciseType(type: QuizQuestionType): string {
  * is still evidence of learning: it raises the tested dimension, updates the
  * success counters, makes the word "introduced", and re-evaluates the mastery
  * gate so dashboard/progress counts move without waiting for the next session.
+ * A word answered only wrong is left untouched (it is not introduced).
  */
 async function applyQuizMastery(
   supabase: SupabaseClient,
   userId: string,
   questions: QuizQuestion[],
   correctById: Map<string, boolean>,
-): Promise<string | null> {
+  today: string,
+): Promise<QuizMasterySummary> {
+  const summary: QuizMasterySummary = { newWordsIntroduced: 0, reviewsCompleted: 0 };
   const entryIds = Array.from(new Set(questions.map((question) => question.entryId)));
-  if (entryIds.length === 0) return null;
+  if (entryIds.length === 0) return summary;
 
   const [entriesRes, progressRes, dimsRes] = await Promise.all([
     supabase
@@ -175,9 +194,9 @@ async function applyQuizMastery(
       .in("vocabulary_entry_id", entryIds),
   ]);
 
-  if (entriesRes.error) return entriesRes.error.message;
-  if (progressRes.error) return progressRes.error.message;
-  if (dimsRes.error) return dimsRes.error.message;
+  if (entriesRes.error) return { ...summary, error: entriesRes.error.message };
+  if (progressRes.error) return { ...summary, error: progressRes.error.message };
+  if (dimsRes.error) return { ...summary, error: dimsRes.error.message };
 
   type EntryRow = {
     id: string;
@@ -191,6 +210,9 @@ async function applyQuizMastery(
     introduced_at: string | null;
     consecutive_correct: number;
     sessions_successful: number;
+    mastered: boolean;
+    weak: boolean;
+    last_success_date: string | null;
   };
   type DimsRow = {
     vocabulary_entry_id: string;
@@ -223,13 +245,25 @@ async function applyQuizMastery(
     if (entryQuestions.length === 0) continue;
 
     const previous = progressByEntry.get(entry.id);
+    const wasIntroduced = Boolean(previous && previous.status !== "new");
+    const answeredCorrect = entryQuestions.some(
+      (question) => correctById.get(question.id) ?? false,
+    );
+    // A word that was never introduced and was answered only wrong stays
+    // unintroduced: no progress row, no dimension row.
+    if (!wasIntroduced && !answeredCorrect) continue;
+
+    if (wasIntroduced) summary.reviewsCompleted += entryQuestions.length;
+    else summary.newWordsIntroduced += 1;
+
     const existingDims = dimsByEntry.get(entry.id);
     let scores: DimensionScores = dimensionScoresFromRow(existingDims);
     let counters = {
       consecutiveCorrect: previous?.consecutive_correct ?? 0,
       sessionsSuccessful: previous?.sessions_successful ?? 0,
+      lastSuccessDate: previous?.last_success_date ?? null,
     };
-    let countedThisAttempt = false;
+    let weak = previous?.weak ?? false;
 
     for (const question of entryQuestions) {
       const isCorrect = correctById.get(question.id) ?? false;
@@ -238,34 +272,39 @@ async function applyQuizMastery(
         quizMasteryExerciseType(question.type),
         isCorrect,
       );
-      // One successful session per quiz attempt, but every answer moves the
-      // current streak.
-      counters = updateProgressCounters(
-        counters,
-        isCorrect,
-        isCorrect && !countedThisAttempt,
-      );
-      if (isCorrect) countedThisAttempt = true;
+      // Same counter rule as daily and study answers: a successful session is
+      // one calendar day with a correct answer.
+      counters = updateProgressCounters(counters, isCorrect, today);
+      weak = nextWeakFlag({
+        previousWeak: weak,
+        correct: isCorrect,
+        hard: false,
+        consecutiveCorrect: counters.consecutiveCorrect,
+        mastered: false,
+      });
     }
 
-    const mastered = isMastered({
+    const mastered = evaluateMastered({
       scores,
       pos: entry.pos,
       sessionsSuccessful: counters.sessionsSuccessful,
       consecutiveCorrect: counters.consecutiveCorrect,
       hasArticle: Boolean(entry.article),
       hasExample: Boolean(entry.example_sentence),
+      wasMastered: previous?.mastered ?? false,
     });
+    if (mastered) weak = false;
 
     progressRows.push({
       user_id: userId,
       vocabulary_entry_id: entry.id,
-      status:
-        previous && previous.status !== "new" ? previous.status : "learning",
+      status: wasIntroduced ? previous!.status : "learning",
       introduced_at: previous?.introduced_at ?? now,
       consecutive_correct: counters.consecutiveCorrect,
       sessions_successful: counters.sessionsSuccessful,
       mastered,
+      weak,
+      last_success_date: counters.lastSuccessDate,
       last_practiced_at: now,
       updated_at: now,
     });
@@ -285,14 +324,14 @@ async function applyQuizMastery(
   // the flag from the stored scores instead of leaving stale counters.
   if (dimsRows.length > 0) {
     const { error } = await supabase.from("learning_dimensions").upsert(dimsRows);
-    if (error) return error.message;
+    if (error) return { ...summary, error: error.message };
   }
   if (progressRows.length > 0) {
     const { error } = await supabase.from("user_vocabulary_progress").upsert(progressRows);
-    if (error) return error.message;
+    if (error) return { ...summary, error: error.message };
   }
 
-  return null;
+  return summary;
 }
 
 // ---------------------------------------------------------------------------
@@ -501,9 +540,32 @@ export async function submitQuiz(input: {
   // Fold the answers into mastery after the attempt is safely completed. A
   // failure here is reported but never discards the scored result: the attempt
   // is already closed and the next answer self-heals the stored scores.
+  const { data: prefs } = await supabase
+    .from("study_preferences")
+    .select("timezone")
+    .eq("user_id", userId)
+    .maybeSingle();
+  const timezone = prefs?.timezone ?? "UTC";
+  const today = localDateInTimeZone(new Date(), timezone);
+
   const correctById = new Map(review.map((item) => [item.id, item.correct]));
-  const masteryError = await applyQuizMastery(supabase, userId, questions, correctById);
-  if (masteryError) console.error("quiz mastery update failed:", masteryError);
+  const mastery = await applyQuizMastery(
+    supabase,
+    userId,
+    questions,
+    correctById,
+    today,
+  );
+  if (mastery.error) console.error("quiz mastery update failed:", mastery.error);
+
+  // Quiz answers count toward today's activity, the daily goal and the streak.
+  const activityError = await recordDailyActivity(supabase, userId, timezone, {
+    newWords: mastery.newWordsIntroduced,
+    reviews: mastery.reviewsCompleted,
+    correct,
+    incorrect: questions.length - correct,
+  });
+  if (activityError) console.error("quiz daily activity update failed:", activityError);
 
   return {
     ok: true,

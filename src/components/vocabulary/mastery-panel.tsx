@@ -21,6 +21,7 @@ interface MasteryState {
   hasArticle: boolean;
   hasExample: boolean;
   mastered: boolean;
+  weak: boolean;
   sessionsSuccessful: number;
   consecutiveCorrect: number;
   nextDue: string | null;
@@ -105,10 +106,22 @@ export function MasteryPanel({ entryId }: { entryId: string }) {
         <h2 id="mastery-panel-heading">Mastery</h2>
         <span
           className={`badge ${
-            state.mastered ? "badge-mastered" : notStarted ? "" : "badge-learning"
+            state.mastered
+              ? "badge-mastered"
+              : state.weak
+                ? "badge-weak"
+                : notStarted
+                  ? ""
+                  : "badge-learning"
           }`}
         >
-          {state.mastered ? "Mastered" : notStarted ? "Not started" : "Learning"}
+          {state.mastered
+            ? "Mastered"
+            : state.weak
+              ? "Weak"
+              : notStarted
+                ? "Not started"
+                : "Learning"}
         </span>
       </div>
 
