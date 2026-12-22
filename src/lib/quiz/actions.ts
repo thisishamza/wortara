@@ -323,15 +323,20 @@ async function applyQuizMastery(
     });
   }
 
-  // Dimensions first: if the progress write fails the next answer recomputes
-  // the flag from the stored scores instead of leaving stale counters.
-  if (dimsRows.length > 0) {
-    const { error } = await supabase.from("learning_dimensions").upsert(dimsRows);
-    if (error) return { ...summary, error: error.message };
-  }
-  if (progressRows.length > 0) {
-    const { error } = await supabase.from("user_vocabulary_progress").upsert(progressRows);
-    if (error) return { ...summary, error: error.message };
+  // Both tables are independent, so upsert them in parallel. If the progress
+  // write fails the next answer recomputes the flag from the stored scores
+  // instead of leaving stale counters.
+  if (dimsRows.length > 0 || progressRows.length > 0) {
+    const [dimsWrite, progressWrite] = await Promise.all([
+      dimsRows.length > 0
+        ? supabase.from("learning_dimensions").upsert(dimsRows)
+        : Promise.resolve({ error: null as { message: string } | null }),
+      progressRows.length > 0
+        ? supabase.from("user_vocabulary_progress").upsert(progressRows)
+        : Promise.resolve({ error: null as { message: string } | null }),
+    ]);
+    if (dimsWrite.error) return { ...summary, error: dimsWrite.error.message };
+    if (progressWrite.error) return { ...summary, error: progressWrite.error.message };
   }
 
   return summary;
@@ -357,12 +362,13 @@ export async function startQuiz(config: QuizConfig): Promise<{
   const types = normalizeTypes(config.types);
 
   const entriesRes = await fetchAllRows<QuizEntryRow>((from, to) => {
-    let query = supabase
-      .from("vocabulary_entries")
-      .select(
-        "id, lemma, article, plural, meaning, translation, pos, example_sentence, example_translation",
-      )
-      .range(from, to);
+          let query = supabase
+        .from("vocabulary_entries")
+        .select(
+          "id, lemma, article, plural, meaning, translation, pos, example_sentence, example_translation",
+        )
+        .order("id", { ascending: true })
+        .range(from, to);
     if (config.level) query = query.eq("level", config.level);
     if (config.bookId) query = query.eq("book_id", config.bookId);
     if (config.chapterId) query = query.eq("chapter_id", config.chapterId);
@@ -489,14 +495,22 @@ export async function submitQuiz(input: {
   const supabase = await createClient();
   const userId = auth.userId!;
 
-  const { data: attempt, error } = await supabase
-    .from("quiz_attempts")
-    .select(
-      "id, status, questions, scope_level, book_id, chapter_id, books(title), chapters(title)",
-    )
-    .eq("id", input.attemptId)
-    .eq("user_id", userId)
-    .maybeSingle();
+  // Load the attempt and the learner timezone in parallel.
+  const [{ data: attempt, error }, { data: prefs }] = await Promise.all([
+    supabase
+      .from("quiz_attempts")
+      .select(
+        "id, status, questions, scope_level, book_id, chapter_id, books(title), chapters(title)",
+      )
+      .eq("id", input.attemptId)
+      .eq("user_id", userId)
+      .maybeSingle(),
+    supabase
+      .from("study_preferences")
+      .select("timezone")
+      .eq("user_id", userId)
+      .maybeSingle(),
+  ]);
 
   if (error) return { ok: false, error: error.message };
   if (!attempt) return { ok: false, error: "Quiz not found." };
@@ -546,11 +560,6 @@ export async function submitQuiz(input: {
   // Fold the answers into mastery after the attempt is safely completed. A
   // failure here is reported but never discards the scored result: the attempt
   // is already closed and the next answer self-heals the stored scores.
-  const { data: prefs } = await supabase
-    .from("study_preferences")
-    .select("timezone")
-    .eq("user_id", userId)
-    .maybeSingle();
   const timezone = prefs?.timezone ?? "UTC";
   const today = localDateInTimeZone(new Date(), timezone);
 

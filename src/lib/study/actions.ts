@@ -125,6 +125,7 @@ export async function getStudyWords(
       let query = supabase
         .from("vocabulary_entries")
         .select("*, books(title), chapters(title)")
+        .order("id", { ascending: true })
         .range(from, to);
       if (input.level) query = query.eq("level", input.level);
       if (input.bookId) query = query.eq("book_id", input.bookId);
@@ -136,6 +137,7 @@ export async function getStudyWords(
         .from("user_vocabulary_progress")
         .select("vocabulary_entry_id, status, weak")
         .eq("user_id", userId)
+        .order("vocabulary_entry_id", { ascending: true })
         .range(from, to),
     ),
     fetchAllRows<{
@@ -146,6 +148,7 @@ export async function getStudyWords(
         .from("fsrs_states")
         .select("vocabulary_entry_id, due_at")
         .eq("user_id", userId)
+        .order("vocabulary_entry_id", { ascending: true })
         .range(from, to),
     ),
   ]);
@@ -231,34 +234,47 @@ export async function getStudyHardCount(
   const supabase = await createClient();
   const userId = auth.userId!;
 
-  const [entriesRes, progressRes] = await Promise.all([
-    fetchAllRows<{ id: string }>((from, to) => {
-      let query = supabase.from("vocabulary_entries").select("id").range(from, to);
+  // Only the learner's flagged weak rows are needed; count how many of those
+  // entries fall inside the requested scope with head-only count queries.
+  const progressRes = await fetchAllRows<{ vocabulary_entry_id: string }>((from, to) =>
+    supabase
+      .from("user_vocabulary_progress")
+      .select("vocabulary_entry_id")
+      .eq("user_id", userId)
+      .neq("status", "new")
+      .eq("weak", true)
+      .order("vocabulary_entry_id", { ascending: true })
+      .range(from, to),
+  );
+  if (progressRes.error) return { ok: false, error: progressRes.error };
+
+  const ids = progressRes.rows.map((p) => p.vocabulary_entry_id);
+  if (ids.length === 0) return { ok: true, hardCount: 0 };
+
+  // Chunk the id list so a large weak set never produces an oversized URL.
+  const chunkSize = 100;
+  const chunks: string[][] = [];
+  for (let i = 0; i < ids.length; i += chunkSize) {
+    chunks.push(ids.slice(i, i + chunkSize));
+  }
+
+  const countResults = await Promise.all(
+    chunks.map((chunk) => {
+      let query = supabase
+        .from("vocabulary_entries")
+        .select("id", { count: "exact", head: true })
+        .in("id", chunk);
       if (input.level) query = query.eq("level", input.level);
       if (input.bookId) query = query.eq("book_id", input.bookId);
       if (input.chapterId) query = query.eq("chapter_id", input.chapterId);
       return query;
     }),
-    fetchAllRows<{ vocabulary_entry_id: string; status: string; weak: boolean }>((from, to) =>
-      supabase
-        .from("user_vocabulary_progress")
-        .select("vocabulary_entry_id, status, weak")
-        .eq("user_id", userId)
-        .range(from, to),
-    ),
-  ]);
+  );
 
-  if (entriesRes.error) return { ok: false, error: entriesRes.error };
-  if (progressRes.error) return { ok: false, error: progressRes.error };
-
-  const progressByEntry = new Map(progressRes.rows.map((p) => [p.vocabulary_entry_id, p]));
-
-  // Same stored weak flag as the dashboard and vocabulary list.
   let hardCount = 0;
-  for (const entry of entriesRes.rows) {
-    const progress = progressByEntry.get(entry.id);
-    if (!progress || progress.status === "new") continue;
-    if (progress.weak) hardCount += 1;
+  for (const res of countResults) {
+    if (res.error) return { ok: false, error: res.error.message };
+    hardCount += res.count ?? 0;
   }
 
   return { ok: true, hardCount };
@@ -289,11 +305,18 @@ export async function rateStudyWord(input: {
   const option = studyRatingOption(input.rating);
   const correct = option.correct;
 
-  const { data: entry, error: entryError } = await supabase
-    .from("vocabulary_entries")
-    .select("id, lemma, pos, article, example_sentence")
-    .eq("id", input.entryId)
-    .maybeSingle();
+  const [{ data: entry, error: entryError }, { data: prefs }] = await Promise.all([
+    supabase
+      .from("vocabulary_entries")
+      .select("id, lemma, pos, article, example_sentence")
+      .eq("id", input.entryId)
+      .maybeSingle(),
+    supabase
+      .from("study_preferences")
+      .select("timezone")
+      .eq("user_id", userId)
+      .maybeSingle(),
+  ]);
   if (entryError) return { ok: false, error: entryError.message };
   if (!entry) return { ok: false, error: "Vocabulary entry not found." };
 
@@ -304,11 +327,6 @@ export async function rateStudyWord(input: {
   const isNewWord = !progressRow || progressRow.status === "new";
 
   // ---- 2. Today in the learner's timezone (for counters + activity) ----
-  const { data: prefs } = await supabase
-    .from("study_preferences")
-    .select("timezone")
-    .eq("user_id", userId)
-    .maybeSingle();
   const timezone = prefs?.timezone ?? "UTC";
   const today = localDateInTimeZone(new Date(), timezone);
 

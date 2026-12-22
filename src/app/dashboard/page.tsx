@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { getUser } from "../../lib/auth/server";
-import { getDashboardData, getProgressViewData } from "../../lib/learning/actions";
+import { getDashboardData } from "../../lib/learning/actions";
 import { lastNDays } from "../../lib/dates/dates";
 
 export const dynamic = "force-dynamic";
@@ -53,10 +53,7 @@ export default async function DashboardPage() {
     );
   }
 
-  const [result, progress] = await Promise.all([
-    getDashboardData(),
-    getProgressViewData(),
-  ]);
+  const result = await getDashboardData();
 
   if (!result.ok || !result.data) {
     return (
@@ -125,10 +122,8 @@ export default async function DashboardPage() {
     subline = "Nothing due right now. Try a study run or a quiz to keep going.";
   }
 
-  // Real per-day activity for the last 7 days (from the progress query).
-  const activeDates = new Set(
-    progress.ok && progress.data ? progress.data.recentDays.map((d) => d.date) : [],
-  );
+  // Real per-day activity for the last 7 days (from the dashboard snapshot).
+  const activeDates = new Set(data.recentActivityDates);
   const week = lastNDays(7, data.timezone).map((d) => ({ ...d, active: activeDates.has(d.iso) }));
   const activeThisWeek = week.filter((d) => d.active).length;
   const hasStudied = data.totals.studied > 0;
