@@ -14,6 +14,7 @@ Built with **Next.js 15 (App Router)** + **Supabase** + **ts-fsrs**.
 - [What it does](#what-it-does)
 - [Quick start](#quick-start)
 - [Configuration](#configuration)
+- [Performance and timing logs](#performance-and-timing-logs)
 - [Routes](#routes)
 - [Data model & RLS](#data-model--rls)
 - [Features in detail](#features-in-detail)
@@ -92,6 +93,32 @@ npx supabase db push
 
 ---
 
+## Performance and timing logs
+
+The app keeps queries small and parallel:
+
+- One auth check per request. `src/lib/auth/server.ts` uses `getClaims()` with
+  React `cache()`. Middleware also uses `getClaims()`.
+- One server Supabase client per request (cached in
+  `src/lib/supabase/server.ts`).
+- Independent reads and writes run with `Promise.all` (reviews, session
+  answer, study rating, quiz submit, daily activity, dashboard, progress).
+- Session and item data come from nested queries where possible, and the
+  progress calendar reuses already loaded activity data.
+
+Dev-only timing logs are on by default outside production. To turn them on in
+any environment, set `SUPABASE_TIMING=1`:
+
+```bash
+SUPABASE_TIMING=1 npm run dev
+```
+
+`src/lib/supabase/timing.ts` (`withSupabaseTiming`) wraps the Supabase client
+and middleware. It logs the time of each auth call and each query. Logs are
+off in production unless `SUPABASE_TIMING=1` is set.
+
+---
+
 ## Routes
 
 | Route | Access | Purpose |
@@ -128,6 +155,10 @@ Migrations live in `supabase/migrations/`:
 | `20261217180000_fix_vocabulary_content.sql` | Part B content corrections: corrupted lemmas, plurals, verb forms, placeholder/mismatched examples and `pos` values |
 | `20261217190000_fix_remaining_examples.sql` | Replaces the old typo in 39 example sentences after the B-1/B-2/B-3 lemma renames |
 | `20261221120000_learning_fixes.sql` | Adds `user_vocabulary_progress.weak` (stored weak flag, backfilled) and `last_success_date` (one successful session per day in every mode) |
+| `20261221130000_fix_a1_vocabulary_content.sql` | A1 chapters 1-3 content fixes: examples, translations, `pos`, article and lemma hygiene (id-keyed, lemma-guarded) |
+| `20261221140000_fix_a1_vocabulary_content_ch4_12.sql` | Same content fixes for A1 chapters 4-12 |
+| `20261221150000_fix_a2_vocabulary_content.sql` | Same content fixes for A2 vocabulary entries |
+| `20261222120000_query_performance_indexes.sql` | Additive indexes for the filters and orders the app uses, plus drops of 4 indexes that repeat a primary key prefix. **Not applied to the live project yet.** |
 
 RLS policy shape for the content layer:
 
@@ -231,7 +262,9 @@ and the progress 30-day chart use the learner's timezone from
 ### Auth
 
 Email/password sign-up, login, password reset. A middleware refreshes the
-session; protected routes redirect to `/login` when signed out.
+session; protected routes redirect to `/login` when signed out. Auth checks
+use `getClaims()` (local JWT check) instead of calling the Auth server on
+every request.
 
 ---
 
@@ -308,9 +341,13 @@ Shared code lives in small modules, so server actions and session runners do
 not duplicate it:
 
 - `src/lib/supabase/paging.ts` — `fetchAllRows` pages through queries that
-exceed the 1,000-row PostgREST cap.
+exceed the 1,000-row PostgREST cap. All calls use a stable order.
+- `src/lib/supabase/timing.ts` — dev-only `withSupabaseTiming` wrapper for
+  auth and query timing logs.
 - `src/lib/shuffle.ts` — one array shuffle helper.
-- `src/lib/auth/server.ts` — `requireUserId` for server actions.
+- `src/lib/auth/server.ts` — `requireUserId` for server actions plus one
+  cached `getUser()` per request that uses `getClaims()` and returns
+  `AuthUser` (id and email).
 - `src/lib/learning/review-store.ts` — shared FSRS state load and review save
   (FSRS state → review history → progress → mastery dimensions).
 - `src/components/ui/session-topbar.tsx`, `complete-metrics.tsx` and
@@ -344,8 +381,8 @@ src/
 │   │                        (+ generator.test.ts)
 │   ├── srs/                  fsrs.service.ts (ts-fsrs wrapper)
 │   ├── study/                Word selection + rating action (+ ratings.ts)
-│   ├── supabase/             server.ts (cookie-based server client),
-│   │                        paging.ts (fetchAllRows)
+│   ├── supabase/             server.ts (cached server client + timing),
+│   │                        paging.ts (fetchAllRows), timing.ts
 │   ├── shuffle.ts            Shared array shuffle
 │   └── vocabulary/           Read-only vocabulary queries
 └── types/database.ts         Hand-written Supabase row types
