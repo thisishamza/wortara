@@ -82,15 +82,24 @@ export async function listVocabularyEntries(
   const limit = params.limit ?? 20;
   const offset = params.offset ?? 0;
 
-  // Status filter needs the learner's full progress map before paging.
+  // Status filter: fetch only this learner's rows that match the state, then
+  // keep the entries in scope that belong to them.
   if (params.status) {
-    const progressRes = await fetchAllRows<UserProgressRow>((from, to) =>
-      supabase
+    const progressRes = await fetchAllRows<UserProgressRow>((from, to) => {
+      let query = supabase
         .from("user_vocabulary_progress")
         .select("vocabulary_entry_id, status, mastered, weak")
         .eq("user_id", userId)
-        .range(from, to),
-    );
+        .neq("status", "new");
+      if (params.status === "mastered") {
+        query = query.eq("mastered", true);
+      } else if (params.status === "weak") {
+        query = query.eq("mastered", false).eq("weak", true);
+      } else {
+        query = query.eq("mastered", false).eq("weak", false);
+      }
+      return query.order("vocabulary_entry_id", { ascending: true }).range(from, to);
+    });
     if (progressRes.error) return { ok: false, error: progressRes.error };
     const matchingIds = new Set(
       progressRes.rows
@@ -104,6 +113,7 @@ export async function listVocabularyEntries(
           .from("vocabulary_entries")
           .select("*")
           .order("created_at", { ascending: false })
+          .order("id", { ascending: false })
           .range(from, to),
         params,
       ),
@@ -127,6 +137,7 @@ export async function listVocabularyEntries(
       // it PostgREST returns count = null and the list shows no totals at all.
       .select("*", { count: "exact" })
       .order("created_at", { ascending: false })
+      .order("id", { ascending: false })
       .range(offset, offset + limit - 1),
     params,
   );

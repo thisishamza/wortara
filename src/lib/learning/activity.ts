@@ -26,6 +26,28 @@ export interface DailyGoalTargets {
 }
 
 /**
+ * Load today's session item kinds in one round-trip. Returns null when no
+ * daily session exists for today.
+ */
+async function loadTodaySessionItemKinds(
+  supabase: SupabaseClient,
+  userId: string,
+  today: string,
+): Promise<Array<{ item_kind: string }> | null> {
+  const { data: sessions } = await supabase
+    .from("learning_sessions")
+    .select("id, learning_session_items(item_kind)")
+    .eq("user_id", userId)
+    .eq("session_date", today)
+    .order("created_at", { ascending: false })
+    .limit(1);
+
+  const session = sessions?.[0];
+  if (!session) return null;
+  return (session.learning_session_items ?? []) as Array<{ item_kind: string }>;
+}
+
+/**
  * Load today's goal targets.
  *
  * Rule (one rule for the dashboard, the goal check and the progress page):
@@ -41,28 +63,13 @@ export async function loadDailyGoalTargets(
   today: string,
   dailyNewTarget: number,
 ): Promise<DailyGoalTargets> {
-  const { data: sessions } = await supabase
-    .from("learning_sessions")
-    .select("id")
-    .eq("user_id", userId)
-    .eq("session_date", today)
-    .order("created_at", { ascending: false })
-    .limit(1);
-
-  const session = sessions?.[0] ?? null;
-  if (!session) {
+  const items = await loadTodaySessionItemKinds(supabase, userId, today);
+  if (!items) {
     return { plannedNew: dailyNewTarget, plannedReviews: 0 };
   }
-
-  const { data: items } = await supabase
-    .from("learning_session_items")
-    .select("item_kind")
-    .eq("session_id", session.id);
-
-  const rows = items ?? [];
   return {
-    plannedNew: rows.filter((i) => i.item_kind === "new").length,
-    plannedReviews: rows.filter((i) => i.item_kind !== "new").length,
+    plannedNew: items.filter((i) => i.item_kind === "new").length,
+    plannedReviews: items.filter((i) => i.item_kind !== "new").length,
   };
 }
 
@@ -99,7 +106,9 @@ export async function refreshDailyGoal(
   userId: string,
   today: string,
 ): Promise<string | null> {
-  const [{ data: activity }, { data: prefs }] = await Promise.all([
+  // Read the activity row, the preference fallback and today's session plan
+  // in one parallel round-trip.
+  const [{ data: activity }, { data: prefs }, sessionItems] = await Promise.all([
     supabase
       .from("daily_study_activity")
       .select("*")
@@ -111,16 +120,18 @@ export async function refreshDailyGoal(
       .select("daily_new_words_target")
       .eq("user_id", userId)
       .maybeSingle(),
+    loadTodaySessionItemKinds(supabase, userId, today),
   ]);
 
   if (!activity || activity.goal_completed) return null;
 
-  const targets = await loadDailyGoalTargets(
-    supabase,
-    userId,
-    today,
-    prefs?.daily_new_words_target ?? 10,
-  );
+  const targets: DailyGoalTargets = sessionItems
+    ? {
+        plannedNew: sessionItems.filter((i) => i.item_kind === "new").length,
+        plannedReviews: sessionItems.filter((i) => i.item_kind !== "new").length,
+      }
+    : { plannedNew: prefs?.daily_new_words_target ?? 10, plannedReviews: 0 };
+
   const goalDone = isDailyGoalCompleted({
     correct: activity.correct_count,
     incorrect: activity.incorrect_count,

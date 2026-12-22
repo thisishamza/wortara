@@ -136,57 +136,60 @@ export async function saveReview(
   const card = rowToCard(fsrsRow);
   const { nextCard, log } = fsrsService.applyManualReview({ card, reviewed: now, rating });
 
-  const { error: fsrsError } = await supabase.from("fsrs_states").upsert({
-    user_id: userId,
-    vocabulary_entry_id: entryId,
-    ...cardToRowValues(nextCard, rating),
-    updated_at: nowIso,
-  });
-  if (fsrsError) return { error: fsrsError.message };
+  // The four rows live in separate tables with no ordering dependency, so
+  // write them in parallel: one round-trip instead of four sequential waits.
+  const [fsrsRes, historyRes, progressRes, dimsRes] = await Promise.all([
+    // ---- FSRS scheduling ----
+    supabase.from("fsrs_states").upsert({
+      user_id: userId,
+      vocabulary_entry_id: entryId,
+      ...cardToRowValues(nextCard, rating),
+      updated_at: nowIso,
+    }),
+    // ---- Append-only review history ----
+    supabase.from("review_history").insert({
+      user_id: userId,
+      vocabulary_entry_id: entryId,
+      exercise_type: exerciseType,
+      correctness: correct,
+      fsrs_rating: ratingToNumber(rating),
+      fsrs_state: log.state,
+      stability: log.stability,
+      difficulty: log.difficulty,
+      scheduled_days: log.scheduled_days,
+      due_at: log.due.toISOString(),
+      reviewed_at: nowIso,
+    }),
+    // ---- Progress counters + mastery ----
+    supabase.from("user_vocabulary_progress").upsert({
+      user_id: userId,
+      vocabulary_entry_id: entryId,
+      status: stateToText(nextCard.state),
+      introduced_at: progressRow?.introduced_at ?? nowIso,
+      consecutive_correct: counters.consecutiveCorrect,
+      sessions_successful: counters.sessionsSuccessful,
+      mastered,
+      weak,
+      last_success_date: lastSuccessDate,
+      last_practiced_at: nowIso,
+      updated_at: nowIso,
+    }),
+    // ---- Learning dimensions ----
+    supabase.from("learning_dimensions").upsert({
+      user_id: userId,
+      vocabulary_entry_id: entryId,
+      recognition: nextScores.recognition,
+      active_recall: nextScores.activeRecall,
+      article_knowledge: nextScores.articleKnowledge,
+      contextual_usage: nextScores.contextualUsage,
+      updated_at: nowIso,
+    }),
+  ]);
 
-  // ---- Append-only review history ----
-  const { error: historyError } = await supabase.from("review_history").insert({
-    user_id: userId,
-    vocabulary_entry_id: entryId,
-    exercise_type: exerciseType,
-    correctness: correct,
-    fsrs_rating: ratingToNumber(rating),
-    fsrs_state: log.state,
-    stability: log.stability,
-    difficulty: log.difficulty,
-    scheduled_days: log.scheduled_days,
-    due_at: log.due.toISOString(),
-    reviewed_at: nowIso,
-  });
-  if (historyError) return { error: historyError.message };
-
-  // ---- Progress counters + mastery ----
-  const { error: progressError } = await supabase.from("user_vocabulary_progress").upsert({
-    user_id: userId,
-    vocabulary_entry_id: entryId,
-    status: stateToText(nextCard.state),
-    introduced_at: progressRow?.introduced_at ?? nowIso,
-    consecutive_correct: counters.consecutiveCorrect,
-    sessions_successful: counters.sessionsSuccessful,
-    mastered,
-    weak,
-    last_success_date: lastSuccessDate,
-    last_practiced_at: nowIso,
-    updated_at: nowIso,
-  });
-  if (progressError) return { error: progressError.message };
-
-  // ---- Learning dimensions ----
-  const { error: dimsError } = await supabase.from("learning_dimensions").upsert({
-    user_id: userId,
-    vocabulary_entry_id: entryId,
-    recognition: nextScores.recognition,
-    active_recall: nextScores.activeRecall,
-    article_knowledge: nextScores.articleKnowledge,
-    contextual_usage: nextScores.contextualUsage,
-    updated_at: nowIso,
-  });
-  if (dimsError) return { error: dimsError.message };
+  if (fsrsRes.error) return { error: fsrsRes.error.message };
+  if (historyRes.error) return { error: historyRes.error.message };
+  if (progressRes.error) return { error: progressRes.error.message };
+  if (dimsRes.error) return { error: dimsRes.error.message };
 
   return { nextCard };
 }
