@@ -1,6 +1,6 @@
 # Wortara — project context
 
-> **Where the project stands, and why.** Last updated 2026-12-17.
+> **Where the project stands, and why.** Last updated 2026-12-22.
 > New to the codebase? Read [`README.md`](README.md) first — this file is the
 > "what changed recently and what's left" record.
 
@@ -23,7 +23,9 @@ flashcard ratings advance immediately in the daily session player. The app
 builds, lints and passes all unit tests; the live Playwright suites are green.
 A refactor pass (2026-12-17) moved shared helpers and session UI pieces into
 shared modules, made the day charts timezone-aware, and fixed header nav
-wrap and the study topbar layout at narrow widths — see §9.
+wrap and the study topbar layout at narrow widths — see §9. A performance
+pass (2026-12-22) cut database round trips and cached auth per request, with
+measured page times 34-74% lower and no change in behaviour — see §10.
 
 ---
 
@@ -159,6 +161,17 @@ the unique index is per `(book, chapter, lemma)`.
 - `20261221120000_learning_fixes.sql` — adds
   `user_vocabulary_progress.weak` (stored weak flag, backfilled from the old
   rule) and `last_success_date` (one successful session per calendar day).
+- `20261221130000_fix_a1_vocabulary_content.sql` — A1 chapters 1-3 content
+  fixes (examples, translations, `pos`, article and lemma hygiene).
+- `20261221140000_fix_a1_vocabulary_content_ch4_12.sql` — same fixes for A1
+  chapters 4-12.
+- `20261221150000_fix_a2_vocabulary_content.sql` — same fixes for A2.
+
+**Not yet applied:** `20261222120000_query_performance_indexes.sql` —
+additive indexes (`level`, `(created_at, id)`, `review_history (user_id,
+vocabulary_entry_id)`, partial unanswered session item indexes) and drops of
+4 redundant primary-key-prefix indexes. The app works without it. Apply with
+`npx supabase db push` or the SQL editor to get the extra read speed.
 
 **Content correction scripts:** the Part B fixes are stored as migrations
 `20261217170000..20261217190000` (backup table, content corrections, remaining
@@ -183,12 +196,25 @@ the import tooling that used them no longer exists.
    format are skipped, never re-typed.
 5. **Playwright's live suite creates and removes its own shared content**, so
    it must keep using the service role key for book/chapter/vocabulary rows.
+6. **Auth uses `getClaims()` with React `cache()` per request.** Do not call
+   `getUser()` on every page or action; it adds an Auth server round trip.
+7. **No Redis for now.** Parallel queries and fewer reads gave the speed gain
+   without new infrastructure. A shared content cache can come later.
+8. **No new Postgres RPC for review saving.** Independent writes use
+   `Promise.all` instead. Keep the same pattern for new multi-write actions.
+9. **Timing logs are dev-only.** They log when `NODE_ENV !== "production"` or
+   `SUPABASE_TIMING=1`. Keep them off in production by default.
 
 ---
 
 ## 6. Outstanding
 
 - [x] ~~Apply all migrations~~ — applied (see §4).
+- [ ] Apply `20261222120000_query_performance_indexes.sql` to the live
+  Supabase project (written, not applied).
+- [ ] Optional: update the live e2e test setup for fresh accounts. A fresh
+  user redirects to `/onboarding` before `/dashboard`, so
+  `tests/e2e/practice-live.spec.ts` fails at login on any code version.
 - [ ] Optional: the app ships no favicon (`/favicon.ico` requests are
   filtered out in the live e2e test) and no `robots.txt` / `sitemap.xml`.
 - [ ] Optional: `ACCESSIBILITY_AUDIT.md` is a one-off 2026-12-10 WCAG report;
@@ -211,6 +237,7 @@ the import tooling that used them no longer exists.
 | 2026-12-17 | Refactor pass: shared action helpers + session UI components, timezone-aware day charts, header and study topbar UI fixes; `complete-flows` e2e spec added; shipped on branch `refactor/shared-helpers-and-ui-fixes` (PR #1) |
 | 2026-12-17 | Onboarding/settings (P0-1), study new-word counting (P0-2), dashboard/nav/study setup fixes (P1-3/P1-4/P1-5), detail badge/quiz/dashboard polish (P1-6/P1-7/P2-8); Part B content-fix migrations written, applied to the live project and spot-checked in the browser (B-8 left for editorial review) |
 | 2026-12-21 | Learning calculation fixes (audit I-1..I-16): stored weak flag + one rule everywhere, unified quiz/study/daily activity + goal + sessions counter, quiz-only words scheduled in daily sessions, wrong-only quiz words not introduced, quiz context question type, mastery hysteresis, completed-session progress, vocabulary weak badge/filter, study "not due yet" label; migration applied; progress page gets a 12-week streak calendar |
+| 2026-12-22 | Query performance pass (branch `perf/query-performance-improvements`): cached `getClaims()` auth, parallel independent queries and writes, nested reads, single snapshot for dashboard/progress, dev-only timing logs, planned index migration (not applied) |
 
 ---
 
@@ -325,3 +352,69 @@ Branch `refactor/shared-helpers-and-ui-fixes`, base `main`.
 
 `npx tsc --noEmit`, `npm run lint`, and `npm test` (59 pass) were green after
 the changes. The e2e suite was not re-run as part of the commit.
+
+---
+
+## 10. Query performance (2026-12-22, branch `perf/query-performance-improvements`)
+
+Goal: make every screen and action faster with no change in behaviour. No
+Redis and no new RPC. The detailed write-up (with the full timing table) is
+local only in `docs/QUERY_PERFORMANCE_IMPROVEMENTS.md` (`docs/` is gitignored).
+
+### What changed
+
+- **Auth**: `src/lib/auth/server.ts` and `src/middleware.ts` use `getClaims()`
+  (local JWT check). `getUser()` and `createClient()` are wrapped in React
+  `cache()` so one request shares one auth check and one client. Auth time is
+  now about 0.1-10 ms per request.
+- **Parallel calls**: `saveReview` writes its 4 rows with `Promise.all`.
+  `submitAnswer`, `rateStudyWord`, `submitQuiz`, `applyQuizMastery`,
+  `refreshDailyGoal` / `recordDailyActivity` run independent reads and writes
+  in parallel.
+- **Nested reads**: session answer loads item + session + entry in one
+  embedded query; `refreshDailyGoal` loads today's session with its items in
+  one nested query; `submitQuiz` loads the timezone in parallel.
+- **Single snapshot**: `loadLearnerSnapshot` loads activity once (returns
+  `allActivity`) and serves both recent activity and streak/calendar. Progress
+  no longer runs a 371-day query. Dashboard uses one snapshot plus the latest
+  session in parallel and no longer calls `getProgressViewData`.
+- **Lighter reads**: `getStudyHardCount` counts weak non-new rows with
+  head-only counts; vocabulary status filter runs server-side and drops the
+  unused warm-up query; `getEntryMastery` counts with `head: true`.
+- **Stable ordering**: every `fetchAllRows` call and paged read has a stable
+  order (vocabulary also breaks ties by `id`).
+- **Timing logs**: new `src/lib/supabase/timing.ts` (`withSupabaseTiming`)
+  wired into the server client and middleware. Logs are on when
+  `NODE_ENV !== "production"` or `SUPABASE_TIMING=1`.
+- **Index migration**: `supabase/migrations/20261222120000_query_performance_indexes.sql`
+  is additive and not yet applied to the live project.
+
+### Measured result (production builds, live Supabase, same browser flows)
+
+| Flow | Before (ms) | After (ms) | Change |
+| --- | ---: | ---: | ---: |
+| Login submit | 1,897 | 1,250 | -34% |
+| Dashboard page | 1,075 | 281 | -74% |
+| Progress page | 889 | 342 | -62% |
+| Study setup | 999 | 306 | -69% |
+| Quiz setup | 919 | 312 | -66% |
+| Vocabulary page | 2,256 | 825 | -63% |
+| Daily answer (server action avg) | 4,414 | 1,693 | -62% |
+| Study rating (server action avg) | 3,548 | 1,382 | -61% |
+| Submit quiz (server action) | 3,630 | 1,996 | -45% |
+
+Data written to Supabase was identical on old and new code: quiz 10/10,
+3 session answers, 16 activity answers, 6 review_history rows, 6 FSRS rows,
+16 progress rows, 16 learning dimension rows, 1 completed quiz attempt.
+
+### Checks
+
+`npx tsc --noEmit` passed, `npm test` passed (64 tests), timing wrapper smoke
+test passed, old-vs-new Playwright measurement passed. The browser MCP tool
+was not available, so the check used Playwright with Chrome.
+
+### Limit
+
+`tests/e2e/practice-live.spec.ts` fails at login on a fresh user because the
+app sends fresh users to `/onboarding` before `/dashboard`. This is existing
+behaviour, not caused by this pass.
