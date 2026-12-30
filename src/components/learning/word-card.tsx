@@ -10,6 +10,8 @@
 
 import type { ReactNode } from "react";
 import { AudioPlayButton } from "../ui/audio-play-button";
+import type { VocabularyDetailContent } from "../../lib/vocabulary/details-schema";
+import { VocabularyDetailsPanel } from "./vocabulary-details";
 
 export interface WordCardWord {
   lemma: string;
@@ -20,6 +22,8 @@ export interface WordCardWord {
   exampleSentence?: string | null;
   exampleTranslation?: string | null;
   audioUrl?: string | null;
+  /** Optional published enrichment; hidden when absent. */
+  detail?: VocabularyDetailContent | null;
 }
 
 export interface WordCardRating {
@@ -115,6 +119,8 @@ export function WordCard({
               </div>
             ) : null}
           </div>
+
+          <VocabularyDetailsPanel detail={word.detail} className="vdetail-embedded" />
 
           <div className="stack" style={{ gap: 10 }}>
             <p className="muted" style={{ fontSize: 13 }}>

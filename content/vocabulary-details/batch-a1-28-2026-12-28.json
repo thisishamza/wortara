@@ -1,0 +1,3805 @@
+[
+  {
+    "entryId": "43221dbb-71a9-4715-9214-4dcd36766c71",
+    "lemma": "er",
+    "level": "A1",
+    "where_you_see": "When talking about a man or a masculine thing: Er ist mein Bruder., Wo ist er?, er kommt aus Berlin., Ich kenne ihn.",
+    "breakdown": [
+      {
+        "part": "er",
+        "meaning": "he, it (masculine)"
+      }
+    ],
+    "memory_trick": "er = he. For things, er replaces a masculine noun: der Tisch → er. Accusative ihn (him), dative ihm (to him).",
+    "common_pairings": [
+      {
+        "phrase": "Er ist mein Bruder.",
+        "translation": "He is my brother."
+      },
+      {
+        "phrase": "Wo ist er?",
+        "translation": "Where is he?"
+      },
+      {
+        "phrase": "Er kommt aus Berlin.",
+        "translation": "He comes from Berlin."
+      },
+      {
+        "phrase": "er und ich",
+        "translation": "he and I"
+      }
+    ],
+    "ipa": "eːɐ̯",
+    "usage_note": "er means he. It is the personal pronoun for a man or a masculine noun (der Tisch → er). The accusative form is ihn: Ich sehe ihn. The dative form is ihm: Ich helfe ihm. Related: ihn, ihm, sie and es.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "ihn",
+        "note": "him (accusative)"
+      },
+      {
+        "type": "word_family",
+        "lemma": "ihm",
+        "note": "to him (dative)"
+      },
+      {
+        "type": "related",
+        "lemma": "sie",
+        "note": "she, they"
+      },
+      {
+        "type": "related",
+        "lemma": "es",
+        "note": "it"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/er"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/er"
+      }
+    ],
+    "content_key": "a1-batch-28-2026-12-28"
+  },
+  {
+    "entryId": "830dcb60-c234-4b90-9765-1e1ed62c5169",
+    "lemma": "ergänzen",
+    "level": "A1",
+    "where_you_see": "In exercises and forms: einen Dialog ergänzen, den Satz ergänzen, die Tabelle ergänzen, Ergänzen Sie die Lücken!",
+    "verb_forms": {
+      "participle": "ergänzt",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "ergänze",
+        "du": "ergänzt",
+        "er/sie/es": "ergänzt",
+        "wir": "ergänzen",
+        "ihr": "ergänzt",
+        "sie/Sie": "ergänzen"
+      },
+      "simple_past": {
+        "ich": "ergänzte",
+        "du": "ergänztest",
+        "er/sie/es": "ergänzte",
+        "wir": "ergänzten",
+        "ihr": "ergänztet",
+        "sie/Sie": "ergänzten"
+      },
+      "present_perfect": {
+        "ich": "habe ergänzt",
+        "du": "hast ergänzt",
+        "er/sie/es": "hat ergänzt",
+        "wir": "haben ergänzt",
+        "ihr": "habt ergänzt",
+        "sie/Sie": "haben ergänzt"
+      },
+      "imperative": {
+        "singular": "ergänze!",
+        "plural": "ergänzt!",
+        "polite": "ergänzen Sie!"
+      },
+      "government": [
+        {
+          "pattern": "etw. (mit etw.) ergänzen",
+          "example": "Ergänzen Sie den Dialog."
+        }
+      ]
+    },
+    "breakdown": [
+      {
+        "part": "ergänzen",
+        "meaning": "to complete, to add (something missing)"
+      }
+    ],
+    "memory_trick": "ergänzen = to complete or to add what is missing. In exercises you often see Ergänzen Sie! = Complete the exercise!",
+    "common_pairings": [
+      {
+        "phrase": "einen Dialog ergänzen",
+        "translation": "to complete a dialogue"
+      },
+      {
+        "phrase": "den Satz ergänzen",
+        "translation": "to complete the sentence"
+      },
+      {
+        "phrase": "die Tabelle ergänzen",
+        "translation": "to complete the table"
+      },
+      {
+        "phrase": "Ergänzen Sie die Lücken!",
+        "translation": "Fill in the gaps!"
+      }
+    ],
+    "ipa": "ɛɐ̯ˈɡɛnt͡sn̩",
+    "usage_note": "ergänzen means to complete or to add something missing. In exercises it means fill in or complete: Ergänzen Sie den Dialog. It is a regular verb: ich ergänze, ich ergänzte, ich habe ergänzt. Related: die Ergänzung, vervollständigen, ausfüllen and passen.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "die Ergänzung",
+        "note": "addition, completion"
+      },
+      {
+        "type": "synonym",
+        "lemma": "vervollständigen",
+        "note": "to complete"
+      },
+      {
+        "type": "related",
+        "lemma": "ausfüllen",
+        "note": "to fill in"
+      },
+      {
+        "type": "related",
+        "lemma": "passen",
+        "note": "to fit"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/ergänzen"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/ergänzen"
+      }
+    ],
+    "content_key": "a1-batch-28-2026-12-28"
+  },
+  {
+    "entryId": "8c2338fc-1e90-4f50-8090-e0e718588bf4",
+    "lemma": "es",
+    "level": "A1",
+    "where_you_see": "In many everyday sentences: Wie geht es dir?, es regnet, es ist kalt, es gibt, das Buch — es ist gut.",
+    "breakdown": [
+      {
+        "part": "es",
+        "meaning": "it (neuter pronoun)"
+      }
+    ],
+    "memory_trick": "es = it. Use es for a neuter noun (das Buch → es). It is also a dummy subject: es regnet (it rains), es gibt (there is).",
+    "common_pairings": [
+      {
+        "phrase": "Wie geht es dir?",
+        "translation": "How are you?"
+      },
+      {
+        "phrase": "es regnet",
+        "translation": "it is raining"
+      },
+      {
+        "phrase": "es ist kalt",
+        "translation": "it is cold"
+      },
+      {
+        "phrase": "es gibt",
+        "translation": "there is / there are"
+      }
+    ],
+    "ipa": "ɛs",
+    "usage_note": "es means it and is the neuter personal pronoun (das Buch → es). It is also used as a dummy subject: es regnet (it rains), es ist kalt (it is cold), es gibt (there is/there are). Common phrase: Wie geht es dir? Related: er, sie, das and geben.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "er",
+        "note": "he"
+      },
+      {
+        "type": "related",
+        "lemma": "sie",
+        "note": "she, they"
+      },
+      {
+        "type": "related",
+        "lemma": "das",
+        "note": "that"
+      },
+      {
+        "type": "related",
+        "lemma": "geben",
+        "note": "to give (es gibt = there is)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/es"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/es"
+      }
+    ],
+    "content_key": "a1-batch-28-2026-12-28"
+  },
+  {
+    "entryId": "d8565d41-e4df-43ca-98e1-103dbb750c2d",
+    "lemma": "Flasche",
+    "level": "A1",
+    "where_you_see": "In shopping, cooking and picnics: eine Flasche Wasser, eine Flasche Wein, die Flasche ist leer, eine Flasche öffnen.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Flaschen",
+      "cases": {
+        "nominative": "die Flasche",
+        "accusative": "die Flasche",
+        "dative": "der Flasche",
+        "genitive": "der Flasche"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "Flasche",
+        "meaning": "bottle"
+      }
+    ],
+    "memory_trick": "Flasche = bottle. Feminine die Flasche, plural die Flaschen. Eine Flasche Wasser = a bottle of water.",
+    "common_pairings": [
+      {
+        "phrase": "eine Flasche Wasser",
+        "translation": "a bottle of water"
+      },
+      {
+        "phrase": "eine Flasche Wein",
+        "translation": "a bottle of wine"
+      },
+      {
+        "phrase": "die Flasche ist leer",
+        "translation": "the bottle is empty"
+      },
+      {
+        "phrase": "eine Flasche öffnen",
+        "translation": "to open a bottle"
+      }
+    ],
+    "ipa": "ˈflaʃə",
+    "usage_note": "die Flasche means bottle. It is feminine: die Flasche, der Flasche, plural die Flaschen. A bottle of something is eine Flasche + genitive or noun: eine Flasche Wasser, eine Flasche Wein. Related: das Glas, der Deckel, das Getränk and der Kasten.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "das Glas",
+        "note": "glass"
+      },
+      {
+        "type": "related",
+        "lemma": "der Deckel",
+        "note": "lid, cap"
+      },
+      {
+        "type": "related",
+        "lemma": "das Getränk",
+        "note": "drink"
+      },
+      {
+        "type": "related",
+        "lemma": "der Kasten",
+        "note": "crate"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Flasche"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Flasche"
+      }
+    ],
+    "content_key": "a1-batch-28-2026-12-28"
+  },
+  {
+    "entryId": "4239bde3-3485-4823-bf5f-c966822e8527",
+    "lemma": "formell",
+    "level": "A1",
+    "where_you_see": "In letters, emails and language talk: ein formeller Brief, formelle Sprache, formell schreiben, formelle Anrede.",
+    "adjective_forms": {
+      "comparative": null,
+      "superlative": null,
+      "predicative": "formell",
+      "note": "No common comparison. The opposite is informell (informal)."
+    },
+    "breakdown": [
+      {
+        "part": "formell",
+        "meaning": "formal (from die Form, form)"
+      }
+    ],
+    "memory_trick": "formell = formal. The opposite is informell (informal). In formell German you use Sie and Herr/Frau.",
+    "common_pairings": [
+      {
+        "phrase": "ein formeller Brief",
+        "translation": "a formal letter"
+      },
+      {
+        "phrase": "formelle Sprache",
+        "translation": "formal language"
+      },
+      {
+        "phrase": "formell schreiben",
+        "translation": "to write formally"
+      },
+      {
+        "phrase": "formelle Anrede",
+        "translation": "formal address"
+      }
+    ],
+    "ipa": "fɔʁˈmɛl",
+    "usage_note": "formell means formal, following rules of polite behaviour or language. Use it for letters with Sie, official texts and formal situations. The opposite is informell (informal, with du). It has no common comparison. Related: informell, höflich, offiziell and die Anrede.",
+    "relations": [
+      {
+        "type": "antonym",
+        "lemma": "informell",
+        "note": "informal"
+      },
+      {
+        "type": "related",
+        "lemma": "höflich",
+        "note": "polite"
+      },
+      {
+        "type": "related",
+        "lemma": "offiziell",
+        "note": "official"
+      },
+      {
+        "type": "related",
+        "lemma": "die Anrede",
+        "note": "form of address"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/formell"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/formell"
+      }
+    ],
+    "content_key": "a1-batch-28-2026-12-28"
+  },
+  {
+    "entryId": "fc00caa9-63cf-4143-b51a-cb8e04a27cb3",
+    "lemma": "Frankreich",
+    "level": "A1",
+    "where_you_see": "In geography, travel and the news: in Frankreich leben, aus Frankreich kommen, eine Reise nach Frankreich, die Hauptstadt von Frankreich.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "meist Singular",
+      "cases": {
+        "nominative": "Frankreich",
+        "accusative": "Frankreich",
+        "dative": "Frankreich",
+        "genitive": "Frankreichs"
+      },
+      "note": "Place name, normally used without an article: in Frankreich, nach Frankreich. Genitive Frankreichs."
+    },
+    "breakdown": [
+      {
+        "part": "Frank",
+        "meaning": "Frank (the people)"
+      },
+      {
+        "part": "reich",
+        "meaning": "realm, kingdom"
+      }
+    ],
+    "memory_trick": "Frankreich = France, literally “realm of the Franks”. Neuter and usually without an article.",
+    "common_pairings": [
+      {
+        "phrase": "in Frankreich leben",
+        "translation": "to live in France"
+      },
+      {
+        "phrase": "aus Frankreich kommen",
+        "translation": "to come from France"
+      },
+      {
+        "phrase": "eine Reise nach Frankreich",
+        "translation": "a trip to France"
+      },
+      {
+        "phrase": "die Hauptstadt von Frankreich",
+        "translation": "the capital of France"
+      }
+    ],
+    "ipa": "ˈfʁaŋkʁaɪ̯ç",
+    "usage_note": "Frankreich means France. It is a neuter country name and is normally used without an article: Ich will nach Frankreich reisen. In Frankreich means in France; nach Frankreich means to France. The adjective is französisch, the language is Französisch. Related: französisch, Paris, die Hauptstadt and Europa.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "französisch",
+        "note": "French"
+      },
+      {
+        "type": "related",
+        "lemma": "Paris",
+        "note": "Paris"
+      },
+      {
+        "type": "related",
+        "lemma": "die Hauptstadt",
+        "note": "capital city"
+      },
+      {
+        "type": "related",
+        "lemma": "Europa",
+        "note": "Europe"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Frankreich"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Frankreich"
+      }
+    ],
+    "content_key": "a1-batch-28-2026-12-28"
+  },
+  {
+    "entryId": "82a9bbce-96a7-4779-a35b-d1d7e5e0ffc3",
+    "lemma": "Französisch",
+    "level": "A1",
+    "where_you_see": "In language talk and study: Französisch sprechen, Französisch lernen, auf Französisch, Französisch als Fremdsprache.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "meist Singular",
+      "cases": {
+        "nominative": "das Französisch",
+        "accusative": "das Französisch",
+        "dative": "dem Französisch",
+        "genitive": "des Französisch"
+      },
+      "note": "Language name, usually singular. Often used as das Französische: das Französische lernen. With sprechen usually without article: Ich spreche Französisch."
+    },
+    "breakdown": [
+      {
+        "part": "Französisch",
+        "meaning": "French (language)"
+      }
+    ],
+    "memory_trick": "Französisch = French, the language of France (Frankreich). It is the adjective französisch used as a language name.",
+    "common_pairings": [
+      {
+        "phrase": "Französisch sprechen",
+        "translation": "to speak French"
+      },
+      {
+        "phrase": "Französisch lernen",
+        "translation": "to learn French"
+      },
+      {
+        "phrase": "auf Französisch",
+        "translation": "in French"
+      },
+      {
+        "phrase": "Französisch als Fremdsprache",
+        "translation": "French as a foreign language"
+      }
+    ],
+    "ipa": "fʁanˈt͡søːzɪʃ",
+    "usage_note": "Französisch means the French language. Language names are neuter: das Französisch, usually only singular. In sentences without an article: Ich spreche Französisch. With an article people also say das Französische. The adjective is französisch, the country is Frankreich. Related: französisch, Frankreich, die Sprache and das Alphabet.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "französisch",
+        "note": "French"
+      },
+      {
+        "type": "related",
+        "lemma": "Frankreich",
+        "note": "France"
+      },
+      {
+        "type": "related",
+        "lemma": "die Sprache",
+        "note": "language"
+      },
+      {
+        "type": "related",
+        "lemma": "das Alphabet",
+        "note": "alphabet"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Französisch"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Französisch"
+      }
+    ],
+    "content_key": "a1-batch-28-2026-12-28"
+  },
+  {
+    "entryId": "2dbc550d-6f45-4a8b-bbb7-a9f8f019cca8",
+    "lemma": "fünf",
+    "level": "A1",
+    "where_you_see": "In numbers, time and prices: fünf Personen, fünf Euro, um fünf Uhr, fünf Minuten, Zimmer fünf.",
+    "breakdown": [
+      {
+        "part": "fünf",
+        "meaning": "five (the number 5)"
+      }
+    ],
+    "memory_trick": "fünf = five. Same start as English “five”. For the time: um fünf Uhr = at five o'clock.",
+    "common_pairings": [
+      {
+        "phrase": "fünf Personen",
+        "translation": "five people"
+      },
+      {
+        "phrase": "fünf Euro",
+        "translation": "five euros"
+      },
+      {
+        "phrase": "um fünf Uhr",
+        "translation": "at five o'clock"
+      },
+      {
+        "phrase": "fünf Minuten",
+        "translation": "five minutes"
+      }
+    ],
+    "ipa": "fʏnf",
+    "usage_note": "fünf is the number five. Use it before nouns (fünf Personen) and for the time (um fünf Uhr = at five o'clock). The ordinal is der fünfte (fifth) and the tens word is fünfzig (fifty). Related: die Zahl, fünfzehn, fünfzig and der fünfte.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "die Zahl",
+        "note": "number"
+      },
+      {
+        "type": "word_family",
+        "lemma": "fünfzehn",
+        "note": "fifteen"
+      },
+      {
+        "type": "word_family",
+        "lemma": "fünfzig",
+        "note": "fifty"
+      },
+      {
+        "type": "word_family",
+        "lemma": "der fünfte",
+        "note": "fifth"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/fünf"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/fünf"
+      }
+    ],
+    "content_key": "a1-batch-28-2026-12-28"
+  },
+  {
+    "entryId": "6b66f262-c97e-4f3a-9982-17b478714bce",
+    "lemma": "fünfzehn",
+    "level": "A1",
+    "where_you_see": "In numbers, age and time: fünfzehn Jahre alt, fünfzehn Minuten, fünfzehn Euro, mit fünfzehn.",
+    "breakdown": [
+      {
+        "part": "fünf",
+        "meaning": "five"
+      },
+      {
+        "part": "zehn",
+        "meaning": "ten"
+      }
+    ],
+    "memory_trick": "fünf (five) + zehn (ten) = fifteen, literally “five-ten”. German puts the small number first for 13–19.",
+    "common_pairings": [
+      {
+        "phrase": "fünfzehn Jahre alt",
+        "translation": "fifteen years old"
+      },
+      {
+        "phrase": "fünfzehn Minuten",
+        "translation": "fifteen minutes"
+      },
+      {
+        "phrase": "fünfzehn Euro",
+        "translation": "fifteen euros"
+      },
+      {
+        "phrase": "mit fünfzehn",
+        "translation": "at fifteen"
+      }
+    ],
+    "ipa": "ˈfʏnft͡seːn",
+    "usage_note": "fünfzehn is the number fifteen. German makes numbers 13 to 19 with the small number first and zehn (ten) second: fünf + zehn = fünfzehn. Related: fünf, sechzehn, fünfzig and die Zahl.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "fünf",
+        "note": "five"
+      },
+      {
+        "type": "related",
+        "lemma": "sechzehn",
+        "note": "sixteen"
+      },
+      {
+        "type": "related",
+        "lemma": "fünfzig",
+        "note": "fifty"
+      },
+      {
+        "type": "related",
+        "lemma": "die Zahl",
+        "note": "number"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/fünfzehn"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/fünfzehn"
+      }
+    ],
+    "content_key": "a1-batch-28-2026-12-28"
+  },
+  {
+    "entryId": "2db3ec5a-7b34-4f92-8998-91caa96cac9f",
+    "lemma": "ganz",
+    "level": "A1",
+    "where_you_see": "In many everyday sentences: ganz gut, ganz allein, ganz Deutschland, ganz kurz, ganz bestimmt, ganz anders.",
+    "breakdown": [
+      {
+        "part": "ganz",
+        "meaning": "quite, completely, whole, all the way"
+      }
+    ],
+    "memory_trick": "ganz = quite or completely. Think: ganz gut = quite good, ganz allein = all alone, ganz Deutschland = all of Germany.",
+    "common_pairings": [
+      {
+        "phrase": "ganz gut",
+        "translation": "quite good"
+      },
+      {
+        "phrase": "ganz allein",
+        "translation": "all alone"
+      },
+      {
+        "phrase": "ganz Deutschland",
+        "translation": "all of Germany"
+      },
+      {
+        "phrase": "ganz kurz",
+        "translation": "very briefly"
+      }
+    ],
+    "ipa": "ɡant͡s",
+    "usage_note": "ganz means quite, completely or whole. Before an adjective it means quite or very: ganz gut (quite good), ganz kurz (very briefly). Before a noun it means whole or all: ganz Deutschland. In ganz allein it means all: all alone. Related: völlig, ziemlich, komplett and halb.",
+    "relations": [
+      {
+        "type": "synonym",
+        "lemma": "völlig",
+        "note": "completely"
+      },
+      {
+        "type": "synonym",
+        "lemma": "ziemlich",
+        "note": "quite, fairly"
+      },
+      {
+        "type": "synonym",
+        "lemma": "komplett",
+        "note": "complete"
+      },
+      {
+        "type": "antonym",
+        "lemma": "halb",
+        "note": "half"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/ganz"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/ganz"
+      }
+    ],
+    "content_key": "a1-batch-28-2026-12-28"
+  },
+  {
+    "entryId": "b9ee9e74-4fd0-4288-8b02-77e49161b3ba",
+    "lemma": "Grammatik",
+    "level": "A1",
+    "where_you_see": "In language lessons and study: die deutsche Grammatik, Grammatik lernen, ein Grammatikbuch, Grammatik und Wortschatz.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Grammatiken",
+      "cases": {
+        "nominative": "die Grammatik",
+        "accusative": "die Grammatik",
+        "dative": "der Grammatik",
+        "genitive": "der Grammatik"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "Grammatik",
+        "meaning": "grammar (from Greek grammatike, the art of letters)"
+      }
+    ],
+    "memory_trick": "Grammatik = grammar, the rules of a language. Think of the rules that tell you how to build sentences.",
+    "common_pairings": [
+      {
+        "phrase": "die deutsche Grammatik",
+        "translation": "German grammar"
+      },
+      {
+        "phrase": "Grammatik lernen",
+        "translation": "to learn grammar"
+      },
+      {
+        "phrase": "ein Grammatikbuch",
+        "translation": "a grammar book"
+      },
+      {
+        "phrase": "Grammatik und Wortschatz",
+        "translation": "grammar and vocabulary"
+      }
+    ],
+    "ipa": "ɡʁaˈmatɪk",
+    "usage_note": "die Grammatik means grammar, the rules of a language. It is feminine: die Grammatik, der Grammatik, plural die Grammatiken. Related: die Regel, das Wort, der Satz and die Sprache.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "die Regel",
+        "note": "rule"
+      },
+      {
+        "type": "related",
+        "lemma": "das Wort",
+        "note": "word"
+      },
+      {
+        "type": "related",
+        "lemma": "der Satz",
+        "note": "sentence"
+      },
+      {
+        "type": "related",
+        "lemma": "die Sprache",
+        "note": "language"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Grammatik"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Grammatik"
+      }
+    ],
+    "content_key": "a1-batch-28-2026-12-28"
+  },
+  {
+    "entryId": "b7c886b8-a9ab-4f53-a571-ea9caab8b73b",
+    "lemma": "Griechenland",
+    "level": "A1",
+    "where_you_see": "In geography, travel and the news: in Griechenland Urlaub machen, aus Griechenland kommen, eine Reise nach Griechenland, die Hauptstadt von Griechenland.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "meist Singular",
+      "cases": {
+        "nominative": "Griechenland",
+        "accusative": "Griechenland",
+        "dative": "Griechenland",
+        "genitive": "Griechenlands"
+      },
+      "note": "Place name, normally used without an article: in Griechenland, nach Griechenland. Genitive Griechenlands."
+    },
+    "breakdown": [
+      {
+        "part": "Griechen",
+        "meaning": "Greeks (people)"
+      },
+      {
+        "part": "Land",
+        "meaning": "country, land"
+      }
+    ],
+    "memory_trick": "Griechen (Greeks) + Land (country) = Greece, the land of the Greeks. Neuter and usually without an article.",
+    "common_pairings": [
+      {
+        "phrase": "in Griechenland Urlaub machen",
+        "translation": "to holiday in Greece"
+      },
+      {
+        "phrase": "aus Griechenland kommen",
+        "translation": "to come from Greece"
+      },
+      {
+        "phrase": "eine Reise nach Griechenland",
+        "translation": "a trip to Greece"
+      },
+      {
+        "phrase": "die Hauptstadt von Griechenland",
+        "translation": "the capital of Greece"
+      }
+    ],
+    "ipa": "ˈɡʁiːçn̩lant",
+    "usage_note": "Griechenland means Greece. It is a neuter country name and is normally used without an article: Ich will nach Griechenland reisen. In Griechenland means in Greece; nach Griechenland means to Greece. The adjective is griechisch, a person is der Grieche or die Griechin. Related: griechisch, Athen, die Hauptstadt and Europa.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "griechisch",
+        "note": "Greek"
+      },
+      {
+        "type": "related",
+        "lemma": "Athen",
+        "note": "Athens"
+      },
+      {
+        "type": "related",
+        "lemma": "die Hauptstadt",
+        "note": "capital city"
+      },
+      {
+        "type": "related",
+        "lemma": "Europa",
+        "note": "Europe"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Griechenland"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Griechenland"
+      }
+    ],
+    "content_key": "a1-batch-28-2026-12-28"
+  },
+  {
+    "entryId": "85ec9aae-5c90-4147-b5b5-4ab12274e32b",
+    "lemma": "gute Nacht",
+    "level": "A1",
+    "where_you_see": "When going to bed or leaving late in the evening: Gute Nacht!, Gute Nacht, schlaf gut!, Gute Nacht und bis morgen!, Na dann, gute Nacht!",
+    "breakdown": [
+      {
+        "part": "gute",
+        "meaning": "good (feminine ending)"
+      },
+      {
+        "part": "Nacht",
+        "meaning": "night"
+      }
+    ],
+    "memory_trick": "gute (good) + Nacht (night) = good night. Use it only when going to bed or leaving late at night. Guten Abend is the evening greeting.",
+    "common_pairings": [
+      {
+        "phrase": "Gute Nacht!",
+        "translation": "Good night!"
+      },
+      {
+        "phrase": "Gute Nacht, schlaf gut!",
+        "translation": "Good night, sleep well!"
+      },
+      {
+        "phrase": "Gute Nacht und bis morgen!",
+        "translation": "Good night and see you tomorrow!"
+      },
+      {
+        "phrase": "Na dann, gute Nacht!",
+        "translation": "Well then, good night!"
+      }
+    ],
+    "ipa": "ˈɡuːtə naxt",
+    "usage_note": "gute Nacht means good night. The word gute is feminine because die Nacht is feminine. Use it when going to bed or leaving late in the evening. In the evening you greet people with guten Abend. Related: guten Abend, guten Morgen, schlaf gut and auf Wiedersehen.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "guten Abend",
+        "note": "good evening"
+      },
+      {
+        "type": "related",
+        "lemma": "guten Morgen",
+        "note": "good morning"
+      },
+      {
+        "type": "related",
+        "lemma": "schlaf gut",
+        "note": "sleep well"
+      },
+      {
+        "type": "related",
+        "lemma": "auf Wiedersehen",
+        "note": "goodbye"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/gute Nacht"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/gute Nacht"
+      }
+    ],
+    "content_key": "a1-batch-28-2026-12-28"
+  },
+  {
+    "entryId": "4faaa801-2511-48fb-ae7d-39659c37a85b",
+    "lemma": "guten Abend",
+    "level": "A1",
+    "where_you_see": "Evening greeting: Guten Abend!, Guten Abend, Frau Müller!, Guten Abend zusammen!, Guten Abend, wie geht es Ihnen?",
+    "breakdown": [
+      {
+        "part": "guten",
+        "meaning": "good (masculine accusative ending)"
+      },
+      {
+        "part": "Abend",
+        "meaning": "evening"
+      }
+    ],
+    "memory_trick": "guten (good) + Abend (evening) = good evening. Guten has an -n because der Abend is masculine. Reply with guten Abend.",
+    "common_pairings": [
+      {
+        "phrase": "Guten Abend!",
+        "translation": "Good evening!"
+      },
+      {
+        "phrase": "Guten Abend, Frau Müller!",
+        "translation": "Good evening, Mrs Müller!"
+      },
+      {
+        "phrase": "Guten Abend zusammen!",
+        "translation": "Good evening everyone!"
+      },
+      {
+        "phrase": "Guten Abend, wie geht es Ihnen?",
+        "translation": "Good evening, how are you?"
+      }
+    ],
+    "ipa": "ɡuːtn̩ ˈaːbn̩t",
+    "usage_note": "guten Abend is the greeting for the evening. The form guten has an -n because der Abend is masculine (accusative). The reply is also guten Abend. Related: guten Morgen, gute Nacht, guten Tag and hallo.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "guten Morgen",
+        "note": "good morning"
+      },
+      {
+        "type": "related",
+        "lemma": "gute Nacht",
+        "note": "good night"
+      },
+      {
+        "type": "related",
+        "lemma": "guten Tag",
+        "note": "good day"
+      },
+      {
+        "type": "related",
+        "lemma": "hallo",
+        "note": "hello"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/guten Abend"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/guten Abend"
+      }
+    ],
+    "content_key": "a1-batch-28-2026-12-28"
+  },
+  {
+    "entryId": "b3afff36-78a8-4cb1-a3b5-3cb8592a6701",
+    "lemma": "guten Morgen",
+    "level": "A1",
+    "where_you_see": "Morning greeting: Guten Morgen!, Guten Morgen, Herr Weber!, Guten Morgen zusammen!, Guten Morgen, wie geht es dir?",
+    "breakdown": [
+      {
+        "part": "guten",
+        "meaning": "good (masculine accusative ending)"
+      },
+      {
+        "part": "Morgen",
+        "meaning": "morning"
+      }
+    ],
+    "memory_trick": "guten (good) + Morgen (morning) = good morning. Der Morgen is masculine, so guten ends in -n. Reply with guten Morgen.",
+    "common_pairings": [
+      {
+        "phrase": "Guten Morgen!",
+        "translation": "Good morning!"
+      },
+      {
+        "phrase": "Guten Morgen, Herr Weber!",
+        "translation": "Good morning, Mr Weber!"
+      },
+      {
+        "phrase": "Guten Morgen zusammen!",
+        "translation": "Good morning everyone!"
+      },
+      {
+        "phrase": "Guten Morgen, wie geht es dir?",
+        "translation": "Good morning, how are you?"
+      }
+    ],
+    "ipa": "ɡuːtn̩ ˈmɔʁɡn̩",
+    "usage_note": "guten Morgen is the greeting for the morning, usually until around 11 a.m. The form guten has an -n because der Morgen is masculine. The reply is also guten Morgen. Related: guten Tag, guten Abend, gute Nacht and hallo.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "guten Tag",
+        "note": "good day"
+      },
+      {
+        "type": "related",
+        "lemma": "guten Abend",
+        "note": "good evening"
+      },
+      {
+        "type": "related",
+        "lemma": "gute Nacht",
+        "note": "good night"
+      },
+      {
+        "type": "related",
+        "lemma": "hallo",
+        "note": "hello"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/guten Morgen"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/guten Morgen"
+      }
+    ],
+    "content_key": "a1-batch-28-2026-12-28"
+  },
+  {
+    "entryId": "6c2e7883-6fc8-412c-947a-a2f480458432",
+    "lemma": "guten Tag",
+    "level": "A1",
+    "where_you_see": "Neutral daytime greeting: Guten Tag!, Guten Tag, Frau Müller!, Guten Tag, wie geht es Ihnen?, Guten Tag zusammen!",
+    "breakdown": [
+      {
+        "part": "guten",
+        "meaning": "good (masculine accusative ending)"
+      },
+      {
+        "part": "Tag",
+        "meaning": "day"
+      }
+    ],
+    "memory_trick": "guten (good) + Tag (day) = good day. Der Tag is masculine, so guten ends in -n. Reply with guten Tag.",
+    "common_pairings": [
+      {
+        "phrase": "Guten Tag!",
+        "translation": "Good day! / Hello!"
+      },
+      {
+        "phrase": "Guten Tag, Frau Müller!",
+        "translation": "Good day, Mrs Müller!"
+      },
+      {
+        "phrase": "Guten Tag, wie geht es Ihnen?",
+        "translation": "Hello, how are you?"
+      },
+      {
+        "phrase": "Guten Tag zusammen!",
+        "translation": "Hello everyone!"
+      }
+    ],
+    "ipa": "ɡuːtn̩ taːk",
+    "usage_note": "guten Tag is the neutral daytime greeting, from late morning until the evening. It works in formal and neutral situations: shops, offices, strangers. The form guten has an -n because der Tag is masculine. The reply is also guten Tag. Related: hallo, guten Morgen, guten Abend and auf Wiedersehen.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "hallo",
+        "note": "hello (informal)"
+      },
+      {
+        "type": "related",
+        "lemma": "guten Morgen",
+        "note": "good morning"
+      },
+      {
+        "type": "related",
+        "lemma": "guten Abend",
+        "note": "good evening"
+      },
+      {
+        "type": "related",
+        "lemma": "auf Wiedersehen",
+        "note": "goodbye"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/guten Tag"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/guten Tag"
+      }
+    ],
+    "content_key": "a1-batch-28-2026-12-28"
+  },
+  {
+    "entryId": "1ac581b6-0526-45cc-b19e-f63fc0142b98",
+    "lemma": "hallo",
+    "level": "A1",
+    "where_you_see": "In greetings with friends and on the phone: Hallo!, Hallo zusammen!, Hallo, wie geht's?, Sag mal hallo!",
+    "breakdown": [
+      {
+        "part": "hallo",
+        "meaning": "hello, hi"
+      }
+    ],
+    "memory_trick": "hallo = hello. It is informal and friendly, for friends, family and also at the start of a phone call. Formal: guten Tag.",
+    "common_pairings": [
+      {
+        "phrase": "Hallo!",
+        "translation": "Hello!"
+      },
+      {
+        "phrase": "Hallo zusammen!",
+        "translation": "Hello everyone!"
+      },
+      {
+        "phrase": "Hallo, wie geht's?",
+        "translation": "Hello, how are you?"
+      },
+      {
+        "phrase": "Sag mal hallo!",
+        "translation": "Say hello!"
+      }
+    ],
+    "ipa": "haˈloː",
+    "usage_note": "hallo means hello. It is informal and friendly and works with friends, family and on the phone. In formal situations use guten Tag. Related: guten Tag, hi, servus and tschüss.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "guten Tag",
+        "note": "good day (formal)"
+      },
+      {
+        "type": "synonym",
+        "lemma": "hi",
+        "note": "hi"
+      },
+      {
+        "type": "synonym",
+        "lemma": "servus",
+        "note": "hi (southern)"
+      },
+      {
+        "type": "related",
+        "lemma": "tschüss",
+        "note": "bye"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/hallo"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/hallo"
+      }
+    ],
+    "content_key": "a1-batch-28-2026-12-28"
+  },
+  {
+    "entryId": "1022530b-4c18-4bbb-b06b-e709eb596bc9",
+    "lemma": "Handtuch",
+    "level": "A1",
+    "where_you_see": "In the bathroom and on holiday: ein Handtuch nehmen, das Handtuch ist nass, ein sauberes Handtuch, das Handtuch hängt im Bad.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "die Handtücher",
+      "cases": {
+        "nominative": "das Handtuch",
+        "accusative": "das Handtuch",
+        "dative": "dem Handtuch",
+        "genitive": "des Handtuchs"
+      },
+      "note": "Compound: Hand + Tuch. Plural die Handtücher (with umlaut). Genitive des Handtuchs."
+    },
+    "breakdown": [
+      {
+        "part": "Hand",
+        "meaning": "hand"
+      },
+      {
+        "part": "Tuch",
+        "meaning": "cloth"
+      }
+    ],
+    "memory_trick": "Hand (hand) + Tuch (cloth) = a hand cloth, a towel. Plural with umlaut: die Handtücher.",
+    "common_pairings": [
+      {
+        "phrase": "ein Handtuch nehmen",
+        "translation": "to take a towel"
+      },
+      {
+        "phrase": "das Handtuch ist nass",
+        "translation": "the towel is wet"
+      },
+      {
+        "phrase": "ein sauberes Handtuch",
+        "translation": "a clean towel"
+      },
+      {
+        "phrase": "das Handtuch hängt im Bad",
+        "translation": "the towel hangs in the bathroom"
+      }
+    ],
+    "ipa": "ˈhanttuːx",
+    "usage_note": "das Handtuch means towel. It is a compound of die Hand (hand) and das Tuch (cloth). It is neuter: das Handtuch, dem Handtuch, des Handtuchs; plural die Handtücher. Related: die Hand, das Tuch, die Dusche and das Bad.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "die Hand",
+        "note": "hand"
+      },
+      {
+        "type": "word_family",
+        "lemma": "das Tuch",
+        "note": "cloth"
+      },
+      {
+        "type": "related",
+        "lemma": "die Dusche",
+        "note": "shower"
+      },
+      {
+        "type": "related",
+        "lemma": "das Bad",
+        "note": "bathroom, bath"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Handtuch"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Handtuch"
+      }
+    ],
+    "content_key": "a1-batch-28-2026-12-28"
+  },
+  {
+    "entryId": "df6485ca-0ea0-4b38-9824-a40fa9458999",
+    "lemma": "Handynummer",
+    "level": "A1",
+    "where_you_see": "When sharing contact details: meine Handynummer geben, die Handynummer aufschreiben, die Handynummer wechseln, Hast du deine Handynummer dabei?",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Handynummern",
+      "cases": {
+        "nominative": "die Handynummer",
+        "accusative": "die Handynummer",
+        "dative": "der Handynummer",
+        "genitive": "der Handynummer"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "Handy",
+        "meaning": "mobile phone"
+      },
+      {
+        "part": "Nummer",
+        "meaning": "number"
+      }
+    ],
+    "memory_trick": "Handy (mobile phone) + Nummer (number) = mobile phone number. Careful: Handy is a false friend — it is not a handkerchief.",
+    "common_pairings": [
+      {
+        "phrase": "meine Handynummer geben",
+        "translation": "to give my mobile number"
+      },
+      {
+        "phrase": "die Handynummer aufschreiben",
+        "translation": "to write down the mobile number"
+      },
+      {
+        "phrase": "die Handynummer wechseln",
+        "translation": "to change the mobile number"
+      },
+      {
+        "phrase": "Hast du deine Handynummer dabei?",
+        "translation": "Do you have your mobile number with you?"
+      }
+    ],
+    "ipa": "ˈhɛndiˌnʊmɐ",
+    "usage_note": "die Handynummer means mobile phone number. Handy is the German word for mobile phone; Nummer means number. It is feminine: die Handynummer, der Handynummer, plural die Handynummern. Related: das Handy, die Nummer, das Telefon and die Adresse.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "das Handy",
+        "note": "mobile phone"
+      },
+      {
+        "type": "word_family",
+        "lemma": "die Nummer",
+        "note": "number"
+      },
+      {
+        "type": "related",
+        "lemma": "das Telefon",
+        "note": "telephone"
+      },
+      {
+        "type": "related",
+        "lemma": "die Adresse",
+        "note": "address"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Handynummer"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Handynummer"
+      }
+    ],
+    "content_key": "a1-batch-28-2026-12-28"
+  },
+  {
+    "entryId": "2f73b340-843c-4f9b-ae84-8b28feb5ecfb",
+    "lemma": "Herr",
+    "level": "A1",
+    "where_you_see": "In formal address and letters: Herr Müller, Guten Tag, Herr Weber!, ein Herr im Anzug, meine Damen und Herren.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Herren",
+      "cases": {
+        "nominative": "der Herr",
+        "accusative": "den Herrn",
+        "dative": "dem Herrn",
+        "genitive": "des Herrn"
+      },
+      "weak_noun": true,
+      "note": "Weak masculine noun: accusative/dative/genitive singular den/dem/des Herrn; plural die Herren. Before a name: Herr Müller."
+    },
+    "breakdown": [
+      {
+        "part": "Herr",
+        "meaning": "Mr, gentleman, lord"
+      }
+    ],
+    "memory_trick": "Herr = Mr or gentleman. It is a weak noun: der Herr but den Herrn. Before a name it never changes: Herr Müller. The female word is Frau.",
+    "common_pairings": [
+      {
+        "phrase": "Herr Müller",
+        "translation": "Mr Müller"
+      },
+      {
+        "phrase": "Guten Tag, Herr Weber!",
+        "translation": "Good day, Mr Weber!"
+      },
+      {
+        "phrase": "ein Herr im Anzug",
+        "translation": "a gentleman in a suit"
+      },
+      {
+        "phrase": "meine Damen und Herren",
+        "translation": "ladies and gentlemen"
+      }
+    ],
+    "ipa": "hɛʁ",
+    "usage_note": "der Herr means Mr or gentleman. Before a surname it means Mr: Herr Müller. It is a weak masculine noun: der Herr, den Herrn, dem Herrn, des Herrn; plural die Herren. The female word is die Frau: Frau Müller. Related: die Frau, der Mann, der Name and die Anrede.",
+    "relations": [
+      {
+        "type": "antonym",
+        "lemma": "die Frau",
+        "note": "Mrs, woman"
+      },
+      {
+        "type": "related",
+        "lemma": "der Mann",
+        "note": "man"
+      },
+      {
+        "type": "related",
+        "lemma": "der Name",
+        "note": "name"
+      },
+      {
+        "type": "related",
+        "lemma": "die Anrede",
+        "note": "form of address"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Herr"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Herr"
+      }
+    ],
+    "content_key": "a1-batch-28-2026-12-28"
+  },
+  {
+    "entryId": "57499a89-b12b-4549-8897-356f15b29984",
+    "lemma": "ich",
+    "level": "A1",
+    "where_you_see": "In introductions and everyday talk: Ich heiße ..., ich bin aus ..., ich komme aus Berlin., Ich auch!, ich und du.",
+    "breakdown": [
+      {
+        "part": "ich",
+        "meaning": "I (first person singular)"
+      }
+    ],
+    "memory_trick": "ich = I. It is the first person singular. The accusative is mich and the dative is mir. In German, ich is written with a lowercase i unless it starts a sentence.",
+    "common_pairings": [
+      {
+        "phrase": "Ich heiße Anna.",
+        "translation": "My name is Anna."
+      },
+      {
+        "phrase": "Ich bin aus Berlin.",
+        "translation": "I am from Berlin."
+      },
+      {
+        "phrase": "Ich auch!",
+        "translation": "Me too!"
+      },
+      {
+        "phrase": "ich und du",
+        "translation": "you and I"
+      }
+    ],
+    "ipa": "ɪç",
+    "usage_note": "ich means I and is the first person singular pronoun. The verb form for ich usually ends in -e: ich komme, ich heiße. The accusative form is mich: Er sieht mich. The dative form is mir: Er hilft mir. Related: mich, mir, du and wir.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "mich",
+        "note": "me (accusative)"
+      },
+      {
+        "type": "word_family",
+        "lemma": "mir",
+        "note": "to me (dative)"
+      },
+      {
+        "type": "related",
+        "lemma": "du",
+        "note": "you"
+      },
+      {
+        "type": "related",
+        "lemma": "wir",
+        "note": "we"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/ich"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/ich"
+      }
+    ],
+    "content_key": "a1-batch-28-2026-12-28"
+  },
+  {
+    "entryId": "8dc3409c-2f77-40f9-b975-9d7c9e221dde",
+    "lemma": "Ihnen",
+    "level": "A1",
+    "where_you_see": "In formal talk with Sie: Wie geht es Ihnen?, Ich helfe Ihnen., Ich gebe Ihnen das Buch., bei Ihnen, Danke Ihnen!",
+    "breakdown": [
+      {
+        "part": "Ihnen",
+        "meaning": "to you (formal, dative of Sie)"
+      }
+    ],
+    "memory_trick": "Ihnen = to you in formal German. It is the dative form of Sie. Always capitalised. The accusative form is Sie: Ich sehe Sie.",
+    "common_pairings": [
+      {
+        "phrase": "Wie geht es Ihnen?",
+        "translation": "How are you? (formal)"
+      },
+      {
+        "phrase": "Ich helfe Ihnen.",
+        "translation": "I help you. (formal)"
+      },
+      {
+        "phrase": "Ich gebe Ihnen das Buch.",
+        "translation": "I give you the book. (formal)"
+      },
+      {
+        "phrase": "bei Ihnen",
+        "translation": "at your place (formal)"
+      }
+    ],
+    "ipa": "ˈiːnən",
+    "usage_note": "Ihnen means to you and is the dative form of the formal pronoun Sie. Use it when the person is the receiver: Ich helfe Ihnen, Wie geht es Ihnen? The accusative form is Sie: Ich sehe Sie. It is always capitalised. Related: Sie, Ihr, mir and dir.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "Sie",
+        "note": "you (formal, nominative/accusative)"
+      },
+      {
+        "type": "word_family",
+        "lemma": "Ihr",
+        "note": "your (formal)"
+      },
+      {
+        "type": "related",
+        "lemma": "mir",
+        "note": "to me"
+      },
+      {
+        "type": "related",
+        "lemma": "dir",
+        "note": "to you (informal)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Ihnen"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Ihnen"
+      }
+    ],
+    "content_key": "a1-batch-28-2026-12-28"
+  },
+  {
+    "entryId": "b9481723-1710-40ad-a3ea-921c876a31d4",
+    "lemma": "Ihre",
+    "level": "A1",
+    "where_you_see": "In formal talk and letters: Ihre Adresse, Ihre Familie, Ihre Kinder, Wie ist Ihre Handynummer?, Ihre E-Mail.",
+    "breakdown": [
+      {
+        "part": "Ihr",
+        "meaning": "your (formal)"
+      },
+      {
+        "part": "-e",
+        "meaning": "adjective ending (feminine or plural)"
+      }
+    ],
+    "memory_trick": "Ihre = your in formal German (with Sie), before a feminine or plural noun: Ihre Adresse, Ihre Kinder. Before masculine/neuter: Ihr Name, Ihr Buch. Always capitalised.",
+    "common_pairings": [
+      {
+        "phrase": "Ihre Adresse",
+        "translation": "your address (formal)"
+      },
+      {
+        "phrase": "Ihre Familie",
+        "translation": "your family (formal)"
+      },
+      {
+        "phrase": "Ihre Kinder",
+        "translation": "your children (formal)"
+      },
+      {
+        "phrase": "Wie ist Ihre Handynummer?",
+        "translation": "What is your mobile number? (formal)"
+      }
+    ],
+    "ipa": "ˈiːʁə",
+    "usage_note": "Ihre means your in formal German and is used with the polite pronoun Sie. It is the inflected form of Ihr before feminine and plural nouns: Ihre Adresse, Ihre Familie, Ihre Kinder. Before masculine and neuter nouns use Ihr: Ihr Name, Ihr Buch. It is always capitalised. Related: Ihr, Sie, Ihnen and mein.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "Ihr",
+        "note": "your (formal)"
+      },
+      {
+        "type": "related",
+        "lemma": "Sie",
+        "note": "you (formal)"
+      },
+      {
+        "type": "related",
+        "lemma": "Ihnen",
+        "note": "to you (formal)"
+      },
+      {
+        "type": "related",
+        "lemma": "mein",
+        "note": "my"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Ihre"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Ihre"
+      }
+    ],
+    "content_key": "a1-batch-28-2026-12-28"
+  },
+  {
+    "entryId": "8362f507-dc03-488d-8302-38b034d340fc",
+    "lemma": "in",
+    "level": "A1",
+    "where_you_see": "In many everyday sentences: in Deutschland, in der Schule, in die Stadt, in der Woche, in Berlin, in einer Stunde.",
+    "breakdown": [
+      {
+        "part": "in",
+        "meaning": "in, into"
+      }
+    ],
+    "memory_trick": "in = in or into. Use the dative for position (in der Schule = at school) and the accusative for direction (in die Stadt = into the city). Short forms: im (in dem), ins (in das).",
+    "common_pairings": [
+      {
+        "phrase": "in Deutschland",
+        "translation": "in Germany"
+      },
+      {
+        "phrase": "in der Schule",
+        "translation": "at school"
+      },
+      {
+        "phrase": "in die Stadt",
+        "translation": "into the city"
+      },
+      {
+        "phrase": "in der Woche",
+        "translation": "during the week"
+      }
+    ],
+    "ipa": "ɪn",
+    "usage_note": "in means in or into. With the dative it shows position: in Deutschland, in der Schule, in der Woche. With the accusative it shows direction: in die Stadt, in den Park. Common short forms are im (in + dem) and ins (in + das). Related: aus, an, auf and bei.",
+    "relations": [
+      {
+        "type": "antonym",
+        "lemma": "aus",
+        "note": "from, out of"
+      },
+      {
+        "type": "related",
+        "lemma": "an",
+        "note": "at, on"
+      },
+      {
+        "type": "related",
+        "lemma": "auf",
+        "note": "on"
+      },
+      {
+        "type": "related",
+        "lemma": "bei",
+        "note": "at, with"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/in"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/in"
+      }
+    ],
+    "content_key": "a1-batch-28-2026-12-28"
+  },
+  {
+    "entryId": "d4ecda36-544d-416a-b1ec-504126f49264",
+    "lemma": "Indonesisch",
+    "level": "A1",
+    "where_you_see": "In language talk and study: Indonesisch sprechen, Indonesisch lernen, auf Indonesisch, Indonesisch als Fremdsprache.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "meist Singular",
+      "cases": {
+        "nominative": "das Indonesisch",
+        "accusative": "das Indonesisch",
+        "dative": "dem Indonesisch",
+        "genitive": "des Indonesisch"
+      },
+      "note": "Language name, usually singular. Often used as das Indonesische: das Indonesische lernen. With sprechen usually without article: Ich spreche Indonesisch."
+    },
+    "breakdown": [
+      {
+        "part": "Indonesisch",
+        "meaning": "Indonesian (language)"
+      }
+    ],
+    "memory_trick": "Indonesisch = Indonesian, the language of Indonesia (Indonesien). It is the adjective indonesisch used as a language name.",
+    "common_pairings": [
+      {
+        "phrase": "Indonesisch sprechen",
+        "translation": "to speak Indonesian"
+      },
+      {
+        "phrase": "Indonesisch lernen",
+        "translation": "to learn Indonesian"
+      },
+      {
+        "phrase": "auf Indonesisch",
+        "translation": "in Indonesian"
+      },
+      {
+        "phrase": "Indonesisch als Fremdsprache",
+        "translation": "Indonesian as a foreign language"
+      }
+    ],
+    "ipa": "ɪndoˈneːzɪʃ",
+    "usage_note": "Indonesisch means the Indonesian language. Language names are neuter: das Indonesisch, usually only singular. In sentences without an article: Ich spreche Indonesisch. With an article people also say das Indonesische. The adjective is indonesisch, the country is Indonesien. Related: Indonesien, indonesisch, die Sprache and das Alphabet.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "Indonesien",
+        "note": "Indonesia"
+      },
+      {
+        "type": "word_family",
+        "lemma": "indonesisch",
+        "note": "Indonesian"
+      },
+      {
+        "type": "related",
+        "lemma": "die Sprache",
+        "note": "language"
+      },
+      {
+        "type": "related",
+        "lemma": "das Alphabet",
+        "note": "alphabet"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Indonesisch"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Indonesisch"
+      }
+    ],
+    "content_key": "a1-batch-28-2026-12-28"
+  },
+  {
+    "entryId": "0a52d6f7-4761-4d12-b884-1418279c3abc",
+    "lemma": "informell",
+    "level": "A1",
+    "where_you_see": "In emails, chats and language talk: eine informelle E-Mail, informell sprechen, informell schreiben, du oder Sie?",
+    "adjective_forms": {
+      "comparative": null,
+      "superlative": null,
+      "predicative": "informell",
+      "note": "No common comparison. The opposite is formell (formal)."
+    },
+    "breakdown": [
+      {
+        "part": "in-",
+        "meaning": "not, without (prefix)"
+      },
+      {
+        "part": "formell",
+        "meaning": "formal"
+      }
+    ],
+    "memory_trick": "in- (not) + formell (formal) = informal. In informal German you say du; in formal German you say Sie.",
+    "common_pairings": [
+      {
+        "phrase": "eine informelle E-Mail",
+        "translation": "an informal e-mail"
+      },
+      {
+        "phrase": "informell sprechen",
+        "translation": "to speak informally"
+      },
+      {
+        "phrase": "informell schreiben",
+        "translation": "to write informally"
+      },
+      {
+        "phrase": "informell mit du",
+        "translation": "informal, using du"
+      }
+    ],
+    "ipa": "ɪnfɔʁˈmɛl",
+    "usage_note": "informell means informal, relaxed and not following strict rules. Use it for chats, messages to friends and situations with du. The opposite is formell (formal, with Sie). It has no common comparison. Related: formell, locker, persönlich and duzen.",
+    "relations": [
+      {
+        "type": "antonym",
+        "lemma": "formell",
+        "note": "formal"
+      },
+      {
+        "type": "synonym",
+        "lemma": "locker",
+        "note": "relaxed, casual"
+      },
+      {
+        "type": "related",
+        "lemma": "persönlich",
+        "note": "personal"
+      },
+      {
+        "type": "related",
+        "lemma": "duzen",
+        "note": "to address with du"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/informell"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/informell"
+      }
+    ],
+    "content_key": "a1-batch-28-2026-12-28"
+  },
+  {
+    "entryId": "4ba39613-3a5f-4ed0-a5dc-a9f27796b707",
+    "lemma": "international",
+    "level": "A1",
+    "where_you_see": "In news, work and study: eine internationale Firma, international arbeiten, internationale Gäste, international bekannt.",
+    "adjective_forms": {
+      "comparative": null,
+      "superlative": null,
+      "predicative": "international",
+      "note": "No comparison. The opposite of national is international."
+    },
+    "breakdown": [
+      {
+        "part": "inter-",
+        "meaning": "between, among"
+      },
+      {
+        "part": "national",
+        "meaning": "national"
+      }
+    ],
+    "memory_trick": "inter- (between) + national = international, between nations. Same as English “international”.",
+    "common_pairings": [
+      {
+        "phrase": "eine internationale Firma",
+        "translation": "an international company"
+      },
+      {
+        "phrase": "international arbeiten",
+        "translation": "to work internationally"
+      },
+      {
+        "phrase": "internationale Gäste",
+        "translation": "international guests"
+      },
+      {
+        "phrase": "international bekannt",
+        "translation": "internationally known"
+      }
+    ],
+    "ipa": "ɪntɐnat͡si̯oˈnaːl",
+    "usage_note": "international means international, involving several countries. It is used for companies, events, guests and sport. It has no comparison. The opposite of national is international. Related: national, weltweit, global and die Sprache.",
+    "relations": [
+      {
+        "type": "antonym",
+        "lemma": "national",
+        "note": "national"
+      },
+      {
+        "type": "synonym",
+        "lemma": "weltweit",
+        "note": "worldwide"
+      },
+      {
+        "type": "related",
+        "lemma": "global",
+        "note": "global"
+      },
+      {
+        "type": "related",
+        "lemma": "die Sprache",
+        "note": "language"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/international"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/international"
+      }
+    ],
+    "content_key": "a1-batch-28-2026-12-28"
+  },
+  {
+    "entryId": "f7061303-08cb-4a53-91f0-8724206ea4aa",
+    "lemma": "Interview",
+    "level": "A1",
+    "where_you_see": "In news, radio and job hunting: ein Interview geben, ein Interview lesen, ein Interview mit dem Chef, ein Interview hören.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "die Interviews",
+      "cases": {
+        "nominative": "das Interview",
+        "accusative": "das Interview",
+        "dative": "dem Interview",
+        "genitive": "des Interviews"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "Interview",
+        "meaning": "interview (from English)"
+      }
+    ],
+    "memory_trick": "Interview = interview. Same as English. In German it is neuter: das Interview. At an interview you answer questions from a reporter or a boss.",
+    "common_pairings": [
+      {
+        "phrase": "ein Interview geben",
+        "translation": "to give an interview"
+      },
+      {
+        "phrase": "ein Interview lesen",
+        "translation": "to read an interview"
+      },
+      {
+        "phrase": "ein Interview mit dem Chef",
+        "translation": "an interview with the boss"
+      },
+      {
+        "phrase": "ein Interview hören",
+        "translation": "to hear an interview"
+      }
+    ],
+    "ipa": "ɪntɐˈvjuː",
+    "usage_note": "das Interview means interview. It is an English loanword and is neuter: das Interview, dem Interview, des Interviews; plural die Interviews. Related: das Gespräch, die Frage, die Antwort and die Zeitung.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "das Gespräch",
+        "note": "conversation"
+      },
+      {
+        "type": "related",
+        "lemma": "die Frage",
+        "note": "question"
+      },
+      {
+        "type": "related",
+        "lemma": "die Antwort",
+        "note": "answer"
+      },
+      {
+        "type": "related",
+        "lemma": "die Zeitung",
+        "note": "newspaper"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Interview"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Interview"
+      }
+    ],
+    "content_key": "a1-batch-28-2026-12-28"
+  },
+  {
+    "entryId": "aac44fd4-fbf0-459e-9736-31d5a02a0f25",
+    "lemma": "Italien",
+    "level": "A1",
+    "where_you_see": "In geography, travel and food: in Italien Urlaub machen, aus Italien kommen, eine Reise nach Italien, die Hauptstadt von Italien.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "meist Singular",
+      "cases": {
+        "nominative": "Italien",
+        "accusative": "Italien",
+        "dative": "Italien",
+        "genitive": "Italiens"
+      },
+      "note": "Place name, normally used without an article: in Italien, nach Italien. Genitive Italiens."
+    },
+    "breakdown": [
+      {
+        "part": "Italien",
+        "meaning": "Italy (country name)"
+      }
+    ],
+    "memory_trick": "Italien = Italy. Neuter country name, normally used without an article: in Italien, nach Italien. The capital is Rom.",
+    "common_pairings": [
+      {
+        "phrase": "in Italien Urlaub machen",
+        "translation": "to holiday in Italy"
+      },
+      {
+        "phrase": "aus Italien kommen",
+        "translation": "to come from Italy"
+      },
+      {
+        "phrase": "eine Reise nach Italien",
+        "translation": "a trip to Italy"
+      },
+      {
+        "phrase": "die Hauptstadt von Italien",
+        "translation": "the capital of Italy"
+      }
+    ],
+    "ipa": "ʔiˈtaːli̯ən",
+    "usage_note": "Italien means Italy. It is a neuter country name and is normally used without an article: Ich will nach Italien reisen. In Italien means in Italy; nach Italien means to Italy. The adjective is italienisch, the language is Italienisch. Related: italienisch, Rom, die Hauptstadt and Europa.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "italienisch",
+        "note": "Italian"
+      },
+      {
+        "type": "related",
+        "lemma": "Rom",
+        "note": "Rome"
+      },
+      {
+        "type": "related",
+        "lemma": "die Hauptstadt",
+        "note": "capital city"
+      },
+      {
+        "type": "related",
+        "lemma": "Europa",
+        "note": "Europe"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Italien"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Italien"
+      }
+    ],
+    "content_key": "a1-batch-28-2026-12-28"
+  },
+  {
+    "entryId": "5496922a-fc14-4967-a2df-7c4f39769480",
+    "lemma": "Italienisch",
+    "level": "A1",
+    "where_you_see": "In language talk and food: Italienisch sprechen, Italienisch lernen, auf Italienisch, Italienisch als Fremdsprache.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "meist Singular",
+      "cases": {
+        "nominative": "das Italienisch",
+        "accusative": "das Italienisch",
+        "dative": "dem Italienisch",
+        "genitive": "des Italienisch"
+      },
+      "note": "Language name, usually singular. Often used as das Italienische: das Italienische lernen. With sprechen usually without article: Ich spreche Italienisch."
+    },
+    "breakdown": [
+      {
+        "part": "Italienisch",
+        "meaning": "Italian (language)"
+      }
+    ],
+    "memory_trick": "Italienisch = Italian, the language of Italy (Italien). It is the adjective italienisch used as a language name.",
+    "common_pairings": [
+      {
+        "phrase": "Italienisch sprechen",
+        "translation": "to speak Italian"
+      },
+      {
+        "phrase": "Italienisch lernen",
+        "translation": "to learn Italian"
+      },
+      {
+        "phrase": "auf Italienisch",
+        "translation": "in Italian"
+      },
+      {
+        "phrase": "Italienisch als Fremdsprache",
+        "translation": "Italian as a foreign language"
+      }
+    ],
+    "ipa": "itaˈli̯eːnɪʃ",
+    "usage_note": "Italienisch means the Italian language. Language names are neuter: das Italienisch, usually only singular. In sentences without an article: Ich spreche Italienisch. With an article people also say das Italienische. The adjective is italienisch, the country is Italien. Related: italienisch, Italien, die Sprache and das Alphabet.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "italienisch",
+        "note": "Italian"
+      },
+      {
+        "type": "related",
+        "lemma": "Italien",
+        "note": "Italy"
+      },
+      {
+        "type": "related",
+        "lemma": "die Sprache",
+        "note": "language"
+      },
+      {
+        "type": "related",
+        "lemma": "das Alphabet",
+        "note": "alphabet"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Italienisch"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Italienisch"
+      }
+    ],
+    "content_key": "a1-batch-28-2026-12-28"
+  },
+  {
+    "entryId": "bab183ef-06ad-423a-8e7b-7b9f08544b4a",
+    "lemma": "Karate",
+    "level": "A1",
+    "where_you_see": "In sport and free time: Karate machen, Karate lernen, ein Kurs für Karate, Karate im Sportverein.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "meist Singular",
+      "cases": {
+        "nominative": "das Karate",
+        "accusative": "das Karate",
+        "dative": "dem Karate",
+        "genitive": "des Karates"
+      },
+      "note": "Japanese loanword; usually singular: das Karate, genitive des Karates."
+    },
+    "breakdown": [
+      {
+        "part": "Karate",
+        "meaning": "karate (Japanese martial art)"
+      }
+    ],
+    "memory_trick": "Karate = karate, a martial art from Japan. Neuter das Karate and usually singular.",
+    "common_pairings": [
+      {
+        "phrase": "Karate machen",
+        "translation": "to do karate"
+      },
+      {
+        "phrase": "Karate lernen",
+        "translation": "to learn karate"
+      },
+      {
+        "phrase": "ein Kurs für Karate",
+        "translation": "a karate course"
+      },
+      {
+        "phrase": "Karate im Sportverein",
+        "translation": "karate at the sports club"
+      }
+    ],
+    "ipa": "kaˈʁaːtə",
+    "usage_note": "das Karate means karate, a Japanese martial art. It is a neuter noun and is usually only used in the singular: das Karate, dem Karate, des Karates. Related: der Sport, die Kampfkunst, der Kampfsport and das Training.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "der Sport",
+        "note": "sport"
+      },
+      {
+        "type": "related",
+        "lemma": "die Kampfkunst",
+        "note": "martial art"
+      },
+      {
+        "type": "related",
+        "lemma": "der Kampfsport",
+        "note": "combat sport"
+      },
+      {
+        "type": "related",
+        "lemma": "das Training",
+        "note": "training"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Karate"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Karate"
+      }
+    ],
+    "content_key": "a1-batch-28-2026-12-28"
+  },
+  {
+    "entryId": "93db0631-d56a-41ca-ac4d-d244be2f96ca",
+    "lemma": "kein",
+    "level": "A1",
+    "where_you_see": "When something is not there or not true: kein Problem, kein Geld, keine Zeit, kein Auto, keiner da?",
+    "breakdown": [
+      {
+        "part": "kein",
+        "meaning": "no, not a, not any"
+      }
+    ],
+    "memory_trick": "kein = no or not a. It declines like ein: kein Mann, keine Frau, kein Kind, keine Leute. Use kein instead of nicht + ein.",
+    "common_pairings": [
+      {
+        "phrase": "kein Problem",
+        "translation": "no problem"
+      },
+      {
+        "phrase": "kein Geld",
+        "translation": "no money"
+      },
+      {
+        "phrase": "keine Zeit",
+        "translation": "no time"
+      },
+      {
+        "phrase": "kein Auto",
+        "translation": "no car"
+      }
+    ],
+    "ipa": "kaɪ̯n",
+    "usage_note": "kein means no or not a. It negates a noun and declines like ein: kein Mann, keine Frau, kein Kind, keine Leute. In the nominative/accusative: keinen for masculine (Ich habe keinen Hund). As a pronoun: keiner, keine, keines. Related: nicht, ein, nichts and doch.",
+    "relations": [
+      {
+        "type": "antonym",
+        "lemma": "ein",
+        "note": "a, an"
+      },
+      {
+        "type": "related",
+        "lemma": "nicht",
+        "note": "not"
+      },
+      {
+        "type": "related",
+        "lemma": "nichts",
+        "note": "nothing"
+      },
+      {
+        "type": "related",
+        "lemma": "doch",
+        "note": "yes, actually (opposite answer)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/kein"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/kein"
+      }
+    ],
+    "content_key": "a1-batch-28-2026-12-28"
+  },
+  {
+    "entryId": "fc1fadb9-4154-4282-8a65-701f4fa357ef",
+    "lemma": "Kellner",
+    "level": "A1",
+    "where_you_see": "In a restaurant or café: der Kellner bringt die Getränke, den Kellner rufen, der Kellner fragt, ein freundlicher Kellner.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Kellner",
+      "cases": {
+        "nominative": "der Kellner",
+        "accusative": "den Kellner",
+        "dative": "dem Kellner",
+        "genitive": "des Kellners"
+      },
+      "note": "Strong masculine noun: plural die Kellner (same as singular)."
+    },
+    "breakdown": [
+      {
+        "part": "Kellner",
+        "meaning": "waiter (from der Keller, cellar)"
+      }
+    ],
+    "memory_trick": "der Kellner is the waiter in a restaurant. The feminine is die Kellnerin. Think of a person who brings food from the kitchen.",
+    "common_pairings": [
+      {
+        "phrase": "der Kellner bringt die Getränke",
+        "translation": "the waiter brings the drinks"
+      },
+      {
+        "phrase": "den Kellner rufen",
+        "translation": "to call the waiter"
+      },
+      {
+        "phrase": "der Kellner fragt",
+        "translation": "the waiter asks"
+      },
+      {
+        "phrase": "ein freundlicher Kellner",
+        "translation": "a friendly waiter"
+      }
+    ],
+    "ipa": "ˈkɛlnɐ",
+    "usage_note": "der Kellner means a waiter, the man who serves food and drinks in a restaurant. It is masculine: der Kellner, den Kellner, dem Kellner, des Kellners; plural die Kellner. The feminine is die Kellnerin. Related: die Kellnerin, das Restaurant, die Speisekarte and die Rechnung.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "die Kellnerin",
+        "note": "waitress"
+      },
+      {
+        "type": "related",
+        "lemma": "das Restaurant",
+        "note": "restaurant"
+      },
+      {
+        "type": "related",
+        "lemma": "die Speisekarte",
+        "note": "menu"
+      },
+      {
+        "type": "related",
+        "lemma": "die Rechnung",
+        "note": "bill"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Kellner"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Kellner"
+      }
+    ],
+    "content_key": "a1-batch-28-2026-12-28"
+  },
+  {
+    "entryId": "faf21bba-633b-4153-ad11-e39a6d4ca7c1",
+    "lemma": "Kellnerin",
+    "level": "A1",
+    "where_you_see": "In a restaurant or café: die Kellnerin bringt die Getränke, die Kellnerin rufen, die Kellnerin fragt, eine freundliche Kellnerin.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Kellnerinnen",
+      "cases": {
+        "nominative": "die Kellnerin",
+        "accusative": "die Kellnerin",
+        "dative": "der Kellnerin",
+        "genitive": "der Kellnerin"
+      },
+      "note": "Feminine form of der Kellner; plural die Kellnerinnen."
+    },
+    "breakdown": [
+      {
+        "part": "Kellner",
+        "meaning": "waiter"
+      },
+      {
+        "part": "-in",
+        "meaning": "feminine ending"
+      }
+    ],
+    "memory_trick": "Kellner + -in = Kellnerin, a waitress. The pattern is the same as in other job words: Lehrer → Lehrerin.",
+    "common_pairings": [
+      {
+        "phrase": "die Kellnerin bringt die Getränke",
+        "translation": "the waitress brings the drinks"
+      },
+      {
+        "phrase": "die Kellnerin rufen",
+        "translation": "to call the waitress"
+      },
+      {
+        "phrase": "die Kellnerin fragt",
+        "translation": "the waitress asks"
+      },
+      {
+        "phrase": "eine freundliche Kellnerin",
+        "translation": "a friendly waitress"
+      }
+    ],
+    "ipa": "ˈkɛlnəʁɪn",
+    "usage_note": "die Kellnerin means a waitress, the woman who serves food and drinks in a restaurant. It is the feminine form of der Kellner. It is feminine: die Kellnerin, der Kellnerin, plural die Kellnerinnen. Related: der Kellner, das Restaurant, die Speisekarte and die Rechnung.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "der Kellner",
+        "note": "waiter"
+      },
+      {
+        "type": "related",
+        "lemma": "das Restaurant",
+        "note": "restaurant"
+      },
+      {
+        "type": "related",
+        "lemma": "die Speisekarte",
+        "note": "menu"
+      },
+      {
+        "type": "related",
+        "lemma": "die Rechnung",
+        "note": "bill"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Kellnerin"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Kellnerin"
+      }
+    ],
+    "content_key": "a1-batch-28-2026-12-28"
+  },
+  {
+    "entryId": "97b8d285-1d5f-405f-ab91-dda568945106",
+    "lemma": "Kilometer",
+    "level": "A1",
+    "where_you_see": "In travel and distance talk: zehn Kilometer entfernt, mit dem Auto fahren, Kilometer und Meter, ein Kilometer zu Fuß.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Kilometer",
+      "cases": {
+        "nominative": "der Kilometer",
+        "accusative": "den Kilometer",
+        "dative": "dem Kilometer",
+        "genitive": "des Kilometers"
+      },
+      "note": "Plural die Kilometer (same form). Genitive des Kilometers."
+    },
+    "breakdown": [
+      {
+        "part": "Kilo",
+        "meaning": "thousand"
+      },
+      {
+        "part": "Meter",
+        "meaning": "metre"
+      }
+    ],
+    "memory_trick": "Kilo (thousand) + Meter (metre) = kilometre, a thousand metres. Same as English “kilometre” (US: kilometer).",
+    "common_pairings": [
+      {
+        "phrase": "zehn Kilometer entfernt",
+        "translation": "ten kilometres away"
+      },
+      {
+        "phrase": "Kilometer und Meter",
+        "translation": "kilometres and metres"
+      },
+      {
+        "phrase": "ein Kilometer zu Fuß",
+        "translation": "one kilometre on foot"
+      },
+      {
+        "phrase": "fünf Kilometer bis zur Stadt",
+        "translation": "five kilometres to the town"
+      }
+    ],
+    "ipa": "kiloˈmeːtɐ",
+    "usage_note": "der Kilometer means kilometre. It is a compound of kilo (thousand) and der Meter (metre). It is masculine: der Kilometer, den Kilometer, dem Kilometer, des Kilometers; plural die Kilometer (same form). Related: der Meter, die Entfernung, weit and die Autobahn.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "der Meter",
+        "note": "metre"
+      },
+      {
+        "type": "related",
+        "lemma": "die Entfernung",
+        "note": "distance"
+      },
+      {
+        "type": "related",
+        "lemma": "weit",
+        "note": "far"
+      },
+      {
+        "type": "related",
+        "lemma": "die Autobahn",
+        "note": "motorway"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Kilometer"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Kilometer"
+      }
+    ],
+    "content_key": "a1-batch-28-2026-12-28"
+  },
+  {
+    "entryId": "1a5dde38-021f-46d0-aeed-0cc6918c4c5f",
+    "lemma": "Kino",
+    "level": "A1",
+    "where_you_see": "In town and free time: ins Kino gehen, im Kino sitzen, ein Film im Kino, ein Kino in der Stadt.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "die Kinos",
+      "cases": {
+        "nominative": "das Kino",
+        "accusative": "das Kino",
+        "dative": "dem Kino",
+        "genitive": "des Kinos"
+      },
+      "note": "Short for das Kinotheater. Direction: ins Kino; location: im Kino."
+    },
+    "breakdown": [
+      {
+        "part": "Kino",
+        "meaning": "cinema, movie theatre"
+      }
+    ],
+    "memory_trick": "Kino = cinema. Direction: ins Kino gehen = to go to the cinema. Location: im Kino = at the cinema. Neuter das Kino.",
+    "common_pairings": [
+      {
+        "phrase": "ins Kino gehen",
+        "translation": "to go to the cinema"
+      },
+      {
+        "phrase": "im Kino sitzen",
+        "translation": "to sit in the cinema"
+      },
+      {
+        "phrase": "ein Film im Kino",
+        "translation": "a film at the cinema"
+      },
+      {
+        "phrase": "ein Kino in der Stadt",
+        "translation": "a cinema in the city"
+      }
+    ],
+    "ipa": "ˈkiːno",
+    "usage_note": "das Kino means cinema or movie theatre. It is neuter: das Kino, dem Kino, des Kinos; plural die Kinos. Direction: ins Kino (to the cinema); location: im Kino (at the cinema). Related: der Film, die Leinwand, das Ticket and das Theater.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "der Film",
+        "note": "film"
+      },
+      {
+        "type": "related",
+        "lemma": "die Leinwand",
+        "note": "screen"
+      },
+      {
+        "type": "related",
+        "lemma": "das Ticket",
+        "note": "ticket"
+      },
+      {
+        "type": "related",
+        "lemma": "das Theater",
+        "note": "theatre"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Kino"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Kino"
+      }
+    ],
+    "content_key": "a1-batch-28-2026-12-28"
+  },
+  {
+    "entryId": "818000cd-f5a0-47f1-96a3-58747cd4a48d",
+    "lemma": "Koch",
+    "level": "A1",
+    "where_you_see": "In restaurants and job talk: er ist Koch, ein guter Koch, der Koch im Restaurant, als Koch arbeiten.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Köche",
+      "cases": {
+        "nominative": "der Koch",
+        "accusative": "den Koch",
+        "dative": "dem Koch",
+        "genitive": "des Kochs"
+      },
+      "note": "Masculine der Koch; plural die Köche (with umlaut). Genitive des Kochs (also des Koches)."
+    },
+    "breakdown": [
+      {
+        "part": "Koch",
+        "meaning": "cook, chef (from kochen, to cook)"
+      }
+    ],
+    "memory_trick": "Koch = cook or chef. Plural with umlaut: der Koch → die Köche. The verb is kochen (to cook). The feminine is die Köchin.",
+    "common_pairings": [
+      {
+        "phrase": "er ist Koch",
+        "translation": "he is a cook"
+      },
+      {
+        "phrase": "ein guter Koch",
+        "translation": "a good cook"
+      },
+      {
+        "phrase": "der Koch im Restaurant",
+        "translation": "the cook in the restaurant"
+      },
+      {
+        "phrase": "als Koch arbeiten",
+        "translation": "to work as a cook"
+      }
+    ],
+    "ipa": "kɔx",
+    "usage_note": "der Koch means a cook or chef. It is masculine: der Koch, den Koch, dem Koch, des Kochs; plural die Köche (with umlaut). The feminine is die Köchin. The verb is kochen (to cook). Related: die Köchin, kochen, die Küche and das Restaurant.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "die Köchin",
+        "note": "cook (female)"
+      },
+      {
+        "type": "word_family",
+        "lemma": "kochen",
+        "note": "to cook"
+      },
+      {
+        "type": "related",
+        "lemma": "die Küche",
+        "note": "kitchen"
+      },
+      {
+        "type": "related",
+        "lemma": "das Restaurant",
+        "note": "restaurant"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Koch"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Koch"
+      }
+    ],
+    "content_key": "a1-batch-28-2026-12-28"
+  },
+  {
+    "entryId": "e949c809-f42e-49d9-aab7-9dc4ca774758",
+    "lemma": "Köchin",
+    "level": "A1",
+    "where_you_see": "In restaurants and job talk: sie ist Köchin, eine gute Köchin, die Köchin im Restaurant, als Köchin arbeiten.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Köchinnen",
+      "cases": {
+        "nominative": "die Köchin",
+        "accusative": "die Köchin",
+        "dative": "der Köchin",
+        "genitive": "der Köchin"
+      },
+      "note": "Feminine form of der Koch; plural die Köchinnen."
+    },
+    "breakdown": [
+      {
+        "part": "Koch",
+        "meaning": "cook (with umlaut: Köch-)"
+      },
+      {
+        "part": "-in",
+        "meaning": "feminine ending"
+      }
+    ],
+    "memory_trick": "Koch + -in = Köchin, a female cook. The vowel gets an umlaut: Koch → Köchin.",
+    "common_pairings": [
+      {
+        "phrase": "sie ist Köchin",
+        "translation": "she is a cook"
+      },
+      {
+        "phrase": "eine gute Köchin",
+        "translation": "a good cook"
+      },
+      {
+        "phrase": "die Köchin im Restaurant",
+        "translation": "the cook in the restaurant"
+      },
+      {
+        "phrase": "als Köchin arbeiten",
+        "translation": "to work as a cook"
+      }
+    ],
+    "ipa": "ˈkœçɪn",
+    "usage_note": "die Köchin means a female cook or chef. It is the feminine form of der Koch. Notice the umlaut: Koch → Köchin. It is feminine: die Köchin, der Köchin, plural die Köchinnen. The verb is kochen. Related: der Koch, kochen, die Küche and das Restaurant.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "der Koch",
+        "note": "cook (male)"
+      },
+      {
+        "type": "word_family",
+        "lemma": "kochen",
+        "note": "to cook"
+      },
+      {
+        "type": "related",
+        "lemma": "die Küche",
+        "note": "kitchen"
+      },
+      {
+        "type": "related",
+        "lemma": "das Restaurant",
+        "note": "restaurant"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Köchin"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Köchin"
+      }
+    ],
+    "content_key": "a1-batch-28-2026-12-28"
+  },
+  {
+    "entryId": "438a5219-da82-4e08-8b8f-194186f534b9",
+    "lemma": "Kollege",
+    "level": "A1",
+    "where_you_see": "At work and in school: mein Kollege, ein Kollege aus dem Büro, meine Kollegen, ein netter Kollege.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Kollegen",
+      "cases": {
+        "nominative": "der Kollege",
+        "accusative": "den Kollegen",
+        "dative": "dem Kollegen",
+        "genitive": "des Kollegen"
+      },
+      "weak_noun": true,
+      "note": "Weak masculine noun: accusative/dative/genitive singular den/dem/des Kollegen; plural die Kollegen."
+    },
+    "breakdown": [
+      {
+        "part": "Kollege",
+        "meaning": "colleague (from Latin collega)"
+      }
+    ],
+    "memory_trick": "Kollege = colleague. It is a weak masculine noun: der Kollege, but den Kollegen. The feminine is die Kollegin.",
+    "common_pairings": [
+      {
+        "phrase": "mein Kollege",
+        "translation": "my colleague"
+      },
+      {
+        "phrase": "ein Kollege aus dem Büro",
+        "translation": "a colleague from the office"
+      },
+      {
+        "phrase": "meine Kollegen",
+        "translation": "my colleagues"
+      },
+      {
+        "phrase": "ein netter Kollege",
+        "translation": "a nice colleague"
+      }
+    ],
+    "ipa": "kɔˈleːɡə",
+    "usage_note": "der Kollege means a colleague, a person you work with. It is a weak masculine noun: der Kollege, den Kollegen, dem Kollegen, des Kollegen; plural die Kollegen. The feminine is die Kollegin. Related: die Kollegin, die Arbeit, das Büro and der Freund.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "die Kollegin",
+        "note": "colleague (female)"
+      },
+      {
+        "type": "related",
+        "lemma": "die Arbeit",
+        "note": "work"
+      },
+      {
+        "type": "related",
+        "lemma": "das Büro",
+        "note": "office"
+      },
+      {
+        "type": "related",
+        "lemma": "der Freund",
+        "note": "friend"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Kollege"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Kollege"
+      }
+    ],
+    "content_key": "a1-batch-28-2026-12-28"
+  },
+  {
+    "entryId": "c75ff5ed-2dd8-471d-be08-f8232ac0e508",
+    "lemma": "Kollegin",
+    "level": "A1",
+    "where_you_see": "At work and in school: meine Kollegin, eine Kollegin aus dem Büro, meine Kolleginnen, eine nette Kollegin.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Kolleginnen",
+      "cases": {
+        "nominative": "die Kollegin",
+        "accusative": "die Kollegin",
+        "dative": "der Kollegin",
+        "genitive": "der Kollegin"
+      },
+      "note": "Feminine form of der Kollege; plural die Kolleginnen."
+    },
+    "breakdown": [
+      {
+        "part": "Kollege",
+        "meaning": "colleague"
+      },
+      {
+        "part": "-in",
+        "meaning": "feminine ending"
+      }
+    ],
+    "memory_trick": "Kollege + -in = Kollegin, a female colleague. Like other job words: Lehrer → Lehrerin.",
+    "common_pairings": [
+      {
+        "phrase": "meine Kollegin",
+        "translation": "my colleague"
+      },
+      {
+        "phrase": "eine Kollegin aus dem Büro",
+        "translation": "a colleague from the office"
+      },
+      {
+        "phrase": "meine Kolleginnen",
+        "translation": "my colleagues"
+      },
+      {
+        "phrase": "eine nette Kollegin",
+        "translation": "a nice colleague"
+      }
+    ],
+    "ipa": "kɔˈleːɡɪn",
+    "usage_note": "die Kollegin means a female colleague, a woman you work with. It is the feminine form of der Kollege. It is feminine: die Kollegin, der Kollegin, plural die Kolleginnen. Related: der Kollege, die Arbeit, das Büro and die Freundin.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "der Kollege",
+        "note": "colleague (male)"
+      },
+      {
+        "type": "related",
+        "lemma": "die Arbeit",
+        "note": "work"
+      },
+      {
+        "type": "related",
+        "lemma": "das Büro",
+        "note": "office"
+      },
+      {
+        "type": "related",
+        "lemma": "die Freundin",
+        "note": "friend (female)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Kollegin"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Kollegin"
+      }
+    ],
+    "content_key": "a1-batch-28-2026-12-28"
+  },
+  {
+    "entryId": "514ec6e8-894c-4798-b03c-1fc718b5db60",
+    "lemma": "Kommentar",
+    "level": "A1",
+    "where_you_see": "In online posts, news and talks: einen Kommentar schreiben, einen Kommentar lesen, ein Kommentar unter dem Video, kein Kommentar!",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Kommentare",
+      "cases": {
+        "nominative": "der Kommentar",
+        "accusative": "den Kommentar",
+        "dative": "dem Kommentar",
+        "genitive": "des Kommentars"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "kommentieren",
+        "meaning": "to comment"
+      },
+      {
+        "part": "-ar",
+        "meaning": "noun ending"
+      }
+    ],
+    "memory_trick": "Kommentar = comment or commentary. It looks like English “comment”. The plural is die Kommentare.",
+    "common_pairings": [
+      {
+        "phrase": "einen Kommentar schreiben",
+        "translation": "to write a comment"
+      },
+      {
+        "phrase": "einen Kommentar lesen",
+        "translation": "to read a comment"
+      },
+      {
+        "phrase": "ein Kommentar unter dem Video",
+        "translation": "a comment under the video"
+      },
+      {
+        "phrase": "Kein Kommentar!",
+        "translation": "No comment!"
+      }
+    ],
+    "ipa": "kɔmɛnˈtaːɐ̯",
+    "usage_note": "der Kommentar means a comment or commentary. It is used for comments online, in the news and in conversation. It is masculine: der Kommentar, den Kommentar, dem Kommentar, des Kommentars; plural die Kommentare. Related: kommentieren, die Meinung, der Bericht and die Antwort.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "kommentieren",
+        "note": "to comment"
+      },
+      {
+        "type": "related",
+        "lemma": "die Meinung",
+        "note": "opinion"
+      },
+      {
+        "type": "related",
+        "lemma": "der Bericht",
+        "note": "report"
+      },
+      {
+        "type": "related",
+        "lemma": "die Antwort",
+        "note": "answer"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Kommentar"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Kommentar"
+      }
+    ],
+    "content_key": "a1-batch-28-2026-12-28"
+  },
+  {
+    "entryId": "8989d384-505f-4414-84f7-ff6e67955765",
+    "lemma": "Krankenhaus",
+    "level": "A1",
+    "where_you_see": "In health talk and emergencies: ins Krankenhaus gehen, im Krankenhaus arbeiten, ein Krankenhaus in der Stadt, der Arzt im Krankenhaus.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "die Krankenhäuser",
+      "cases": {
+        "nominative": "das Krankenhaus",
+        "accusative": "das Krankenhaus",
+        "dative": "dem Krankenhaus",
+        "genitive": "des Krankenhauses"
+      },
+      "note": "Compound: Kranken + Haus. Plural die Krankenhäuser (with umlaut). Genitive des Krankenhauses."
+    },
+    "breakdown": [
+      {
+        "part": "Kranken",
+        "meaning": "the sick (from krank, ill)"
+      },
+      {
+        "part": "Haus",
+        "meaning": "house"
+      }
+    ],
+    "memory_trick": "Kranken (the sick) + Haus (house) = hospital, the house for sick people. Direction: ins Krankenhaus; location: im Krankenhaus.",
+    "common_pairings": [
+      {
+        "phrase": "ins Krankenhaus gehen",
+        "translation": "to go to hospital"
+      },
+      {
+        "phrase": "im Krankenhaus arbeiten",
+        "translation": "to work in the hospital"
+      },
+      {
+        "phrase": "ein Krankenhaus in der Stadt",
+        "translation": "a hospital in the city"
+      },
+      {
+        "phrase": "der Arzt im Krankenhaus",
+        "translation": "the doctor in the hospital"
+      }
+    ],
+    "ipa": "ˈkʁaŋkn̩ˌhaʊ̯s",
+    "usage_note": "das Krankenhaus means hospital. It is a compound of krank (ill) and das Haus (house). It is neuter: das Krankenhaus, dem Krankenhaus, des Krankenhauses; plural die Krankenhäuser. Direction: ins Krankenhaus (to hospital); location: im Krankenhaus (in hospital). Related: der Arzt, die Ärztin, der Krankenpfleger and die Klinik.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "der Arzt",
+        "note": "doctor"
+      },
+      {
+        "type": "related",
+        "lemma": "die Ärztin",
+        "note": "doctor (female)"
+      },
+      {
+        "type": "related",
+        "lemma": "der Krankenpfleger",
+        "note": "nurse"
+      },
+      {
+        "type": "related",
+        "lemma": "die Klinik",
+        "note": "clinic"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Krankenhaus"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Krankenhaus"
+      }
+    ],
+    "content_key": "a1-batch-28-2026-12-28"
+  },
+  {
+    "entryId": "c88a5a6d-9626-452b-96f6-0f4eb06bc8c6",
+    "lemma": "Krankenpfleger",
+    "level": "A1",
+    "where_you_see": "In health talk and job talk: er ist Krankenpfleger, als Krankenpfleger im Krankenhaus arbeiten, ein Krankenpfleger hilft den Patienten.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Krankenpfleger",
+      "cases": {
+        "nominative": "der Krankenpfleger",
+        "accusative": "den Krankenpfleger",
+        "dative": "dem Krankenpfleger",
+        "genitive": "des Krankenpflegers"
+      },
+      "note": "Strong masculine noun: plural die Krankenpfleger (same as singular)."
+    },
+    "breakdown": [
+      {
+        "part": "Kranken",
+        "meaning": "the sick (from krank, ill)"
+      },
+      {
+        "part": "Pfleger",
+        "meaning": "carer, nurse (from pflegen, to care for)"
+      }
+    ],
+    "memory_trick": "Kranken (the sick) + Pfleger (carer) = nurse, a person who cares for sick people. The feminine is die Krankenpflegerin.",
+    "common_pairings": [
+      {
+        "phrase": "er ist Krankenpfleger",
+        "translation": "he is a nurse"
+      },
+      {
+        "phrase": "als Krankenpfleger im Krankenhaus arbeiten",
+        "translation": "to work as a nurse in the hospital"
+      },
+      {
+        "phrase": "ein Krankenpfleger hilft den Patienten",
+        "translation": "a nurse helps the patients"
+      },
+      {
+        "phrase": "der Krankenpfleger kommt",
+        "translation": "the nurse is coming"
+      }
+    ],
+    "ipa": "ˈkʁaŋkn̩ˌp͡fleːɡɐ",
+    "usage_note": "der Krankenpfleger means a male nurse, a man who cares for sick people in a hospital. It is masculine: der Krankenpfleger, den Krankenpfleger, dem Krankenpfleger, des Krankenpflegers; plural die Krankenpfleger. The feminine is die Krankenpflegerin. Related: die Krankenpflegerin, das Krankenhaus, die Pflege and der Arzt.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "die Krankenpflegerin",
+        "note": "nurse (female)"
+      },
+      {
+        "type": "related",
+        "lemma": "das Krankenhaus",
+        "note": "hospital"
+      },
+      {
+        "type": "related",
+        "lemma": "die Pflege",
+        "note": "care"
+      },
+      {
+        "type": "related",
+        "lemma": "der Arzt",
+        "note": "doctor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Krankenpfleger"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Krankenpfleger"
+      }
+    ],
+    "content_key": "a1-batch-28-2026-12-28"
+  },
+  {
+    "entryId": "0b3552d1-f425-40b0-bc68-5f3dac6c3d70",
+    "lemma": "Krankenpflegerin",
+    "level": "A1",
+    "where_you_see": "In health talk and job talk: sie ist Krankenpflegerin, als Krankenpflegerin im Krankenhaus arbeiten, eine Krankenpflegerin hilft den Patienten.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Krankenpflegerinnen",
+      "cases": {
+        "nominative": "die Krankenpflegerin",
+        "accusative": "die Krankenpflegerin",
+        "dative": "der Krankenpflegerin",
+        "genitive": "der Krankenpflegerin"
+      },
+      "note": "Feminine form of der Krankenpfleger; plural die Krankenpflegerinnen."
+    },
+    "breakdown": [
+      {
+        "part": "Krankenpfleger",
+        "meaning": "nurse (male)"
+      },
+      {
+        "part": "-in",
+        "meaning": "feminine ending"
+      }
+    ],
+    "memory_trick": "Krankenpfleger + -in = Krankenpflegerin, a female nurse. Like other job words: Lehrer → Lehrerin.",
+    "common_pairings": [
+      {
+        "phrase": "sie ist Krankenpflegerin",
+        "translation": "she is a nurse"
+      },
+      {
+        "phrase": "als Krankenpflegerin im Krankenhaus arbeiten",
+        "translation": "to work as a nurse in the hospital"
+      },
+      {
+        "phrase": "eine Krankenpflegerin hilft den Patienten",
+        "translation": "a nurse helps the patients"
+      },
+      {
+        "phrase": "die Krankenpflegerin kommt",
+        "translation": "the nurse is coming"
+      }
+    ],
+    "ipa": "ˈkʁaŋkn̩ˌp͡fleːɡəʁɪn",
+    "usage_note": "die Krankenpflegerin means a female nurse, a woman who cares for sick people in a hospital. It is the feminine form of der Krankenpfleger. It is feminine: die Krankenpflegerin, der Krankenpflegerin, plural die Krankenpflegerinnen. Related: der Krankenpfleger, das Krankenhaus, die Pflege and die Ärztin.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "der Krankenpfleger",
+        "note": "nurse (male)"
+      },
+      {
+        "type": "related",
+        "lemma": "das Krankenhaus",
+        "note": "hospital"
+      },
+      {
+        "type": "related",
+        "lemma": "die Pflege",
+        "note": "care"
+      },
+      {
+        "type": "related",
+        "lemma": "die Ärztin",
+        "note": "doctor (female)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Krankenpflegerin"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Krankenpflegerin"
+      }
+    ],
+    "content_key": "a1-batch-28-2026-12-28"
+  },
+  {
+    "entryId": "bab479ce-5df5-4129-98bb-b97da3844cdd",
+    "lemma": "kreuzen",
+    "level": "A1",
+    "where_you_see": "In tests and exercises: die richtige Antwort kreuzen, ein Kästchen kreuzen, eine Antwort ankreuzen, Wörter kreuzen.",
+    "verb_forms": {
+      "participle": "gekreuzt",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "kreuze",
+        "du": "kreuzt",
+        "er/sie/es": "kreuzt",
+        "wir": "kreuzen",
+        "ihr": "kreuzt",
+        "sie/Sie": "kreuzen"
+      },
+      "simple_past": {
+        "ich": "kreuzte",
+        "du": "kreuztest",
+        "er/sie/es": "kreuzte",
+        "wir": "kreuzten",
+        "ihr": "kreuztet",
+        "sie/Sie": "kreuzten"
+      },
+      "present_perfect": {
+        "ich": "habe gekreuzt",
+        "du": "hast gekreuzt",
+        "er/sie/es": "hat gekreuzt",
+        "wir": "haben gekreuzt",
+        "ihr": "habt gekreuzt",
+        "sie/Sie": "haben gekreuzt"
+      },
+      "imperative": {
+        "singular": "kreuze!",
+        "plural": "kreuzt!",
+        "polite": "kreuzen Sie!"
+      },
+      "government": [
+        {
+          "pattern": "etw. (an)kreuzen",
+          "example": "Kreuzen Sie die richtige Antwort an."
+        }
+      ]
+    },
+    "breakdown": [
+      {
+        "part": "kreuzen",
+        "meaning": "to mark with a cross, to tick; to cross"
+      }
+    ],
+    "memory_trick": "kreuzen comes from das Kreuz (cross). To mark an answer in a test, you make a cross. In tests people often say ankreuzen.",
+    "common_pairings": [
+      {
+        "phrase": "die richtige Antwort kreuzen",
+        "translation": "to mark the correct answer"
+      },
+      {
+        "phrase": "ein Kästchen kreuzen",
+        "translation": "to tick a box"
+      },
+      {
+        "phrase": "eine Antwort ankreuzen",
+        "translation": "to tick an answer"
+      },
+      {
+        "phrase": "Wörter kreuzen",
+        "translation": "to mark words"
+      }
+    ],
+    "ipa": "ˈkʁɔɪ̯t͡sn̩",
+    "usage_note": "kreuzen means to mark with a cross, for example the correct answer in a test. It is a regular verb: ich kreuze, ich kreuzte, ich habe gekreuzt. In tests the separable form ankreuzen is also common: ein Kästchen ankreuzen. The word also means to cross: die Straße kreuzen. Related: ankreuzen, markieren, die Antwort and das Kreuz.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "ankreuzen",
+        "note": "to tick, to mark"
+      },
+      {
+        "type": "synonym",
+        "lemma": "markieren",
+        "note": "to highlight, to mark"
+      },
+      {
+        "type": "related",
+        "lemma": "die Antwort",
+        "note": "answer"
+      },
+      {
+        "type": "word_family",
+        "lemma": "das Kreuz",
+        "note": "cross"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/kreuzen"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/kreuzen"
+      }
+    ],
+    "content_key": "a1-batch-28-2026-12-28"
+  },
+  {
+    "entryId": "627e9d0d-dfb0-49a9-9fa9-f2f8adaa3034",
+    "lemma": "Kurs",
+    "level": "A1",
+    "where_you_see": "In language school and university: einen Kurs machen, am Kurs teilnehmen, ein Kurs für Anfänger, der Kurs beginnt am Montag.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Kurse",
+      "cases": {
+        "nominative": "der Kurs",
+        "accusative": "den Kurs",
+        "dative": "dem Kurs",
+        "genitive": "des Kurses"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "Kurs",
+        "meaning": "course (from Latin cursus, run)"
+      }
+    ],
+    "memory_trick": "Kurs = course. Think of a course you take at school or university: einen Kurs machen. It also means an exchange rate.",
+    "common_pairings": [
+      {
+        "phrase": "einen Kurs machen",
+        "translation": "to take a course"
+      },
+      {
+        "phrase": "am Kurs teilnehmen",
+        "translation": "to take part in the course"
+      },
+      {
+        "phrase": "ein Kurs für Anfänger",
+        "translation": "a course for beginners"
+      },
+      {
+        "phrase": "der Kurs beginnt am Montag",
+        "translation": "the course starts on Monday"
+      }
+    ],
+    "ipa": "kʊʁs",
+    "usage_note": "der Kurs means course, for example a language course or a sports course. It also means an exchange rate (einen Kurs haben). It is masculine: der Kurs, den Kurs, dem Kurs, des Kurses; plural die Kurse. Related: die Klasse, der Unterricht, der Kursraum and die Sprache.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "die Klasse",
+        "note": "class"
+      },
+      {
+        "type": "related",
+        "lemma": "der Unterricht",
+        "note": "lessons, teaching"
+      },
+      {
+        "type": "related",
+        "lemma": "der Kursraum",
+        "note": "course room"
+      },
+      {
+        "type": "related",
+        "lemma": "die Sprache",
+        "note": "language"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Kurs"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Kurs"
+      }
+    ],
+    "content_key": "a1-batch-28-2026-12-28"
+  },
+  {
+    "entryId": "7d86ad5a-33c1-4d4b-a5d2-f896c73e7cfc",
+    "lemma": "Kursraum",
+    "level": "A1",
+    "where_you_see": "At language school and university: im Kursraum sitzen, der Kursraum ist groß, unser Kursraum, den Kursraum finden.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Kursräume",
+      "cases": {
+        "nominative": "der Kursraum",
+        "accusative": "den Kursraum",
+        "dative": "dem Kursraum",
+        "genitive": "des Kursraums"
+      },
+      "note": "Compound: Kurs + Raum. Plural die Kursräume (with umlaut). Genitive des Kursraums (also des Kursraumes)."
+    },
+    "breakdown": [
+      {
+        "part": "Kurs",
+        "meaning": "course"
+      },
+      {
+        "part": "Raum",
+        "meaning": "room"
+      }
+    ],
+    "memory_trick": "Kurs (course) + Raum (room) = the room where a course takes place. In a Kursraum there are tables, chairs and a board.",
+    "common_pairings": [
+      {
+        "phrase": "im Kursraum sitzen",
+        "translation": "to sit in the course room"
+      },
+      {
+        "phrase": "der Kursraum ist groß",
+        "translation": "the course room is big"
+      },
+      {
+        "phrase": "unser Kursraum",
+        "translation": "our course room"
+      },
+      {
+        "phrase": "den Kursraum finden",
+        "translation": "to find the course room"
+      }
+    ],
+    "ipa": "ˈkʊʁsʁaʊ̯m",
+    "usage_note": "der Kursraum means a course room or classroom, the room where a language course takes place. It is a compound of der Kurs (course) and der Raum (room). It is masculine: der Kursraum, den Kursraum, dem Kursraum, des Kursraums; plural die Kursräume. Related: der Kurs, der Raum, das Klassenzimmer and die Schule.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "der Kurs",
+        "note": "course"
+      },
+      {
+        "type": "word_family",
+        "lemma": "der Raum",
+        "note": "room"
+      },
+      {
+        "type": "related",
+        "lemma": "das Klassenzimmer",
+        "note": "classroom"
+      },
+      {
+        "type": "related",
+        "lemma": "die Schule",
+        "note": "school"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Kursraum"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Kursraum"
+      }
+    ],
+    "content_key": "a1-batch-28-2026-12-28"
+  },
+  {
+    "entryId": "2413d56f-fbdf-47c5-894b-9ab3d74b3d86",
+    "lemma": "Lehrer",
+    "level": "A1",
+    "where_you_see": "At school and in language courses: der Lehrer erklärt die Grammatik, ein guter Lehrer, der Lehrer fragt, unser Lehrer heißt Herr Weber.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Lehrer",
+      "cases": {
+        "nominative": "der Lehrer",
+        "accusative": "den Lehrer",
+        "dative": "dem Lehrer",
+        "genitive": "des Lehrers"
+      },
+      "note": "Strong masculine noun: plural die Lehrer (same as singular)."
+    },
+    "breakdown": [
+      {
+        "part": "lehren",
+        "meaning": "to teach"
+      },
+      {
+        "part": "-er",
+        "meaning": "person ending"
+      }
+    ],
+    "memory_trick": "Lehrer comes from lehren (to teach) + -er (person). The feminine is die Lehrerin. The verb to learn is lernen.",
+    "common_pairings": [
+      {
+        "phrase": "der Lehrer erklärt die Grammatik",
+        "translation": "the teacher explains the grammar"
+      },
+      {
+        "phrase": "ein guter Lehrer",
+        "translation": "a good teacher"
+      },
+      {
+        "phrase": "der Lehrer fragt",
+        "translation": "the teacher asks"
+      },
+      {
+        "phrase": "unser Lehrer heißt Herr Weber",
+        "translation": "our teacher is called Mr Weber"
+      }
+    ],
+    "ipa": "ˈleːʁɐ",
+    "usage_note": "der Lehrer means a teacher. It comes from lehren (to teach). It is masculine: der Lehrer, den Lehrer, dem Lehrer, des Lehrers; plural die Lehrer. The feminine is die Lehrerin. Related: die Lehrerin, die Schule, der Unterricht and der Schüler.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "die Lehrerin",
+        "note": "teacher (female)"
+      },
+      {
+        "type": "related",
+        "lemma": "die Schule",
+        "note": "school"
+      },
+      {
+        "type": "related",
+        "lemma": "der Unterricht",
+        "note": "lessons, teaching"
+      },
+      {
+        "type": "related",
+        "lemma": "der Schüler",
+        "note": "pupil"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Lehrer"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Lehrer"
+      }
+    ],
+    "content_key": "a1-batch-28-2026-12-28"
+  },
+  {
+    "entryId": "e5a66c43-d574-470b-b180-893172fc43a3",
+    "lemma": "Lehrerin",
+    "level": "A1",
+    "where_you_see": "At school and in language courses: die Lehrerin erklärt die Grammatik, eine gute Lehrerin, die Lehrerin fragt, unsere Lehrerin heißt Frau Weber.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Lehrerinnen",
+      "cases": {
+        "nominative": "die Lehrerin",
+        "accusative": "die Lehrerin",
+        "dative": "der Lehrerin",
+        "genitive": "der Lehrerin"
+      },
+      "note": "Feminine form of der Lehrer; plural die Lehrerinnen."
+    },
+    "breakdown": [
+      {
+        "part": "Lehrer",
+        "meaning": "teacher"
+      },
+      {
+        "part": "-in",
+        "meaning": "feminine ending"
+      }
+    ],
+    "memory_trick": "Lehrer + -in = Lehrerin, a female teacher. Like other job words: Arzt → Ärztin, Kellner → Kellnerin.",
+    "common_pairings": [
+      {
+        "phrase": "die Lehrerin erklärt die Grammatik",
+        "translation": "the teacher explains the grammar"
+      },
+      {
+        "phrase": "eine gute Lehrerin",
+        "translation": "a good teacher"
+      },
+      {
+        "phrase": "die Lehrerin fragt",
+        "translation": "the teacher asks"
+      },
+      {
+        "phrase": "unsere Lehrerin heißt Frau Weber",
+        "translation": "our teacher is called Mrs Weber"
+      }
+    ],
+    "ipa": "ˈleːʁəʁɪn",
+    "usage_note": "die Lehrerin means a female teacher. It is the feminine form of der Lehrer. It is feminine: die Lehrerin, der Lehrerin, plural die Lehrerinnen. Related: der Lehrer, die Schule, der Unterricht and die Schülerin.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "der Lehrer",
+        "note": "teacher (male)"
+      },
+      {
+        "type": "related",
+        "lemma": "die Schule",
+        "note": "school"
+      },
+      {
+        "type": "related",
+        "lemma": "der Unterricht",
+        "note": "lessons, teaching"
+      },
+      {
+        "type": "related",
+        "lemma": "die Schülerin",
+        "note": "pupil (female)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Lehrerin"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Lehrerin"
+      }
+    ],
+    "content_key": "a1-batch-28-2026-12-28"
+  },
+  {
+    "entryId": "9881470b-5350-4753-8350-96e5a7a260d1",
+    "lemma": "leider",
+    "level": "A1",
+    "where_you_see": "When you must give bad news or say no: leider nicht, Leider kann ich nicht kommen., leider zu spät, leider nein.",
+    "breakdown": [
+      {
+        "part": "leider",
+        "meaning": "unfortunately, sadly"
+      }
+    ],
+    "memory_trick": "leider = unfortunately. It makes a refusal polite: Leider kann ich nicht kommen. = Unfortunately I can't come. Compare schade! = what a pity!",
+    "common_pairings": [
+      {
+        "phrase": "leider nicht",
+        "translation": "unfortunately not"
+      },
+      {
+        "phrase": "Leider kann ich nicht kommen.",
+        "translation": "Unfortunately I can't come."
+      },
+      {
+        "phrase": "leider zu spät",
+        "translation": "unfortunately too late"
+      },
+      {
+        "phrase": "leider nein",
+        "translation": "unfortunately no"
+      }
+    ],
+    "ipa": "ˈlaɪ̯dɐ",
+    "usage_note": "leider means unfortunately. Use it to give bad news or to say no in a polite way: Leider kann ich nicht kommen. The word schade (what a pity) is similar in feeling. Related: schade, das Leid, es tut mir leid and hoffentlich.",
+    "relations": [
+      {
+        "type": "synonym",
+        "lemma": "schade",
+        "note": "what a pity"
+      },
+      {
+        "type": "related",
+        "lemma": "das Leid",
+        "note": "suffering, sorrow"
+      },
+      {
+        "type": "related",
+        "lemma": "es tut mir leid",
+        "note": "I'm sorry"
+      },
+      {
+        "type": "antonym",
+        "lemma": "hoffentlich",
+        "note": "hopefully"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/leider"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/leider"
+      }
+    ],
+    "content_key": "a1-batch-28-2026-12-28"
+  }
+]

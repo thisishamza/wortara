@@ -1,6 +1,6 @@
 # Wortara — project context
 
-> **Where the project stands, and why.** Last updated 2026-12-22.
+> **Where the project stands, and why.** Last updated 2026-12-30.
 > New to the codebase? Read [`README.md`](README.md) first — this file is the
 > "what changed recently and what's left" record.
 
@@ -25,7 +25,12 @@ A refactor pass (2026-12-17) moved shared helpers and session UI pieces into
 shared modules, made the day charts timezone-aware, and fixed header nav
 wrap and the study topbar layout at narrow widths — see §9. A performance
 pass (2026-12-22) cut database round trips and cached auth per request, with
-measured page times 34-74% lower and no change in behaviour — see §10.
+measured page times 34-74% lower and no change in behaviour — see §10. Most
+recently, the vocabulary-details feature added an optional published word
+guide (IPA, full forms, usage notes, pairings, relations and more) to the
+word detail page and revealed study/flashcard cards, backed by the additive
+`vocabulary_details` table; all 1,723 A1 entries are published and A2 is not
+started — see §11.
 
 ---
 
@@ -51,9 +56,10 @@ consistent (no user deleting a word another user is studying), removes a
 large surface of forms and server actions, and means the vocabulary browser
 can be shown to every account without per-user query filtering.
 
-Content is therefore provisioned directly in the Supabase project (the
-migrations plus whatever rows are loaded); the repo no longer ships seed or
-enrichment scripts.
+Content is therefore provisioned directly in the Supabase project with the
+service role: the migrations plus service-role import scripts when needed
+(such as `scripts/import-vocabulary-details.ts` for vocabulary enrichment).
+The legacy seed/CSV/JSON import tooling is gone.
 
 ### What this touched in the app
 
@@ -133,6 +139,7 @@ including dynamically-built classes (`rating-${…}`, `article-${…}`,
 | Books | 2 — *Netzwerk Neu A1*, *Netzwerk Neu A2* |
 | Chapters | 27 |
 | Vocabulary entries | 2,521 — unique on `(book_id, chapter_id, lemma)` with `nulls not distinct` |
+| Published vocabulary details | 1,723 — all A1 entries (100%); A2 0 / 1,236 |
 | Orphan entries (no book) | 0 — leftover test rows were deleted |
 | Leftover test book *M51 Live E2E* | removed (its rows and chapter were deleted) |
 | Test account `test@example.com` | deleted (it had accumulated per-run progress rows) |
@@ -166,6 +173,9 @@ the unique index is per `(book, chapter, lemma)`.
 - `20261221140000_fix_a1_vocabulary_content_ch4_12.sql` — same fixes for A1
   chapters 4-12.
 - `20261221150000_fix_a2_vocabulary_content.sql` — same fixes for A2.
+- `20261228120000_vocabulary_details.sql` — optional one-to-one
+  `vocabulary_details` table, `updated_at` trigger and published-only RLS
+  select policy. All 1,723 A1 rows are published; A2 is not started.
 
 **Not yet applied:** `20261222120000_query_performance_indexes.sql` —
 additive indexes (`level`, `(created_at, id)`, `review_history (user_id,
@@ -179,7 +189,9 @@ examples). All are applied to the live project. The backup copy is
 `public.vocabulary_entries_backup_20261217`.
 
 `src/lib/csv`, `src/lib/json` and `src/lib/import/plan.ts` are **gone**;
-the import tooling that used them no longer exists.
+the legacy import tooling that used them no longer exists. Vocabulary details
+use their own service-role importer (`scripts/import-vocabulary-details.ts`)
+against the additive `vocabulary_details` table.
 
 ---
 
@@ -204,6 +216,10 @@ the import tooling that used them no longer exists.
    `Promise.all` instead. Keep the same pattern for new multi-write actions.
 9. **Timing logs are dev-only.** They log when `NODE_ENV !== "production"` or
    `SUPABASE_TIMING=1`. Keep them off in production by default.
+10. **Vocabulary details are optional published enrichment.** Keep them in
+    the separate `vocabulary_details` table, read only published rows (RLS),
+    store JSONB keys in snake_case, validate imports strictly and read rows
+    leniently, and never render source links in the UI.
 
 ---
 
@@ -212,6 +228,8 @@ the import tooling that used them no longer exists.
 - [x] ~~Apply all migrations~~ — applied (see §4).
 - [ ] Apply `20261222120000_query_performance_indexes.sql` to the live
   Supabase project (written, not applied).
+- [ ] Vocabulary details: A2 enrichment is not started (0 / 1,236; A1 is
+  complete at 1,723 / 1,723).
 - [ ] Optional: update the live e2e test setup for fresh accounts. A fresh
   user redirects to `/onboarding` before `/dashboard`, so
   `tests/e2e/practice-live.spec.ts` fails at login on any code version.
@@ -238,6 +256,7 @@ the import tooling that used them no longer exists.
 | 2026-12-17 | Onboarding/settings (P0-1), study new-word counting (P0-2), dashboard/nav/study setup fixes (P1-3/P1-4/P1-5), detail badge/quiz/dashboard polish (P1-6/P1-7/P2-8); Part B content-fix migrations written, applied to the live project and spot-checked in the browser (B-8 left for editorial review) |
 | 2026-12-21 | Learning calculation fixes (audit I-1..I-16): stored weak flag + one rule everywhere, unified quiz/study/daily activity + goal + sessions counter, quiz-only words scheduled in daily sessions, wrong-only quiz words not introduced, quiz context question type, mastery hysteresis, completed-session progress, vocabulary weak badge/filter, study "not due yet" label; migration applied; progress page gets a 12-week streak calendar |
 | 2026-12-22 | Query performance pass (branch `perf/query-performance-improvements`): cached `getClaims()` auth, parallel independent queries and writes, nested reads, single snapshot for dashboard/progress, dev-only timing logs, planned index migration (not applied) |
+| 2026-12-28 → 30 | Vocabulary details feature (`feat/vocabulary-details`): additive `vocabulary_details` migration applied, 40 content batches / 1,723 A1 words published (A2 not started), detail-page word guide + study/flashcard guide, service-role importer; rollback file removed after live verification |
 
 ---
 
@@ -418,3 +437,66 @@ was not available, so the check used Playwright with Chrome.
 `tests/e2e/practice-live.spec.ts` fails at login on a fresh user because the
 app sends fresh users to `/onboarding` before `/dashboard`. This is existing
 behaviour, not caused by this pass.
+
+---
+
+## 11. Vocabulary details (2026-12-28 → 2026-12-30)
+
+Branch `feat/vocabulary-details`. Adds an optional vocabulary guide without
+changing `vocabulary_entries` or the shared-content model.
+
+### Schema and data
+
+- Migration `supabase/migrations/20261228120000_vocabulary_details.sql` adds
+  the additive one-to-one `public.vocabulary_details` table keyed by
+  `vocabulary_entry_id` (cascade delete), with typed JSONB content fields,
+  `content_key`, `review_status` (`draft` / `reviewed` / `published`),
+  `reviewed_at`, `updated_at` trigger and published-only RLS select policy.
+  It is applied to the live project.
+- All **1,723 A1 entries** have published details (100%, all 12 chapters,
+  40 content files in `content/vocabulary-details/`); batch 40 (35 words) was
+  the final A1 batch. A2 is not started (0 / 1,236 open). The rollout detail
+  lives in the local `docs/VOCABULARY_DETAILS_PLAN.md` (`docs/` is ignored).
+- Data rules verified in the live DB: `review_status = 'published'`, exact
+  lemma source URLs, snake_case JSONB keys, noun gender aligned with the
+  stored article, no self-relations. `sources` are stored for editorial use
+  and never rendered.
+
+### Code and UI
+
+- `src/lib/vocabulary/details-schema.ts` — content/import model, strict
+  validation (unknown keys and incomplete structures fail), snake_case row
+  serializers (`verbFormsToRow`, `nounFormsToRow`), lenient `detailFromRow`
+  and `isDetailEmpty`. `src/types/database.ts` holds the `VocabularyDetail`
+  row type.
+- `src/lib/vocabulary/details-query.ts` — published-only `loadPublishedDetail`
+  and `loadPublishedDetails` helpers using the caller's Supabase client.
+- `src/lib/vocabulary/details-display.ts` — shared noun-case/relation labels
+  and IPA formatting.
+- `src/components/vocabulary/vocabulary-detail-view.tsx` — word-detail hero
+  (article, plural, IPA, meaning, audio), **Word guide** (forms, example,
+  usage, breakdown, pairings, memory trick, related words) and mastery panel.
+- `src/components/learning/vocabulary-details.tsx` — compact guide used on
+  revealed `word-card` study/flashcard views; sources are not rendered.
+- `src/lib/learning/actions.ts` attaches the published detail to the exercise
+  payload (flashcards); `src/lib/study/actions.ts` batch-loads details for the
+  selected study words; `src/lib/vocabulary/actions.ts` loads the detail with
+  `getVocabularyEntry`.
+- `scripts/import-vocabulary-details.ts` — service-role validated importer
+  (`--dry-run`, `--status`), exposed as `npm run import:vocabulary-details`.
+  Writes are idempotent upserts chunked by 50 rows.
+- `src/components/vocabulary/mastery-panel.tsx` simplified to the dimension
+  tiles used on the detail page; `getEntryMastery` no longer reads FSRS due
+  dates or returns unused summary chips.
+- The unused rollback SQL was removed after live verification; the migration
+  remains applied and its data is unchanged.
+
+### Checks
+
+After cleanup: `npm test` passed (72 tests, including 8 for
+`details-schema.test.ts`), `npm run lint` passed, `npx tsc --noEmit` passed,
+`npm run build` passed, and the importer `--dry-run` validated batch 40
+(35 items). Live database verification after batch 40: 1,723 / 1,723 published
+A1 rows, 0 article mismatches, 0 bad source URLs, 0 self-relations, 0
+camelCase JSONB keys. UI was checked with Playwright screenshots on detail
+pages and study cards.

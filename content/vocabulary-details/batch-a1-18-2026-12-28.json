@@ -1,0 +1,3839 @@
+[
+  {
+    "entryId": "85b91177-48b3-4ab4-8c83-a87fbd01ba65",
+    "lemma": "einkaufen gehen",
+    "level": "A1",
+    "where_you_see": "In everyday plans and at the weekend: einkaufen gehen, zusammen einkaufen gehen, Ich gehe heute einkaufen., Wir gehen samstags einkaufen.",
+    "verb_forms": {
+      "participle": "einkaufen gegangen",
+      "auxiliary": "sein",
+      "present": {
+        "ich": "gehe einkaufen",
+        "du": "gehst einkaufen",
+        "er/sie/es": "geht einkaufen",
+        "wir": "gehen einkaufen",
+        "ihr": "geht einkaufen",
+        "sie/Sie": "gehen einkaufen"
+      },
+      "simple_past": {
+        "ich": "ging einkaufen",
+        "du": "gingst einkaufen",
+        "er/sie/es": "ging einkaufen",
+        "wir": "gingen einkaufen",
+        "ihr": "gingt einkaufen",
+        "sie/Sie": "gingen einkaufen"
+      },
+      "present_perfect": {
+        "ich": "bin einkaufen gegangen",
+        "du": "bist einkaufen gegangen",
+        "er/sie/es": "ist einkaufen gegangen",
+        "wir": "sind einkaufen gegangen",
+        "ihr": "seid einkaufen gegangen",
+        "sie/Sie": "sind einkaufen gegangen"
+      },
+      "imperative": {
+        "singular": "geh einkaufen!",
+        "plural": "geht einkaufen!",
+        "polite": "gehen Sie einkaufen!"
+      },
+      "government": [
+        {
+          "pattern": "einkaufen gehen",
+          "example": "Wir gehen heute einkaufen."
+        },
+        {
+          "pattern": "etw. einkaufen gehen (Akkusativ)",
+          "example": "Ich gehe Brot einkaufen."
+        }
+      ]
+    },
+    "memory_trick": "einkaufen (to shop) + gehen (to go) = to go shopping. Only gehen changes its ending; einkaufen stays at the end: Ich gehe einkaufen. The Perfekt uses sein: Ich bin einkaufen gegangen.",
+    "common_pairings": [
+      {
+        "phrase": "einkaufen gehen",
+        "translation": "to go shopping"
+      },
+      {
+        "phrase": "zusammen einkaufen gehen",
+        "translation": "to go shopping together"
+      },
+      {
+        "phrase": "Ich gehe heute einkaufen.",
+        "translation": "I'm going shopping today."
+      },
+      {
+        "phrase": "Wir gehen samstags einkaufen.",
+        "translation": "We go shopping on Saturdays."
+      }
+    ],
+    "ipa": "ˈaɪ̯nˌkaʊ̯fn̩ ˈɡeːən",
+    "usage_note": "einkaufen gehen is a verb phrase: only gehen is conjugated, while einkaufen stays in the infinitive at the end. Present: Ich gehe einkaufen. Simple past: Ich ging einkaufen. Perfekt with sein: Ich bin einkaufen gegangen. The separable verb einkaufen can also be used alone: Ich kaufe im Supermarkt ein. The phrase is very common with time expressions: Ich gehe heute einkaufen.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "einkaufen",
+        "note": "to shop (separable: ich kaufe ein)"
+      },
+      {
+        "type": "word_family",
+        "lemma": "der Einkauf",
+        "note": "shopping, purchase"
+      },
+      {
+        "type": "related",
+        "lemma": "der Supermarkt",
+        "note": "supermarket"
+      },
+      {
+        "type": "related",
+        "lemma": "die Einkaufsliste",
+        "note": "shopping list"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/einkaufen gehen"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/einkaufen gehen"
+      }
+    ],
+    "content_key": "a1-batch-18-2026-12-28"
+  },
+  {
+    "entryId": "6376643a-7517-48de-86c2-f069bf50be17",
+    "lemma": "hochfahren",
+    "level": "A1",
+    "where_you_see": "At work and with computers: den Computer hochfahren, den Laptop hochfahren, das System hochfahren, der Computer fährt hoch.",
+    "verb_forms": {
+      "participle": "hochgefahren",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "fahre hoch",
+        "du": "fährst hoch",
+        "er/sie/es": "fährt hoch",
+        "wir": "fahren hoch",
+        "ihr": "fahrt hoch",
+        "sie/Sie": "fahren hoch"
+      },
+      "simple_past": {
+        "ich": "fuhr hoch",
+        "du": "fuhrst hoch",
+        "er/sie/es": "fuhr hoch",
+        "wir": "fuhren hoch",
+        "ihr": "fuhrt hoch",
+        "sie/Sie": "fuhren hoch"
+      },
+      "present_perfect": {
+        "ich": "habe hochgefahren",
+        "du": "hast hochgefahren",
+        "er/sie/es": "hat hochgefahren",
+        "wir": "haben hochgefahren",
+        "ihr": "habt hochgefahren",
+        "sie/Sie": "haben hochgefahren"
+      },
+      "imperative": {
+        "singular": "fahr hoch! / fahre hoch!",
+        "plural": "fahrt hoch!",
+        "polite": "fahren Sie hoch!"
+      },
+      "separable_prefix": "hoch",
+      "government": [
+        {
+          "pattern": "etw. hochfahren (Akkusativ)",
+          "example": "Ich fahre den Computer hoch."
+        },
+        {
+          "pattern": "der Computer fährt hoch (Subjekt)",
+          "example": "Der Computer fährt langsam hoch."
+        }
+      ]
+    },
+    "memory_trick": "hoch (up) + fahren (to drive) = to drive up, and in computing to start up. It is separable and strong: ich fahre hoch, du fährst hoch, er fährt hoch; past fuhr hoch; Perfekt hat hochgefahren. Remember den Computer hochfahren.",
+    "common_pairings": [
+      {
+        "phrase": "den Computer hochfahren",
+        "translation": "to start up the computer"
+      },
+      {
+        "phrase": "den Laptop hochfahren",
+        "translation": "to boot up the laptop"
+      },
+      {
+        "phrase": "das System hochfahren",
+        "translation": "to start up the system"
+      },
+      {
+        "phrase": "der Computer fährt hoch",
+        "translation": "the computer starts up"
+      }
+    ],
+    "ipa": "ˈhoːxˌfaːʁən",
+    "usage_note": "hochfahren is separable and strong: ich fahre hoch, du fährst hoch, er fährt hoch; simple past fuhr hoch; participle hochgefahren. For starting up a computer it is transitive and takes the accusative: den Computer hochfahren; the Perfekt uses haben: Ich habe den Computer hochgefahren. In the movement meaning to drive up, the Perfekt uses sein. The opposite in computing is herunterfahren (to shut down).",
+    "relations": [
+      {
+        "type": "antonym",
+        "lemma": "herunterfahren",
+        "note": "to shut down"
+      },
+      {
+        "type": "word_family",
+        "lemma": "fahren",
+        "note": "to drive"
+      },
+      {
+        "type": "related",
+        "lemma": "starten",
+        "note": "to start"
+      },
+      {
+        "type": "related",
+        "lemma": "der Computer",
+        "note": "computer"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/hochfahren"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/hochfahren"
+      }
+    ],
+    "content_key": "a1-batch-18-2026-12-28"
+  },
+  {
+    "entryId": "89decb75-5202-4a61-aadc-e8e42c30b297",
+    "lemma": "interessieren",
+    "level": "A1",
+    "where_you_see": "When talking about hobbies, news and other people: sich für etw. interessieren, Das interessiert mich., Ich interessiere mich für Sport., Sehr interessant!",
+    "verb_forms": {
+      "participle": "interessiert",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "interessiere",
+        "du": "interessierst",
+        "er/sie/es": "interessiert",
+        "wir": "interessieren",
+        "ihr": "interessiert",
+        "sie/Sie": "interessieren"
+      },
+      "simple_past": {
+        "ich": "interessierte",
+        "du": "interessiertest",
+        "er/sie/es": "interessierte",
+        "wir": "interessierten",
+        "ihr": "interessiertet",
+        "sie/Sie": "interessierten"
+      },
+      "present_perfect": {
+        "ich": "habe interessiert",
+        "du": "hast interessiert",
+        "er/sie/es": "hat interessiert",
+        "wir": "haben interessiert",
+        "ihr": "habt interessiert",
+        "sie/Sie": "haben interessiert"
+      },
+      "imperative": {
+        "singular": "interessiere!",
+        "plural": "interessiert!",
+        "polite": "interessieren Sie!"
+      },
+      "government": [
+        {
+          "pattern": "sich für etw./jdn. interessieren (Akkusativ)",
+          "example": "Ich interessiere mich für Musik."
+        },
+        {
+          "pattern": "jdn. interessieren (Akkusativ)",
+          "example": "Das Buch interessiert mich."
+        }
+      ]
+    },
+    "memory_trick": "interessieren is regular: ich interessierte, ich habe interessiert. The most useful pattern is reflexive with für: Ich interessiere mich für Sport. (I am interested in sport).",
+    "common_pairings": [
+      {
+        "phrase": "sich für Sport interessieren",
+        "translation": "to be interested in sport"
+      },
+      {
+        "phrase": "sich für Musik interessieren",
+        "translation": "to be interested in music"
+      },
+      {
+        "phrase": "Das interessiert mich.",
+        "translation": "That interests me."
+      },
+      {
+        "phrase": "Ich interessiere mich für Sprachen.",
+        "translation": "I am interested in languages."
+      }
+    ],
+    "ipa": "ɪntəʁɛˈsiːʁən",
+    "usage_note": "interessieren is regular: ich interessierte, ich habe interessiert. It is used two ways: etwas interessiert mich (something interests me) or sich für etwas interessieren (to be interested in something). With the reflexive pattern, use mich, dich, sich, uns, euch, sich and für + accusative: Ich interessiere mich für Musik. There is no ge- in the Perfekt because inter- is an inseparable prefix.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "das Interesse",
+        "note": "interest"
+      },
+      {
+        "type": "word_family",
+        "lemma": "interessant",
+        "note": "interesting"
+      },
+      {
+        "type": "related",
+        "lemma": "das Hobby",
+        "note": "hobby"
+      },
+      {
+        "type": "antonym",
+        "lemma": "sich langweilen",
+        "note": "to be bored"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/interessieren"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/interessieren"
+      }
+    ],
+    "content_key": "a1-batch-18-2026-12-28"
+  },
+  {
+    "entryId": "ce84d708-8fdd-426a-9b59-2fa5b5ab76c4",
+    "lemma": "öffnen",
+    "level": "A1",
+    "where_you_see": "At home, at work and in shops: die Tür öffnen, das Fenster öffnen, ein Geschäft öffnet um 9 Uhr, eine Datei öffnen.",
+    "verb_forms": {
+      "participle": "geöffnet",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "öffne",
+        "du": "öffnest",
+        "er/sie/es": "öffnet",
+        "wir": "öffnen",
+        "ihr": "öffnet",
+        "sie/Sie": "öffnen"
+      },
+      "simple_past": {
+        "ich": "öffnete",
+        "du": "öffnetest",
+        "er/sie/es": "öffnete",
+        "wir": "öffneten",
+        "ihr": "öffnetet",
+        "sie/Sie": "öffneten"
+      },
+      "present_perfect": {
+        "ich": "habe geöffnet",
+        "du": "hast geöffnet",
+        "er/sie/es": "hat geöffnet",
+        "wir": "haben geöffnet",
+        "ihr": "habt geöffnet",
+        "sie/Sie": "haben geöffnet"
+      },
+      "imperative": {
+        "singular": "öffne!",
+        "plural": "öffnet!",
+        "polite": "öffnen Sie!"
+      },
+      "government": [
+        {
+          "pattern": "etw. öffnen (Akkusativ)",
+          "example": "Sie öffnet das Fenster."
+        },
+        {
+          "pattern": "ein Geschäft öffnet (Subjekt)",
+          "example": "Die Bank öffnet um neun Uhr."
+        }
+      ]
+    },
+    "memory_trick": "öffnen is regular: ich öffnete, ich habe geöffnet. Remember die Tür öffnen (to open the door). The opposite is schließen (to close).",
+    "common_pairings": [
+      {
+        "phrase": "die Tür öffnen",
+        "translation": "to open the door"
+      },
+      {
+        "phrase": "das Fenster öffnen",
+        "translation": "to open the window"
+      },
+      {
+        "phrase": "ein Geschäft öffnet um 9 Uhr",
+        "translation": "a shop opens at 9 o'clock"
+      },
+      {
+        "phrase": "eine Datei öffnen",
+        "translation": "to open a file"
+      }
+    ],
+    "ipa": "ˈœfnən",
+    "usage_note": "öffnen is regular: ich öffnete, ich habe geöffnet. It can take an object (die Tür öffnen) or be used without one for a shop or office (Das Geschäft öffnet um 9 Uhr). The opposite is schließen. The past participle geöffnet is also used as an adjective: Die Tür ist geöffnet.",
+    "relations": [
+      {
+        "type": "antonym",
+        "lemma": "schließen",
+        "note": "to close"
+      },
+      {
+        "type": "word_family",
+        "lemma": "die Öffnung",
+        "note": "opening"
+      },
+      {
+        "type": "related",
+        "lemma": "die Tür",
+        "note": "door"
+      },
+      {
+        "type": "related",
+        "lemma": "offen",
+        "note": "open"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/öffnen"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/öffnen"
+      }
+    ],
+    "content_key": "a1-batch-18-2026-12-28"
+  },
+  {
+    "entryId": "e7a752ec-3ae9-4456-b312-52f929856c12",
+    "lemma": "reden",
+    "level": "A1",
+    "where_you_see": "In conversations, at work and in meetings: mit jdm. reden, über etw. reden, viel reden, Kannst du mit dem Chef reden?",
+    "verb_forms": {
+      "participle": "geredet",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "rede",
+        "du": "redest",
+        "er/sie/es": "redet",
+        "wir": "reden",
+        "ihr": "redet",
+        "sie/Sie": "reden"
+      },
+      "simple_past": {
+        "ich": "redete",
+        "du": "redetest",
+        "er/sie/es": "redete",
+        "wir": "redeten",
+        "ihr": "redetet",
+        "sie/Sie": "redeten"
+      },
+      "present_perfect": {
+        "ich": "habe geredet",
+        "du": "hast geredet",
+        "er/sie/es": "hat geredet",
+        "wir": "haben geredet",
+        "ihr": "habt geredet",
+        "sie/Sie": "haben geredet"
+      },
+      "imperative": {
+        "singular": "red(e)!",
+        "plural": "redet!",
+        "polite": "reden Sie!"
+      },
+      "government": [
+        {
+          "pattern": "mit jdm. reden (Dativ)",
+          "example": "Ich rede mit meinem Kollegen."
+        },
+        {
+          "pattern": "über etw. reden (Akkusativ)",
+          "example": "Wir reden über die Arbeit."
+        },
+        {
+          "pattern": "von etw. reden (Dativ)",
+          "example": "Er redet von seinem Urlaub."
+        }
+      ]
+    },
+    "memory_trick": "reden is regular: ich redete, ich habe geredet. Remember mit jdm. reden (to talk to someone) and über etw. reden (to talk about something).",
+    "common_pairings": [
+      {
+        "phrase": "mit jdm. reden",
+        "translation": "to talk to someone"
+      },
+      {
+        "phrase": "über etw. reden",
+        "translation": "to talk about something"
+      },
+      {
+        "phrase": "viel reden",
+        "translation": "to talk a lot"
+      },
+      {
+        "phrase": "Kannst du mit dem Chef reden?",
+        "translation": "Can you talk to the boss?"
+      }
+    ],
+    "ipa": "ˈʁeːdn̩",
+    "usage_note": "reden is regular: ich redete, ich habe geredet. It means to talk or speak and is often used with mit + dative for the person and über + accusative or von + dative for the topic: Ich rede mit meinem Chef über das Projekt. The imperative can be red! or rede!. A more formal synonym is sprechen.",
+    "relations": [
+      {
+        "type": "synonym",
+        "lemma": "sprechen",
+        "note": "to speak"
+      },
+      {
+        "type": "related",
+        "lemma": "das Gespräch",
+        "note": "conversation"
+      },
+      {
+        "type": "related",
+        "lemma": "die Sprache",
+        "note": "language"
+      },
+      {
+        "type": "related",
+        "lemma": "diskutieren",
+        "note": "to discuss"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/reden"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/reden"
+      }
+    ],
+    "content_key": "a1-batch-18-2026-12-28"
+  },
+  {
+    "entryId": "5a742785-80b4-49d6-8be6-75909633ce44",
+    "lemma": "regnen",
+    "level": "A1",
+    "where_you_see": "When talking about the weather: Es regnet., Es regnet stark., Es hat den ganzen Tag geregnet., Bei Regen.",
+    "verb_forms": {
+      "participle": "geregnet",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "regne",
+        "du": "regnest",
+        "er/sie/es": "regnet",
+        "wir": "regnen",
+        "ihr": "regnet",
+        "sie/Sie": "regnen"
+      },
+      "simple_past": {
+        "ich": "regnete",
+        "du": "regnetest",
+        "er/sie/es": "regnete",
+        "wir": "regneten",
+        "ihr": "regnetet",
+        "sie/Sie": "regneten"
+      },
+      "present_perfect": {
+        "ich": "habe geregnet",
+        "du": "hast geregnet",
+        "er/sie/es": "hat geregnet",
+        "wir": "haben geregnet",
+        "ihr": "habt geregnet",
+        "sie/Sie": "haben geregnet"
+      },
+      "government": [
+        {
+          "pattern": "es regnet",
+          "example": "Es regnet heute."
+        }
+      ]
+    },
+    "memory_trick": "regnen comes from der Regen (rain): to rain. It is mainly used in the third person singular: Es regnet. The Perfekt is es hat geregnet. The opposite idea is die Sonne scheint (the sun is shining).",
+    "common_pairings": [
+      {
+        "phrase": "Es regnet.",
+        "translation": "It is raining."
+      },
+      {
+        "phrase": "Es regnet stark.",
+        "translation": "It is raining heavily."
+      },
+      {
+        "phrase": "Es hat den ganzen Tag geregnet.",
+        "translation": "It rained all day."
+      },
+      {
+        "phrase": "Bei Regen",
+        "translation": "when it rains / in the rain"
+      }
+    ],
+    "ipa": "ˈʁeːɡnən",
+    "usage_note": "regnen is regular: es regnete, es hat geregnet. It is an impersonal weather verb, so it is mainly used with es in the third person singular: Es regnet. Other persons are grammatically possible but rare. The noun is der Regen (rain), and the adjective nass means wet. The opposite idea is die Sonne scheint (the sun is shining). In everyday speech the g is often pronounced like k: [ˈʁeːknən].",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "der Regen",
+        "note": "rain"
+      },
+      {
+        "type": "related",
+        "lemma": "nass",
+        "note": "wet"
+      },
+      {
+        "type": "related",
+        "lemma": "die Wolke",
+        "note": "cloud"
+      },
+      {
+        "type": "antonym",
+        "lemma": "trocken",
+        "note": "dry"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/regnen"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/regnen"
+      }
+    ],
+    "content_key": "a1-batch-18-2026-12-28"
+  },
+  {
+    "entryId": "e2ba9d61-1235-4c48-8817-e0404aa77984",
+    "lemma": "verwenden",
+    "level": "A1",
+    "where_you_see": "At work, at school and in everyday instructions: ein Wort verwenden, den Computer verwenden, etw. für etw. verwenden, häufig verwendet.",
+    "verb_forms": {
+      "participle": "verwendet",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "verwende",
+        "du": "verwendest",
+        "er/sie/es": "verwendet",
+        "wir": "verwenden",
+        "ihr": "verwendet",
+        "sie/Sie": "verwenden"
+      },
+      "simple_past": {
+        "ich": "verwendete",
+        "du": "verwendetest",
+        "er/sie/es": "verwendete",
+        "wir": "verwendeten",
+        "ihr": "verwendetet",
+        "sie/Sie": "verwendeten"
+      },
+      "present_perfect": {
+        "ich": "habe verwendet",
+        "du": "hast verwendet",
+        "er/sie/es": "hat verwendet",
+        "wir": "haben verwendet",
+        "ihr": "habt verwendet",
+        "sie/Sie": "haben verwendet"
+      },
+      "imperative": {
+        "singular": "verwende!",
+        "plural": "verwendet!",
+        "polite": "verwenden Sie!"
+      },
+      "government": [
+        {
+          "pattern": "etw. verwenden (Akkusativ)",
+          "example": "Wir verwenden das Wort oft."
+        },
+        {
+          "pattern": "etw. für etw. verwenden (Akkusativ)",
+          "example": "Sie verwendet das Geld für Bücher."
+        }
+      ]
+    },
+    "memory_trick": "verwenden is mostly regular: ich verwendete, ich habe verwendet. It has the inseparable prefix ver-, so there is no ge- in the Perfekt. Remember ein Wort verwenden (to use a word).",
+    "common_pairings": [
+      {
+        "phrase": "ein Wort verwenden",
+        "translation": "to use a word"
+      },
+      {
+        "phrase": "den Computer verwenden",
+        "translation": "to use the computer"
+      },
+      {
+        "phrase": "etw. für etw. verwenden",
+        "translation": "to use something for something"
+      },
+      {
+        "phrase": "häufig verwendet",
+        "translation": "frequently used"
+      }
+    ],
+    "ipa": "fɛɐ̯ˈvɛndn̩",
+    "usage_note": "verwenden means to use and is mostly regular: ich verwendete, ich habe verwendet. It has the inseparable prefix ver-, so there is no ge- in the Perfekt. There are also older strong forms: ich verwandte, ich habe verwandt; they are less common in everyday German. It takes the accusative: ein Wort verwenden, den Computer verwenden. A common synonym is benutzen.",
+    "relations": [
+      {
+        "type": "synonym",
+        "lemma": "benutzen",
+        "note": "to use"
+      },
+      {
+        "type": "synonym",
+        "lemma": "gebrauchen",
+        "note": "to use (more formal)"
+      },
+      {
+        "type": "related",
+        "lemma": "die Verwendung",
+        "note": "use"
+      },
+      {
+        "type": "confusable",
+        "lemma": "verwandt",
+        "note": "related (also a strong participle of verwenden)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/verwenden"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/verwenden"
+      }
+    ],
+    "content_key": "a1-batch-18-2026-12-28"
+  },
+  {
+    "entryId": "b1cd1499-cf21-4339-bdcb-1ec37455fda2",
+    "lemma": "Akku",
+    "level": "A1",
+    "where_you_see": "With phones, laptops and cameras: der Akku ist leer, den Akku laden, ein neuer Akku, der Akku hält lange.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Akkus",
+      "cases": {
+        "nominative": "der Akku",
+        "accusative": "den Akku",
+        "dative": "dem Akku",
+        "genitive": "des Akkus"
+      },
+      "note": "Short for Akkumulator. Plural die Akkus."
+    },
+    "memory_trick": "Akku is short for Akkumulator and is masculine: der Akku. It means a rechargeable battery. The plural adds -s: die Akkus.",
+    "common_pairings": [
+      {
+        "phrase": "der Akku ist leer",
+        "translation": "the battery is empty"
+      },
+      {
+        "phrase": "den Akku laden",
+        "translation": "to charge the battery"
+      },
+      {
+        "phrase": "ein neuer Akku",
+        "translation": "a new battery"
+      },
+      {
+        "phrase": "der Akku hält lange",
+        "translation": "the battery lasts a long time"
+      }
+    ],
+    "ipa": "ˈaku",
+    "usage_note": "der Akku is masculine, genitive des Akkus, plural die Akkus. It is short for der Akkumulator and means a rechargeable battery. The battery in a phone or laptop is der Akku; a normal disposable battery is die Batterie. The phrase Der Akku ist leer means The battery is dead. The verb aufladen means to charge.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "der Akkumulator",
+        "note": "accumulator"
+      },
+      {
+        "type": "related",
+        "lemma": "die Batterie",
+        "note": "battery"
+      },
+      {
+        "type": "related",
+        "lemma": "das Ladegerät",
+        "note": "charger"
+      },
+      {
+        "type": "related",
+        "lemma": "aufladen",
+        "note": "to charge"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Akku"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Akku"
+      }
+    ],
+    "content_key": "a1-batch-18-2026-12-28"
+  },
+  {
+    "entryId": "924883cd-3a60-49bd-91ba-cd7ab551b2b1",
+    "lemma": "Automat",
+    "level": "A1",
+    "where_you_see": "In stations, at work and on the street: ein Automat für Getränke, am Automaten bezahlen, der Fahrkartenautomat, der Geldautomat.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Automaten",
+      "cases": {
+        "nominative": "der Automat",
+        "accusative": "den Automaten",
+        "dative": "dem Automaten",
+        "genitive": "des Automaten"
+      },
+      "weak_noun": true,
+      "note": "Weak noun: accusative/dative/genitive singular den/dem/des Automaten. Plural die Automaten. Often short for Verkaufsautomat or Geldautomat."
+    },
+    "memory_trick": "Automat is a weak masculine noun: der Automat, but den Automaten, dem Automaten, des Automaten. It means a machine that works by itself, often a vending machine or cash machine. Remember der Getränkeautomat (drinks machine).",
+    "common_pairings": [
+      {
+        "phrase": "am Automaten bezahlen",
+        "translation": "to pay at the machine"
+      },
+      {
+        "phrase": "ein Automat für Getränke",
+        "translation": "a drinks vending machine"
+      },
+      {
+        "phrase": "der Geldautomat",
+        "translation": "cash machine, ATM"
+      },
+      {
+        "phrase": "der Fahrkartenautomat",
+        "translation": "ticket machine"
+      }
+    ],
+    "ipa": "ˌaʊ̯toˈmaːt",
+    "usage_note": "der Automat is a weak masculine noun: accusative den Automaten, dative dem Automaten, genitive des Automaten; plural die Automaten. It means a machine that works automatically, especially a vending machine. The short word Automat is often used for der Verkaufsautomat (vending machine) or der Geldautomat (cash machine). At a station, der Fahrkartenautomat sells tickets.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "automatisch",
+        "note": "automatic"
+      },
+      {
+        "type": "related",
+        "lemma": "der Verkaufsautomat",
+        "note": "vending machine"
+      },
+      {
+        "type": "related",
+        "lemma": "der Geldautomat",
+        "note": "cash machine"
+      },
+      {
+        "type": "related",
+        "lemma": "das Gerät",
+        "note": "device"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Automat"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Automat"
+      }
+    ],
+    "content_key": "a1-batch-18-2026-12-28"
+  },
+  {
+    "entryId": "9758a624-9f71-491b-97b3-b3f9bcd5c096",
+    "lemma": "Bank",
+    "level": "A1",
+    "where_you_see": "In town and in everyday money matters: zur Bank gehen, ein Konto bei der Bank, Geld von der Bank abheben, die Bank ist offen.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Banken",
+      "cases": {
+        "nominative": "die Bank",
+        "accusative": "die Bank",
+        "dative": "der Bank",
+        "genitive": "der Bank"
+      },
+      "note": "Financial institution: plural die Banken. The same word die Bank also means bench, with plural die Bänke."
+    },
+    "memory_trick": "Bank is feminine: die Bank, plural die Banken. It means a bank for money. Be careful: die Bank can also mean a bench, but that meaning has the plural die Bänke. In town you go zur Bank (to the bank).",
+    "common_pairings": [
+      {
+        "phrase": "zur Bank gehen",
+        "translation": "to go to the bank"
+      },
+      {
+        "phrase": "ein Konto bei der Bank",
+        "translation": "an account at the bank"
+      },
+      {
+        "phrase": "Geld von der Bank abheben",
+        "translation": "to withdraw money from the bank"
+      },
+      {
+        "phrase": "die Bank ist offen",
+        "translation": "the bank is open"
+      }
+    ],
+    "ipa": "baŋk",
+    "usage_note": "die Bank is feminine, plural die Banken, genitive der Bank. The meaning bank (financial institution) has the plural die Banken and the dative plural den Banken. The same word die Bank also means bench; that meaning has the plural die Bänke. The context tells you which word is meant. Common phrases are zur Bank gehen, ein Konto bei der Bank haben and Geld abheben.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "das Konto",
+        "note": "account"
+      },
+      {
+        "type": "related",
+        "lemma": "der Geldautomat",
+        "note": "cash machine"
+      },
+      {
+        "type": "related",
+        "lemma": "die Überweisung",
+        "note": "bank transfer"
+      },
+      {
+        "type": "related",
+        "lemma": "das Geld",
+        "note": "money"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Bank"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Bank"
+      }
+    ],
+    "content_key": "a1-batch-18-2026-12-28"
+  },
+  {
+    "entryId": "5850eb11-2e9f-4620-aaf0-d23cd74634f1",
+    "lemma": "Blog",
+    "level": "A1",
+    "where_you_see": "On the internet and in media texts: einen Blog schreiben, einen Blog lesen, einen Blog über Reisen, regelmäßig im Blog posten.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Blogs",
+      "cases": {
+        "nominative": "der Blog",
+        "accusative": "den Blog",
+        "dative": "dem Blog",
+        "genitive": "des Blogs"
+      },
+      "note": "Usually masculine der Blog; neuter das Blog is also possible. Plural die Blogs."
+    },
+    "memory_trick": "Blog is a loanword from English (web + log) and is usually masculine: der Blog. The plural adds -s: die Blogs. Remember einen Blog schreiben (to write a blog).",
+    "common_pairings": [
+      {
+        "phrase": "einen Blog schreiben",
+        "translation": "to write a blog"
+      },
+      {
+        "phrase": "einen Blog lesen",
+        "translation": "to read a blog"
+      },
+      {
+        "phrase": "einen Blog über Reisen",
+        "translation": "a blog about travel"
+      },
+      {
+        "phrase": "im Blog posten",
+        "translation": "to post on the blog"
+      }
+    ],
+    "ipa": "blɔk",
+    "usage_note": "der Blog is usually masculine, genitive des Blogs, plural die Blogs. The neuter form das Blog also exists. It comes from English web log and means a public online diary or website with regular posts. The verb posten means to post, and der Blogger is the person who writes a blog.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "der Blogger",
+        "note": "blogger"
+      },
+      {
+        "type": "related",
+        "lemma": "posten",
+        "note": "to post"
+      },
+      {
+        "type": "related",
+        "lemma": "das Internet",
+        "note": "internet"
+      },
+      {
+        "type": "related",
+        "lemma": "der Artikel",
+        "note": "article"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Blog"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Blog"
+      }
+    ],
+    "content_key": "a1-batch-18-2026-12-28"
+  },
+  {
+    "entryId": "ba9db59d-b9e6-4ecd-8798-371e05620263",
+    "lemma": "Computerarbeit",
+    "level": "A1",
+    "where_you_see": "At work and at university: Computerarbeit machen, viel Computerarbeit, bei der Computerarbeit, Computerarbeiten erledigen.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Computerarbeiten",
+      "cases": {
+        "nominative": "die Computerarbeit",
+        "accusative": "die Computerarbeit",
+        "dative": "der Computerarbeit",
+        "genitive": "der Computerarbeit"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "Computer",
+        "meaning": "computer"
+      },
+      {
+        "part": "Arbeit",
+        "meaning": "work"
+      }
+    ],
+    "memory_trick": "Computer + Arbeit = computer work. The last part gives the gender: die Arbeit → die Computerarbeit. The plural die Computerarbeiten exists, but the singular is much more common for the activity.",
+    "common_pairings": [
+      {
+        "phrase": "Computerarbeit machen",
+        "translation": "to do computer work"
+      },
+      {
+        "phrase": "viel Computerarbeit",
+        "translation": "a lot of computer work"
+      },
+      {
+        "phrase": "bei der Computerarbeit",
+        "translation": "while working on the computer"
+      },
+      {
+        "phrase": "Computerarbeiten erledigen",
+        "translation": "to complete computer tasks"
+      }
+    ],
+    "ipa": "kɔmˈpjuːtɐˌʔaʁbaɪ̯t",
+    "usage_note": "die Computerarbeit is feminine, genitive der Computerarbeit, plural die Computerarbeiten. It means work done on a computer. The singular is used for the activity in general: Ich habe viel Computerarbeit. The plural die Computerarbeiten is less common and refers to different computer tasks. The word is a compound of Computer + Arbeit.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "die Arbeit",
+        "note": "work"
+      },
+      {
+        "type": "word_family",
+        "lemma": "der Computer",
+        "note": "computer"
+      },
+      {
+        "type": "related",
+        "lemma": "der Schreibtisch",
+        "note": "desk"
+      },
+      {
+        "type": "related",
+        "lemma": "die Büroarbeit",
+        "note": "office work"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Computerarbeit"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Computerarbeit"
+      }
+    ],
+    "content_key": "a1-batch-18-2026-12-28"
+  },
+  {
+    "entryId": "5d580b99-c94b-46b1-a7f5-683ac68d9109",
+    "lemma": "Dame",
+    "level": "A1",
+    "where_you_see": "In formal situations, letters and polite speech: eine Dame, meine Damen und Herren, Sehr geehrte Damen und Herren, die Dame am Empfang.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Damen",
+      "cases": {
+        "nominative": "die Dame",
+        "accusative": "die Dame",
+        "dative": "der Dame",
+        "genitive": "der Dame"
+      }
+    },
+    "memory_trick": "Dame is a polite word for a woman or lady and is feminine: die Dame, plural die Damen. Remember the formal plural meine Damen und Herren (ladies and gentlemen).",
+    "common_pairings": [
+      {
+        "phrase": "meine Damen und Herren",
+        "translation": "ladies and gentlemen"
+      },
+      {
+        "phrase": "Sehr geehrte Damen und Herren",
+        "translation": "Dear Sir or Madam (formal letter opening)"
+      },
+      {
+        "phrase": "eine Dame",
+        "translation": "a lady"
+      },
+      {
+        "phrase": "die Dame am Empfang",
+        "translation": "the lady at reception"
+      }
+    ],
+    "ipa": "ˈdaːmə",
+    "usage_note": "die Dame is feminine, genitive der Dame, plural die Damen. It is a polite word for a lady or woman and is common in formal speech and letters. The plural meine Damen und Herren means ladies and gentlemen. In a formal letter, Sehr geehrte Damen und Herren is the standard opening when you do not know the person's name. The male counterpart in formal address is der Herr.",
+    "relations": [
+      {
+        "type": "antonym",
+        "lemma": "der Herr",
+        "note": "gentleman, Mr"
+      },
+      {
+        "type": "related",
+        "lemma": "die Frau",
+        "note": "woman"
+      },
+      {
+        "type": "related",
+        "lemma": "die Anrede",
+        "note": "form of address"
+      },
+      {
+        "type": "related",
+        "lemma": "höflich",
+        "note": "polite"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Dame"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Dame"
+      }
+    ],
+    "content_key": "a1-batch-18-2026-12-28"
+  },
+  {
+    "entryId": "fc90f399-355e-480e-96da-34217267ccad",
+    "lemma": "Empfängerin",
+    "level": "A1",
+    "where_you_see": "In letters, emails and at the post office: die Empfängerin des Briefes, die Empfängerin angeben, eine unbekannte Empfängerin, an die Empfängerin schicken.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Empfängerinnen",
+      "cases": {
+        "nominative": "die Empfängerin",
+        "accusative": "die Empfängerin",
+        "dative": "der Empfängerin",
+        "genitive": "der Empfängerin"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "Empfänger",
+        "meaning": "recipient"
+      },
+      {
+        "part": "-in",
+        "meaning": "feminine suffix"
+      }
+    ],
+    "memory_trick": "Empfängerin is the female form of der Empfänger (recipient). The suffix -in makes it feminine, and the plural adds -innen: die Empfängerinnen. The verb empfangen means to receive.",
+    "common_pairings": [
+      {
+        "phrase": "die Empfängerin des Briefes",
+        "translation": "the recipient of the letter"
+      },
+      {
+        "phrase": "die Empfängerin angeben",
+        "translation": "to state the recipient"
+      },
+      {
+        "phrase": "an die Empfängerin schicken",
+        "translation": "to send to the recipient"
+      },
+      {
+        "phrase": "eine unbekannte Empfängerin",
+        "translation": "an unknown recipient (female)"
+      }
+    ],
+    "ipa": "ɛmˈp͡fɛŋəʁɪn",
+    "usage_note": "die Empfängerin is feminine, genitive der Empfängerin, plural die Empfängerinnen. It means a female recipient, for example of a letter, email or parcel. The male form is der Empfänger. In a letter or package you write the recipient's address; the person sending it is der Absender or die Absenderin.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "der Empfänger",
+        "note": "recipient"
+      },
+      {
+        "type": "word_family",
+        "lemma": "empfangen",
+        "note": "to receive"
+      },
+      {
+        "type": "antonym",
+        "lemma": "die Absenderin",
+        "note": "sender (female)"
+      },
+      {
+        "type": "related",
+        "lemma": "die Adresse",
+        "note": "address"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Empfängerin"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Empfängerin"
+      }
+    ],
+    "content_key": "a1-batch-18-2026-12-28"
+  },
+  {
+    "entryId": "cbb51400-a53c-43b4-9a82-f13a8003577e",
+    "lemma": "Fehler",
+    "level": "A1",
+    "where_you_see": "At school, at work and in everyday life: einen Fehler machen, ein kleiner Fehler, ein Fehler im Text, keine Fehler.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Fehler",
+      "cases": {
+        "nominative": "der Fehler",
+        "accusative": "den Fehler",
+        "dative": "dem Fehler",
+        "genitive": "des Fehlers"
+      },
+      "note": "Plural same form: die Fehler; dative plural den Fehlern."
+    },
+    "memory_trick": "Fehler is masculine: der Fehler. The plural is the same form: die Fehler. Remember einen Fehler machen (to make a mistake). The verb fehlen means to be missing.",
+    "common_pairings": [
+      {
+        "phrase": "einen Fehler machen",
+        "translation": "to make a mistake"
+      },
+      {
+        "phrase": "ein kleiner Fehler",
+        "translation": "a small mistake"
+      },
+      {
+        "phrase": "ein Fehler im Text",
+        "translation": "a mistake in the text"
+      },
+      {
+        "phrase": "keine Fehler",
+        "translation": "no mistakes"
+      }
+    ],
+    "ipa": "ˈfeːlɐ",
+    "usage_note": "der Fehler is masculine, genitive des Fehlers, plural die Fehler (same form); the dative plural is den Fehlern. It means mistake or error. The common phrase is einen Fehler machen. For a technical fault you can also say der Defekt. The opposite is simply richtig (correct).",
+    "relations": [
+      {
+        "type": "antonym",
+        "lemma": "richtig",
+        "note": "correct"
+      },
+      {
+        "type": "word_family",
+        "lemma": "fehlen",
+        "note": "to be missing"
+      },
+      {
+        "type": "related",
+        "lemma": "falsch",
+        "note": "wrong"
+      },
+      {
+        "type": "related",
+        "lemma": "der Irrtum",
+        "note": "mistake, error"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Fehler"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Fehler"
+      }
+    ],
+    "content_key": "a1-batch-18-2026-12-28"
+  },
+  {
+    "entryId": "94962559-3124-47e6-ab1c-9c950556ab60",
+    "lemma": "Fernsehen",
+    "level": "A1",
+    "where_you_see": "At home and in the media: im Fernsehen, Fernsehen schauen, das deutsche Fernsehen, eine Sendung im Fernsehen.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "meist Singular",
+      "cases": {
+        "nominative": "das Fernsehen",
+        "accusative": "das Fernsehen",
+        "dative": "dem Fernsehen",
+        "genitive": "des Fernsehens"
+      },
+      "note": "No plural. das Fernsehen is the medium; der Fernseher is the TV set."
+    },
+    "breakdown": [
+      {
+        "part": "fern",
+        "meaning": "far"
+      },
+      {
+        "part": "sehen",
+        "meaning": "to see"
+      }
+    ],
+    "memory_trick": "fern (far) + sehen (to see) = Fernsehen, literally far-seeing, the medium of television. It is a nominalized infinitive, so it is neuter: das Fernsehen. There is no plural. Remember im Fernsehen (on television).",
+    "common_pairings": [
+      {
+        "phrase": "im Fernsehen",
+        "translation": "on television"
+      },
+      {
+        "phrase": "Fernsehen schauen",
+        "translation": "to watch television"
+      },
+      {
+        "phrase": "das deutsche Fernsehen",
+        "translation": "German television"
+      },
+      {
+        "phrase": "eine Sendung im Fernsehen",
+        "translation": "a programme on television"
+      }
+    ],
+    "ipa": "ˈfɛʁnˌzeːən",
+    "usage_note": "das Fernsehen is neuter, genitive des Fernsehens, and has no plural. It means television as a medium or the act of watching TV: Im Fernsehen kommt eine gute Sendung. Do not confuse it with der Fernseher, which is the television set. The verb fernsehen is separable: ich sehe fern, ich habe ferngesehen.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "der Fernseher",
+        "note": "TV set"
+      },
+      {
+        "type": "related",
+        "lemma": "die Sendung",
+        "note": "programme"
+      },
+      {
+        "type": "antonym",
+        "lemma": "das Radio",
+        "note": "radio"
+      },
+      {
+        "type": "related",
+        "lemma": "der Film",
+        "note": "film"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Fernsehen"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Fernsehen"
+      }
+    ],
+    "content_key": "a1-batch-18-2026-12-28"
+  },
+  {
+    "entryId": "fdb23b47-b177-40ff-86e7-8aee23108889",
+    "lemma": "Hausmeister",
+    "level": "A1",
+    "where_you_see": "In a house, at school and at work: der Hausmeister kommt, den Hausmeister rufen, der Hausmeister der Schule, der Hausmeister repariert die Heizung.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Hausmeister",
+      "cases": {
+        "nominative": "der Hausmeister",
+        "accusative": "den Hausmeister",
+        "dative": "dem Hausmeister",
+        "genitive": "des Hausmeisters"
+      },
+      "note": "Plural die Hausmeister; dative plural den Hausmeistern. Female form die Hausmeisterin."
+    },
+    "breakdown": [
+      {
+        "part": "Haus",
+        "meaning": "house"
+      },
+      {
+        "part": "Meister",
+        "meaning": "master, expert"
+      }
+    ],
+    "memory_trick": "Haus (house) + Meister (master) = Hausmeister, the person who looks after a building. The last part gives the gender: der Meister → der Hausmeister. The female form is die Hausmeisterin.",
+    "common_pairings": [
+      {
+        "phrase": "den Hausmeister rufen",
+        "translation": "to call the caretaker"
+      },
+      {
+        "phrase": "der Hausmeister der Schule",
+        "translation": "the school caretaker"
+      },
+      {
+        "phrase": "der Hausmeister repariert die Heizung",
+        "translation": "the caretaker repairs the heating"
+      },
+      {
+        "phrase": "mit dem Hausmeister sprechen",
+        "translation": "to speak to the caretaker"
+      }
+    ],
+    "ipa": "ˈhaʊ̯sˌmaɪ̯stɐ",
+    "usage_note": "der Hausmeister is masculine, genitive des Hausmeisters, plural die Hausmeister (dative plural den Hausmeistern). It means a caretaker or janitor who looks after a building, repairs small things and often manages cleaning or heating. The female form is die Hausmeisterin. It is a compound of Haus + Meister.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "die Hausmeisterin",
+        "note": "female caretaker"
+      },
+      {
+        "type": "word_family",
+        "lemma": "das Haus",
+        "note": "house"
+      },
+      {
+        "type": "related",
+        "lemma": "reparieren",
+        "note": "to repair"
+      },
+      {
+        "type": "related",
+        "lemma": "die Heizung",
+        "note": "heating"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Hausmeister"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Hausmeister"
+      }
+    ],
+    "content_key": "a1-batch-18-2026-12-28"
+  },
+  {
+    "entryId": "1f84f8bd-8019-43df-a49c-39caeb8844bf",
+    "lemma": "Hausmeisterin",
+    "level": "A1",
+    "where_you_see": "In a house, at school and at work: die Hausmeisterin kommt, die Hausmeisterin rufen, die Hausmeisterin der Schule, mit der Hausmeisterin sprechen.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Hausmeisterinnen",
+      "cases": {
+        "nominative": "die Hausmeisterin",
+        "accusative": "die Hausmeisterin",
+        "dative": "der Hausmeisterin",
+        "genitive": "der Hausmeisterin"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "Hausmeister",
+        "meaning": "caretaker"
+      },
+      {
+        "part": "-in",
+        "meaning": "feminine suffix"
+      }
+    ],
+    "memory_trick": "Hausmeisterin is the female form of der Hausmeister (caretaker). The suffix -in makes it feminine, and the plural adds -innen: die Hausmeisterinnen.",
+    "common_pairings": [
+      {
+        "phrase": "die Hausmeisterin rufen",
+        "translation": "to call the caretaker (female)"
+      },
+      {
+        "phrase": "die Hausmeisterin der Schule",
+        "translation": "the school caretaker (female)"
+      },
+      {
+        "phrase": "mit der Hausmeisterin sprechen",
+        "translation": "to speak to the caretaker (female)"
+      },
+      {
+        "phrase": "die Hausmeisterin repariert die Heizung",
+        "translation": "the caretaker (female) repairs the heating"
+      }
+    ],
+    "ipa": "ˈhaʊ̯sˌmaɪ̯stəʁɪn",
+    "usage_note": "die Hausmeisterin is feminine, genitive der Hausmeisterin, plural die Hausmeisterinnen. It is the female form of der Hausmeister and means a female caretaker or janitor. The suffix -in shows that the person is female; the plural adds -innen.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "der Hausmeister",
+        "note": "caretaker"
+      },
+      {
+        "type": "word_family",
+        "lemma": "das Haus",
+        "note": "house"
+      },
+      {
+        "type": "related",
+        "lemma": "reparieren",
+        "note": "to repair"
+      },
+      {
+        "type": "related",
+        "lemma": "die Heizung",
+        "note": "heating"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Hausmeisterin"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Hausmeisterin"
+      }
+    ],
+    "content_key": "a1-batch-18-2026-12-28"
+  },
+  {
+    "entryId": "1a858f08-77cc-4d1c-b2b5-63d75d14fb12",
+    "lemma": "Kontakt",
+    "level": "A1",
+    "where_you_see": "At work, in emails and with friends: Kontakt mit jdm. haben, Kontakt aufnehmen, in Kontakt bleiben, ein guter Kontakt.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Kontakte",
+      "cases": {
+        "nominative": "der Kontakt",
+        "accusative": "den Kontakt",
+        "dative": "dem Kontakt",
+        "genitive": "des Kontakts"
+      },
+      "note": "Genitive also des Kontaktes; plural die Kontakte, dative plural den Kontakten."
+    },
+    "memory_trick": "Kontakt looks like English contact and is masculine: der Kontakt. The plural is die Kontakte. Remember Kontakt mit jdm. haben (to be in contact with someone) and Kontakt aufnehmen (to get in touch).",
+    "common_pairings": [
+      {
+        "phrase": "Kontakt mit jdm. haben",
+        "translation": "to be in contact with someone"
+      },
+      {
+        "phrase": "Kontakt aufnehmen",
+        "translation": "to get in touch"
+      },
+      {
+        "phrase": "in Kontakt bleiben",
+        "translation": "to stay in touch"
+      },
+      {
+        "phrase": "ein guter Kontakt",
+        "translation": "a good contact"
+      }
+    ],
+    "ipa": "kɔnˈtakt",
+    "usage_note": "der Kontakt is masculine, genitive des Kontakts or des Kontaktes, plural die Kontakte (dative plural den Kontakten). It means contact or a contact person. Common phrases are Kontakt mit jdm. haben, Kontakt aufnehmen (to get in touch) and in Kontakt bleiben (to stay in touch). The verb is kontaktieren (to contact).",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "kontaktieren",
+        "note": "to contact"
+      },
+      {
+        "type": "related",
+        "lemma": "die Verbindung",
+        "note": "connection"
+      },
+      {
+        "type": "related",
+        "lemma": "das Gespräch",
+        "note": "conversation"
+      },
+      {
+        "type": "related",
+        "lemma": "die Beziehung",
+        "note": "relationship"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Kontakt"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Kontakt"
+      }
+    ],
+    "content_key": "a1-batch-18-2026-12-28"
+  },
+  {
+    "entryId": "4daabe40-b518-4664-9c83-32ec1ef9a531",
+    "lemma": "Kontonummer",
+    "level": "A1",
+    "where_you_see": "At the bank and in forms: die Kontonummer angeben, die Kontonummer aufschreiben, meine Kontonummer, Kontonummer und Bankleitzahl.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Kontonummern",
+      "cases": {
+        "nominative": "die Kontonummer",
+        "accusative": "die Kontonummer",
+        "dative": "der Kontonummer",
+        "genitive": "der Kontonummer"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "Konto",
+        "meaning": "account"
+      },
+      {
+        "part": "Nummer",
+        "meaning": "number"
+      }
+    ],
+    "memory_trick": "Konto (account) + Nummer (number) = account number. The last part gives the gender: die Nummer → die Kontonummer. The plural adds -n: die Kontonummern.",
+    "common_pairings": [
+      {
+        "phrase": "die Kontonummer angeben",
+        "translation": "to state the account number"
+      },
+      {
+        "phrase": "die Kontonummer aufschreiben",
+        "translation": "to write down the account number"
+      },
+      {
+        "phrase": "meine Kontonummer",
+        "translation": "my account number"
+      },
+      {
+        "phrase": "Kontonummer und Bankleitzahl",
+        "translation": "account number and bank code"
+      }
+    ],
+    "ipa": "ˈkɔntoˌnʊmɐ",
+    "usage_note": "die Kontonummer is feminine, genitive der Kontonummer, plural die Kontonummern. It means bank account number. It is a compound of das Konto (account) + die Nummer (number). In Germany you often need both die Kontonummer and die Bankleitzahl (bank code) for a transfer.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "das Konto",
+        "note": "account"
+      },
+      {
+        "type": "word_family",
+        "lemma": "die Nummer",
+        "note": "number"
+      },
+      {
+        "type": "related",
+        "lemma": "die Bankleitzahl",
+        "note": "bank code"
+      },
+      {
+        "type": "related",
+        "lemma": "die Überweisung",
+        "note": "bank transfer"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Kontonummer"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Kontonummer"
+      }
+    ],
+    "content_key": "a1-batch-18-2026-12-28"
+  },
+  {
+    "entryId": "9a1dadc2-8cf2-42fb-a2d2-3751f9512aae",
+    "lemma": "Krankheit",
+    "level": "A1",
+    "where_you_see": "At the doctor's and when talking about health: eine Krankheit haben, eine schwere Krankheit, eine Krankheit erkennen, nach einer Krankheit.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Krankheiten",
+      "cases": {
+        "nominative": "die Krankheit",
+        "accusative": "die Krankheit",
+        "dative": "der Krankheit",
+        "genitive": "der Krankheit"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "krank",
+        "meaning": "ill"
+      },
+      {
+        "part": "-heit",
+        "meaning": "noun suffix"
+      }
+    ],
+    "memory_trick": "krank (ill) + -heit (noun suffix) = Krankheit, an illness. The suffix -heit makes the noun feminine: die Krankheit, plural die Krankheiten. The opposite is die Gesundheit.",
+    "common_pairings": [
+      {
+        "phrase": "eine Krankheit haben",
+        "translation": "to have an illness"
+      },
+      {
+        "phrase": "eine schwere Krankheit",
+        "translation": "a serious illness"
+      },
+      {
+        "phrase": "eine Krankheit erkennen",
+        "translation": "to recognize an illness"
+      },
+      {
+        "phrase": "nach einer Krankheit",
+        "translation": "after an illness"
+      }
+    ],
+    "ipa": "ˈkʁaŋkhaɪ̯t",
+    "usage_note": "die Krankheit is feminine, genitive der Krankheit, plural die Krankheiten. It means illness or disease and is formed from krank (ill) + -heit. The opposite is die Gesundheit (health). The adjective krank means ill; the verb erkranken means to fall ill.",
+    "relations": [
+      {
+        "type": "antonym",
+        "lemma": "die Gesundheit",
+        "note": "health"
+      },
+      {
+        "type": "word_family",
+        "lemma": "krank",
+        "note": "ill"
+      },
+      {
+        "type": "word_family",
+        "lemma": "erkranken",
+        "note": "to fall ill"
+      },
+      {
+        "type": "related",
+        "lemma": "der Arzt",
+        "note": "doctor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Krankheit"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Krankheit"
+      }
+    ],
+    "content_key": "a1-batch-18-2026-12-28"
+  },
+  {
+    "entryId": "c9ae47d0-f9d5-4af7-8f50-7ac419b76aff",
+    "lemma": "Kundenbesuch",
+    "level": "A1",
+    "where_you_see": "At work and in business: einen Kundenbesuch machen, einen Kundenbesuch planen, auf einem Kundenbesuch sein, der Kundenbesuch dauert eine Stunde.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Kundenbesuche",
+      "cases": {
+        "nominative": "der Kundenbesuch",
+        "accusative": "den Kundenbesuch",
+        "dative": "dem Kundenbesuch",
+        "genitive": "des Kundenbesuchs"
+      },
+      "note": "Genitive also des Kundenbesuches; plural die Kundenbesuche."
+    },
+    "breakdown": [
+      {
+        "part": "Kunde",
+        "meaning": "customer"
+      },
+      {
+        "part": "-n-",
+        "meaning": "linking element"
+      },
+      {
+        "part": "Besuch",
+        "meaning": "visit"
+      }
+    ],
+    "memory_trick": "Kunde (customer) + -n- + Besuch (visit) = a customer visit. The last part gives the gender: der Besuch → der Kundenbesuch. The plural is die Kundenbesuche.",
+    "common_pairings": [
+      {
+        "phrase": "einen Kundenbesuch machen",
+        "translation": "to make a customer visit"
+      },
+      {
+        "phrase": "einen Kundenbesuch planen",
+        "translation": "to plan a customer visit"
+      },
+      {
+        "phrase": "auf einem Kundenbesuch sein",
+        "translation": "to be on a customer visit"
+      },
+      {
+        "phrase": "der Kundenbesuch dauert eine Stunde",
+        "translation": "the customer visit lasts an hour"
+      }
+    ],
+    "ipa": "ˈkʊndn̩bəzuːx",
+    "usage_note": "der Kundenbesuch is masculine, genitive des Kundenbesuchs or des Kundenbesuches, plural die Kundenbesuche. It means a visit to a customer, usually by a sales representative or service worker. It is a compound of Kunde + Besuch with the linking -n-. The plural die Kundenbesuche is common: Ich habe diese Woche zwei Kundenbesuche.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "der Kunde",
+        "note": "customer"
+      },
+      {
+        "type": "word_family",
+        "lemma": "der Besuch",
+        "note": "visit"
+      },
+      {
+        "type": "related",
+        "lemma": "besuchen",
+        "note": "to visit"
+      },
+      {
+        "type": "related",
+        "lemma": "der Termin",
+        "note": "appointment"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Kundenbesuch"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Kundenbesuch"
+      }
+    ],
+    "content_key": "a1-batch-18-2026-12-28"
+  },
+  {
+    "entryId": "c0f86688-f3d5-4b7c-a2d9-9c9cfa63af4c",
+    "lemma": "Leben",
+    "level": "A1",
+    "where_you_see": "In everyday conversation and in texts: das Leben ist schön, im Leben, sein Leben lang, ein neues Leben.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "die Leben",
+      "cases": {
+        "nominative": "das Leben",
+        "accusative": "das Leben",
+        "dative": "dem Leben",
+        "genitive": "des Lebens"
+      },
+      "note": "Nominalized infinitive from leben; plural die Leben when referring to different lives."
+    },
+    "memory_trick": "Leben is the nominalized infinitive of leben (to live), so it is neuter: das Leben. The plural is die Leben. Remember das Leben ist schön (life is beautiful) and im Leben (in life).",
+    "common_pairings": [
+      {
+        "phrase": "das Leben ist schön",
+        "translation": "life is beautiful"
+      },
+      {
+        "phrase": "im Leben",
+        "translation": "in life"
+      },
+      {
+        "phrase": "sein Leben lang",
+        "translation": "all one's life"
+      },
+      {
+        "phrase": "ein neues Leben",
+        "translation": "a new life"
+      }
+    ],
+    "ipa": "ˈleːbn̩",
+    "usage_note": "das Leben is neuter, genitive des Lebens, plural die Leben. It comes from the verb leben (to live) used as a noun. It means life in general or a person's life. Common phrases are im Leben (in life), das Leben ist schön and sein Leben lang (all one's life). The adjective lebendig means lively or alive.",
+    "relations": [
+      {
+        "type": "antonym",
+        "lemma": "der Tod",
+        "note": "death"
+      },
+      {
+        "type": "related",
+        "lemma": "die Geburt",
+        "note": "birth"
+      },
+      {
+        "type": "related",
+        "lemma": "das Alltagsleben",
+        "note": "everyday life"
+      },
+      {
+        "type": "related",
+        "lemma": "lebendig",
+        "note": "lively, alive"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Leben"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Leben"
+      }
+    ],
+    "content_key": "a1-batch-18-2026-12-28"
+  },
+  {
+    "entryId": "3ddaff50-59c7-47da-9234-e83225f684f5",
+    "lemma": "Lied",
+    "level": "A1",
+    "where_you_see": "In music, at parties and at school: ein Lied singen, ein schönes Lied, ein Lied auf Deutsch, das Lied gefällt mir.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "die Lieder",
+      "cases": {
+        "nominative": "das Lied",
+        "accusative": "das Lied",
+        "dative": "dem Lied",
+        "genitive": "des Liedes"
+      },
+      "note": "Genitive also des Lieds; plural die Lieder."
+    },
+    "memory_trick": "Lied is neuter: das Lied, plural die Lieder. It means a song. Remember ein Lied singen (to sing a song). Be careful with the plural: Lied → Lieder, not Liede.",
+    "common_pairings": [
+      {
+        "phrase": "ein Lied singen",
+        "translation": "to sing a song"
+      },
+      {
+        "phrase": "ein schönes Lied",
+        "translation": "a beautiful song"
+      },
+      {
+        "phrase": "ein Lied auf Deutsch",
+        "translation": "a song in German"
+      },
+      {
+        "phrase": "das Lied gefällt mir",
+        "translation": "I like the song"
+      }
+    ],
+    "ipa": "liːt",
+    "usage_note": "das Lied is neuter, genitive des Liedes or des Lieds, plural die Lieder. It means a song, especially a song with words that is sung. The final d is pronounced like t: [liːt]; in the plural Lieder the d is voiced [ˈliːdɐ]. A more modern synonym is der Song. The verb singen means to sing.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "singen",
+        "note": "to sing"
+      },
+      {
+        "type": "related",
+        "lemma": "der Song",
+        "note": "song"
+      },
+      {
+        "type": "related",
+        "lemma": "die Musik",
+        "note": "music"
+      },
+      {
+        "type": "related",
+        "lemma": "das Konzert",
+        "note": "concert"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Lied"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Lied"
+      }
+    ],
+    "content_key": "a1-batch-18-2026-12-28"
+  },
+  {
+    "entryId": "bb227799-b8bc-44dc-8e38-aeba0931f140",
+    "lemma": "Mitglied",
+    "level": "A1",
+    "where_you_see": "In clubs, teams and organisations: Mitglied sein, Mitglied werden, ein Mitglied des Vereins, ein neues Mitglied.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "die Mitglieder",
+      "cases": {
+        "nominative": "das Mitglied",
+        "accusative": "das Mitglied",
+        "dative": "dem Mitglied",
+        "genitive": "des Mitglieds"
+      },
+      "note": "Genitive also des Mitgliedes; plural die Mitglieder. Not a weak noun."
+    },
+    "breakdown": [
+      {
+        "part": "mit",
+        "meaning": "with"
+      },
+      {
+        "part": "Glied",
+        "meaning": "member, link"
+      }
+    ],
+    "memory_trick": "mit (with) + Glied (member, link) = Mitglied, someone who belongs to a group. It is neuter: das Mitglied, plural die Mitglieder. Remember Mitglied sein (to be a member) and Mitglied werden (to become a member).",
+    "common_pairings": [
+      {
+        "phrase": "Mitglied sein",
+        "translation": "to be a member"
+      },
+      {
+        "phrase": "Mitglied werden",
+        "translation": "to become a member"
+      },
+      {
+        "phrase": "ein Mitglied des Vereins",
+        "translation": "a member of the club"
+      },
+      {
+        "phrase": "ein neues Mitglied",
+        "translation": "a new member"
+      }
+    ],
+    "ipa": "ˈmɪtˌɡliːt",
+    "usage_note": "das Mitglied is neuter, genitive des Mitglieds or des Mitgliedes, plural die Mitglieder. It means a member of a club, team, organisation or group. It is a compound of mit + Glied. The phrase Mitglied werden means to join or become a member, and Mitglied sein means to be a member. The opposite is das Nichtmitglied.",
+    "relations": [
+      {
+        "type": "antonym",
+        "lemma": "das Nichtmitglied",
+        "note": "non-member"
+      },
+      {
+        "type": "word_family",
+        "lemma": "das Glied",
+        "note": "member, link"
+      },
+      {
+        "type": "related",
+        "lemma": "der Verein",
+        "note": "club, association"
+      },
+      {
+        "type": "related",
+        "lemma": "die Gruppe",
+        "note": "group"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Mitglied"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Mitglied"
+      }
+    ],
+    "content_key": "a1-batch-18-2026-12-28"
+  },
+  {
+    "entryId": "4c2f8fa6-cff0-4767-aa61-eb654412315f",
+    "lemma": "Nachbar",
+    "level": "A1",
+    "where_you_see": "At home and in the neighbourhood: mein Nachbar, der Nachbar von nebenan, mit dem Nachbarn sprechen, die Nachbarn.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Nachbarn",
+      "cases": {
+        "nominative": "der Nachbar",
+        "accusative": "den Nachbarn",
+        "dative": "dem Nachbarn",
+        "genitive": "des Nachbarn"
+      },
+      "weak_noun": true,
+      "note": "Weak noun: accusative/dative/genitive singular den/dem/des Nachbarn. Genitive des Nachbars is also common. Plural die Nachbarn."
+    },
+    "memory_trick": "Nachbar is a weak masculine noun: der Nachbar, but den Nachbarn, dem Nachbarn, des Nachbarn in the singular. The plural is also die Nachbarn. Remember der Nachbar von nebenan (the neighbour next door).",
+    "common_pairings": [
+      {
+        "phrase": "mein Nachbar",
+        "translation": "my neighbour"
+      },
+      {
+        "phrase": "der Nachbar von nebenan",
+        "translation": "the neighbour next door"
+      },
+      {
+        "phrase": "mit dem Nachbarn sprechen",
+        "translation": "to speak to the neighbour"
+      },
+      {
+        "phrase": "die Nachbarn",
+        "translation": "the neighbours"
+      }
+    ],
+    "ipa": "ˈnaxˌbaːɐ̯",
+    "usage_note": "der Nachbar is masculine and a weak noun: accusative den Nachbarn, dative dem Nachbarn, genitive des Nachbarn. The genitive des Nachbars is also common. The plural is die Nachbarn, dative plural den Nachbarn. It means neighbour, someone who lives nearby. The female form is die Nachbarin. The verb wohnen (to live) is often used with it: Ich wohne neben meinem Nachbarn.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "die Nachbarin",
+        "note": "neighbour (female)"
+      },
+      {
+        "type": "related",
+        "lemma": "die Nachbarschaft",
+        "note": "neighbourhood"
+      },
+      {
+        "type": "related",
+        "lemma": "nebenan",
+        "note": "next door"
+      },
+      {
+        "type": "related",
+        "lemma": "wohnen",
+        "note": "to live"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Nachbar"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Nachbar"
+      }
+    ],
+    "content_key": "a1-batch-18-2026-12-28"
+  },
+  {
+    "entryId": "1b992707-138a-4753-83bd-87a0533fe9f2",
+    "lemma": "Nachbarin",
+    "level": "A1",
+    "where_you_see": "At home and in the neighbourhood: meine Nachbarin, die Nachbarin von nebenan, mit der Nachbarin sprechen, die Nachbarinnen.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Nachbarinnen",
+      "cases": {
+        "nominative": "die Nachbarin",
+        "accusative": "die Nachbarin",
+        "dative": "der Nachbarin",
+        "genitive": "der Nachbarin"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "Nachbar",
+        "meaning": "neighbour"
+      },
+      {
+        "part": "-in",
+        "meaning": "feminine suffix"
+      }
+    ],
+    "memory_trick": "Nachbarin is the female form of der Nachbar (neighbour). The suffix -in makes it feminine, and the plural adds -innen: die Nachbarinnen.",
+    "common_pairings": [
+      {
+        "phrase": "meine Nachbarin",
+        "translation": "my neighbour (female)"
+      },
+      {
+        "phrase": "die Nachbarin von nebenan",
+        "translation": "the neighbour next door (female)"
+      },
+      {
+        "phrase": "mit der Nachbarin sprechen",
+        "translation": "to speak to the neighbour (female)"
+      },
+      {
+        "phrase": "die Nachbarinnen",
+        "translation": "the neighbours (female)"
+      }
+    ],
+    "ipa": "ˈnaxbaːʁɪn",
+    "usage_note": "die Nachbarin is feminine, genitive der Nachbarin, plural die Nachbarinnen. It means a female neighbour. The male form is der Nachbar. Notice that the masculine word changes to Nachbarn- in the singular cases, but the feminine form simply stays die Nachbarin.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "der Nachbar",
+        "note": "neighbour"
+      },
+      {
+        "type": "word_family",
+        "lemma": "die Nachbarschaft",
+        "note": "neighbourhood"
+      },
+      {
+        "type": "related",
+        "lemma": "nebenan",
+        "note": "next door"
+      },
+      {
+        "type": "related",
+        "lemma": "wohnen",
+        "note": "to live"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Nachbarin"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Nachbarin"
+      }
+    ],
+    "content_key": "a1-batch-18-2026-12-28"
+  },
+  {
+    "entryId": "d91d4156-f6ec-4c65-8904-1288e4c88fb2",
+    "lemma": "Netz",
+    "level": "A1",
+    "where_you_see": "With phones, computers and in everyday idioms: kein Netz haben, Netz haben, das Netz ist langsam, im Netz.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "die Netze",
+      "cases": {
+        "nominative": "das Netz",
+        "accusative": "das Netz",
+        "dative": "dem Netz",
+        "genitive": "des Netzes"
+      },
+      "note": "Genitive des Netzes; plural die Netze, dative plural den Netzen."
+    },
+    "memory_trick": "Netz is neuter: das Netz, plural die Netze. It means net, and also network or mobile signal. Remember kein Netz haben (to have no reception) and im Netz (on the internet).",
+    "common_pairings": [
+      {
+        "phrase": "kein Netz haben",
+        "translation": "to have no reception"
+      },
+      {
+        "phrase": "Netz haben",
+        "translation": "to have reception"
+      },
+      {
+        "phrase": "das Netz ist langsam",
+        "translation": "the network is slow"
+      },
+      {
+        "phrase": "im Netz",
+        "translation": "on the internet"
+      }
+    ],
+    "ipa": "nɛt͡s",
+    "usage_note": "das Netz is neuter, genitive des Netzes, plural die Netze. Its basic meaning is net, but in everyday German it often means a network or mobile phone reception: Ich habe kein Netz. The phrase im Netz means on the internet. Related words are das Netzwerk (network), das Internet and die Verbindung (connection).",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "das Netzwerk",
+        "note": "network"
+      },
+      {
+        "type": "related",
+        "lemma": "das Internet",
+        "note": "internet"
+      },
+      {
+        "type": "related",
+        "lemma": "die Verbindung",
+        "note": "connection"
+      },
+      {
+        "type": "related",
+        "lemma": "der Empfang",
+        "note": "reception"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Netz"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Netz"
+      }
+    ],
+    "content_key": "a1-batch-18-2026-12-28"
+  },
+  {
+    "entryId": "e0d09ad6-94d7-44b1-8c08-56d58fa54353",
+    "lemma": "Small Talk",
+    "level": "A1",
+    "where_you_see": "At work, at parties and when meeting new people: Small Talk machen, ein bisschen Small Talk, über das Wetter Small Talk machen, Small Talk mit den Kollegen.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Small Talks",
+      "cases": {
+        "nominative": "der Small Talk",
+        "accusative": "den Small Talk",
+        "dative": "dem Small Talk",
+        "genitive": "des Small Talks"
+      },
+      "note": "Usually masculine der Small Talk; neuter das Small Talk is rare. Also spelled Smalltalk; plural die Small Talks."
+    },
+    "memory_trick": "Small Talk is an English loanword and is usually masculine in German: der Small Talk. The plural adds -s: die Small Talks. It means light, friendly conversation about harmless topics like the weather.",
+    "common_pairings": [
+      {
+        "phrase": "Small Talk machen",
+        "translation": "to make small talk"
+      },
+      {
+        "phrase": "ein bisschen Small Talk",
+        "translation": "a little small talk"
+      },
+      {
+        "phrase": "über das Wetter Small Talk machen",
+        "translation": "to make small talk about the weather"
+      },
+      {
+        "phrase": "Small Talk mit den Kollegen",
+        "translation": "small talk with colleagues"
+      }
+    ],
+    "ipa": "ˈsmoːltoːk",
+    "usage_note": "der Small Talk is usually masculine, genitive des Small Talks, plural die Small Talks. It is an English loanword meaning light conversation about harmless topics such as the weather, holidays or the weekend. The alternative spelling Smalltalk is also common. In German you often say Small Talk machen. It is especially common at work, at parties and at conferences.",
+    "relations": [
+      {
+        "type": "synonym",
+        "lemma": "das Geplauder",
+        "note": "chat, small talk"
+      },
+      {
+        "type": "related",
+        "lemma": "das Gespräch",
+        "note": "conversation"
+      },
+      {
+        "type": "related",
+        "lemma": "die Kollegen",
+        "note": "colleagues"
+      },
+      {
+        "type": "related",
+        "lemma": "das Wetter",
+        "note": "weather"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Small Talk"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Small Talk"
+      }
+    ],
+    "content_key": "a1-batch-18-2026-12-28"
+  },
+  {
+    "entryId": "b4cc9ca2-965f-4f7c-b374-452c1dfe368e",
+    "lemma": "Sommerfest",
+    "level": "A1",
+    "where_you_see": "At work, at school and in the neighbourhood: ein Sommerfest feiern, zum Sommerfest gehen, das Sommerfest der Firma, auf dem Sommerfest.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "die Sommerfeste",
+      "cases": {
+        "nominative": "das Sommerfest",
+        "accusative": "das Sommerfest",
+        "dative": "dem Sommerfest",
+        "genitive": "des Sommerfests"
+      },
+      "note": "Genitive also des Sommerfestes; plural die Sommerfeste."
+    },
+    "breakdown": [
+      {
+        "part": "Sommer",
+        "meaning": "summer"
+      },
+      {
+        "part": "Fest",
+        "meaning": "festival, party"
+      }
+    ],
+    "memory_trick": "Sommer (summer) + Fest (festival, party) = summer festival. The last part gives the gender: das Fest → das Sommerfest. The plural is die Sommerfeste. Remember ein Sommerfest feiern (to celebrate a summer festival).",
+    "common_pairings": [
+      {
+        "phrase": "ein Sommerfest feiern",
+        "translation": "to celebrate a summer festival"
+      },
+      {
+        "phrase": "zum Sommerfest gehen",
+        "translation": "to go to the summer festival"
+      },
+      {
+        "phrase": "das Sommerfest der Firma",
+        "translation": "the company's summer party"
+      },
+      {
+        "phrase": "auf dem Sommerfest",
+        "translation": "at the summer festival"
+      }
+    ],
+    "ipa": "ˈzɔmɐˌfɛst",
+    "usage_note": "das Sommerfest is neuter, genitive des Sommerfests or des Sommerfestes, plural die Sommerfeste. It means a summer festival or summer party, often organized by a company, school or neighbourhood. It is a compound of Sommer + Fest. Common phrases are ein Sommerfest feiern and zum Sommerfest gehen.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "der Sommer",
+        "note": "summer"
+      },
+      {
+        "type": "word_family",
+        "lemma": "das Fest",
+        "note": "festival, party"
+      },
+      {
+        "type": "related",
+        "lemma": "feiern",
+        "note": "to celebrate"
+      },
+      {
+        "type": "related",
+        "lemma": "die Feier",
+        "note": "celebration"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Sommerfest"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Sommerfest"
+      }
+    ],
+    "content_key": "a1-batch-18-2026-12-28"
+  },
+  {
+    "entryId": "a2e7cbfa-88c2-4065-8f06-02207a3c8500",
+    "lemma": "Spezialität",
+    "level": "A1",
+    "where_you_see": "In restaurants, in a region and when talking about food: eine Spezialität der Region, die Spezialität des Hauses, eine Spezialität probieren, Spezialitäten aus aller Welt.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Spezialitäten",
+      "cases": {
+        "nominative": "die Spezialität",
+        "accusative": "die Spezialität",
+        "dative": "der Spezialität",
+        "genitive": "der Spezialität"
+      },
+      "note": "Stress on the last syllable: Spe-zi-a-li-TÄT. Long ä [ɛː], also pronounced [eː] in some regions."
+    },
+    "memory_trick": "Spezialität looks like English speciality and is feminine: die Spezialität. The plural is die Spezialitäten. Remember die Spezialität des Hauses (the house speciality) in a restaurant.",
+    "common_pairings": [
+      {
+        "phrase": "eine Spezialität der Region",
+        "translation": "a regional speciality"
+      },
+      {
+        "phrase": "die Spezialität des Hauses",
+        "translation": "the house speciality"
+      },
+      {
+        "phrase": "eine Spezialität probieren",
+        "translation": "to try a speciality"
+      },
+      {
+        "phrase": "Spezialitäten aus aller Welt",
+        "translation": "specialities from all over the world"
+      }
+    ],
+    "ipa": "ʃpet͡si̯aliˈtɛːt",
+    "usage_note": "die Spezialität is feminine, genitive der Spezialität, plural die Spezialitäten. It means a speciality, especially a food or dish typical of a region or restaurant. It can also mean something a person is particularly good at. The stress is on the last syllable: Spe-zi-a-li-tät. The long ä is pronounced [ɛː] in standard German and often [eː] in northern Germany.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "speziell",
+        "note": "special"
+      },
+      {
+        "type": "related",
+        "lemma": "die Besonderheit",
+        "note": "special feature"
+      },
+      {
+        "type": "related",
+        "lemma": "das Gericht",
+        "note": "dish"
+      },
+      {
+        "type": "related",
+        "lemma": "regional",
+        "note": "regional"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Spezialität"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Spezialität"
+      }
+    ],
+    "content_key": "a1-batch-18-2026-12-28"
+  },
+  {
+    "entryId": "19551f4c-cb90-4625-aa4b-9952b3c1f472",
+    "lemma": "Stadtpark",
+    "level": "A1",
+    "where_you_see": "In a city and at the weekend: im Stadtpark spazieren gehen, im Stadtpark sitzen, ein großer Stadtpark, der Stadtpark von Hamburg.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Stadtparks (auch: die Stadtparke, die Stadtpärke)",
+      "cases": {
+        "nominative": "der Stadtpark",
+        "accusative": "den Stadtpark",
+        "dative": "dem Stadtpark",
+        "genitive": "des Stadtparks"
+      },
+      "note": "Plural most often die Stadtparks; die Stadtparke and die Stadtpärke also occur."
+    },
+    "breakdown": [
+      {
+        "part": "Stadt",
+        "meaning": "city"
+      },
+      {
+        "part": "Park",
+        "meaning": "park"
+      }
+    ],
+    "memory_trick": "Stadt (city) + Park (park) = city park. The last part gives the gender: der Park → der Stadtpark. The usual plural is die Stadtparks.",
+    "common_pairings": [
+      {
+        "phrase": "im Stadtpark spazieren gehen",
+        "translation": "to go for a walk in the city park"
+      },
+      {
+        "phrase": "im Stadtpark sitzen",
+        "translation": "to sit in the city park"
+      },
+      {
+        "phrase": "ein großer Stadtpark",
+        "translation": "a large city park"
+      },
+      {
+        "phrase": "der Stadtpark von Hamburg",
+        "translation": "Hamburg's city park"
+      }
+    ],
+    "ipa": "ˈʃtatˌpaʁk",
+    "usage_note": "der Stadtpark is masculine, genitive des Stadtparks, plural die Stadtparks. The plural forms die Stadtparke and die Stadtpärke also exist but are less common. It means a park in a city, a green place where people walk, sit and relax. It is a compound of Stadt + Park. In German you say im Stadtpark (in the city park) and in den Stadtpark gehen (to go to the city park).",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "die Stadt",
+        "note": "city"
+      },
+      {
+        "type": "word_family",
+        "lemma": "der Park",
+        "note": "park"
+      },
+      {
+        "type": "related",
+        "lemma": "spazieren gehen",
+        "note": "to go for a walk"
+      },
+      {
+        "type": "related",
+        "lemma": "die Natur",
+        "note": "nature"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Stadtpark"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Stadtpark"
+      }
+    ],
+    "content_key": "a1-batch-18-2026-12-28"
+  },
+  {
+    "entryId": "21a9bd6a-4b95-4663-852f-a5732fd61829",
+    "lemma": "Unterschrift",
+    "level": "A1",
+    "where_you_see": "In letters, contracts and forms: eine Unterschrift leisten, um eine Unterschrift bitten, die Unterschrift fehlt, mit Unterschrift.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Unterschriften",
+      "cases": {
+        "nominative": "die Unterschrift",
+        "accusative": "die Unterschrift",
+        "dative": "der Unterschrift",
+        "genitive": "der Unterschrift"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "unter",
+        "meaning": "under"
+      },
+      {
+        "part": "Schrift",
+        "meaning": "writing"
+      }
+    ],
+    "memory_trick": "unter (under) + Schrift (writing) = a name written under a document, a signature. The word is feminine: die Unterschrift, plural die Unterschriften. Remember um eine Unterschrift bitten (to ask for a signature).",
+    "common_pairings": [
+      {
+        "phrase": "eine Unterschrift leisten",
+        "translation": "to sign (give a signature)"
+      },
+      {
+        "phrase": "um eine Unterschrift bitten",
+        "translation": "to ask for a signature"
+      },
+      {
+        "phrase": "die Unterschrift fehlt",
+        "translation": "the signature is missing"
+      },
+      {
+        "phrase": "mit Unterschrift",
+        "translation": "with a signature"
+      }
+    ],
+    "ipa": "ˈʊntɐˌʃʁɪft",
+    "usage_note": "die Unterschrift is feminine, genitive der Unterschrift, plural die Unterschriften. It means signature, especially a handwritten name under a document. It is formed from unter + Schrift. The verb unterschreiben means to sign. A common phrase is um eine Unterschrift bitten (to ask for a signature); in forms you often see Unterschrift des Antragstellers.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "unterschreiben",
+        "note": "to sign"
+      },
+      {
+        "type": "word_family",
+        "lemma": "die Schrift",
+        "note": "writing"
+      },
+      {
+        "type": "related",
+        "lemma": "der Vertrag",
+        "note": "contract"
+      },
+      {
+        "type": "related",
+        "lemma": "das Formular",
+        "note": "form"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Unterschrift"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Unterschrift"
+      }
+    ],
+    "content_key": "a1-batch-18-2026-12-28"
+  },
+  {
+    "entryId": "73569af5-2145-4a6d-892a-da15b3c6d3f8",
+    "lemma": "Urlaub",
+    "level": "A1",
+    "where_you_see": "At work, at school and when travelling: Urlaub machen, in Urlaub fahren, im Urlaub sein, drei Wochen Urlaub.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Urlaube",
+      "cases": {
+        "nominative": "der Urlaub",
+        "accusative": "den Urlaub",
+        "dative": "dem Urlaub",
+        "genitive": "des Urlaubs"
+      },
+      "note": "Genitive also des Urlaubes; plural die Urlaube, dative plural den Urlauben."
+    },
+    "memory_trick": "Urlaub is masculine: der Urlaub, plural die Urlaube. It means holiday or vacation. Remember Urlaub machen (to go on holiday), in Urlaub fahren (to go on holiday) and im Urlaub sein (to be on holiday).",
+    "common_pairings": [
+      {
+        "phrase": "Urlaub machen",
+        "translation": "to go on holiday"
+      },
+      {
+        "phrase": "in Urlaub fahren",
+        "translation": "to go on holiday"
+      },
+      {
+        "phrase": "im Urlaub sein",
+        "translation": "to be on holiday"
+      },
+      {
+        "phrase": "drei Wochen Urlaub",
+        "translation": "three weeks of holiday"
+      }
+    ],
+    "ipa": "ˈuːɐ̯ˌlaʊ̯p",
+    "usage_note": "der Urlaub is masculine, genitive des Urlaubs or des Urlaubes, plural die Urlaube. It means holiday or vacation, especially time off from work. Common phrases are Urlaub machen, in Urlaub fahren and im Urlaub sein. Do not confuse it with die Ferien, which is used more for school holidays. The verb urlauben is rare; use Urlaub machen instead.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "der Urlauber",
+        "note": "holidaymaker"
+      },
+      {
+        "type": "related",
+        "lemma": "die Ferien",
+        "note": "school holidays"
+      },
+      {
+        "type": "related",
+        "lemma": "die Reise",
+        "note": "journey, trip"
+      },
+      {
+        "type": "antonym",
+        "lemma": "die Arbeit",
+        "note": "work"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Urlaub"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Urlaub"
+      }
+    ],
+    "content_key": "a1-batch-18-2026-12-28"
+  },
+  {
+    "entryId": "312fc9ab-26ff-47a1-b669-422fbf1e40bd",
+    "lemma": "Zahnarzt",
+    "level": "A1",
+    "where_you_see": "At the doctor's and when talking about health: zum Zahnarzt gehen, einen Termin beim Zahnarzt, der Zahnarzt hat offen, Angst vor dem Zahnarzt.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Zahnärzte",
+      "cases": {
+        "nominative": "der Zahnarzt",
+        "accusative": "den Zahnarzt",
+        "dative": "dem Zahnarzt",
+        "genitive": "des Zahnarztes"
+      },
+      "note": "Plural die Zahnärzte, dative plural den Zahnärzten. Female form die Zahnärztin."
+    },
+    "breakdown": [
+      {
+        "part": "Zahn",
+        "meaning": "tooth"
+      },
+      {
+        "part": "Arzt",
+        "meaning": "doctor"
+      }
+    ],
+    "memory_trick": "Zahn (tooth) + Arzt (doctor) = dentist. The last part gives the gender: der Arzt → der Zahnarzt. The plural takes an umlaut: die Zahnärzte. The female form is die Zahnärztin.",
+    "common_pairings": [
+      {
+        "phrase": "zum Zahnarzt gehen",
+        "translation": "to go to the dentist"
+      },
+      {
+        "phrase": "einen Termin beim Zahnarzt",
+        "translation": "an appointment at the dentist's"
+      },
+      {
+        "phrase": "Angst vor dem Zahnarzt",
+        "translation": "fear of the dentist"
+      },
+      {
+        "phrase": "der Zahnarzt hat offen",
+        "translation": "the dentist is open"
+      }
+    ],
+    "ipa": "ˈt͡saːnˌʔaːɐ̯t͡st",
+    "usage_note": "der Zahnarzt is masculine, genitive des Zahnarztes, plural die Zahnärzte (dative plural den Zahnärzten). It is a compound of Zahn + Arzt. The female form is die Zahnärztin. Common phrases are zum Zahnarzt gehen and einen Termin beim Zahnarzt haben. The adjective zahnärztlich means relating to a dentist.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "die Zahnärztin",
+        "note": "female dentist"
+      },
+      {
+        "type": "word_family",
+        "lemma": "der Zahn",
+        "note": "tooth"
+      },
+      {
+        "type": "word_family",
+        "lemma": "der Arzt",
+        "note": "doctor"
+      },
+      {
+        "type": "related",
+        "lemma": "die Zahnarztpraxis",
+        "note": "dental practice"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Zahnarzt"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Zahnarzt"
+      }
+    ],
+    "content_key": "a1-batch-18-2026-12-28"
+  },
+  {
+    "entryId": "70cb1a31-b7eb-40ef-9313-61a3e0eac5ac",
+    "lemma": "Zahnärztin",
+    "level": "A1",
+    "where_you_see": "At the doctor's and when talking about health: zur Zahnärztin gehen, einen Termin bei der Zahnärztin, die Zahnärztin hat offen, die Zahnärztin fragt.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Zahnärztinnen",
+      "cases": {
+        "nominative": "die Zahnärztin",
+        "accusative": "die Zahnärztin",
+        "dative": "der Zahnärztin",
+        "genitive": "der Zahnärztin"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "Zahn",
+        "meaning": "tooth"
+      },
+      {
+        "part": "Ärztin",
+        "meaning": "female doctor"
+      }
+    ],
+    "memory_trick": "Zahn (tooth) + Ärztin (female doctor) = female dentist. The ending -in shows that the person is female, and the plural adds -innen: die Zahnärztinnen. The male form is der Zahnarzt.",
+    "common_pairings": [
+      {
+        "phrase": "zur Zahnärztin gehen",
+        "translation": "to go to the dentist (female)"
+      },
+      {
+        "phrase": "einen Termin bei der Zahnärztin",
+        "translation": "an appointment at the female dentist's"
+      },
+      {
+        "phrase": "die Zahnärztin hat offen",
+        "translation": "the female dentist is open"
+      },
+      {
+        "phrase": "die Zahnärztin fragt",
+        "translation": "the female dentist asks"
+      }
+    ],
+    "ipa": "ˈt͡saːnˌʔɛːɐ̯t͡stɪn",
+    "usage_note": "die Zahnärztin is feminine, genitive der Zahnärztin, plural die Zahnärztinnen. It is the female form of der Zahnarzt and means a female dentist. It is a compound of Zahn + Ärztin. The umlaut in Ärztin comes from Arzt → Ärztin.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "der Zahnarzt",
+        "note": "dentist"
+      },
+      {
+        "type": "word_family",
+        "lemma": "die Ärztin",
+        "note": "female doctor"
+      },
+      {
+        "type": "word_family",
+        "lemma": "der Zahn",
+        "note": "tooth"
+      },
+      {
+        "type": "related",
+        "lemma": "die Zahnarztpraxis",
+        "note": "dental practice"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Zahnärztin"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Zahnärztin"
+      }
+    ],
+    "content_key": "a1-batch-18-2026-12-28"
+  },
+  {
+    "entryId": "10afb57c-92bf-4f49-a45f-5b6708ac0646",
+    "lemma": "Zufall",
+    "level": "A1",
+    "where_you_see": "When something happens unexpectedly: ein Zufall sein, durch Zufall, kein Zufall, Was für ein Zufall!",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Zufälle",
+      "cases": {
+        "nominative": "der Zufall",
+        "accusative": "den Zufall",
+        "dative": "dem Zufall",
+        "genitive": "des Zufalls"
+      },
+      "note": "Genitive also des Zufalles; plural die Zufälle, dative plural den Zufällen."
+    },
+    "memory_trick": "Zufall is masculine: der Zufall, plural die Zufälle. It means coincidence or chance. Remember durch Zufall (by chance), Was für ein Zufall! (What a coincidence!) and kein Zufall (not a coincidence).",
+    "common_pairings": [
+      {
+        "phrase": "durch Zufall",
+        "translation": "by chance"
+      },
+      {
+        "phrase": "ein Zufall sein",
+        "translation": "to be a coincidence"
+      },
+      {
+        "phrase": "Was für ein Zufall!",
+        "translation": "What a coincidence!"
+      },
+      {
+        "phrase": "kein Zufall",
+        "translation": "not a coincidence"
+      }
+    ],
+    "ipa": "ˈt͡suːˌfal",
+    "usage_note": "der Zufall is masculine, genitive des Zufalls or des Zufalles, plural die Zufälle (dative plural den Zufällen). It means coincidence or chance. Common phrases are durch Zufall (by chance), ein Zufall sein and Was für ein Zufall! The adjective zufällig means accidental or by chance; the adverb zufällig can also mean coincidentally.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "zufällig",
+        "note": "accidental, by chance"
+      },
+      {
+        "type": "related",
+        "lemma": "der Fall",
+        "note": "case, fall"
+      },
+      {
+        "type": "related",
+        "lemma": "das Glück",
+        "note": "luck"
+      },
+      {
+        "type": "antonym",
+        "lemma": "die Absicht",
+        "note": "intention"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Zufall"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Zufall"
+      }
+    ],
+    "content_key": "a1-batch-18-2026-12-28"
+  },
+  {
+    "entryId": "1fa18064-9b89-4550-958f-b21d6a969307",
+    "lemma": "Bäcker",
+    "level": "A1",
+    "where_you_see": "At the bakery and in town: zum Bäcker gehen, der Bäcker verkauft Brot, ein guter Bäcker, die Bäckerin.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Bäcker",
+      "cases": {
+        "nominative": "der Bäcker",
+        "accusative": "den Bäcker",
+        "dative": "dem Bäcker",
+        "genitive": "des Bäckers"
+      },
+      "note": "Plural die Bäcker; dative plural den Bäckern. Female form die Bäckerin."
+    },
+    "breakdown": [
+      {
+        "part": "backen",
+        "meaning": "to bake"
+      },
+      {
+        "part": "-er",
+        "meaning": "agent suffix"
+      }
+    ],
+    "memory_trick": "Bäcker comes from backen (to bake): a baker. The suffix -er makes it masculine: der Bäcker. The plural is the same: die Bäcker. The female form is die Bäckerin. Remember zum Bäcker gehen (to go to the baker's).",
+    "common_pairings": [
+      {
+        "phrase": "zum Bäcker gehen",
+        "translation": "to go to the baker's"
+      },
+      {
+        "phrase": "der Bäcker verkauft Brot",
+        "translation": "the baker sells bread"
+      },
+      {
+        "phrase": "ein guter Bäcker",
+        "translation": "a good baker"
+      },
+      {
+        "phrase": "beim Bäcker",
+        "translation": "at the baker's"
+      }
+    ],
+    "ipa": "ˈbɛkɐ",
+    "usage_note": "der Bäcker is masculine, genitive des Bäckers, plural die Bäcker (dative plural den Bäckern). It comes from backen (to bake) and means baker, someone who makes bread and cakes. The female form is die Bäckerin, and the shop is die Bäckerei. In everyday German, zum Bäcker gehen can mean to go to the baker's shop.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "backen",
+        "note": "to bake"
+      },
+      {
+        "type": "word_family",
+        "lemma": "die Bäckerei",
+        "note": "bakery"
+      },
+      {
+        "type": "word_family",
+        "lemma": "die Bäckerin",
+        "note": "female baker"
+      },
+      {
+        "type": "related",
+        "lemma": "das Brot",
+        "note": "bread"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Bäcker"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Bäcker"
+      }
+    ],
+    "content_key": "a1-batch-18-2026-12-28"
+  },
+  {
+    "entryId": "e8ed950a-cd51-49e1-acc4-84aee536e302",
+    "lemma": "anders",
+    "level": "A1",
+    "where_you_see": "When comparing people, things or ways of doing something: anders sein, anders aussehen, anders machen, Er ist anders als ich.",
+    "adjective_forms": {
+      "comparative": null,
+      "superlative": null,
+      "predicative": "anders",
+      "note": "Invariable; used after sein and as an adverb. No comparison."
+    },
+    "memory_trick": "anders means different or differently. It is invariable and has no comparison. Remember Er ist anders. (He is different.) and Ich mache es anders. (I do it differently.).",
+    "common_pairings": [
+      {
+        "phrase": "anders sein",
+        "translation": "to be different"
+      },
+      {
+        "phrase": "anders aussehen",
+        "translation": "to look different"
+      },
+      {
+        "phrase": "etwas anders machen",
+        "translation": "to do something differently"
+      },
+      {
+        "phrase": "anders als ich",
+        "translation": "different from me"
+      }
+    ],
+    "ipa": "ˈandɐs",
+    "usage_note": "anders means different or differently and does not change its form. It is used after sein (Er ist anders.) and as an adverb (Ich mache es anders.). It is not compared. A common pattern is anders als: Du bist anders als ich. (You are different from me.). Do not confuse anders with andere/anderer/anderes, which are inflected forms meaning other or different before a noun.",
+    "relations": [
+      {
+        "type": "antonym",
+        "lemma": "gleich",
+        "note": "the same, equal"
+      },
+      {
+        "type": "synonym",
+        "lemma": "verschieden",
+        "note": "different"
+      },
+      {
+        "type": "confusable",
+        "lemma": "andere",
+        "note": "other (inflected adjective)"
+      },
+      {
+        "type": "related",
+        "lemma": "der Unterschied",
+        "note": "difference"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/anders"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/anders"
+      }
+    ],
+    "content_key": "a1-batch-18-2026-12-28"
+  },
+  {
+    "entryId": "49041199-7c16-41c1-8d3f-98b1d944cde9",
+    "lemma": "beliebt",
+    "level": "A1",
+    "where_you_see": "At work, at school and in the media: beliebt sein, bei den Kollegen beliebt, eine beliebte Stadt, ein beliebtes Restaurant.",
+    "adjective_forms": {
+      "comparative": "beliebter",
+      "superlative": "am beliebtesten",
+      "predicative": "beliebt",
+      "note": "Regular comparison."
+    },
+    "memory_trick": "beliebt means popular, liked by many people. Remember bei jdm. beliebt sein (to be popular with someone) and eine beliebte Stadt (a popular city). It is the past participle of belieben, but in modern German it is used as an adjective.",
+    "common_pairings": [
+      {
+        "phrase": "beliebt sein",
+        "translation": "to be popular"
+      },
+      {
+        "phrase": "bei den Kollegen beliebt",
+        "translation": "popular with colleagues"
+      },
+      {
+        "phrase": "eine beliebte Stadt",
+        "translation": "a popular city"
+      },
+      {
+        "phrase": "ein beliebtes Restaurant",
+        "translation": "a popular restaurant"
+      }
+    ],
+    "ipa": "bəˈliːpt",
+    "usage_note": "beliebt means popular or well-liked and has a regular comparison: beliebter, am beliebtesten. It is used with bei + dative for the people who like something: Er ist bei den Kollegen beliebt. The opposite is unbeliebt (unpopular). The noun is die Beliebtheit (popularity).",
+    "relations": [
+      {
+        "type": "antonym",
+        "lemma": "unbeliebt",
+        "note": "unpopular"
+      },
+      {
+        "type": "word_family",
+        "lemma": "die Beliebtheit",
+        "note": "popularity"
+      },
+      {
+        "type": "related",
+        "lemma": "mögen",
+        "note": "to like"
+      },
+      {
+        "type": "related",
+        "lemma": "populär",
+        "note": "popular"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/beliebt"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/beliebt"
+      }
+    ],
+    "content_key": "a1-batch-18-2026-12-28"
+  },
+  {
+    "entryId": "2da4f10f-9885-45b5-ab12-72764385ca6c",
+    "lemma": "geehrt",
+    "level": "A1",
+    "where_you_see": "In formal letters and when honouring someone: Sehr geehrte Damen und Herren, Sehr geehrter Herr Meyer, ein geehrter Gast, sich geehrt fühlen.",
+    "adjective_forms": {
+      "comparative": null,
+      "superlative": null,
+      "predicative": "geehrt",
+      "note": "Past participle of ehren used as an adjective; no comparison."
+    },
+    "memory_trick": "geehrt means honoured or esteemed. You see it every day in formal letters: Sehr geehrte Damen und Herren (Dear Sir or Madam) and Sehr geehrter Herr Meyer (Dear Mr Meyer). It comes from ehren (to honour).",
+    "common_pairings": [
+      {
+        "phrase": "Sehr geehrte Damen und Herren",
+        "translation": "Dear Sir or Madam"
+      },
+      {
+        "phrase": "Sehr geehrter Herr Meyer",
+        "translation": "Dear Mr Meyer"
+      },
+      {
+        "phrase": "sich geehrt fühlen",
+        "translation": "to feel honoured"
+      },
+      {
+        "phrase": "ein geehrter Gast",
+        "translation": "an honoured guest"
+      }
+    ],
+    "ipa": "ɡəˈʔeːɐ̯t",
+    "usage_note": "geehrt is the past participle of ehren (to honour) used as an adjective. It means honoured or esteemed and has no comparison. Its most important use for A1 is the formal letter opening: Sehr geehrte Damen und Herren is used when you do not know the name. To a woman you write Sehr geehrte Frau ..., and to a man Sehr geehrter Herr .... Note that the adjective ending changes with the noun: geehrte Damen, geehrter Herr, geehrte Frau.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "ehren",
+        "note": "to honour"
+      },
+      {
+        "type": "word_family",
+        "lemma": "die Ehre",
+        "note": "honour"
+      },
+      {
+        "type": "related",
+        "lemma": "die Anrede",
+        "note": "form of address"
+      },
+      {
+        "type": "related",
+        "lemma": "höflich",
+        "note": "polite"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/geehrt"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/geehrt"
+      }
+    ],
+    "content_key": "a1-batch-18-2026-12-28"
+  },
+  {
+    "entryId": "c2908cb3-8e4f-428a-a92a-ea23c0a40062",
+    "lemma": "heiß",
+    "level": "A1",
+    "where_you_see": "In weather, food and drinks: heiß sein, ein heißer Tag, heißes Wasser, Mir ist heiß.",
+    "adjective_forms": {
+      "comparative": "heißer",
+      "superlative": "am heißesten",
+      "predicative": "heiß",
+      "note": "Regular comparison; the stem ends in ß, so the superlative is am heißesten."
+    },
+    "memory_trick": "heiß means hot. Remember heißes Wasser (hot water) and Mir ist heiß. (I am hot / I feel hot.). The comparative is heißer and the superlative is am heißesten. The opposite is kalt.",
+    "common_pairings": [
+      {
+        "phrase": "heiß sein",
+        "translation": "to be hot"
+      },
+      {
+        "phrase": "ein heißer Tag",
+        "translation": "a hot day"
+      },
+      {
+        "phrase": "heißes Wasser",
+        "translation": "hot water"
+      },
+      {
+        "phrase": "Mir ist heiß.",
+        "translation": "I feel hot."
+      }
+    ],
+    "ipa": "haɪ̯s",
+    "usage_note": "heiß means hot and has a regular comparison: heißer, am heißesten. Use heiß for high temperature: heißes Wasser, ein heißer Tag. For a person feeling hot, German says Mir ist heiß (literally: to me is hot), not Ich bin heiß, which can have a sexual meaning. The opposite is kalt. The noun is die Hitze (heat).",
+    "relations": [
+      {
+        "type": "antonym",
+        "lemma": "kalt",
+        "note": "cold"
+      },
+      {
+        "type": "word_family",
+        "lemma": "die Hitze",
+        "note": "heat"
+      },
+      {
+        "type": "related",
+        "lemma": "warm",
+        "note": "warm"
+      },
+      {
+        "type": "related",
+        "lemma": "brennen",
+        "note": "to burn"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/heiß"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/heiß"
+      }
+    ],
+    "content_key": "a1-batch-18-2026-12-28"
+  },
+  {
+    "entryId": "edde1882-4f0f-4093-bc93-fab6ef0a7399",
+    "lemma": "offline",
+    "level": "A1",
+    "where_you_see": "With computers, phones and the internet: offline sein, offline gehen, wieder offline sein, der Computer ist offline.",
+    "adjective_forms": {
+      "comparative": null,
+      "superlative": null,
+      "predicative": "offline",
+      "note": "Invariable; used mainly predicatively (offline sein). No comparison."
+    },
+    "memory_trick": "offline is an English loanword and means not connected to the internet. It is invariable and not compared. Remember offline sein (to be offline) and offline gehen (to go offline). The opposite is online.",
+    "common_pairings": [
+      {
+        "phrase": "offline sein",
+        "translation": "to be offline"
+      },
+      {
+        "phrase": "offline gehen",
+        "translation": "to go offline"
+      },
+      {
+        "phrase": "wieder offline sein",
+        "translation": "to be offline again"
+      },
+      {
+        "phrase": "der Computer ist offline",
+        "translation": "the computer is offline"
+      }
+    ],
+    "ipa": "ˈɔflaɪ̯n",
+    "usage_note": "offline means not connected to the internet or not reachable online. It is an invariable adjective and has no comparison. It is usually used predicatively with sein: Ich bin offline. / Der Computer ist offline. The opposite is online. The verb phrase offline gehen means to go offline.",
+    "relations": [
+      {
+        "type": "antonym",
+        "lemma": "online",
+        "note": "online"
+      },
+      {
+        "type": "related",
+        "lemma": "das Internet",
+        "note": "internet"
+      },
+      {
+        "type": "related",
+        "lemma": "die Verbindung",
+        "note": "connection"
+      },
+      {
+        "type": "related",
+        "lemma": "das Netz",
+        "note": "network"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/offline"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/offline"
+      }
+    ],
+    "content_key": "a1-batch-18-2026-12-28"
+  },
+  {
+    "entryId": "6ccdb3a5-3d39-4337-9fff-fbb825cdb542",
+    "lemma": "schrecklich",
+    "level": "A1",
+    "where_you_see": "In strong opinions and everyday conversation: schrecklich sein, ein schrecklicher Tag, schrecklich müde, Das ist schrecklich!",
+    "adjective_forms": {
+      "comparative": "schrecklicher",
+      "superlative": "am schrecklichsten",
+      "predicative": "schrecklich",
+      "note": "Regular comparison. Also used as an adverb: schrecklich müde."
+    },
+    "memory_trick": "schrecklich means awful, terrible or horrible. Remember Das ist schrecklich! (That is terrible!). It can also make another adjective stronger: schrecklich müde (terribly tired). The noun der Schreck means fright.",
+    "common_pairings": [
+      {
+        "phrase": "schrecklich sein",
+        "translation": "to be awful"
+      },
+      {
+        "phrase": "ein schrecklicher Tag",
+        "translation": "a terrible day"
+      },
+      {
+        "phrase": "schrecklich müde",
+        "translation": "terribly tired"
+      },
+      {
+        "phrase": "Das ist schrecklich!",
+        "translation": "That is terrible!"
+      }
+    ],
+    "ipa": "ˈʃʁɛklɪç",
+    "usage_note": "schrecklich means awful, terrible or horrible and has a regular comparison: schrecklicher, am schrecklichsten. It can describe a thing, a situation or a person: Das Wetter ist schrecklich. It is also used as an adverb to mean terribly or extremely: Ich bin schrecklich müde. The opposite is wunderbar (wonderful) or schön (nice).",
+    "relations": [
+      {
+        "type": "synonym",
+        "lemma": "furchtbar",
+        "note": "terrible, awful"
+      },
+      {
+        "type": "antonym",
+        "lemma": "wunderbar",
+        "note": "wonderful"
+      },
+      {
+        "type": "word_family",
+        "lemma": "der Schreck",
+        "note": "fright"
+      },
+      {
+        "type": "related",
+        "lemma": "erschrecken",
+        "note": "to be startled, to frighten"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/schrecklich"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/schrecklich"
+      }
+    ],
+    "content_key": "a1-batch-18-2026-12-28"
+  },
+  {
+    "entryId": "83ad066a-2ae8-40b1-9942-8c26e49f5517",
+    "lemma": "supernett",
+    "level": "A1",
+    "where_you_see": "In everyday conversation about people and their behaviour: supernett sein, supernette Leute, ein supernettes Team, Das ist supernett von dir!",
+    "adjective_forms": {
+      "comparative": null,
+      "superlative": null,
+      "predicative": "supernett",
+      "note": "Not normally compared; super- already expresses a high degree. Use noch netter for a comparison."
+    },
+    "memory_trick": "super (super, very) + nett (nice) = supernett, super nice. The word is used in informal German to give strong praise: Deine Kollegen sind supernett. It is not normally compared because super- already makes it strong.",
+    "common_pairings": [
+      {
+        "phrase": "supernett sein",
+        "translation": "to be super nice"
+      },
+      {
+        "phrase": "supernette Leute",
+        "translation": "super nice people"
+      },
+      {
+        "phrase": "ein supernettes Team",
+        "translation": "a super nice team"
+      },
+      {
+        "phrase": "Das ist supernett von dir!",
+        "translation": "That's super nice of you!"
+      }
+    ],
+    "ipa": "ˈzuːpɐˌnɛt",
+    "usage_note": "supernett is an informal compound of super + nett and means very nice or super nice. It is used to praise people, teams or actions: Deine Kollegen sind supernett. It is not normally compared because the prefix super- already expresses a high degree; for a comparison, German usually says noch netter. For a neutral word, use nett (nice); supernett is stronger and more emotional.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "nett",
+        "note": "nice"
+      },
+      {
+        "type": "synonym",
+        "lemma": "freundlich",
+        "note": "friendly"
+      },
+      {
+        "type": "antonym",
+        "lemma": "unfreundlich",
+        "note": "unfriendly"
+      },
+      {
+        "type": "related",
+        "lemma": "sympathisch",
+        "note": "likable"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/supernett"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/supernett"
+      }
+    ],
+    "content_key": "a1-batch-18-2026-12-28"
+  },
+  {
+    "entryId": "67c7b184-07bb-42d8-9a6c-2af50f35acc8",
+    "lemma": "endlich",
+    "level": "A1",
+    "where_you_see": "When something happens after a long wait: endlich da sein, endlich fertig, endlich mal, Endlich bist du da!",
+    "memory_trick": "endlich means finally or at last. It comes from das Ende (end) + -lich. Remember endlich fertig! (finally done!) and Endlich bist du da! (Finally you're here!).",
+    "common_pairings": [
+      {
+        "phrase": "endlich da sein",
+        "translation": "to finally be here"
+      },
+      {
+        "phrase": "endlich fertig",
+        "translation": "finally finished"
+      },
+      {
+        "phrase": "endlich mal",
+        "translation": "finally / for once"
+      },
+      {
+        "phrase": "Endlich bist du da!",
+        "translation": "Finally you're here!"
+      }
+    ],
+    "ipa": "ˈɛntlɪç",
+    "usage_note": "endlich is an adverb meaning finally or at last, used when something happens after a long wait: Endlich bist du da! The adjective endlich means finite or limited, but at A1 you mainly need the adverb: endlich fertig, endlich da. A synonym is schließlich (eventually, after all), but endlich often shows more emotion or impatience. The opposite idea is noch nicht (not yet).",
+    "relations": [
+      {
+        "type": "synonym",
+        "lemma": "schließlich",
+        "note": "eventually, after all"
+      },
+      {
+        "type": "antonym",
+        "lemma": "noch nicht",
+        "note": "not yet"
+      },
+      {
+        "type": "word_family",
+        "lemma": "das Ende",
+        "note": "end"
+      },
+      {
+        "type": "related",
+        "lemma": "zuletzt",
+        "note": "last, finally"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/endlich"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/endlich"
+      }
+    ],
+    "content_key": "a1-batch-18-2026-12-28"
+  },
+  {
+    "entryId": "08b0b3d9-3cb0-4f24-bd85-af4405a82e47",
+    "lemma": "genug",
+    "level": "A1",
+    "where_you_see": "When talking about quantities, food and time: genug Zeit, genug Geld, Das ist genug., Ich habe genug gegessen.",
+    "memory_trick": "genug means enough. It does not change its form: genug Zeit, genug Geld, Das ist genug. Remember Ich habe genug gegessen. (I have eaten enough.).",
+    "common_pairings": [
+      {
+        "phrase": "genug Zeit",
+        "translation": "enough time"
+      },
+      {
+        "phrase": "genug Geld",
+        "translation": "enough money"
+      },
+      {
+        "phrase": "Das ist genug.",
+        "translation": "That is enough."
+      },
+      {
+        "phrase": "Ich habe genug gegessen.",
+        "translation": "I have eaten enough."
+      }
+    ],
+    "ipa": "ɡəˈnuːk",
+    "usage_note": "genug is an invariable adverb meaning enough, used with nouns, adjectives and verbs: genug Zeit, gut genug, Ich habe genug gegessen. With nouns it usually comes before the noun: genug Geld. It can also stand alone: Das ist genug. The colloquial pronunciation in northern and central Germany is often [ɡəˈnʊx], but the standard form is [ɡəˈnuːk]. The opposite is zu wenig (too little).",
+    "relations": [
+      {
+        "type": "synonym",
+        "lemma": "ausreichend",
+        "note": "sufficient"
+      },
+      {
+        "type": "antonym",
+        "lemma": "zu wenig",
+        "note": "too little"
+      },
+      {
+        "type": "related",
+        "lemma": "genügen",
+        "note": "to suffice"
+      },
+      {
+        "type": "related",
+        "lemma": "wenig",
+        "note": "little, few"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/genug"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/genug"
+      }
+    ],
+    "content_key": "a1-batch-18-2026-12-28"
+  },
+  {
+    "entryId": "c34cca51-1471-4e8c-a363-2cab7d50e2d2",
+    "lemma": "gestern",
+    "level": "A1",
+    "where_you_see": "When talking about the past: gestern sein, gestern Abend, gestern Morgen, Was hast du gestern gemacht?",
+    "memory_trick": "gestern means yesterday. Remember gestern Abend (yesterday evening) and Was hast du gestern gemacht? (What did you do yesterday?). The word for today is heute, and tomorrow is morgen.",
+    "common_pairings": [
+      {
+        "phrase": "gestern Abend",
+        "translation": "yesterday evening"
+      },
+      {
+        "phrase": "gestern Morgen",
+        "translation": "yesterday morning"
+      },
+      {
+        "phrase": "Was hast du gestern gemacht?",
+        "translation": "What did you do yesterday?"
+      },
+      {
+        "phrase": "seit gestern",
+        "translation": "since yesterday"
+      }
+    ],
+    "ipa": "ˈɡɛstɐn",
+    "usage_note": "gestern is an adverb meaning yesterday and does not change its form. It is often paired with a time word: gestern Abend, gestern Morgen, gestern Nachmittag. The day before yesterday is vorgestern; today is heute and tomorrow is morgen. In the Perfekt, gestern often comes at the beginning or end of the sentence: Gestern habe ich gearbeitet. / Ich habe gestern gearbeitet.",
+    "relations": [
+      {
+        "type": "antonym",
+        "lemma": "morgen",
+        "note": "tomorrow"
+      },
+      {
+        "type": "related",
+        "lemma": "heute",
+        "note": "today"
+      },
+      {
+        "type": "related",
+        "lemma": "vorgestern",
+        "note": "the day before yesterday"
+      },
+      {
+        "type": "related",
+        "lemma": "der Tag",
+        "note": "day"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/gestern"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/gestern"
+      }
+    ],
+    "content_key": "a1-batch-18-2026-12-28"
+  },
+  {
+    "entryId": "046e2671-3f99-4af4-bf11-5862ea69d7c7",
+    "lemma": "später",
+    "level": "A1",
+    "where_you_see": "When something happens after now: später kommen, später anrufen, Bis später!, Ich mache das später.",
+    "memory_trick": "später means later and is the comparative of spät (late): spät → später. Remember Bis später! (See you later!) and Ich rufe dich später an. (I'll call you later.).",
+    "common_pairings": [
+      {
+        "phrase": "später kommen",
+        "translation": "to come later"
+      },
+      {
+        "phrase": "später anrufen",
+        "translation": "to call later"
+      },
+      {
+        "phrase": "Bis später!",
+        "translation": "See you later!"
+      },
+      {
+        "phrase": "Ich mache das später.",
+        "translation": "I'll do that later."
+      }
+    ],
+    "ipa": "ˈʃpɛːtɐ",
+    "usage_note": "später is the comparative of spät (late) and is used as an adverb meaning later: Ich komme später. / Bis später! The standard pronunciation has a long ä [ˈʃpɛːtɐ], often pronounced [ˈʃpeːtɐ] in northern Germany. The opposite is früher (earlier). Do not confuse später (later) with nachher (afterwards, in a moment).",
+    "relations": [
+      {
+        "type": "antonym",
+        "lemma": "früher",
+        "note": "earlier"
+      },
+      {
+        "type": "word_family",
+        "lemma": "spät",
+        "note": "late"
+      },
+      {
+        "type": "related",
+        "lemma": "nachher",
+        "note": "afterwards"
+      },
+      {
+        "type": "related",
+        "lemma": "bald",
+        "note": "soon"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/später"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/später"
+      }
+    ],
+    "content_key": "a1-batch-18-2026-12-28"
+  },
+  {
+    "entryId": "bdd553a1-ea71-402a-ae82-1ecf6ce61ad9",
+    "lemma": "wohin",
+    "level": "A1",
+    "where_you_see": "In questions about direction and travel: Wohin gehst du?, Wohin fährst du?, Wohin geht er?, Wohin kommt das?",
+    "memory_trick": "wo (where) + hin (there, to) = wohin, where to. Use wohin for direction and movement: Wohin gehst du? (Where are you going?). Use wo for location: Wo bist du? (Where are you?).",
+    "common_pairings": [
+      {
+        "phrase": "Wohin gehst du?",
+        "translation": "Where are you going?"
+      },
+      {
+        "phrase": "Wohin fährst du?",
+        "translation": "Where are you travelling to?"
+      },
+      {
+        "phrase": "Wohin kommt das?",
+        "translation": "Where does that go?"
+      },
+      {
+        "phrase": "Wohin gehen wir?",
+        "translation": "Where are we going?"
+      }
+    ],
+    "ipa": "voˈhɪn",
+    "usage_note": "wohin is an adverb meaning where to. Use it for direction and movement: Wohin gehst du? / Wohin fährst du in Urlaub? For location without movement, use wo: Wo bist du? The opposite direction word is woher (where from): Woher kommst du? In colloquial German, wohin is often split: Wo gehst du hin? This is very common in speech.",
+    "relations": [
+      {
+        "type": "antonym",
+        "lemma": "woher",
+        "note": "where from"
+      },
+      {
+        "type": "related",
+        "lemma": "wo",
+        "note": "where"
+      },
+      {
+        "type": "related",
+        "lemma": "hin",
+        "note": "there, to"
+      },
+      {
+        "type": "related",
+        "lemma": "dahin",
+        "note": "there, to that place"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/wohin"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/wohin"
+      }
+    ],
+    "content_key": "a1-batch-18-2026-12-28"
+  }
+]

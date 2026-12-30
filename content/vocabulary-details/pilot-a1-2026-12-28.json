@@ -1,0 +1,928 @@
+[
+  {
+    "entryId": "62c6c1e4-feac-4021-83f6-2b3172e0c641",
+    "lemma": "Name",
+    "level": "A1",
+    "where_you_see": "On forms, at the doctor's, and when you meet someone: Wie ist dein Name?",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Namen",
+      "cases": {
+        "nominative": "der Name",
+        "accusative": "den Namen",
+        "dative": "dem Namen",
+        "genitive": "des Namens"
+      },
+      "weak_noun": true
+    },
+    "memory_trick": "Name looks like English “name”, but German says der Name and it is a weak noun: den Namen, dem Namen, des Namens.",
+    "common_pairings": [
+      { "phrase": "Wie ist dein Name?", "translation": "What is your name?" },
+      { "phrase": "mein Name", "translation": "my name" },
+      { "phrase": "Vor- und Nachname", "translation": "first name and family name" }
+    ],
+    "ipa": "ˈnaːmə",
+    "usage_note": "Use Wie ist dein Name? or Wie heißt du? both mean “What is your name?”. The polite form is Wie ist Ihr Name?",
+    "relations": [
+      { "type": "word_family", "lemma": "Vorname", "note": "first name" },
+      { "type": "word_family", "lemma": "Nachname", "note": "family name" },
+      { "type": "word_family", "lemma": "Familienname", "note": "family name" }
+    ],
+    "sources": [
+      { "label": "English Wiktionary", "url": "https://en.wiktionary.org/wiki/Name" },
+      { "label": "DWDS", "url": "https://www.dwds.de/wb/Name" }
+    ],
+    "content_key": "pilot-a1-2026-12-28"
+  },
+  {
+    "entryId": "eeccf027-adb5-4c38-a29e-079b65646af5",
+    "lemma": "Frau",
+    "level": "A1",
+    "where_you_see": "When you talk about a woman or address a woman politely: Frau Müller.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Frauen",
+      "cases": {
+        "nominative": "die Frau",
+        "accusative": "die Frau",
+        "dative": "der Frau",
+        "genitive": "der Frau"
+      }
+    },
+    "memory_trick": "Frau means both “woman” and “Mrs/Ms”. The plural simply adds -en: die Frauen.",
+    "common_pairings": [
+      { "phrase": "Frau Müller", "translation": "Mrs Müller / Ms Müller" },
+      { "phrase": "meine Frau", "translation": "my wife" },
+      { "phrase": "eine Frau", "translation": "a woman" }
+    ],
+    "ipa": "fʁaʊ̯",
+    "usage_note": "Frau + surname is a polite way to address a woman. For a man, use Herr + surname.",
+    "relations": [
+      { "type": "antonym", "lemma": "Mann", "note": "man" },
+      { "type": "related", "lemma": "Herr", "note": "Mr / gentleman" },
+      { "type": "word_family", "lemma": "Ehefrau", "note": "wife" }
+    ],
+    "sources": [
+      { "label": "English Wiktionary", "url": "https://en.wiktionary.org/wiki/Frau" },
+      { "label": "DWDS", "url": "https://www.dwds.de/wb/Frau" }
+    ],
+    "content_key": "pilot-a1-2026-12-28"
+  },
+  {
+    "entryId": "c44b9bed-2d55-4316-afb3-17dcf694d22a",
+    "lemma": "Kind",
+    "level": "A1",
+    "where_you_see": "At school, at the doctor's, and when you talk about family.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "die Kinder",
+      "cases": {
+        "nominative": "das Kind",
+        "accusative": "das Kind",
+        "dative": "dem Kind",
+        "genitive": "des Kindes"
+      }
+    },
+    "memory_trick": "English “kindergarten” contains Kinder — the plural of das Kind.",
+    "common_pairings": [
+      { "phrase": "ein Kind haben", "translation": "to have a child" },
+      { "phrase": "zwei Kinder", "translation": "two children" },
+      { "phrase": "als Kind", "translation": "as a child" }
+    ],
+    "ipa": "kɪnt",
+    "usage_note": "The plural changes the vowel: das Kind → die Kinder. The genitive adds -es: des Kindes.",
+    "relations": [
+      { "type": "related", "lemma": "Baby", "note": "baby" },
+      { "type": "related", "lemma": "Junge", "note": "boy" },
+      { "type": "word_family", "lemma": "Kindheit", "note": "childhood" }
+    ],
+    "sources": [
+      { "label": "English Wiktionary", "url": "https://en.wiktionary.org/wiki/Kind" },
+      { "label": "DWDS", "url": "https://www.dwds.de/wb/Kind" }
+    ],
+    "content_key": "pilot-a1-2026-12-28"
+  },
+  {
+    "entryId": "6543a058-928f-46c4-9527-cdc460e173bb",
+    "lemma": "Stadt",
+    "level": "A1",
+    "where_you_see": "On maps, in addresses, and when you talk about where you live.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Städte",
+      "cases": {
+        "nominative": "die Stadt",
+        "accusative": "die Stadt",
+        "dative": "der Stadt",
+        "genitive": "der Stadt"
+      }
+    },
+    "memory_trick": "Many town names end in -stadt: die Altstadt (old town), die Hauptstadt (capital).",
+    "common_pairings": [
+      { "phrase": "in der Stadt", "translation": "in the city" },
+      { "phrase": "in die Stadt gehen", "translation": "to go into town" },
+      { "phrase": "eine große Stadt", "translation": "a big city" }
+    ],
+    "ipa": "ʃtat",
+    "usage_note": "Use in der Stadt for being in town, and in die Stadt for going into town.",
+    "relations": [
+      { "type": "antonym", "lemma": "Dorf", "note": "village" },
+      { "type": "word_family", "lemma": "Altstadt", "note": "old town" },
+      { "type": "word_family", "lemma": "Hauptstadt", "note": "capital city" }
+    ],
+    "sources": [
+      { "label": "English Wiktionary", "url": "https://en.wiktionary.org/wiki/Stadt" },
+      { "label": "DWDS", "url": "https://www.dwds.de/wb/Stadt" }
+    ],
+    "content_key": "pilot-a1-2026-12-28"
+  },
+  {
+    "entryId": "55ebd744-8cc4-4cda-885b-3ce6565500e4",
+    "lemma": "Haus",
+    "level": "A1",
+    "where_you_see": "At home, in addresses, and in compounds about buildings.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "die Häuser",
+      "cases": {
+        "nominative": "das Haus",
+        "accusative": "das Haus",
+        "dative": "dem Haus",
+        "genitive": "des Hauses"
+      }
+    },
+    "memory_trick": "English “house” and German Haus are related. The plural umlauts: die Häuser.",
+    "common_pairings": [
+      { "phrase": "zu Hause", "translation": "at home" },
+      { "phrase": "nach Hause", "translation": "home (direction)" },
+      { "phrase": "ein Haus kaufen", "translation": "to buy a house" }
+    ],
+    "ipa": "haʊ̯s",
+    "usage_note": "zu Hause = at home (location); nach Hause = home (direction); das Haus = the building.",
+    "relations": [
+      { "type": "related", "lemma": "Wohnung", "note": "flat / apartment" },
+      { "type": "word_family", "lemma": "Zuhause", "note": "home" },
+      { "type": "word_family", "lemma": "Hausaufgabe", "note": "homework" }
+    ],
+    "sources": [
+      { "label": "English Wiktionary", "url": "https://en.wiktionary.org/wiki/Haus" },
+      { "label": "DWDS", "url": "https://www.dwds.de/wb/Haus" }
+    ],
+    "content_key": "pilot-a1-2026-12-28"
+  },
+  {
+    "entryId": "1c8c53c4-8d16-4a90-a480-3da4193b35c0",
+    "lemma": "Freund",
+    "level": "A1",
+    "where_you_see": "When you talk about friends and people you like.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Freunde",
+      "cases": {
+        "nominative": "der Freund",
+        "accusative": "den Freund",
+        "dative": "dem Freund",
+        "genitive": "des Freundes"
+      }
+    },
+    "memory_trick": "Freund looks like English “friend”: both start with fr- and end in -nd/-nt.",
+    "common_pairings": [
+      { "phrase": "mein bester Freund", "translation": "my best friend" },
+      { "phrase": "ein Freund von mir", "translation": "a friend of mine" },
+      { "phrase": "Freunde treffen", "translation": "to meet friends" }
+    ],
+    "ipa": "fʁɔɪ̯nt",
+    "usage_note": "der Freund can mean a male friend or a boyfriend. die Freundin means a female friend or a girlfriend.",
+    "relations": [
+      { "type": "word_family", "lemma": "Freundin", "note": "female friend / girlfriend" },
+      { "type": "word_family", "lemma": "Freundschaft", "note": "friendship" },
+      { "type": "related", "lemma": "Bekannter", "note": "acquaintance" },
+      { "type": "antonym", "lemma": "Feind", "note": "enemy" }
+    ],
+    "sources": [
+      { "label": "English Wiktionary", "url": "https://en.wiktionary.org/wiki/Freund" },
+      { "label": "DWDS", "url": "https://www.dwds.de/wb/Freund" }
+    ],
+    "content_key": "pilot-a1-2026-12-28"
+  },
+  {
+    "entryId": "1be14540-59c9-47ad-829d-2bee7303bd06",
+    "lemma": "Buch",
+    "level": "A1",
+    "where_you_see": "At school, in a library, and when you talk about reading.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "die Bücher",
+      "cases": {
+        "nominative": "das Buch",
+        "accusative": "das Buch",
+        "dative": "dem Buch",
+        "genitive": "des Buches"
+      }
+    },
+    "memory_trick": "Buch and English “book” are related. The plural umlauts: die Bücher.",
+    "common_pairings": [
+      { "phrase": "ein Buch lesen", "translation": "to read a book" },
+      { "phrase": "Bücher kaufen", "translation": "to buy books" },
+      { "phrase": "ein gutes Buch", "translation": "a good book" }
+    ],
+    "ipa": "buːx",
+    "usage_note": "The plural is die Bücher. A bookshop is die Buchhandlung, and a bookshelf is das Bücherregal.",
+    "relations": [
+      { "type": "word_family", "lemma": "Buchhandlung", "note": "bookshop" },
+      { "type": "word_family", "lemma": "Bücherregal", "note": "bookshelf" },
+      { "type": "related", "lemma": "Heft", "note": "notebook" }
+    ],
+    "sources": [
+      { "label": "English Wiktionary", "url": "https://en.wiktionary.org/wiki/Buch" },
+      { "label": "DWDS", "url": "https://www.dwds.de/wb/Buch" }
+    ],
+    "content_key": "pilot-a1-2026-12-28"
+  },
+  {
+    "entryId": "02b5749c-ee64-474c-bb34-d2380b9046e2",
+    "lemma": "Arbeit",
+    "level": "A1",
+    "where_you_see": "At work, on forms, and when you talk about your job.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Arbeiten",
+      "cases": {
+        "nominative": "die Arbeit",
+        "accusative": "die Arbeit",
+        "dative": "der Arbeit",
+        "genitive": "der Arbeit"
+      }
+    },
+    "memory_trick": "Arbeit and arbeiten share the stem arbeit-: die Arbeit = work, arbeiten = to work.",
+    "common_pairings": [
+      { "phrase": "zur Arbeit gehen", "translation": "to go to work" },
+      { "phrase": "bei der Arbeit", "translation": "at work" },
+      { "phrase": "keine Arbeit haben", "translation": "to have no work" }
+    ],
+    "ipa": "ˈaʁbaɪ̯t",
+    "usage_note": "For “work” in general, Arbeit is usually uncountable: Ich habe viel Arbeit.",
+    "relations": [
+      { "type": "word_family", "lemma": "arbeiten", "note": "to work" },
+      { "type": "word_family", "lemma": "Arbeitsplatz", "note": "workplace" },
+      { "type": "related", "lemma": "Beruf", "note": "job / profession" }
+    ],
+    "sources": [
+      { "label": "English Wiktionary", "url": "https://en.wiktionary.org/wiki/Arbeit" },
+      { "label": "DWDS", "url": "https://www.dwds.de/wb/Arbeit" }
+    ],
+    "content_key": "pilot-a1-2026-12-28"
+  },
+  {
+    "entryId": "d996d950-b726-428b-9cfa-ec9a61bf0fc3",
+    "lemma": "heißen",
+    "level": "A1",
+    "where_you_see": "At introductions, on signs, and when you ask how to say something in German.",
+    "verb_forms": {
+      "participle": "geheißen",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "heiße",
+        "du": "heißt",
+        "er/sie/es": "heißt",
+        "wir": "heißen",
+        "ihr": "heißt",
+        "sie/Sie": "heißen"
+      },
+      "simple_past": {
+        "ich": "hieß",
+        "du": "hießt",
+        "er/sie/es": "hieß",
+        "wir": "hießen",
+        "ihr": "hießt",
+        "sie/Sie": "hießen"
+      },
+      "present_perfect": {
+        "ich": "habe geheißen",
+        "du": "hast geheißen",
+        "er/sie/es": "hat geheißen",
+        "wir": "haben geheißen",
+        "ihr": "habt geheißen",
+        "sie/Sie": "haben geheißen"
+      },
+      "imperative": {
+        "singular": "heiß! / heiße!",
+        "plural": "heißt!",
+        "polite": "heißen Sie!"
+      }
+    },
+    "memory_trick": "The verb follows the person: ich heiße, du heißt, er heißt. Do not use heißen after du.",
+    "common_pairings": [
+      { "phrase": "Wie heißt du?", "translation": "What is your name?" },
+      { "phrase": "Ich heiße …", "translation": "My name is …" },
+      { "phrase": "Wie heißt das auf Deutsch?", "translation": "How do you say that in German?" }
+    ],
+    "ipa": "ˈhaɪ̯sn̩",
+    "usage_note": "Use heißen for names of people, places and things: Die Straße heißt Bahnhofstraße. For your own name, say Ich heiße …, not Ich bin genannt.",
+    "relations": [
+      { "type": "related", "lemma": "Name", "note": "name" },
+      { "type": "confusable", "lemma": "nennen", "note": "to call / to name (e.g. Er nennt mich Anna)" }
+    ],
+    "sources": [
+      { "label": "English Wiktionary", "url": "https://en.wiktionary.org/wiki/heißen" },
+      { "label": "DWDS", "url": "https://www.dwds.de/wb/heißen" }
+    ],
+    "content_key": "pilot-a1-2026-12-28"
+  },
+  {
+    "entryId": "f0416bfd-b9ae-4a43-9d01-875fed941a96",
+    "lemma": "sein",
+    "level": "A1",
+    "where_you_see": "Introducing yourself, describing people and things, and saying where you are.",
+    "verb_forms": {
+      "participle": "gewesen",
+      "auxiliary": "sein",
+      "present": {
+        "ich": "bin",
+        "du": "bist",
+        "er/sie/es": "ist",
+        "wir": "sind",
+        "ihr": "seid",
+        "sie/Sie": "sind"
+      },
+      "simple_past": {
+        "ich": "war",
+        "du": "warst",
+        "er/sie/es": "war",
+        "wir": "waren",
+        "ihr": "wart",
+        "sie/Sie": "waren"
+      },
+      "present_perfect": {
+        "ich": "bin gewesen",
+        "du": "bist gewesen",
+        "er/sie/es": "ist gewesen",
+        "wir": "sind gewesen",
+        "ihr": "seid gewesen",
+        "sie/Sie": "sind gewesen"
+      },
+      "imperative": {
+        "singular": "sei!",
+        "plural": "seid!",
+        "polite": "seien Sie!"
+      },
+      "government": [
+        { "pattern": "sein + adjective or noun in the nominative", "example": "Er ist Lehrer. / Das Wetter ist schön." }
+      ]
+    },
+    "memory_trick": "English “is” and German ist are close relatives. Learn the six present forms as a rhyme: bin, bist, ist, sind, seid, sind.",
+    "common_pairings": [
+      { "phrase": "Ich bin …", "translation": "I am …" },
+      { "phrase": "Das ist …", "translation": "That is …" },
+      { "phrase": "Wo bist du?", "translation": "Where are you?" }
+    ],
+    "ipa": "zaɪ̯n",
+    "usage_note": "sein is also the auxiliary for verbs that change state or move from A to B: Ich bin nach Hause gegangen.",
+    "relations": [
+      { "type": "related", "lemma": "da sein", "note": "to be there" },
+      { "type": "confusable", "lemma": "sein", "note": "the same spelling can be the possessive “his/its”: sein Buch" }
+    ],
+    "sources": [
+      { "label": "English Wiktionary", "url": "https://en.wiktionary.org/wiki/sein" },
+      { "label": "DWDS", "url": "https://www.dwds.de/wb/sein" }
+    ],
+    "content_key": "pilot-a1-2026-12-28"
+  },
+  {
+    "entryId": "bc179f88-a103-4a1b-8f1d-de6fbd65d74d",
+    "lemma": "haben",
+    "level": "A1",
+    "where_you_see": "Saying what you own, what you have with you, and how old you are.",
+    "verb_forms": {
+      "participle": "gehabt",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "habe",
+        "du": "hast",
+        "er/sie/es": "hat",
+        "wir": "haben",
+        "ihr": "habt",
+        "sie/Sie": "haben"
+      },
+      "simple_past": {
+        "ich": "hatte",
+        "du": "hattest",
+        "er/sie/es": "hatte",
+        "wir": "hatten",
+        "ihr": "hattet",
+        "sie/Sie": "hatten"
+      },
+      "present_perfect": {
+        "ich": "habe gehabt",
+        "du": "hast gehabt",
+        "er/sie/es": "hat gehabt",
+        "wir": "haben gehabt",
+        "ihr": "habt gehabt",
+        "sie/Sie": "haben gehabt"
+      },
+      "imperative": {
+        "singular": "hab! / habe!",
+        "plural": "habt!",
+        "polite": "haben Sie!"
+      },
+      "government": [
+        { "pattern": "etwas haben", "example": "Ich habe ein Haus." }
+      ]
+    },
+    "memory_trick": "The present forms lose the -b-: ich habe, but du hast and er hat.",
+    "common_pairings": [
+      { "phrase": "ein Haus haben", "translation": "to have a house" },
+      { "phrase": "Glück haben", "translation": "to be lucky" },
+      { "phrase": "Recht haben", "translation": "to be right" }
+    ],
+    "ipa": "ˈhaːbn̩",
+    "usage_note": "haben is also the auxiliary for most verbs in the present perfect: Ich habe gelernt.",
+    "relations": [
+      { "type": "synonym", "lemma": "besitzen", "note": "to own (more formal)" }
+    ],
+    "sources": [
+      { "label": "English Wiktionary", "url": "https://en.wiktionary.org/wiki/haben" },
+      { "label": "DWDS", "url": "https://www.dwds.de/wb/haben" }
+    ],
+    "content_key": "pilot-a1-2026-12-28"
+  },
+  {
+    "entryId": "fe433a2b-d978-4a14-87b8-abe96d9ffa5f",
+    "lemma": "fahren",
+    "level": "A1",
+    "where_you_see": "Talking about travel, transport, and driving.",
+    "breakdown": [
+      { "part": "fahr-", "meaning": "stem: travel, drive", "note": "The vowel changes to ä in du fährst and er fährt." },
+      { "part": "-en", "meaning": "infinitive ending" }
+    ],
+    "verb_forms": {
+      "participle": "gefahren",
+      "auxiliary": "haben / sein",
+      "present": {
+        "ich": "fahre",
+        "du": "fährst",
+        "er/sie/es": "fährt",
+        "wir": "fahren",
+        "ihr": "fahrt",
+        "sie/Sie": "fahren"
+      },
+      "simple_past": {
+        "ich": "fuhr",
+        "du": "fuhrst",
+        "er/sie/es": "fuhr",
+        "wir": "fuhren",
+        "ihr": "fuhrt",
+        "sie/Sie": "fuhren"
+      },
+      "present_perfect": {
+        "ich": "bin gefahren",
+        "du": "bist gefahren",
+        "er/sie/es": "ist gefahren",
+        "wir": "sind gefahren",
+        "ihr": "seid gefahren",
+        "sie/Sie": "sind gefahren"
+      },
+      "imperative": {
+        "singular": "fahr! / fahre!",
+        "plural": "fahrt!",
+        "polite": "fahren Sie!"
+      },
+      "government": [
+        { "pattern": "mit + Dativ fahren", "example": "Ich fahre mit dem Bus." },
+        { "pattern": "nach + place fahren", "example": "Wir fahren nach Berlin." }
+      ]
+    },
+    "memory_trick": "Think of English “fare”: you pay the fare when you fahren. For du and er, the a becomes ä: du fährst, er fährt.",
+    "common_pairings": [
+      { "phrase": "nach Hause fahren", "translation": "to drive home" },
+      { "phrase": "mit dem Auto fahren", "translation": "to go by car" },
+      { "phrase": "Rad fahren", "translation": "to cycle" }
+    ],
+    "ipa": "ˈfaːʁən",
+    "usage_note": "For movement from A to B, use sein: Ich bin nach Berlin gefahren. For driving a vehicle with an object, use haben: Ich habe das Auto gefahren.",
+    "relations": [
+      { "type": "word_family", "lemma": "Fahrrad", "note": "bicycle" },
+      { "type": "word_family", "lemma": "Abfahrt", "note": "departure" },
+      { "type": "synonym", "lemma": "reisen", "note": "to travel" }
+    ],
+    "sources": [
+      { "label": "English Wiktionary", "url": "https://en.wiktionary.org/wiki/fahren" },
+      { "label": "DWDS", "url": "https://www.dwds.de/wb/fahren" }
+    ],
+    "content_key": "pilot-a1-2026-12-28"
+  },
+  {
+    "entryId": "86ee1b61-3e08-4853-9846-20efcc87e554",
+    "lemma": "sprechen",
+    "level": "A1",
+    "where_you_see": "Language lessons, conversations, and when you say which languages you know.",
+    "breakdown": [
+      { "part": "sprech-", "meaning": "stem: speak", "note": "The vowel changes to i in du sprichst and er spricht." },
+      { "part": "-en", "meaning": "infinitive ending" }
+    ],
+    "verb_forms": {
+      "participle": "gesprochen",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "spreche",
+        "du": "sprichst",
+        "er/sie/es": "spricht",
+        "wir": "sprechen",
+        "ihr": "sprecht",
+        "sie/Sie": "sprechen"
+      },
+      "simple_past": {
+        "ich": "sprach",
+        "du": "sprachst",
+        "er/sie/es": "sprach",
+        "wir": "sprachen",
+        "ihr": "spracht",
+        "sie/Sie": "sprachen"
+      },
+      "present_perfect": {
+        "ich": "habe gesprochen",
+        "du": "hast gesprochen",
+        "er/sie/es": "hat gesprochen",
+        "wir": "haben gesprochen",
+        "ihr": "habt gesprochen",
+        "sie/Sie": "haben gesprochen"
+      },
+      "imperative": {
+        "singular": "sprich!",
+        "plural": "sprecht!",
+        "polite": "sprechen Sie!"
+      },
+      "government": [
+        { "pattern": "mit + Dativ sprechen", "example": "Ich spreche mit dem Lehrer." },
+        { "pattern": "über + Akkusativ sprechen", "example": "Wir sprechen über den Film." }
+      ]
+    },
+    "memory_trick": "sprechen changes its vowel in the present: ich spreche, but du sprichst and er spricht.",
+    "common_pairings": [
+      { "phrase": "Deutsch sprechen", "translation": "to speak German" },
+      { "phrase": "mit jemandem sprechen", "translation": "to talk to someone" },
+      { "phrase": "Sprechen Sie Englisch?", "translation": "Do you speak English?" }
+    ],
+    "ipa": "ˈʃpʁɛçən",
+    "usage_note": "sprechen is a little more formal than reden. For languages, both are common: Ich spreche / rede Deutsch.",
+    "relations": [
+      { "type": "synonym", "lemma": "reden", "note": "to talk" },
+      { "type": "word_family", "lemma": "Sprache", "note": "language" },
+      { "type": "word_family", "lemma": "Gespräch", "note": "conversation" }
+    ],
+    "sources": [
+      { "label": "English Wiktionary", "url": "https://en.wiktionary.org/wiki/sprechen" },
+      { "label": "DWDS", "url": "https://www.dwds.de/wb/sprechen" }
+    ],
+    "content_key": "pilot-a1-2026-12-28"
+  },
+  {
+    "entryId": "97285510-7861-469d-8f6a-6555a873a164",
+    "lemma": "wohnen",
+    "level": "A1",
+    "where_you_see": "Addresses, flat searches, and when you say where you live.",
+    "breakdown": [
+      { "part": "wohn-", "meaning": "stem: live, reside" },
+      { "part": "-en", "meaning": "infinitive ending" }
+    ],
+    "verb_forms": {
+      "participle": "gewohnt",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "wohne",
+        "du": "wohnst",
+        "er/sie/es": "wohnt",
+        "wir": "wohnen",
+        "ihr": "wohnt",
+        "sie/Sie": "wohnen"
+      },
+      "simple_past": {
+        "ich": "wohnte",
+        "du": "wohntest",
+        "er/sie/es": "wohnte",
+        "wir": "wohnten",
+        "ihr": "wohntet",
+        "sie/Sie": "wohnten"
+      },
+      "present_perfect": {
+        "ich": "habe gewohnt",
+        "du": "hast gewohnt",
+        "er/sie/es": "hat gewohnt",
+        "wir": "haben gewohnt",
+        "ihr": "habt gewohnt",
+        "sie/Sie": "haben gewohnt"
+      },
+      "imperative": {
+        "singular": "wohn! / wohne!",
+        "plural": "wohnt!",
+        "polite": "wohnen Sie!"
+      },
+      "government": [
+        { "pattern": "in + Dativ wohnen", "example": "Ich wohne in Berlin." }
+      ]
+    },
+    "memory_trick": "wohnen = to live somewhere; die Wohnung = flat. Both share wohn-.",
+    "common_pairings": [
+      { "phrase": "in Berlin wohnen", "translation": "to live in Berlin" },
+      { "phrase": "Wo wohnst du?", "translation": "Where do you live?" },
+      { "phrase": "zur Miete wohnen", "translation": "to rent (a place to live)" }
+    ],
+    "ipa": "ˈvoːnən",
+    "usage_note": "wohnen means to live somewhere permanently. leben is broader and covers life in general.",
+    "relations": [
+      { "type": "word_family", "lemma": "Wohnung", "note": "flat / apartment" },
+      { "type": "confusable", "lemma": "leben", "note": "to live (in general)" }
+    ],
+    "sources": [
+      { "label": "English Wiktionary", "url": "https://en.wiktionary.org/wiki/wohnen" },
+      { "label": "DWDS", "url": "https://www.dwds.de/wb/wohnen" }
+    ],
+    "content_key": "pilot-a1-2026-12-28"
+  },
+  {
+    "entryId": "6ecc9c5b-4055-4919-9a59-9a182df654b7",
+    "lemma": "trinken",
+    "level": "A1",
+    "where_you_see": "At meals, in a café, and when you order something to drink.",
+    "breakdown": [
+      { "part": "trink-", "meaning": "stem: drink" },
+      { "part": "-en", "meaning": "infinitive ending" }
+    ],
+    "verb_forms": {
+      "participle": "getrunken",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "trinke",
+        "du": "trinkst",
+        "er/sie/es": "trinkt",
+        "wir": "trinken",
+        "ihr": "trinkt",
+        "sie/Sie": "trinken"
+      },
+      "simple_past": {
+        "ich": "trank",
+        "du": "trankst",
+        "er/sie/es": "trank",
+        "wir": "tranken",
+        "ihr": "trankt",
+        "sie/Sie": "tranken"
+      },
+      "present_perfect": {
+        "ich": "habe getrunken",
+        "du": "hast getrunken",
+        "er/sie/es": "hat getrunken",
+        "wir": "haben getrunken",
+        "ihr": "habt getrunken",
+        "sie/Sie": "haben getrunken"
+      },
+      "imperative": {
+        "singular": "trink! / trinke!",
+        "plural": "trinkt!",
+        "polite": "trinken Sie!"
+      },
+      "government": [
+        { "pattern": "etwas trinken", "example": "Ich trinke ein Glas Wasser." }
+      ]
+    },
+    "memory_trick": "English “drink” and German trinken are related: both have the tr-nk / dr-nk pattern.",
+    "common_pairings": [
+      { "phrase": "Wasser trinken", "translation": "to drink water" },
+      { "phrase": "Was möchtest du trinken?", "translation": "What would you like to drink?" },
+      { "phrase": "einen Kaffee trinken", "translation": "to have a coffee" }
+    ],
+    "ipa": "ˈtʁɪŋkn̩",
+    "usage_note": "The verb is trinken; the noun is das Getränk (a drink).",
+    "relations": [
+      { "type": "word_family", "lemma": "Getränk", "note": "drink (noun)" },
+      { "type": "related", "lemma": "essen", "note": "to eat" }
+    ],
+    "sources": [
+      { "label": "English Wiktionary", "url": "https://en.wiktionary.org/wiki/trinken" },
+      { "label": "DWDS", "url": "https://www.dwds.de/wb/trinken" }
+    ],
+    "content_key": "pilot-a1-2026-12-28"
+  },
+  {
+    "entryId": "f28a19d0-e8f3-4315-9a34-330533345bad",
+    "lemma": "lesen",
+    "level": "A1",
+    "where_you_see": "At school, on signs, and when you talk about books and news.",
+    "breakdown": [
+      { "part": "les-", "meaning": "stem: read", "note": "du liest and er liest change to -ie-." },
+      { "part": "-en", "meaning": "infinitive ending" }
+    ],
+    "verb_forms": {
+      "participle": "gelesen",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "lese",
+        "du": "liest",
+        "er/sie/es": "liest",
+        "wir": "lesen",
+        "ihr": "lest",
+        "sie/Sie": "lesen"
+      },
+      "simple_past": {
+        "ich": "las",
+        "du": "lasest",
+        "er/sie/es": "las",
+        "wir": "lasen",
+        "ihr": "last",
+        "sie/Sie": "lasen"
+      },
+      "present_perfect": {
+        "ich": "habe gelesen",
+        "du": "hast gelesen",
+        "er/sie/es": "hat gelesen",
+        "wir": "haben gelesen",
+        "ihr": "habt gelesen",
+        "sie/Sie": "haben gelesen"
+      },
+      "imperative": {
+        "singular": "lies!",
+        "plural": "lest!",
+        "polite": "lesen Sie!"
+      },
+      "government": [
+        { "pattern": "etwas lesen", "example": "Ich lese ein Buch." }
+      ]
+    },
+    "memory_trick": "In the present, du liest and er liest change to -ie-. The past participle is gelesen.",
+    "common_pairings": [
+      { "phrase": "ein Buch lesen", "translation": "to read a book" },
+      { "phrase": "eine Nachricht lesen", "translation": "to read a message" },
+      { "phrase": "gern lesen", "translation": "to like reading" }
+    ],
+    "ipa": "ˈleːzn̩",
+    "usage_note": "lesen is for reading text. vorlesen means to read something aloud to someone.",
+    "relations": [
+      { "type": "word_family", "lemma": "vorlesen", "note": "to read aloud" },
+      { "type": "related", "lemma": "Buch", "note": "book" }
+    ],
+    "sources": [
+      { "label": "English Wiktionary", "url": "https://en.wiktionary.org/wiki/lesen" },
+      { "label": "DWDS", "url": "https://www.dwds.de/wb/lesen" }
+    ],
+    "content_key": "pilot-a1-2026-12-28"
+  },
+  {
+    "entryId": "fb5bab42-dc4e-4705-868a-5b4ade6b87dd",
+    "lemma": "alt",
+    "level": "A1",
+    "where_you_see": "When you talk about age, old things, and old friends.",
+    "adjective_forms": {
+      "comparative": "älter",
+      "superlative": "am ältesten"
+    },
+    "memory_trick": "The umlaut marks the comparative: alt → älter → am ältesten.",
+    "common_pairings": [
+      { "phrase": "22 Jahre alt sein", "translation": "to be 22 years old" },
+      { "phrase": "alte Freunde", "translation": "old friends" },
+      { "phrase": "Wie alt bist du?", "translation": "How old are you?" }
+    ],
+    "ipa": "alt",
+    "usage_note": "For age, use a number + Jahre alt: Ich bin 22 Jahre alt. The noun das Alter means “age”.",
+    "relations": [
+      { "type": "antonym", "lemma": "jung", "note": "young" },
+      { "type": "word_family", "lemma": "Alter", "note": "age" }
+    ],
+    "sources": [
+      { "label": "English Wiktionary", "url": "https://en.wiktionary.org/wiki/alt" },
+      { "label": "DWDS", "url": "https://www.dwds.de/wb/alt" }
+    ],
+    "content_key": "pilot-a1-2026-12-28"
+  },
+  {
+    "entryId": "b9931c22-60a3-4d7e-97b5-4fef3c4f021f",
+    "lemma": "gut",
+    "level": "A1",
+    "where_you_see": "When you describe food, ideas, and how you feel.",
+    "adjective_forms": {
+      "comparative": "besser",
+      "superlative": "am besten"
+    },
+    "memory_trick": "gut is irregular, like English good → better → best: gut → besser → am besten.",
+    "common_pairings": [
+      { "phrase": "Das ist gut.", "translation": "That is good." },
+      { "phrase": "gut aussehen", "translation": "to look good" },
+      { "phrase": "Alles gut?", "translation": "Everything okay?" }
+    ],
+    "ipa": "ɡuːt",
+    "usage_note": "In comparisons use besser and am besten: Das Essen ist besser als gestern.",
+    "relations": [
+      { "type": "antonym", "lemma": "schlecht", "note": "bad" },
+      { "type": "word_family", "lemma": "besser", "note": "better" }
+    ],
+    "sources": [
+      { "label": "English Wiktionary", "url": "https://en.wiktionary.org/wiki/gut" },
+      { "label": "DWDS", "url": "https://www.dwds.de/wb/gut" }
+    ],
+    "content_key": "pilot-a1-2026-12-28"
+  },
+  {
+    "entryId": "c4da7565-2700-4e6d-a52e-cc698ce66fd5",
+    "lemma": "schön",
+    "level": "A1",
+    "where_you_see": "When you describe places, weather, people, and things you like.",
+    "adjective_forms": {
+      "comparative": "schöner",
+      "superlative": "am schönsten"
+    },
+    "memory_trick": "The ö is long: schön [ʃøːn]. The comparative adds -er, the superlative is am schönsten.",
+    "common_pairings": [
+      { "phrase": "schönes Wetter", "translation": "nice weather" },
+      { "phrase": "Schönes Wochenende!", "translation": "Have a nice weekend!" },
+      { "phrase": "sehr schön", "translation": "very nice / very beautiful" }
+    ],
+    "ipa": "ʃøːn",
+    "usage_note": "schön means “beautiful” or “nice”. It can describe people, places, weather, and occasions.",
+    "relations": [
+      { "type": "antonym", "lemma": "hässlich", "note": "ugly" },
+      { "type": "related", "lemma": "nett", "note": "nice (character, person)" },
+      { "type": "word_family", "lemma": "Schönheit", "note": "beauty" }
+    ],
+    "sources": [
+      { "label": "English Wiktionary", "url": "https://en.wiktionary.org/wiki/schön" },
+      { "label": "DWDS", "url": "https://www.dwds.de/wb/schön" }
+    ],
+    "content_key": "pilot-a1-2026-12-28"
+  },
+  {
+    "entryId": "7b6511a8-f859-47b1-983b-06e70ac5ff4b",
+    "lemma": "groß",
+    "level": "A1",
+    "where_you_see": "When you describe size, height, and age for people.",
+    "adjective_forms": {
+      "comparative": "größer",
+      "superlative": "am größten"
+    },
+    "memory_trick": "groß → größer → am größten: the umlaut and the ß stay with the word.",
+    "common_pairings": [
+      { "phrase": "Wie groß bist du?", "translation": "How tall are you?" },
+      { "phrase": "ein großes Haus", "translation": "a big house" },
+      { "phrase": "die Große / der Große", "translation": "the tall one" }
+    ],
+    "ipa": "ɡʁoːs",
+    "usage_note": "groß describes size or height. For age, use alt: mein großer Bruder = my big brother.",
+    "relations": [
+      { "type": "antonym", "lemma": "klein", "note": "small" },
+      { "type": "word_family", "lemma": "Größe", "note": "size / height" },
+      { "type": "word_family", "lemma": "Großstadt", "note": "big city" }
+    ],
+    "sources": [
+      { "label": "English Wiktionary", "url": "https://en.wiktionary.org/wiki/groß" },
+      { "label": "DWDS", "url": "https://www.dwds.de/wb/groß" }
+    ],
+    "content_key": "pilot-a1-2026-12-28"
+  },
+  {
+    "entryId": "97f821b4-af9a-412c-94ea-31e171cff11b",
+    "lemma": "klein",
+    "level": "A1",
+    "where_you_see": "When you describe size, age, and small things.",
+    "adjective_forms": {
+      "comparative": "kleiner",
+      "superlative": "am kleinsten"
+    },
+    "memory_trick": "klein is regular: add -er for the comparative and am -sten for the superlative: kleiner, am kleinsten.",
+    "common_pairings": [
+      { "phrase": "ein kleines Kind", "translation": "a small child" },
+      { "phrase": "meine kleine Schwester", "translation": "my little sister" },
+      { "phrase": "zu klein", "translation": "too small" }
+    ],
+    "ipa": "klaɪ̯n",
+    "usage_note": "For young age, use klein: mein kleiner Bruder means “my little brother”.",
+    "relations": [
+      { "type": "antonym", "lemma": "groß", "note": "big" },
+      { "type": "word_family", "lemma": "Kleinigkeit", "note": "small thing / trifle" }
+    ],
+    "sources": [
+      { "label": "English Wiktionary", "url": "https://en.wiktionary.org/wiki/klein" },
+      { "label": "DWDS", "url": "https://www.dwds.de/wb/klein" }
+    ],
+    "content_key": "pilot-a1-2026-12-28"
+  },
+  {
+    "entryId": "7aee0933-d11e-4a86-9356-1446c7ac00b6",
+    "lemma": "gern",
+    "level": "A1",
+    "where_you_see": "When you say what you like doing: Ich trinke gern Kaffee.",
+    "memory_trick": "gern comes after the verb and shows that you enjoy the action. The comparative is lieber, the superlative am liebsten.",
+    "common_pairings": [
+      { "phrase": "gern haben", "translation": "to like (someone/something)" },
+      { "phrase": "gern mitkommen", "translation": "to gladly come along" },
+      { "phrase": "lieber … als …", "translation": "rather … than …" }
+    ],
+    "ipa": "ɡɛʁn",
+    "usage_note": "gern is an adverb, not an adjective. Use it with a verb: Ich koche gern = I like cooking.",
+    "relations": [
+      { "type": "word_family", "lemma": "lieber", "note": "rather / more gladly" },
+      { "type": "synonym", "lemma": "mögen", "note": "to like (a person or thing)" }
+    ],
+    "sources": [
+      { "label": "English Wiktionary", "url": "https://en.wiktionary.org/wiki/gern" },
+      { "label": "DWDS", "url": "https://www.dwds.de/wb/gern" }
+    ],
+    "content_key": "pilot-a1-2026-12-28"
+  }
+]

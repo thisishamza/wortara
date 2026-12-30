@@ -12,6 +12,8 @@ import { createClient } from "../supabase/server";
 import { requireUserId } from "../auth/server";
 import { fetchAllRows } from "../supabase/paging";
 import type { VocabularyEntry } from "../../types/database";
+import { loadPublishedDetail } from "./details-query";
+import type { VocabularyDetailContent } from "./details-schema";
 
 export type VocabularyUserState = "mastered" | "weak" | "learning";
 
@@ -180,16 +182,20 @@ export async function getVocabularyEntry(entryId: string): Promise<{
   entry?: VocabularyEntry;
   bookTitle?: string | null;
   chapterTitle?: string | null;
+  detail?: VocabularyDetailContent | null;
 }> {
   const auth = await requireUserId();
   if (auth.error) return { ok: false, error: auth.error };
   const supabase = await createClient();
 
-  const { data, error } = await supabase
-    .from("vocabulary_entries")
-    .select("*, books(title), chapters(title)")
-    .eq("id", entryId)
-    .single();
+  const [{ data, error }, detailResult] = await Promise.all([
+    supabase
+      .from("vocabulary_entries")
+      .select("*, books(title), chapters(title)")
+      .eq("id", entryId)
+      .single(),
+    loadPublishedDetail(supabase, entryId),
+  ]);
 
   if (error) {
     return { ok: false, error: error.message };
@@ -200,5 +206,7 @@ export async function getVocabularyEntry(entryId: string): Promise<{
     entry: row,
     bookTitle: row.books?.title ?? null,
     chapterTitle: row.chapters?.title ?? null,
+    // Details are optional enrichment: a failed lookup hides the panels only.
+    detail: detailResult.detail,
   };
 }

@@ -1,0 +1,3711 @@
+[
+  {
+    "entryId": "fd90cdf9-c5c0-45b7-95b6-208c884857b4",
+    "lemma": "führen",
+    "level": "A1",
+    "where_you_see": "At work, on trips and in directions: jdn. führen, ein Gespräch führen, Regie führen, der Weg führt zum Bahnhof.",
+    "verb_forms": {
+      "participle": "geführt",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "führe",
+        "du": "führst",
+        "er/sie/es": "führt",
+        "wir": "führen",
+        "ihr": "führt",
+        "sie/Sie": "führen"
+      },
+      "simple_past": {
+        "ich": "führte",
+        "du": "führtest",
+        "er/sie/es": "führte",
+        "wir": "führten",
+        "ihr": "führtet",
+        "sie/Sie": "führten"
+      },
+      "present_perfect": {
+        "ich": "habe geführt",
+        "du": "hast geführt",
+        "er/sie/es": "hat geführt",
+        "wir": "haben geführt",
+        "ihr": "habt geführt",
+        "sie/Sie": "haben geführt"
+      },
+      "imperative": {
+        "singular": "führe!",
+        "plural": "führt!",
+        "polite": "führen Sie!"
+      },
+      "government": [
+        {
+          "pattern": "jdn./etw. führen (Akkusativ)",
+          "example": "Sie führt die Gäste durch die Stadt."
+        },
+        {
+          "pattern": "ein Gespräch führen (Akkusativ)",
+          "example": "Wir führen ein Gespräch mit der Chefin."
+        },
+        {
+          "pattern": "zu etw. führen (Dativ)",
+          "example": "Dieser Weg führt zum Bahnhof."
+        }
+      ]
+    },
+    "memory_trick": "führen is related to fahren (to drive, to go): it means to lead. Remember eine Gruppe führen (to lead a group) and ein Gespräch führen (to have a conversation).",
+    "common_pairings": [
+      {
+        "phrase": "jdn. führen",
+        "translation": "to lead someone"
+      },
+      {
+        "phrase": "ein Gespräch führen",
+        "translation": "to have a conversation"
+      },
+      {
+        "phrase": "Regie führen",
+        "translation": "to direct (a film or play)"
+      },
+      {
+        "phrase": "der Weg führt zum Bahnhof",
+        "translation": "the path leads to the station"
+      }
+    ],
+    "ipa": "ˈfyːʁən",
+    "usage_note": "führen is a regular weak verb: ich führe, ich führte, ich habe geführt. It usually takes the accusative: jdn. führen (to lead someone), ein Gespräch führen (to have a conversation), ein Leben führen (to lead a life). With zu it means to lead to something and takes the dative: Der Weg führt zum Bahnhof. Do not confuse führen (to lead) with fahren (to drive, to go).",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "fahren",
+        "note": "to drive, to go"
+      },
+      {
+        "type": "word_family",
+        "lemma": "die Führung",
+        "note": "leadership; guided tour"
+      },
+      {
+        "type": "synonym",
+        "lemma": "leiten",
+        "note": "to lead, to direct"
+      },
+      {
+        "type": "related",
+        "lemma": "das Gespräch",
+        "note": "conversation"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/führen"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/führen"
+      }
+    ],
+    "content_key": "a1-batch-19-2026-12-28"
+  },
+  {
+    "entryId": "55fc478b-14be-4acb-abf8-7ad7a7c0ce32",
+    "lemma": "planen",
+    "level": "A1",
+    "where_you_see": "At work, at school and for trips: eine Reise planen, ein Projekt planen, eine Party planen, Was planst du?",
+    "verb_forms": {
+      "participle": "geplant",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "plane",
+        "du": "planst",
+        "er/sie/es": "plant",
+        "wir": "planen",
+        "ihr": "plant",
+        "sie/Sie": "planen"
+      },
+      "simple_past": {
+        "ich": "plante",
+        "du": "plantest",
+        "er/sie/es": "plante",
+        "wir": "planten",
+        "ihr": "plantet",
+        "sie/Sie": "planten"
+      },
+      "present_perfect": {
+        "ich": "habe geplant",
+        "du": "hast geplant",
+        "er/sie/es": "hat geplant",
+        "wir": "haben geplant",
+        "ihr": "habt geplant",
+        "sie/Sie": "haben geplant"
+      },
+      "imperative": {
+        "singular": "plane!",
+        "plural": "plant!",
+        "polite": "planen Sie!"
+      },
+      "government": [
+        {
+          "pattern": "etw. planen (Akkusativ)",
+          "example": "Wir planen eine Reise nach Berlin."
+        },
+        {
+          "pattern": "planen, etw. zu tun",
+          "example": "Ich plane, am Wochenende zu kommen."
+        }
+      ]
+    },
+    "memory_trick": "planen comes from der Plan (plan): to plan. It is regular: ich plane, ich plante, ich habe geplant. Remember eine Reise planen (to plan a trip).",
+    "common_pairings": [
+      {
+        "phrase": "eine Reise planen",
+        "translation": "to plan a trip"
+      },
+      {
+        "phrase": "eine Party planen",
+        "translation": "to plan a party"
+      },
+      {
+        "phrase": "ein Projekt planen",
+        "translation": "to plan a project"
+      },
+      {
+        "phrase": "Was planst du?",
+        "translation": "What are you planning?"
+      }
+    ],
+    "ipa": "ˈplaːnən",
+    "usage_note": "planen is a regular weak verb and takes the accusative: eine Reise planen, ein Projekt planen. It is often followed by zu + infinitive: Ich plane, dich zu besuchen. The noun is der Plan (plan; also map). In everyday German, vorhaben (to intend) is another common way to talk about plans.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "der Plan",
+        "note": "plan; map"
+      },
+      {
+        "type": "synonym",
+        "lemma": "vorhaben",
+        "note": "to intend, to plan"
+      },
+      {
+        "type": "related",
+        "lemma": "die Planung",
+        "note": "planning"
+      },
+      {
+        "type": "related",
+        "lemma": "die Reise",
+        "note": "trip, journey"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/planen"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/planen"
+      }
+    ],
+    "content_key": "a1-batch-19-2026-12-28"
+  },
+  {
+    "entryId": "62c5630a-1e62-41bc-9933-b4784173dbd4",
+    "lemma": "recherchieren",
+    "level": "A1",
+    "where_you_see": "At school, university and work: ein Thema recherchieren, Informationen recherchieren, im Internet recherchieren, zu einem Thema recherchieren.",
+    "verb_forms": {
+      "participle": "recherchiert",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "recherchiere",
+        "du": "recherchierst",
+        "er/sie/es": "recherchiert",
+        "wir": "recherchieren",
+        "ihr": "recherchiert",
+        "sie/Sie": "recherchieren"
+      },
+      "simple_past": {
+        "ich": "recherchierte",
+        "du": "recherchiertest",
+        "er/sie/es": "recherchierte",
+        "wir": "recherchierten",
+        "ihr": "recherchiertet",
+        "sie/Sie": "recherchierten"
+      },
+      "present_perfect": {
+        "ich": "habe recherchiert",
+        "du": "hast recherchiert",
+        "er/sie/es": "hat recherchiert",
+        "wir": "haben recherchiert",
+        "ihr": "habt recherchiert",
+        "sie/Sie": "haben recherchiert"
+      },
+      "imperative": {
+        "singular": "recherchiere!",
+        "plural": "recherchiert!",
+        "polite": "recherchieren Sie!"
+      },
+      "government": [
+        {
+          "pattern": "etw. recherchieren (Akkusativ)",
+          "example": "Die Journalistin recherchiert den Artikel."
+        },
+        {
+          "pattern": "zu etw. recherchieren (Dativ)",
+          "example": "Ich recherchiere zu dem Thema."
+        },
+        {
+          "pattern": "im Internet recherchieren",
+          "example": "Sie recherchiert im Internet."
+        }
+      ]
+    },
+    "memory_trick": "recherchieren comes from French rechercher (to search). In German it means to research or look something up. The Perfekt has no ge-: ich habe recherchiert. Remember Informationen recherchieren.",
+    "common_pairings": [
+      {
+        "phrase": "etw. recherchieren",
+        "translation": "to research something"
+      },
+      {
+        "phrase": "im Internet recherchieren",
+        "translation": "to research on the internet"
+      },
+      {
+        "phrase": "Informationen recherchieren",
+        "translation": "to research information"
+      },
+      {
+        "phrase": "zu einem Thema recherchieren",
+        "translation": "to research a topic"
+      }
+    ],
+    "ipa": "ʁeʃɛʁˈʃiːʁən",
+    "usage_note": "recherchieren is a regular weak verb ending in -ieren. In the Perfekt there is no ge-: ich habe recherchiert. It can take the accusative (ein Thema recherchieren) or be used with zu + dative (zu einem Thema recherchieren). It is more specific than suchen (to look for) and common at school, university and work. The noun is die Recherche (research).",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "die Recherche",
+        "note": "research"
+      },
+      {
+        "type": "related",
+        "lemma": "nachschlagen",
+        "note": "to look up"
+      },
+      {
+        "type": "related",
+        "lemma": "das Thema",
+        "note": "topic"
+      },
+      {
+        "type": "related",
+        "lemma": "die Information",
+        "note": "information"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/recherchieren"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/recherchieren"
+      }
+    ],
+    "content_key": "a1-batch-19-2026-12-28"
+  },
+  {
+    "entryId": "f575a338-609d-42c4-bfbb-2845e0c5f26d",
+    "lemma": "verbinden",
+    "level": "A1",
+    "where_you_see": "At home, at work and at the doctor's: Geräte verbinden, mit dem WLAN verbinden, Wörter verbinden, eine Wunde verbinden.",
+    "verb_forms": {
+      "participle": "verbunden",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "verbinde",
+        "du": "verbindest",
+        "er/sie/es": "verbindet",
+        "wir": "verbinden",
+        "ihr": "verbindet",
+        "sie/Sie": "verbinden"
+      },
+      "simple_past": {
+        "ich": "verband",
+        "du": "verbandst",
+        "er/sie/es": "verband",
+        "wir": "verbanden",
+        "ihr": "verbandet",
+        "sie/Sie": "verbanden"
+      },
+      "present_perfect": {
+        "ich": "habe verbunden",
+        "du": "hast verbunden",
+        "er/sie/es": "hat verbunden",
+        "wir": "haben verbunden",
+        "ihr": "habt verbunden",
+        "sie/Sie": "haben verbunden"
+      },
+      "imperative": {
+        "singular": "verbinde!",
+        "plural": "verbindet!",
+        "polite": "verbinden Sie!"
+      },
+      "government": [
+        {
+          "pattern": "etw. mit etw. verbinden (Akkusativ + mit + Dativ)",
+          "example": "Ich verbinde mein Handy mit dem WLAN."
+        },
+        {
+          "pattern": "jdm. etw. verbinden (Dativ + Akkusativ)",
+          "example": "Die Ärztin verbindet dem Patienten den Arm."
+        },
+        {
+          "pattern": "sich mit etw. verbinden",
+          "example": "Der Computer verbindet sich mit dem Internet."
+        }
+      ]
+    },
+    "memory_trick": "verbinden is strong and inseparable: ich verbinde, ich verband, ich habe verbunden. It means to connect, join or bandage. The prefix ver- stays attached and there is no ge- in the Perfekt. Think of die Verbindung (connection).",
+    "common_pairings": [
+      {
+        "phrase": "Geräte verbinden",
+        "translation": "to connect devices"
+      },
+      {
+        "phrase": "sich mit dem WLAN verbinden",
+        "translation": "to connect to the Wi-Fi"
+      },
+      {
+        "phrase": "etw. mit etw. verbinden",
+        "translation": "to connect something with something"
+      },
+      {
+        "phrase": "eine Wunde verbinden",
+        "translation": "to bandage a wound"
+      }
+    ],
+    "ipa": "fɛɐ̯ˈbɪndn̩",
+    "usage_note": "verbinden is a strong verb with the vowel change i – a – u: verbinde, verband, verbunden. It is inseparable (ver-), so the Perfekt is ich habe verbunden. The main meaning is to connect or join: Ich verbinde das Handy mit dem WLAN. At the doctor's, eine Wunde verbinden means to bandage a wound. The noun die Verbindung means connection or link.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "binden",
+        "note": "to tie, to bind"
+      },
+      {
+        "type": "word_family",
+        "lemma": "die Verbindung",
+        "note": "connection"
+      },
+      {
+        "type": "related",
+        "lemma": "das WLAN",
+        "note": "Wi-Fi"
+      },
+      {
+        "type": "antonym",
+        "lemma": "trennen",
+        "note": "to separate"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/verbinden"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/verbinden"
+      }
+    ],
+    "content_key": "a1-batch-19-2026-12-28"
+  },
+  {
+    "entryId": "18e83f16-2136-4a3b-b415-db3751ac881e",
+    "lemma": "asiatisch",
+    "level": "A1",
+    "where_you_see": "In restaurant names, travel and descriptions: asiatische Küche, asiatisches Restaurant, asiatische Länder, asiatisch essen.",
+    "adjective_forms": {
+      "comparative": "asiatischer",
+      "superlative": "am asiatischsten",
+      "predicative": "asiatisch",
+      "note": "Regular comparison. From Asien/Asiate + -isch."
+    },
+    "memory_trick": "asiatisch comes from Asien (Asia) + -isch = Asian. Remember asiatisches Essen (Asian food). It is an adjective and takes normal endings: ein asiatisches Restaurant.",
+    "common_pairings": [
+      {
+        "phrase": "asiatische Küche",
+        "translation": "Asian cuisine"
+      },
+      {
+        "phrase": "asiatisches Restaurant",
+        "translation": "Asian restaurant"
+      },
+      {
+        "phrase": "asiatisches Essen",
+        "translation": "Asian food"
+      },
+      {
+        "phrase": "asiatische Länder",
+        "translation": "Asian countries"
+      }
+    ],
+    "ipa": "aˈzi̯aːtɪʃ",
+    "usage_note": "asiatisch is a regular adjective from Asien or Asiate and means Asian. It is used for food, restaurants, countries and people, and it is not capitalized. The comparison is regular: asiatischer, am asiatischsten, but it is rare in everyday speech. The continent is Asien; a person is der Asiate or die Asiatin.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "Asien",
+        "note": "Asia"
+      },
+      {
+        "type": "word_family",
+        "lemma": "der Asiate",
+        "note": "Asian person (male)"
+      },
+      {
+        "type": "related",
+        "lemma": "das Restaurant",
+        "note": "restaurant"
+      },
+      {
+        "type": "related",
+        "lemma": "die Küche",
+        "note": "cuisine; kitchen"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/asiatisch"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/asiatisch"
+      }
+    ],
+    "content_key": "a1-batch-19-2026-12-28"
+  },
+  {
+    "entryId": "d7ec342c-36c1-4646-bb29-0e05c4c5e355",
+    "lemma": "kreativ",
+    "level": "A1",
+    "where_you_see": "In school, work and art: kreativ sein, kreative Ideen, ein kreativer Mensch, kreativ arbeiten.",
+    "adjective_forms": {
+      "comparative": "kreativer",
+      "superlative": "am kreativsten",
+      "predicative": "kreativ",
+      "note": "Regular comparison."
+    },
+    "memory_trick": "kreativ means creative. It looks like English creative and comes from Latin creare (to create). Remember kreative Ideen (creative ideas).",
+    "common_pairings": [
+      {
+        "phrase": "kreativ sein",
+        "translation": "to be creative"
+      },
+      {
+        "phrase": "kreative Ideen",
+        "translation": "creative ideas"
+      },
+      {
+        "phrase": "ein kreativer Mensch",
+        "translation": "a creative person"
+      },
+      {
+        "phrase": "kreativ arbeiten",
+        "translation": "to work creatively"
+      }
+    ],
+    "ipa": "kʁeaˈtiːf",
+    "usage_note": "kreativ is used for people, ideas, work and solutions. It is a regular adjective: kreativer, am kreativsten. It is often used predicatively with sein: Sie ist sehr kreativ. The noun is die Kreativität (creativity).",
+    "relations": [
+      {
+        "type": "synonym",
+        "lemma": "einfallsreich",
+        "note": "imaginative"
+      },
+      {
+        "type": "antonym",
+        "lemma": "unkreativ",
+        "note": "uncreative"
+      },
+      {
+        "type": "word_family",
+        "lemma": "die Kreativität",
+        "note": "creativity"
+      },
+      {
+        "type": "related",
+        "lemma": "die Idee",
+        "note": "idea"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/kreativ"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/kreativ"
+      }
+    ],
+    "content_key": "a1-batch-19-2026-12-28"
+  },
+  {
+    "entryId": "55a7c0bb-62ef-47f0-9aec-cd8769b7a5d7",
+    "lemma": "nett",
+    "level": "A1",
+    "where_you_see": "In everyday conversation about people and things: nett sein, ein netter Mensch, nette Grüße, Das ist nett von dir.",
+    "adjective_forms": {
+      "comparative": "netter",
+      "superlative": "am nettesten",
+      "predicative": "nett",
+      "note": "Regular comparison."
+    },
+    "memory_trick": "nett means nice or kind. It is short and regular: nett, netter, am nettesten. Remember ein netter Mensch (a nice person) and nette Grüße (kind regards).",
+    "common_pairings": [
+      {
+        "phrase": "nett sein",
+        "translation": "to be nice"
+      },
+      {
+        "phrase": "ein netter Mensch",
+        "translation": "a nice person"
+      },
+      {
+        "phrase": "nette Grüße",
+        "translation": "kind regards"
+      },
+      {
+        "phrase": "Das ist nett von dir.",
+        "translation": "That's nice of you."
+      }
+    ],
+    "ipa": "nɛt",
+    "usage_note": "nett describes friendly, kind people or pleasant things. It is a regular adjective: netter, am nettesten. A common phrase is Das ist nett von dir. (That's nice of you.) In emails, nette Grüße is friendly, while liebe Grüße is more personal. The opposite is unfreundlich (unfriendly).",
+    "relations": [
+      {
+        "type": "synonym",
+        "lemma": "freundlich",
+        "note": "friendly"
+      },
+      {
+        "type": "synonym",
+        "lemma": "lieb",
+        "note": "kind, dear"
+      },
+      {
+        "type": "antonym",
+        "lemma": "unfreundlich",
+        "note": "unfriendly"
+      },
+      {
+        "type": "related",
+        "lemma": "die Nettigkeit",
+        "note": "kindness"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/nett"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/nett"
+      }
+    ],
+    "content_key": "a1-batch-19-2026-12-28"
+  },
+  {
+    "entryId": "65eb3f18-fdc8-426f-8208-fa8d7d4295c9",
+    "lemma": "unregelmäßig",
+    "level": "A1",
+    "where_you_see": "In grammar and everyday descriptions: unregelmäßige Verben, unregelmäßige Arbeitszeiten, unregelmäßig essen, ein unregelmäßiger Takt.",
+    "adjective_forms": {
+      "comparative": "unregelmäßiger",
+      "superlative": "am unregelmäßigsten",
+      "predicative": "unregelmäßig",
+      "note": "Regular comparison. Means not regular; the opposite is regelmäßig."
+    },
+    "memory_trick": "un- (not) + regelmäßig (regular) = irregular. Remember unregelmäßige Verben (irregular verbs). The base is die Regel (rule); regelmäßig means regular.",
+    "common_pairings": [
+      {
+        "phrase": "unregelmäßige Verben",
+        "translation": "irregular verbs"
+      },
+      {
+        "phrase": "unregelmäßige Arbeitszeiten",
+        "translation": "irregular working hours"
+      },
+      {
+        "phrase": "unregelmäßig essen",
+        "translation": "to eat irregularly"
+      },
+      {
+        "phrase": "ein unregelmäßiger Takt",
+        "translation": "an irregular rhythm"
+      }
+    ],
+    "ipa": "ˈʊnʁeːɡl̩ˌmɛːsɪç",
+    "usage_note": "unregelmäßig is the opposite of regelmäßig. In grammar it describes verbs that change their stem or endings irregularly, for example fahren – fuhr – gefahren. It is also used for times, rhythms and behavior. The comparison is regular: unregelmäßiger, am unregelmäßigsten. The noun is die Unregelmäßigkeit (irregularity).",
+    "relations": [
+      {
+        "type": "antonym",
+        "lemma": "regelmäßig",
+        "note": "regular"
+      },
+      {
+        "type": "word_family",
+        "lemma": "die Regel",
+        "note": "rule"
+      },
+      {
+        "type": "word_family",
+        "lemma": "die Unregelmäßigkeit",
+        "note": "irregularity"
+      },
+      {
+        "type": "related",
+        "lemma": "das Verb",
+        "note": "verb"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/unregelmäßig"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/unregelmäßig"
+      }
+    ],
+    "content_key": "a1-batch-19-2026-12-28"
+  },
+  {
+    "entryId": "885a421e-6e4c-4c2b-b06e-ec6d2e522259",
+    "lemma": "wach",
+    "level": "A1",
+    "where_you_see": "In the morning and when talking about sleep: wach sein, wach werden, noch wach sein, hellwach.",
+    "adjective_forms": {
+      "comparative": "wacher",
+      "superlative": "am wachsten",
+      "predicative": "wach",
+      "note": "Regular comparison. Often used with sein: wach sein."
+    },
+    "memory_trick": "wach means awake, the opposite of müde (tired) or schlafend (sleeping). Remember Ich bin wach. (I am awake.) and wach werden (to wake up).",
+    "common_pairings": [
+      {
+        "phrase": "wach sein",
+        "translation": "to be awake"
+      },
+      {
+        "phrase": "wach werden",
+        "translation": "to wake up"
+      },
+      {
+        "phrase": "noch wach sein",
+        "translation": "to still be awake"
+      },
+      {
+        "phrase": "hellwach",
+        "translation": "wide awake"
+      }
+    ],
+    "ipa": "vax",
+    "usage_note": "wach is usually used predicatively with sein or werden: Ich bin wach. / Sie wird wach. The comparison is wacher, am wachsten. The verb aufwachen means to wake up. Do not confuse wach (awake) with wachsen (to grow) or die Wache (guard).",
+    "relations": [
+      {
+        "type": "antonym",
+        "lemma": "müde",
+        "note": "tired"
+      },
+      {
+        "type": "synonym",
+        "lemma": "munter",
+        "note": "awake, lively"
+      },
+      {
+        "type": "word_family",
+        "lemma": "aufwachen",
+        "note": "to wake up"
+      },
+      {
+        "type": "confusable",
+        "lemma": "wachsen",
+        "note": "to grow"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/wach"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/wach"
+      }
+    ],
+    "content_key": "a1-batch-19-2026-12-28"
+  },
+  {
+    "entryId": "7a17d076-b9f4-4a35-8808-9782e1ae9fea",
+    "lemma": "abends",
+    "level": "A1",
+    "where_you_see": "In daily routines and plans: abends arbeiten, abends fernsehen, abends um acht, am Abend.",
+    "breakdown": [
+      {
+        "part": "Abend",
+        "meaning": "evening"
+      },
+      {
+        "part": "-s",
+        "meaning": "adverb ending",
+        "note": "Abend + -s = in the evening"
+      }
+    ],
+    "memory_trick": "abends = Abend (evening) + -s. It means in the evening, regularly or generally. Remember abends um acht (at eight in the evening).",
+    "common_pairings": [
+      {
+        "phrase": "abends um acht",
+        "translation": "at eight in the evening"
+      },
+      {
+        "phrase": "abends fernsehen",
+        "translation": "to watch TV in the evening"
+      },
+      {
+        "phrase": "abends arbeiten",
+        "translation": "to work in the evening"
+      },
+      {
+        "phrase": "am Abend",
+        "translation": "in the evening"
+      }
+    ],
+    "ipa": "ˈaːbn̩t͡s",
+    "usage_note": "abends is an adverb meaning in the evening. It describes a repeated or general time: Abends koche ich. For one specific evening, German often uses am Abend: Am Abend gehe ich ins Kino. The adverb is lowercase; the noun is der Abend. Related time adverbs are morgens, mittags, nachmittags and nachts.",
+    "relations": [
+      {
+        "type": "antonym",
+        "lemma": "morgens",
+        "note": "in the morning"
+      },
+      {
+        "type": "word_family",
+        "lemma": "der Abend",
+        "note": "evening"
+      },
+      {
+        "type": "related",
+        "lemma": "nachmittags",
+        "note": "in the afternoon"
+      },
+      {
+        "type": "related",
+        "lemma": "nachts",
+        "note": "at night"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/abends"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/abends"
+      }
+    ],
+    "content_key": "a1-batch-19-2026-12-28"
+  },
+  {
+    "entryId": "77757595-377a-4746-ad4e-1997ef21b196",
+    "lemma": "mittags",
+    "level": "A1",
+    "where_you_see": "In daily routines and schedules: mittags essen, mittags um zwölf, mittags Pause machen, am Mittag.",
+    "breakdown": [
+      {
+        "part": "Mittag",
+        "meaning": "noon, midday"
+      },
+      {
+        "part": "-s",
+        "meaning": "adverb ending",
+        "note": "Mittag + -s = at noon"
+      }
+    ],
+    "memory_trick": "mittags = Mittag (noon) + -s = at noon or midday. Remember mittags essen (to eat lunch) and mittags um zwölf (at twelve noon).",
+    "common_pairings": [
+      {
+        "phrase": "mittags essen",
+        "translation": "to eat at noon, to have lunch"
+      },
+      {
+        "phrase": "mittags um zwölf",
+        "translation": "at twelve noon"
+      },
+      {
+        "phrase": "mittags Pause machen",
+        "translation": "to take a lunch break"
+      },
+      {
+        "phrase": "am Mittag",
+        "translation": "at noon"
+      }
+    ],
+    "ipa": "ˈmɪtaːks",
+    "usage_note": "mittags means at midday or around noon. It is used for routines: Mittags essen wir in der Kantine. For a specific day, am Mittag is also common. The adverb is lowercase; the noun is der Mittag. Related time adverbs are morgens, vormittags, nachmittags and abends.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "morgens",
+        "note": "in the morning"
+      },
+      {
+        "type": "related",
+        "lemma": "nachmittags",
+        "note": "in the afternoon"
+      },
+      {
+        "type": "word_family",
+        "lemma": "der Mittag",
+        "note": "noon, midday"
+      },
+      {
+        "type": "related",
+        "lemma": "die Mittagspause",
+        "note": "lunch break"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/mittags"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/mittags"
+      }
+    ],
+    "content_key": "a1-batch-19-2026-12-28"
+  },
+  {
+    "entryId": "2e12f5e5-093b-4bdb-b44b-cd20f7093964",
+    "lemma": "morgens",
+    "level": "A1",
+    "where_you_see": "In daily routines and schedules: morgens um sieben, morgens frühstücken, morgens aufstehen, am Morgen.",
+    "breakdown": [
+      {
+        "part": "Morgen",
+        "meaning": "morning"
+      },
+      {
+        "part": "-s",
+        "meaning": "adverb ending",
+        "note": "Morgen + -s = in the morning"
+      }
+    ],
+    "memory_trick": "morgens = Morgen (morning) + -s = in the morning. Remember morgens um sieben (at seven in the morning).",
+    "common_pairings": [
+      {
+        "phrase": "morgens um sieben",
+        "translation": "at seven in the morning"
+      },
+      {
+        "phrase": "morgens frühstücken",
+        "translation": "to have breakfast in the morning"
+      },
+      {
+        "phrase": "morgens aufstehen",
+        "translation": "to get up in the morning"
+      },
+      {
+        "phrase": "am Morgen",
+        "translation": "in the morning"
+      }
+    ],
+    "ipa": "ˈmɔʁɡn̩s",
+    "usage_note": "morgens describes a general or repeated time in the morning: Morgens trinke ich Kaffee. For one specific morning, am Morgen is common: Am Morgen war es kalt. The adverb is lowercase; the noun is der Morgen. Related time adverbs are vormittags, mittags, nachmittags and abends.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "der Morgen",
+        "note": "morning"
+      },
+      {
+        "type": "related",
+        "lemma": "vormittags",
+        "note": "in the morning (before noon)"
+      },
+      {
+        "type": "antonym",
+        "lemma": "abends",
+        "note": "in the evening"
+      },
+      {
+        "type": "related",
+        "lemma": "frühstücken",
+        "note": "to have breakfast"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/morgens"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/morgens"
+      }
+    ],
+    "content_key": "a1-batch-19-2026-12-28"
+  },
+  {
+    "entryId": "45814440-60fb-439f-a1e4-15c5d80962bc",
+    "lemma": "nachmittags",
+    "level": "A1",
+    "where_you_see": "In daily routines and plans: nachmittags lernen, nachmittags um drei, nachmittags arbeiten, am Nachmittag.",
+    "breakdown": [
+      {
+        "part": "Nachmittag",
+        "meaning": "afternoon"
+      },
+      {
+        "part": "-s",
+        "meaning": "adverb ending",
+        "note": "Nachmittag + -s = in the afternoon"
+      }
+    ],
+    "memory_trick": "nach (after) + Mittag (noon) + -s = in the afternoon. Remember nachmittags um drei (at three in the afternoon).",
+    "common_pairings": [
+      {
+        "phrase": "nachmittags um drei",
+        "translation": "at three in the afternoon"
+      },
+      {
+        "phrase": "nachmittags lernen",
+        "translation": "to study in the afternoon"
+      },
+      {
+        "phrase": "nachmittags arbeiten",
+        "translation": "to work in the afternoon"
+      },
+      {
+        "phrase": "am Nachmittag",
+        "translation": "in the afternoon"
+      }
+    ],
+    "ipa": "ˈnaːxmɪˌtaːks",
+    "usage_note": "nachmittags means in the afternoon and is used for routines: Nachmittags lerne ich Deutsch. For one specific afternoon, use am Nachmittag. The adverb is lowercase; the noun is der Nachmittag. Related time adverbs are morgens, vormittags, mittags and abends.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "der Nachmittag",
+        "note": "afternoon"
+      },
+      {
+        "type": "related",
+        "lemma": "mittags",
+        "note": "at noon"
+      },
+      {
+        "type": "related",
+        "lemma": "abends",
+        "note": "in the evening"
+      },
+      {
+        "type": "related",
+        "lemma": "morgens",
+        "note": "in the morning"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/nachmittags"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/nachmittags"
+      }
+    ],
+    "content_key": "a1-batch-19-2026-12-28"
+  },
+  {
+    "entryId": "8682d736-df4e-42b2-b4ff-910a4511844d",
+    "lemma": "normalerweise",
+    "level": "A1",
+    "where_you_see": "When describing habits and routines: normalerweise um acht aufstehen, normalerweise mit dem Bus fahren, normalerweise Kaffee trinken, normalerweise nicht.",
+    "breakdown": [
+      {
+        "part": "normal",
+        "meaning": "normal, usual"
+      },
+      {
+        "part": "-erweise",
+        "meaning": "-ly, as a rule",
+        "note": "turns an adjective into an adverb"
+      }
+    ],
+    "memory_trick": "normal (normal) + -erweise (-ly) = normally. Remember Normalerweise stehe ich um sieben auf. (I normally get up at seven.)",
+    "common_pairings": [
+      {
+        "phrase": "normalerweise um acht aufstehen",
+        "translation": "to get up at eight normally"
+      },
+      {
+        "phrase": "normalerweise mit dem Bus fahren",
+        "translation": "to normally take the bus"
+      },
+      {
+        "phrase": "normalerweise trinke ich Kaffee",
+        "translation": "I normally drink coffee"
+      },
+      {
+        "phrase": "normalerweise nicht",
+        "translation": "normally not"
+      }
+    ],
+    "ipa": "nɔʁˈmaːlɐvaɪ̯zə",
+    "usage_note": "normalerweise means normally or usually. It is an adverb and does not change. It often stands at the beginning of a sentence or after the verb: Normalerweise fahre ich mit dem Rad. / Ich fahre normalerweise mit dem Rad. Synonyms are gewöhnlich and üblicherweise.",
+    "relations": [
+      {
+        "type": "synonym",
+        "lemma": "gewöhnlich",
+        "note": "usually"
+      },
+      {
+        "type": "synonym",
+        "lemma": "üblicherweise",
+        "note": "usually"
+      },
+      {
+        "type": "related",
+        "lemma": "manchmal",
+        "note": "sometimes"
+      },
+      {
+        "type": "word_family",
+        "lemma": "normal",
+        "note": "normal"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/normalerweise"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/normalerweise"
+      }
+    ],
+    "content_key": "a1-batch-19-2026-12-28"
+  },
+  {
+    "entryId": "e95b80f3-79b2-42e1-ae1e-ef906c1def03",
+    "lemma": "zusammen",
+    "level": "A1",
+    "where_you_see": "In everyday plans and social situations: zusammen essen, zusammen lernen, zusammen wohnen, Wir sind zusammen.",
+    "memory_trick": "zusammen means together. It appears in many verbs and nouns, for example zusammenarbeiten (to work together) and der Zusammenhang (connection). Remember Wir lernen zusammen. (We study together.)",
+    "common_pairings": [
+      {
+        "phrase": "zusammen essen",
+        "translation": "to eat together"
+      },
+      {
+        "phrase": "zusammen lernen",
+        "translation": "to study together"
+      },
+      {
+        "phrase": "zusammen wohnen",
+        "translation": "to live together"
+      },
+      {
+        "phrase": "Wir sind zusammen.",
+        "translation": "We are a couple / We are together."
+      }
+    ],
+    "ipa": "t͡suˈzamən",
+    "usage_note": "zusammen is an adverb meaning together. It is a separable prefix in verbs like zusammenarbeiten (to work together) and zusammenkommen (to meet). In Wir sind zusammen it can mean we are a couple. The opposite is allein (alone). The adjective/adverb gemeinsam is close in meaning.",
+    "relations": [
+      {
+        "type": "synonym",
+        "lemma": "gemeinsam",
+        "note": "together, joint"
+      },
+      {
+        "type": "antonym",
+        "lemma": "allein",
+        "note": "alone"
+      },
+      {
+        "type": "word_family",
+        "lemma": "zusammenarbeiten",
+        "note": "to work together"
+      },
+      {
+        "type": "related",
+        "lemma": "die Gruppe",
+        "note": "group"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/zusammen"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/zusammen"
+      }
+    ],
+    "content_key": "a1-batch-19-2026-12-28"
+  },
+  {
+    "entryId": "d0fc5680-6654-42d5-a8d4-b86af16a8ac7",
+    "lemma": "Altstadt",
+    "level": "A1",
+    "where_you_see": "In travel guides and city descriptions: die Altstadt besichtigen, durch die Altstadt bummeln, in der Altstadt wohnen, die Altstadt von Salzburg.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Altstädte",
+      "cases": {
+        "nominative": "die Altstadt",
+        "accusative": "die Altstadt",
+        "dative": "der Altstadt",
+        "genitive": "der Altstadt"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "alt",
+        "meaning": "old"
+      },
+      {
+        "part": "Stadt",
+        "meaning": "city, town"
+      }
+    ],
+    "memory_trick": "alt (old) + Stadt (city) = old town. It is feminine because die Stadt is feminine: die Altstadt. Plural die Altstädte.",
+    "common_pairings": [
+      {
+        "phrase": "die Altstadt besichtigen",
+        "translation": "to visit the old town"
+      },
+      {
+        "phrase": "durch die Altstadt bummeln",
+        "translation": "to stroll through the old town"
+      },
+      {
+        "phrase": "in der Altstadt wohnen",
+        "translation": "to live in the old town"
+      },
+      {
+        "phrase": "die Altstadt von Salzburg",
+        "translation": "the old town of Salzburg"
+      }
+    ],
+    "ipa": "ˈaltˌʃtat",
+    "usage_note": "die Altstadt is the old or historic part of a city. It is feminine: die Altstadt, in der Altstadt, durch die Altstadt; plural die Altstädte. The opposite is die Neustadt (new town). Common compounds are das Altstadtfest and die Altstadtbrücke.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "die Stadt",
+        "note": "city, town"
+      },
+      {
+        "type": "antonym",
+        "lemma": "die Neustadt",
+        "note": "new town"
+      },
+      {
+        "type": "related",
+        "lemma": "die Innenstadt",
+        "note": "city centre"
+      },
+      {
+        "type": "related",
+        "lemma": "das Rathaus",
+        "note": "town hall"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Altstadt"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Altstadt"
+      }
+    ],
+    "content_key": "a1-batch-19-2026-12-28"
+  },
+  {
+    "entryId": "6de21354-7b4c-4911-81d4-fbb5e2df5de1",
+    "lemma": "Arbeitszeit",
+    "level": "A1",
+    "where_you_see": "At work and in job ads: feste Arbeitszeiten, flexible Arbeitszeiten, die Arbeitszeit verkürzen, während der Arbeitszeit.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Arbeitszeiten",
+      "cases": {
+        "nominative": "die Arbeitszeit",
+        "accusative": "die Arbeitszeit",
+        "dative": "der Arbeitszeit",
+        "genitive": "der Arbeitszeit"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "Arbeit",
+        "meaning": "work"
+      },
+      {
+        "part": "-s-",
+        "meaning": "linking element"
+      },
+      {
+        "part": "Zeit",
+        "meaning": "time"
+      }
+    ],
+    "memory_trick": "Arbeit (work) + -s- + Zeit (time) = working hours. It is feminine like die Zeit: die Arbeitszeit, plural die Arbeitszeiten.",
+    "common_pairings": [
+      {
+        "phrase": "feste Arbeitszeiten",
+        "translation": "fixed working hours"
+      },
+      {
+        "phrase": "flexible Arbeitszeiten",
+        "translation": "flexible working hours"
+      },
+      {
+        "phrase": "während der Arbeitszeit",
+        "translation": "during working hours"
+      },
+      {
+        "phrase": "die Arbeitszeit verkürzen",
+        "translation": "to shorten working hours"
+      }
+    ],
+    "ipa": "ˈaʁbaɪ̯t͡sˌt͡saɪ̯t",
+    "usage_note": "die Arbeitszeit means working hours or working time. It is feminine: die Arbeitszeit, während der Arbeitszeit; plural die Arbeitszeiten. It is often plural for the schedule: feste Arbeitszeiten. Related words are die Freizeit (free time) and die Überstunde (overtime hour).",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "die Arbeit",
+        "note": "work"
+      },
+      {
+        "type": "word_family",
+        "lemma": "die Zeit",
+        "note": "time"
+      },
+      {
+        "type": "antonym",
+        "lemma": "die Freizeit",
+        "note": "free time"
+      },
+      {
+        "type": "related",
+        "lemma": "die Überstunde",
+        "note": "overtime hour"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Arbeitszeit"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Arbeitszeit"
+      }
+    ],
+    "content_key": "a1-batch-19-2026-12-28"
+  },
+  {
+    "entryId": "ee0c8261-bb07-4961-8a4b-3721352c311c",
+    "lemma": "Becher",
+    "level": "A1",
+    "where_you_see": "In the kitchen, at picnics and in cafes: ein Becher Joghurt, ein Becher Kaffee, ein Becher Eis, der Becher ist leer.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Becher",
+      "cases": {
+        "nominative": "der Becher",
+        "accusative": "den Becher",
+        "dative": "dem Becher",
+        "genitive": "des Bechers"
+      }
+    },
+    "memory_trick": "der Becher is a cup or small container, often without a handle. It is masculine: der Becher, den Becher. Plural: die Becher (no change). Remember ein Becher Joghurt.",
+    "common_pairings": [
+      {
+        "phrase": "ein Becher Joghurt",
+        "translation": "a cup of yogurt"
+      },
+      {
+        "phrase": "ein Becher Kaffee",
+        "translation": "a cup of coffee"
+      },
+      {
+        "phrase": "ein Becher Eis",
+        "translation": "a tub of ice cream"
+      },
+      {
+        "phrase": "der Becher ist leer",
+        "translation": "the cup is empty"
+      }
+    ],
+    "ipa": "ˈbɛçɐ",
+    "usage_note": "der Becher is a cup or container, often for drinks or food such as yogurt and ice cream. Unlike die Tasse (a cup with a handle, usually for hot drinks), a Becher can be a plastic or paper cup and is also a measuring container. Plural: die Becher. A paper cup is der Pappbecher.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "die Tasse",
+        "note": "cup (with handle)"
+      },
+      {
+        "type": "related",
+        "lemma": "das Glas",
+        "note": "glass"
+      },
+      {
+        "type": "related",
+        "lemma": "die Flasche",
+        "note": "bottle"
+      },
+      {
+        "type": "word_family",
+        "lemma": "der Pappbecher",
+        "note": "paper cup"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Becher"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Becher"
+      }
+    ],
+    "content_key": "a1-batch-19-2026-12-28"
+  },
+  {
+    "entryId": "1331f2f7-1140-4148-ab45-f799f6e461c5",
+    "lemma": "Chef",
+    "level": "A1",
+    "where_you_see": "At work and in everyday speech: mein Chef, der Chef von der Firma, meinem Chef Bescheid sagen, der neue Chef.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Chefs",
+      "cases": {
+        "nominative": "der Chef",
+        "accusative": "den Chef",
+        "dative": "dem Chef",
+        "genitive": "des Chefs"
+      }
+    },
+    "memory_trick": "Chef looks like English chef, but in German it means boss or manager (not cook). It is masculine: der Chef, den Chef, dem Chef, des Chefs. The feminine is die Chefin.",
+    "common_pairings": [
+      {
+        "phrase": "mein Chef",
+        "translation": "my boss"
+      },
+      {
+        "phrase": "der neue Chef",
+        "translation": "the new boss"
+      },
+      {
+        "phrase": "der Chef der Firma",
+        "translation": "the head of the company"
+      },
+      {
+        "phrase": "meinem Chef Bescheid sagen",
+        "translation": "to inform my boss"
+      }
+    ],
+    "ipa": "ʃɛf",
+    "usage_note": "der Chef means boss, manager or head of a company or team. It comes from French chef. A cook is der Koch / die Köchin, not der Chef. The feminine form is die Chefin, plural die Chefs for men. In direct address, use Herr or Frau + surname; Chef is used when talking about the person or informally.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "die Chefin",
+        "note": "female boss"
+      },
+      {
+        "type": "related",
+        "lemma": "der Mitarbeiter",
+        "note": "employee"
+      },
+      {
+        "type": "related",
+        "lemma": "die Firma",
+        "note": "company"
+      },
+      {
+        "type": "confusable",
+        "lemma": "der Koch",
+        "note": "cook"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Chef"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Chef"
+      }
+    ],
+    "content_key": "a1-batch-19-2026-12-28"
+  },
+  {
+    "entryId": "cf70a689-b9b8-42b4-9ded-00141b1353e3",
+    "lemma": "Chefin",
+    "level": "A1",
+    "where_you_see": "At work: meine Chefin, die Chefin der Firma, die neue Chefin, meiner Chefin Bescheid sagen.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Chefinnen",
+      "cases": {
+        "nominative": "die Chefin",
+        "accusative": "die Chefin",
+        "dative": "der Chefin",
+        "genitive": "der Chefin"
+      }
+    },
+    "memory_trick": "Chef + -in = Chefin: add -in to a masculine job title to make it feminine. die Chefin, plural die Chefinnen. Remember meine Chefin.",
+    "common_pairings": [
+      {
+        "phrase": "meine Chefin",
+        "translation": "my female boss"
+      },
+      {
+        "phrase": "die neue Chefin",
+        "translation": "the new female boss"
+      },
+      {
+        "phrase": "die Chefin der Firma",
+        "translation": "the head of the company"
+      },
+      {
+        "phrase": "meiner Chefin Bescheid sagen",
+        "translation": "to inform my boss"
+      }
+    ],
+    "ipa": "ˈʃɛfɪn",
+    "usage_note": "die Chefin is the feminine form of der Chef. The suffix -in makes it feminine, and the plural adds -nen: die Chefinnen. Use it for a female boss or manager: Meine Chefin ist sehr nett. In formal letters, use Frau + surname rather than Chefin.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "der Chef",
+        "note": "boss"
+      },
+      {
+        "type": "related",
+        "lemma": "die Kollegin",
+        "note": "female colleague"
+      },
+      {
+        "type": "related",
+        "lemma": "die Firma",
+        "note": "company"
+      },
+      {
+        "type": "related",
+        "lemma": "die Mitarbeiterin",
+        "note": "female employee"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Chefin"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Chefin"
+      }
+    ],
+    "content_key": "a1-batch-19-2026-12-28"
+  },
+  {
+    "entryId": "8f25b5ce-9bbc-4f9b-8116-f4f3e2e3e7c4",
+    "lemma": "Cola",
+    "level": "A1",
+    "where_you_see": "In cafes, at parties and in shops: eine Cola bestellen, eine kalte Cola, eine Dose Cola, Cola mit Eis.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Colas",
+      "cases": {
+        "nominative": "die Cola",
+        "accusative": "die Cola",
+        "dative": "der Cola",
+        "genitive": "der Cola"
+      },
+      "note": "Usually die Cola; in southern Germany, Austria and Switzerland also das Cola."
+    },
+    "memory_trick": "die Cola is a soft drink. It is feminine in most of Germany: die Cola, eine Cola, plural die Colas. In the south and Austria, das Cola is also heard.",
+    "common_pairings": [
+      {
+        "phrase": "eine Cola bestellen",
+        "translation": "to order a cola"
+      },
+      {
+        "phrase": "eine kalte Cola",
+        "translation": "a cold cola"
+      },
+      {
+        "phrase": "eine Dose Cola",
+        "translation": "a can of cola"
+      },
+      {
+        "phrase": "Cola mit Eis",
+        "translation": "cola with ice"
+      }
+    ],
+    "ipa": "ˈkoːla",
+    "usage_note": "die Cola means cola, the drink. It is usually feminine (die/eine Cola), with plural die Colas. In southern Germany, Austria and Switzerland, neuter das Cola is common. It is often short for Colagetränk. To order one, say Eine Cola, bitte.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "das Getränk",
+        "note": "drink"
+      },
+      {
+        "type": "related",
+        "lemma": "die Limonade",
+        "note": "lemonade, soft drink"
+      },
+      {
+        "type": "related",
+        "lemma": "das Wasser",
+        "note": "water"
+      },
+      {
+        "type": "related",
+        "lemma": "die Dose",
+        "note": "can"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Cola"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Cola"
+      }
+    ],
+    "content_key": "a1-batch-19-2026-12-28"
+  },
+  {
+    "entryId": "5372c7d3-923a-4410-bdad-a397e7b2e756",
+    "lemma": "Döner",
+    "level": "A1",
+    "where_you_see": "At a kebab shop or when ordering food: einen Döner bestellen, einen Döner mit alles, Döner mit Salat, der Döner schmeckt.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Döner",
+      "cases": {
+        "nominative": "der Döner",
+        "accusative": "den Döner",
+        "dative": "dem Döner",
+        "genitive": "des Döners"
+      }
+    },
+    "memory_trick": "der Döner is a Turkish-style kebab in bread, very popular in Germany. It is masculine: der Döner, den Döner, plural die Döner. Remember einen Döner bestellen.",
+    "common_pairings": [
+      {
+        "phrase": "einen Döner bestellen",
+        "translation": "to order a kebab"
+      },
+      {
+        "phrase": "einen Döner mit alles",
+        "translation": "a kebab with everything (colloquial)"
+      },
+      {
+        "phrase": "Döner mit Salat",
+        "translation": "kebab with salad"
+      },
+      {
+        "phrase": "der Döner schmeckt",
+        "translation": "the kebab tastes good"
+      }
+    ],
+    "ipa": "ˈdøːnɐ",
+    "usage_note": "der Döner (short for Döner Kebab) is a sandwich made with meat, salad and sauce in flatbread. It is masculine: der Döner, einen Döner, plural die Döner (no ending). In informal ordering, mit alles means with everything. The shop is der Dönerladen or die Dönerbude.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "das Fleisch",
+        "note": "meat"
+      },
+      {
+        "type": "related",
+        "lemma": "das Brot",
+        "note": "bread"
+      },
+      {
+        "type": "related",
+        "lemma": "der Salat",
+        "note": "salad"
+      },
+      {
+        "type": "related",
+        "lemma": "die Dönerbude",
+        "note": "kebab shop"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Döner"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Döner"
+      }
+    ],
+    "content_key": "a1-batch-19-2026-12-28"
+  },
+  {
+    "entryId": "01d7000a-ba36-4574-88fa-adbfdbd5a462",
+    "lemma": "Einkauf",
+    "level": "A1",
+    "where_you_see": "In shops and everyday plans: einen Einkauf machen, nach dem Einkauf, der Einkauf dauert lange, die Einkäufe tragen.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Einkäufe",
+      "cases": {
+        "nominative": "der Einkauf",
+        "accusative": "den Einkauf",
+        "dative": "dem Einkauf",
+        "genitive": "des Einkaufs"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "ein-",
+        "meaning": "in"
+      },
+      {
+        "part": "Kauf",
+        "meaning": "purchase, buy"
+      }
+    ],
+    "memory_trick": "ein (in) + Kauf (purchase) = shopping or purchase. It is masculine: der Einkauf, plural die Einkäufe. Remember nach dem Einkauf (after shopping).",
+    "common_pairings": [
+      {
+        "phrase": "einen Einkauf machen",
+        "translation": "to do some shopping"
+      },
+      {
+        "phrase": "nach dem Einkauf",
+        "translation": "after shopping"
+      },
+      {
+        "phrase": "der Einkauf dauert lange",
+        "translation": "the shopping takes a long time"
+      },
+      {
+        "phrase": "die Einkäufe tragen",
+        "translation": "to carry the shopping"
+      }
+    ],
+    "ipa": "ˈaɪ̯nˌkaʊ̯f",
+    "usage_note": "der Einkauf means the act of shopping or the things you buy. It is masculine: der Einkauf, den Einkauf, dem Einkauf, des Einkaufs (also Einkaufes); plural die Einkäufe. Common phrases are Einkäufe machen (to do shopping) and nach dem Einkauf (after shopping). The verb is einkaufen (separable: ich kaufe ein).",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "einkaufen",
+        "note": "to shop"
+      },
+      {
+        "type": "word_family",
+        "lemma": "der Einkaufswagen",
+        "note": "shopping cart"
+      },
+      {
+        "type": "related",
+        "lemma": "das Geschäft",
+        "note": "shop"
+      },
+      {
+        "type": "related",
+        "lemma": "die Einkaufsliste",
+        "note": "shopping list"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Einkauf"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Einkauf"
+      }
+    ],
+    "content_key": "a1-batch-19-2026-12-28"
+  },
+  {
+    "entryId": "2b41f1ea-4866-44d8-9cfc-937cd821502d",
+    "lemma": "Einkaufswagen",
+    "level": "A1",
+    "where_you_see": "In the supermarket: einen Einkaufswagen nehmen, den Einkaufswagen schieben, der Einkaufswagen ist voll, Einkaufswagen zurückbringen.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Einkaufswagen (auch die Einkaufswägen)",
+      "cases": {
+        "nominative": "der Einkaufswagen",
+        "accusative": "den Einkaufswagen",
+        "dative": "dem Einkaufswagen",
+        "genitive": "des Einkaufswagens"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "Einkauf",
+        "meaning": "shopping"
+      },
+      {
+        "part": "-s-",
+        "meaning": "linking element"
+      },
+      {
+        "part": "Wagen",
+        "meaning": "cart, car"
+      }
+    ],
+    "memory_trick": "Einkauf (shopping) + -s- + Wagen (cart) = shopping cart. It is masculine: der Einkaufswagen. Plural mostly die Einkaufswagen; in southern German also die Einkaufswägen.",
+    "common_pairings": [
+      {
+        "phrase": "einen Einkaufswagen nehmen",
+        "translation": "to take a shopping cart"
+      },
+      {
+        "phrase": "den Einkaufswagen schieben",
+        "translation": "to push the shopping cart"
+      },
+      {
+        "phrase": "der Einkaufswagen ist voll",
+        "translation": "the cart is full"
+      },
+      {
+        "phrase": "Einkaufswagen zurückbringen",
+        "translation": "to return shopping carts"
+      }
+    ],
+    "ipa": "ˈaɪ̯nkaʊ̯fsˌvaːɡn̩",
+    "usage_note": "der Einkaufswagen is the shopping cart or trolley in a supermarket. It is masculine: der Einkaufswagen, den Einkaufswagen. The plural is usually die Einkaufswagen; die Einkaufswägen is an alternative in southern Germany and Austria. Do not confuse der Wagen (car, cart) with die Waage (scales).",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "der Wagen",
+        "note": "car, cart"
+      },
+      {
+        "type": "word_family",
+        "lemma": "der Einkauf",
+        "note": "shopping"
+      },
+      {
+        "type": "related",
+        "lemma": "der Supermarkt",
+        "note": "supermarket"
+      },
+      {
+        "type": "confusable",
+        "lemma": "die Waage",
+        "note": "scales"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Einkaufswagen"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Einkaufswagen"
+      }
+    ],
+    "content_key": "a1-batch-19-2026-12-28"
+  },
+  {
+    "entryId": "de749a85-9e5e-4a32-a32b-5e385d2cc218",
+    "lemma": "Einladung",
+    "level": "A1",
+    "where_you_see": "On invitations, emails and in conversation: eine Einladung bekommen, eine Einladung annehmen, eine Einladung absagen, eine Einladung zur Party.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Einladungen",
+      "cases": {
+        "nominative": "die Einladung",
+        "accusative": "die Einladung",
+        "dative": "der Einladung",
+        "genitive": "der Einladung"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "einladen",
+        "meaning": "to invite"
+      },
+      {
+        "part": "-ung",
+        "meaning": "noun ending",
+        "note": "verb + -ung often makes a feminine noun"
+      }
+    ],
+    "memory_trick": "einladen (to invite) + -ung = invitation. It is feminine: die Einladung, plural die Einladungen. Remember eine Einladung bekommen.",
+    "common_pairings": [
+      {
+        "phrase": "eine Einladung bekommen",
+        "translation": "to receive an invitation"
+      },
+      {
+        "phrase": "eine Einladung annehmen",
+        "translation": "to accept an invitation"
+      },
+      {
+        "phrase": "eine Einladung absagen",
+        "translation": "to decline or cancel an invitation"
+      },
+      {
+        "phrase": "eine Einladung zur Party",
+        "translation": "an invitation to the party"
+      }
+    ],
+    "ipa": "ˈaɪ̯nˌlaːdʊŋ",
+    "usage_note": "die Einladung is an invitation. It is feminine: die Einladung, eine Einladung, plural die Einladungen. Common verbs are eine Einladung bekommen, annehmen or absagen. Danke für die Einladung! means Thanks for the invitation! The verb is einladen (separable: ich lade ein, ich habe eingeladen).",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "einladen",
+        "note": "to invite"
+      },
+      {
+        "type": "related",
+        "lemma": "der Gast",
+        "note": "guest"
+      },
+      {
+        "type": "related",
+        "lemma": "die Party",
+        "note": "party"
+      },
+      {
+        "type": "related",
+        "lemma": "die Absage",
+        "note": "cancellation, refusal"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Einladung"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Einladung"
+      }
+    ],
+    "content_key": "a1-batch-19-2026-12-28"
+  },
+  {
+    "entryId": "31eef6de-8489-4df4-9581-7b3f4df120cd",
+    "lemma": "Essen",
+    "level": "A1",
+    "where_you_see": "At home, in restaurants and at mealtimes: das Essen kochen, das Essen bestellen, das Essen ist fertig, zum Essen gehen.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "die Essen (meist Singular)",
+      "cases": {
+        "nominative": "das Essen",
+        "accusative": "das Essen",
+        "dative": "dem Essen",
+        "genitive": "des Essens"
+      }
+    },
+    "memory_trick": "das Essen comes from essen (to eat) and means food or meal. It is neuter: das Essen, des Essens. Remember Das Essen ist fertig! (The food is ready!)",
+    "common_pairings": [
+      {
+        "phrase": "das Essen kochen",
+        "translation": "to cook the meal"
+      },
+      {
+        "phrase": "das Essen bestellen",
+        "translation": "to order the food"
+      },
+      {
+        "phrase": "das Essen ist fertig",
+        "translation": "the food is ready"
+      },
+      {
+        "phrase": "zum Essen gehen",
+        "translation": "to go out to eat"
+      }
+    ],
+    "ipa": "ˈɛsn̩",
+    "usage_note": "das Essen can mean food in general or a meal. It is neuter: das Essen, dem Essen, des Essens. In this meaning it is usually singular; plural die Essen is rare and means meals or foods. Note the difference between lowercase essen (to eat) and uppercase das Essen (food, meal). Common phrases: zum Essen gehen, nach dem Essen, guten Appetit!",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "die Mahlzeit",
+        "note": "meal"
+      },
+      {
+        "type": "related",
+        "lemma": "das Getränk",
+        "note": "drink"
+      },
+      {
+        "type": "related",
+        "lemma": "das Frühstück",
+        "note": "breakfast"
+      },
+      {
+        "type": "related",
+        "lemma": "der Tisch",
+        "note": "table"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Essen"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Essen"
+      }
+    ],
+    "content_key": "a1-batch-19-2026-12-28"
+  },
+  {
+    "entryId": "5b8bb0ee-1e9c-46d1-8cfc-199f9ad6cb40",
+    "lemma": "Fett",
+    "level": "A1",
+    "where_you_see": "On food labels and in cooking: zu viel Fett, wenig Fett, gesunde Fette, Fett in der Nahrung.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "die Fette (meist Singular)",
+      "cases": {
+        "nominative": "das Fett",
+        "accusative": "das Fett",
+        "dative": "dem Fett",
+        "genitive": "des Fettes"
+      }
+    },
+    "memory_trick": "das Fett means fat in food or in the body. It is neuter: das Fett, des Fettes. The adjective fettig means greasy or fatty. Remember zu viel Fett (too much fat).",
+    "common_pairings": [
+      {
+        "phrase": "zu viel Fett",
+        "translation": "too much fat"
+      },
+      {
+        "phrase": "wenig Fett",
+        "translation": "little fat"
+      },
+      {
+        "phrase": "gesunde Fette",
+        "translation": "healthy fats"
+      },
+      {
+        "phrase": "Fett in der Nahrung",
+        "translation": "fat in food"
+      }
+    ],
+    "ipa": "fɛt",
+    "usage_note": "das Fett means fat as a substance, in food or in the body. It is neuter: das Fett, dem Fett, des Fettes (also Fetts). It is usually singular; plural die Fette is used for different types of fat, for example gesunde Fette. The opposite is mager (lean) or fettarm (low-fat). The adjective fettig means greasy.",
+    "relations": [
+      {
+        "type": "antonym",
+        "lemma": "mager",
+        "note": "lean"
+      },
+      {
+        "type": "related",
+        "lemma": "das Öl",
+        "note": "oil"
+      },
+      {
+        "type": "related",
+        "lemma": "das Lebensmittel",
+        "note": "food item"
+      },
+      {
+        "type": "confusable",
+        "lemma": "fertig",
+        "note": "ready"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Fett"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Fett"
+      }
+    ],
+    "content_key": "a1-batch-19-2026-12-28"
+  },
+  {
+    "entryId": "26e4ab56-73be-412d-89d2-8f30b6a3a284",
+    "lemma": "Fischgericht",
+    "level": "A1",
+    "where_you_see": "On restaurant menus and in recipes: ein Fischgericht bestellen, ein Fischgericht mit Reis, das Fischgericht des Tages, Fischgerichte auf der Speisekarte.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "die Fischgerichte",
+      "cases": {
+        "nominative": "das Fischgericht",
+        "accusative": "das Fischgericht",
+        "dative": "dem Fischgericht",
+        "genitive": "des Fischgerichts"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "Fisch",
+        "meaning": "fish"
+      },
+      {
+        "part": "Gericht",
+        "meaning": "dish"
+      }
+    ],
+    "memory_trick": "Fisch (fish) + Gericht (dish) = fish dish. It is neuter: das Fischgericht, plural die Fischgerichte. Remember ein Fischgericht bestellen.",
+    "common_pairings": [
+      {
+        "phrase": "ein Fischgericht bestellen",
+        "translation": "to order a fish dish"
+      },
+      {
+        "phrase": "ein Fischgericht mit Reis",
+        "translation": "a fish dish with rice"
+      },
+      {
+        "phrase": "das Fischgericht des Tages",
+        "translation": "the fish dish of the day"
+      },
+      {
+        "phrase": "Fischgerichte auf der Speisekarte",
+        "translation": "fish dishes on the menu"
+      }
+    ],
+    "ipa": "ˈfɪʃɡəˌʁɪçt",
+    "usage_note": "das Fischgericht means a fish dish or fish meal on a menu. It is a compound of der Fisch and das Gericht, so it is neuter: das Fischgericht, plural die Fischgerichte. Related words are das Fleischgericht (meat dish), die Speisekarte (menu) and das Gericht (dish).",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "der Fisch",
+        "note": "fish"
+      },
+      {
+        "type": "word_family",
+        "lemma": "das Gericht",
+        "note": "dish"
+      },
+      {
+        "type": "related",
+        "lemma": "die Speisekarte",
+        "note": "menu"
+      },
+      {
+        "type": "related",
+        "lemma": "das Fleischgericht",
+        "note": "meat dish"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Fischgericht"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Fischgericht"
+      }
+    ],
+    "content_key": "a1-batch-19-2026-12-28"
+  },
+  {
+    "entryId": "0c3f8b8e-bdcb-46cc-a524-11d23eb5c23b",
+    "lemma": "Geschäft",
+    "level": "A1",
+    "where_you_see": "In town and in business: in ein Geschäft gehen, ein Geschäft öffnen, Geschäfte machen, das Geschäft schließt um acht.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "die Geschäfte",
+      "cases": {
+        "nominative": "das Geschäft",
+        "accusative": "das Geschäft",
+        "dative": "dem Geschäft",
+        "genitive": "des Geschäfts"
+      }
+    },
+    "memory_trick": "das Geschäft means shop or business. It is neuter: das Geschäft, des Geschäfts (also Geschäftes). Plural: die Geschäfte. Remember in ein Geschäft gehen (to go into a shop).",
+    "common_pairings": [
+      {
+        "phrase": "in ein Geschäft gehen",
+        "translation": "to go into a shop"
+      },
+      {
+        "phrase": "ein Geschäft öffnen",
+        "translation": "to open a shop"
+      },
+      {
+        "phrase": "Geschäfte machen",
+        "translation": "to do business"
+      },
+      {
+        "phrase": "das Geschäft schließt",
+        "translation": "the shop closes"
+      }
+    ],
+    "ipa": "ɡəˈʃɛft",
+    "usage_note": "das Geschäft has two common A1 meanings: shop or store, and business or deal. In town, die Geschäfte often means the shops: Die Geschäfte sind samstags offen. In business, Geschäfte machen means to do business. It is neuter: das Geschäft, dem Geschäft, des Geschäfts (also Geschäftes); plural die Geschäfte.",
+    "relations": [
+      {
+        "type": "synonym",
+        "lemma": "der Laden",
+        "note": "shop"
+      },
+      {
+        "type": "related",
+        "lemma": "die Firma",
+        "note": "company"
+      },
+      {
+        "type": "related",
+        "lemma": "der Kauf",
+        "note": "purchase"
+      },
+      {
+        "type": "related",
+        "lemma": "das Angebot",
+        "note": "offer"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Geschäft"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Geschäft"
+      }
+    ],
+    "content_key": "a1-batch-19-2026-12-28"
+  },
+  {
+    "entryId": "77ec87b1-a299-4592-8ab9-024a2c72b7f9",
+    "lemma": "Grillparty",
+    "level": "A1",
+    "where_you_see": "In summer and with friends: eine Grillparty machen, zur Grillparty einladen, auf einer Grillparty sein, Würstchen grillen.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Grillpartys",
+      "cases": {
+        "nominative": "die Grillparty",
+        "accusative": "die Grillparty",
+        "dative": "der Grillparty",
+        "genitive": "der Grillparty"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "grillen",
+        "meaning": "to grill, to barbecue"
+      },
+      {
+        "part": "Party",
+        "meaning": "party"
+      }
+    ],
+    "memory_trick": "grillen (to barbecue) + Party (party) = barbecue party. The gender is feminine because die Party is feminine: die Grillparty, plural die Grillpartys.",
+    "common_pairings": [
+      {
+        "phrase": "eine Grillparty machen",
+        "translation": "to have a barbecue"
+      },
+      {
+        "phrase": "zur Grillparty einladen",
+        "translation": "to invite someone to a barbecue"
+      },
+      {
+        "phrase": "auf einer Grillparty sein",
+        "translation": "to be at a barbecue"
+      },
+      {
+        "phrase": "Würstchen grillen",
+        "translation": "to grill sausages"
+      }
+    ],
+    "ipa": "ˈɡʁɪlˌpaːɐ̯ti",
+    "usage_note": "die Grillparty is a barbecue or barbecue party. It is feminine: die Grillparty, auf der Grillparty, plural die Grillpartys. German alternatives are das Grillfest and die Grillfeier. The verb is grillen (to grill or barbecue).",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "grillen",
+        "note": "to grill, to barbecue"
+      },
+      {
+        "type": "word_family",
+        "lemma": "die Party",
+        "note": "party"
+      },
+      {
+        "type": "related",
+        "lemma": "die Wurst",
+        "note": "sausage"
+      },
+      {
+        "type": "related",
+        "lemma": "der Garten",
+        "note": "garden"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Grillparty"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Grillparty"
+      }
+    ],
+    "content_key": "a1-batch-19-2026-12-28"
+  },
+  {
+    "entryId": "b6ff35b2-5cb5-45b8-bd09-4adc90fd80e5",
+    "lemma": "Limonade",
+    "level": "A1",
+    "where_you_see": "In cafes, at parties and in shops: eine Limonade bestellen, eine kalte Limonade, Limonade mit Zitrone, eine Flasche Limonade.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Limonaden",
+      "cases": {
+        "nominative": "die Limonade",
+        "accusative": "die Limonade",
+        "dative": "der Limonade",
+        "genitive": "der Limonade"
+      }
+    },
+    "memory_trick": "die Limonade is a sweet fizzy drink, not only lemonade. It is feminine: die Limonade, plural die Limonaden. Remember eine kalte Limonade.",
+    "common_pairings": [
+      {
+        "phrase": "eine Limonade bestellen",
+        "translation": "to order a lemonade"
+      },
+      {
+        "phrase": "eine kalte Limonade",
+        "translation": "a cold lemonade"
+      },
+      {
+        "phrase": "Limonade mit Zitrone",
+        "translation": "lemonade with lemon"
+      },
+      {
+        "phrase": "eine Flasche Limonade",
+        "translation": "a bottle of lemonade"
+      }
+    ],
+    "ipa": "limoˈnaːdə",
+    "usage_note": "die Limonade in German often means any sweet fruit-flavored soft drink, especially in northern Germany, not only lemonade made from lemons. It is feminine: die Limonade, eine Limonade, plural die Limonaden. The short informal word is die Limo. Related drinks are die Cola, das Wasser and der Saft.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "die Limo",
+        "note": "soft drink (short form)"
+      },
+      {
+        "type": "related",
+        "lemma": "die Cola",
+        "note": "cola"
+      },
+      {
+        "type": "related",
+        "lemma": "der Saft",
+        "note": "juice"
+      },
+      {
+        "type": "related",
+        "lemma": "das Getränk",
+        "note": "drink"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Limonade"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Limonade"
+      }
+    ],
+    "content_key": "a1-batch-19-2026-12-28"
+  },
+  {
+    "entryId": "7f7d5d7f-161e-44ce-8c58-90e807ed54f7",
+    "lemma": "Mittag",
+    "level": "A1",
+    "where_you_see": "At mealtimes and in daily schedules: zu Mittag essen, am Mittag, gegen Mittag, um die Mittagszeit.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Mittage",
+      "cases": {
+        "nominative": "der Mittag",
+        "accusative": "den Mittag",
+        "dative": "dem Mittag",
+        "genitive": "des Mittags"
+      }
+    },
+    "memory_trick": "der Mittag means noon or midday. It is masculine: der Mittag, am Mittag, zu Mittag essen (to eat lunch). Remember zu Mittag essen.",
+    "common_pairings": [
+      {
+        "phrase": "zu Mittag essen",
+        "translation": "to have lunch"
+      },
+      {
+        "phrase": "am Mittag",
+        "translation": "at noon"
+      },
+      {
+        "phrase": "gegen Mittag",
+        "translation": "around noon"
+      },
+      {
+        "phrase": "um die Mittagszeit",
+        "translation": "around midday"
+      }
+    ],
+    "ipa": "ˈmɪtaːk",
+    "usage_note": "der Mittag means noon, midday or the middle of the day. It is masculine: der Mittag, den Mittag, dem Mittag, des Mittags; plural die Mittage. Common phrases are am Mittag (at noon), zu Mittag essen (to have lunch) and gegen Mittag (around noon). The adverb is mittags. Related: der Vormittag, der Nachmittag, die Mittagspause.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "mittags",
+        "note": "at noon"
+      },
+      {
+        "type": "related",
+        "lemma": "der Vormittag",
+        "note": "morning (before noon)"
+      },
+      {
+        "type": "related",
+        "lemma": "der Nachmittag",
+        "note": "afternoon"
+      },
+      {
+        "type": "related",
+        "lemma": "die Mittagspause",
+        "note": "lunch break"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Mittag"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Mittag"
+      }
+    ],
+    "content_key": "a1-batch-19-2026-12-28"
+  },
+  {
+    "entryId": "a3177c89-a753-4a21-b3e2-e96ffaa59b62",
+    "lemma": "Müsli",
+    "level": "A1",
+    "where_you_see": "At breakfast: Müsli essen, Müsli mit Milch, Müsli mit Obst, eine Schüssel Müsli.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "die Müslis (meist Singular)",
+      "cases": {
+        "nominative": "das Müsli",
+        "accusative": "das Müsli",
+        "dative": "dem Müsli",
+        "genitive": "des Müslis"
+      }
+    },
+    "memory_trick": "das Müsli is muesli, a breakfast mix of oats, nuts and fruit. It is neuter: das Müsli, des Müslis. Remember Müsli mit Milch.",
+    "common_pairings": [
+      {
+        "phrase": "Müsli essen",
+        "translation": "to eat muesli"
+      },
+      {
+        "phrase": "Müsli mit Milch",
+        "translation": "muesli with milk"
+      },
+      {
+        "phrase": "Müsli mit Obst",
+        "translation": "muesli with fruit"
+      },
+      {
+        "phrase": "eine Schüssel Müsli",
+        "translation": "a bowl of muesli"
+      }
+    ],
+    "ipa": "ˈmyːsli",
+    "usage_note": "das Müsli is muesli, usually eaten with milk or yogurt for breakfast. It is neuter: das Müsli, ein Müsli, des Müslis. It is usually singular; plural die Müslis is rare and used for different kinds or portions. In Switzerland, Müesli is common.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "das Obst",
+        "note": "fruit"
+      },
+      {
+        "type": "related",
+        "lemma": "die Milch",
+        "note": "milk"
+      },
+      {
+        "type": "related",
+        "lemma": "der Joghurt",
+        "note": "yogurt"
+      },
+      {
+        "type": "related",
+        "lemma": "das Frühstück",
+        "note": "breakfast"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Müsli"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Müsli"
+      }
+    ],
+    "content_key": "a1-batch-19-2026-12-28"
+  },
+  {
+    "entryId": "d3721829-dcbe-4eaa-a4a1-f6b1f5a10af9",
+    "lemma": "Nachricht",
+    "level": "A1",
+    "where_you_see": "On the phone, in emails and on TV: eine Nachricht schicken, eine Nachricht bekommen, die Nachrichten sehen, eine gute Nachricht.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Nachrichten",
+      "cases": {
+        "nominative": "die Nachricht",
+        "accusative": "die Nachricht",
+        "dative": "der Nachricht",
+        "genitive": "der Nachricht"
+      }
+    },
+    "memory_trick": "die Nachricht means message or news. It is feminine: die Nachricht, plural die Nachrichten. Note: die Nachrichten (plural) often means the TV news. Remember eine Nachricht schicken.",
+    "common_pairings": [
+      {
+        "phrase": "eine Nachricht schicken",
+        "translation": "to send a message"
+      },
+      {
+        "phrase": "eine Nachricht bekommen",
+        "translation": "to receive a message"
+      },
+      {
+        "phrase": "die Nachrichten sehen",
+        "translation": "to watch the news"
+      },
+      {
+        "phrase": "eine gute Nachricht",
+        "translation": "good news"
+      }
+    ],
+    "ipa": "ˈnaːxˌʁɪçt",
+    "usage_note": "die Nachricht means a message (SMS, email, voicemail) or a piece of news. It is feminine: die Nachricht, eine Nachricht, plural die Nachrichten. In the plural, die Nachrichten usually means the news on TV or radio: Ich sehe abends die Nachrichten. Related: die Sprachnachricht, die E-Mail, die SMS.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "die Sprachnachricht",
+        "note": "voice message"
+      },
+      {
+        "type": "related",
+        "lemma": "die E-Mail",
+        "note": "email"
+      },
+      {
+        "type": "related",
+        "lemma": "die SMS",
+        "note": "text message"
+      },
+      {
+        "type": "related",
+        "lemma": "die Neuigkeit",
+        "note": "news item"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Nachricht"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Nachricht"
+      }
+    ],
+    "content_key": "a1-batch-19-2026-12-28"
+  },
+  {
+    "entryId": "93355e5b-2405-4d17-ac76-ecd450eee525",
+    "lemma": "Olive",
+    "level": "A1",
+    "where_you_see": "In the supermarket and in Mediterranean food: grüne Oliven, schwarze Oliven, Oliven mit Salz, Olivenöl.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Oliven",
+      "cases": {
+        "nominative": "die Olive",
+        "accusative": "die Olive",
+        "dative": "der Olive",
+        "genitive": "der Olive"
+      }
+    },
+    "memory_trick": "die Olive is an olive. It is feminine: die Olive, plural die Oliven. Remember grüne Oliven and schwarze Oliven. The oil is das Olivenöl.",
+    "common_pairings": [
+      {
+        "phrase": "grüne Oliven",
+        "translation": "green olives"
+      },
+      {
+        "phrase": "schwarze Oliven",
+        "translation": "black olives"
+      },
+      {
+        "phrase": "Oliven mit Salz",
+        "translation": "olives with salt"
+      },
+      {
+        "phrase": "Olivenöl",
+        "translation": "olive oil"
+      }
+    ],
+    "ipa": "oˈliːvə",
+    "usage_note": "die Olive is the fruit of the olive tree, eaten as a snack or used to make olive oil. It is feminine: die Olive, eine Olive, plural die Oliven. The oil is das Olivenöl. Green and black olives are common on pizza, in salad and as a snack.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "das Olivenöl",
+        "note": "olive oil"
+      },
+      {
+        "type": "related",
+        "lemma": "das Öl",
+        "note": "oil"
+      },
+      {
+        "type": "related",
+        "lemma": "der Salat",
+        "note": "salad"
+      },
+      {
+        "type": "related",
+        "lemma": "der Baum",
+        "note": "tree"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Olive"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Olive"
+      }
+    ],
+    "content_key": "a1-batch-19-2026-12-28"
+  },
+  {
+    "entryId": "acc57155-83e5-43d8-b07d-6ce1d266b7ff",
+    "lemma": "Paar",
+    "level": "A1",
+    "where_you_see": "When talking about two people or things: ein Paar sein, ein junges Paar, ein Paar Schuhe, ein paar Leute.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "die Paare",
+      "cases": {
+        "nominative": "das Paar",
+        "accusative": "das Paar",
+        "dative": "dem Paar",
+        "genitive": "des Paars"
+      }
+    },
+    "memory_trick": "das Paar (capital P) = a pair or couple. It is neuter: das Paar, plural die Paare. With small letters, ein paar = a few: ein paar Leute. Remember ein Paar Schuhe.",
+    "common_pairings": [
+      {
+        "phrase": "ein Paar sein",
+        "translation": "to be a couple"
+      },
+      {
+        "phrase": "ein junges Paar",
+        "translation": "a young couple"
+      },
+      {
+        "phrase": "ein Paar Schuhe",
+        "translation": "a pair of shoes"
+      },
+      {
+        "phrase": "ein paar Leute",
+        "translation": "a few people"
+      }
+    ],
+    "ipa": "paːɐ̯",
+    "usage_note": "das Paar (capital P) means a pair (two things) or a couple (two people). It is neuter: das Paar, ein Paar, plural die Paare. Important: lowercase ein paar means a few: Ich habe ein paar Fragen. Capitalized ein Paar means a pair or couple: ein Paar Schuhe. In speech, stress helps distinguish them.",
+    "relations": [
+      {
+        "type": "confusable",
+        "lemma": "ein paar",
+        "note": "a few"
+      },
+      {
+        "type": "word_family",
+        "lemma": "das Pärchen",
+        "note": "couple (diminutive)"
+      },
+      {
+        "type": "word_family",
+        "lemma": "das Ehepaar",
+        "note": "married couple"
+      },
+      {
+        "type": "related",
+        "lemma": "der Partner",
+        "note": "partner"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Paar"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Paar"
+      }
+    ],
+    "content_key": "a1-batch-19-2026-12-28"
+  },
+  {
+    "entryId": "122a2acd-bf09-47d7-a7a8-48e4fdede086",
+    "lemma": "Pizza",
+    "level": "A1",
+    "where_you_see": "At a restaurant, at home and when ordering food: eine Pizza bestellen, eine Pizza Margherita, Pizza mit Käse, Pizza aus dem Ofen.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Pizzen (auch die Pizzas)",
+      "cases": {
+        "nominative": "die Pizza",
+        "accusative": "die Pizza",
+        "dative": "der Pizza",
+        "genitive": "der Pizza"
+      }
+    },
+    "memory_trick": "die Pizza is feminine: die Pizza, eine Pizza, plural die Pizzen (also Pizzas). It comes from Italian. Remember eine Pizza bestellen.",
+    "common_pairings": [
+      {
+        "phrase": "eine Pizza bestellen",
+        "translation": "to order a pizza"
+      },
+      {
+        "phrase": "eine Pizza Margherita",
+        "translation": "a Margherita pizza"
+      },
+      {
+        "phrase": "Pizza mit Käse",
+        "translation": "pizza with cheese"
+      },
+      {
+        "phrase": "Pizza aus dem Ofen",
+        "translation": "pizza from the oven"
+      }
+    ],
+    "ipa": "ˈpɪt͡sa",
+    "usage_note": "die Pizza is feminine in German: die Pizza, eine Pizza, plural die Pizzen or Pizzas. It comes from Italian, where it is also feminine. Common phrases are eine Pizza bestellen, Pizza essen and Pizza mit Käse. Related words: der Käse, die Tomate, das Restaurant, die Pasta.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "der Käse",
+        "note": "cheese"
+      },
+      {
+        "type": "related",
+        "lemma": "die Tomate",
+        "note": "tomato"
+      },
+      {
+        "type": "related",
+        "lemma": "das Restaurant",
+        "note": "restaurant"
+      },
+      {
+        "type": "related",
+        "lemma": "die Pasta",
+        "note": "pasta"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Pizza"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Pizza"
+      }
+    ],
+    "content_key": "a1-batch-19-2026-12-28"
+  },
+  {
+    "entryId": "6114f378-7373-45a7-a5b3-90243e4df727",
+    "lemma": "Preis",
+    "level": "A1",
+    "where_you_see": "In shops, menus and when comparing offers: der Preis ist hoch, einen guten Preis finden, Preise vergleichen, im Preis enthalten.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Preise",
+      "cases": {
+        "nominative": "der Preis",
+        "accusative": "den Preis",
+        "dative": "dem Preis",
+        "genitive": "des Preises"
+      }
+    },
+    "memory_trick": "der Preis means price. It is masculine: der Preis, den Preis, dem Preis, des Preises. Plural: die Preise. Remember Preise vergleichen (to compare prices).",
+    "common_pairings": [
+      {
+        "phrase": "der Preis ist hoch",
+        "translation": "the price is high"
+      },
+      {
+        "phrase": "einen guten Preis finden",
+        "translation": "to find a good price"
+      },
+      {
+        "phrase": "Preise vergleichen",
+        "translation": "to compare prices"
+      },
+      {
+        "phrase": "im Preis enthalten",
+        "translation": "included in the price"
+      }
+    ],
+    "ipa": "pʁaɪ̯s",
+    "usage_note": "der Preis means price (and also prize or award in other contexts). It is masculine: der Preis, den Preis, dem Preis, des Preises; plural die Preise. Common phrases are der Preis ist hoch or niedrig, im Preis enthalten (included in the price) and Preise vergleichen. Related words: kosten, günstig, teuer, das Angebot.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "kosten",
+        "note": "to cost"
+      },
+      {
+        "type": "related",
+        "lemma": "günstig",
+        "note": "cheap, good value"
+      },
+      {
+        "type": "related",
+        "lemma": "teuer",
+        "note": "expensive"
+      },
+      {
+        "type": "related",
+        "lemma": "das Angebot",
+        "note": "offer"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Preis"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Preis"
+      }
+    ],
+    "content_key": "a1-batch-19-2026-12-28"
+  },
+  {
+    "entryId": "cfb98149-60b5-4810-836f-278c49503955",
+    "lemma": "Reis",
+    "level": "A1",
+    "where_you_see": "In the kitchen, in restaurants and in shops: Reis kochen, Reis mit Gemüse, eine Tüte Reis, Fisch mit Reis.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Reise (selten, für Sorten)",
+      "cases": {
+        "nominative": "der Reis",
+        "accusative": "den Reis",
+        "dative": "dem Reis",
+        "genitive": "des Reises"
+      }
+    },
+    "memory_trick": "der Reis means rice. It is masculine: der Reis, den Reis, dem Reis, des Reises. It is usually singular. Do not confuse Reis (rice) with die Reise (trip)!",
+    "common_pairings": [
+      {
+        "phrase": "Reis kochen",
+        "translation": "to cook rice"
+      },
+      {
+        "phrase": "Reis mit Gemüse",
+        "translation": "rice with vegetables"
+      },
+      {
+        "phrase": "eine Tüte Reis",
+        "translation": "a bag of rice"
+      },
+      {
+        "phrase": "Fisch mit Reis",
+        "translation": "fish with rice"
+      }
+    ],
+    "ipa": "ʁaɪ̯s",
+    "usage_note": "der Reis (rice) is a mass noun and is usually singular. It is masculine: der Reis, den Reis, dem Reis, des Reises. The plural die Reise exists only for types of rice and is rare. Note the difference from die Reise (journey, trip): der Reis vs die Reise. Related words: das Korn, das Gemüse, der Fisch.",
+    "relations": [
+      {
+        "type": "confusable",
+        "lemma": "die Reise",
+        "note": "journey, trip"
+      },
+      {
+        "type": "related",
+        "lemma": "das Korn",
+        "note": "grain"
+      },
+      {
+        "type": "related",
+        "lemma": "das Gemüse",
+        "note": "vegetable"
+      },
+      {
+        "type": "related",
+        "lemma": "der Fisch",
+        "note": "fish"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Reis"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Reis"
+      }
+    ],
+    "content_key": "a1-batch-19-2026-12-28"
+  },
+  {
+    "entryId": "ced288ce-8802-4268-a0f6-d127ce5c680d",
+    "lemma": "Saft",
+    "level": "A1",
+    "where_you_see": "At breakfast, in cafes and in shops: einen Saft bestellen, Saft aus Orangen, ein Glas Saft, frischer Saft.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Säfte",
+      "cases": {
+        "nominative": "der Saft",
+        "accusative": "den Saft",
+        "dative": "dem Saft",
+        "genitive": "des Saftes"
+      }
+    },
+    "memory_trick": "der Saft means juice. It is masculine: der Saft, den Saft, dem Saft, des Saftes. Plural: die Säfte. Remember ein Glas Saft (a glass of juice).",
+    "common_pairings": [
+      {
+        "phrase": "einen Saft bestellen",
+        "translation": "to order a juice"
+      },
+      {
+        "phrase": "ein Glas Saft",
+        "translation": "a glass of juice"
+      },
+      {
+        "phrase": "frischer Saft",
+        "translation": "fresh juice"
+      },
+      {
+        "phrase": "Saft aus Orangen",
+        "translation": "juice from oranges"
+      }
+    ],
+    "ipa": "zaft",
+    "usage_note": "der Saft means juice. It is masculine: der Saft, den Saft, dem Saft, des Saftes (also Safts); plural die Säfte. Common types are der Orangensaft and der Apfelsaft. Saft can also mean sap in plants or juices in meat. Related words: das Obst, das Glas, die Flasche.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "der Orangensaft",
+        "note": "orange juice"
+      },
+      {
+        "type": "related",
+        "lemma": "das Obst",
+        "note": "fruit"
+      },
+      {
+        "type": "related",
+        "lemma": "das Glas",
+        "note": "glass"
+      },
+      {
+        "type": "related",
+        "lemma": "die Flasche",
+        "note": "bottle"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Saft"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Saft"
+      }
+    ],
+    "content_key": "a1-batch-19-2026-12-28"
+  },
+  {
+    "entryId": "6a305456-5240-4920-a6aa-3ec6b68148aa",
+    "lemma": "Sahne",
+    "level": "A1",
+    "where_you_see": "In recipes, cafes and at the supermarket: Sahne kaufen, Kaffee mit Sahne, Sahne schlagen, Sahne im Kuchen.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "meist Singular",
+      "cases": {
+        "nominative": "die Sahne",
+        "accusative": "die Sahne",
+        "dative": "der Sahne",
+        "genitive": "der Sahne"
+      }
+    },
+    "memory_trick": "die Sahne means cream. It is feminine and has no plural: die Sahne, der Sahne. Remember Kaffee mit Sahne (coffee with cream) and Sahne schlagen (to whip cream).",
+    "common_pairings": [
+      {
+        "phrase": "Kaffee mit Sahne",
+        "translation": "coffee with cream"
+      },
+      {
+        "phrase": "Sahne schlagen",
+        "translation": "to whip cream"
+      },
+      {
+        "phrase": "Sahne kaufen",
+        "translation": "to buy cream"
+      },
+      {
+        "phrase": "Sahne im Kuchen",
+        "translation": "cream in the cake"
+      }
+    ],
+    "ipa": "ˈzaːnə",
+    "usage_note": "die Sahne is cream, the fatty part of milk. It is feminine and normally used only in the singular; there is no plural. Whipped cream is die Schlagsahne; sour cream is die saure Sahne or der Schmand. Common phrase: Kaffee mit Sahne. Related words: die Milch, die Butter, der Kuchen.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "die Milch",
+        "note": "milk"
+      },
+      {
+        "type": "related",
+        "lemma": "die Butter",
+        "note": "butter"
+      },
+      {
+        "type": "word_family",
+        "lemma": "die Schlagsahne",
+        "note": "whipped cream"
+      },
+      {
+        "type": "related",
+        "lemma": "der Kuchen",
+        "note": "cake"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Sahne"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Sahne"
+      }
+    ],
+    "content_key": "a1-batch-19-2026-12-28"
+  },
+  {
+    "entryId": "55c06cf1-5c1e-4ef4-88e2-7eb242fbe858",
+    "lemma": "Schokolade",
+    "level": "A1",
+    "where_you_see": "In shops and at home: Schokolade essen, eine Tafel Schokolade, heiße Schokolade, Schokolade mit Nüssen.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Schokoladen",
+      "cases": {
+        "nominative": "die Schokolade",
+        "accusative": "die Schokolade",
+        "dative": "der Schokolade",
+        "genitive": "der Schokolade"
+      }
+    },
+    "memory_trick": "die Schokolade means chocolate. It is feminine: die Schokolade, eine Tafel Schokolade. Plural: die Schokoladen (types or bars). Remember eine Tafel Schokolade.",
+    "common_pairings": [
+      {
+        "phrase": "Schokolade essen",
+        "translation": "to eat chocolate"
+      },
+      {
+        "phrase": "eine Tafel Schokolade",
+        "translation": "a bar of chocolate"
+      },
+      {
+        "phrase": "heiße Schokolade",
+        "translation": "hot chocolate"
+      },
+      {
+        "phrase": "Schokolade mit Nüssen",
+        "translation": "chocolate with nuts"
+      }
+    ],
+    "ipa": "ʃokoˈlaːdə",
+    "usage_note": "die Schokolade means chocolate. It is feminine: die Schokolade, eine Schokolade, plural die Schokoladen (often for types or pieces). A bar of chocolate is eine Tafel Schokolade. Hot chocolate is die heiße Schokolade. Related words: die Tafel, der Kuchen, das Eis, die Süßigkeit.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "die Tafel",
+        "note": "bar, tablet"
+      },
+      {
+        "type": "related",
+        "lemma": "der Kuchen",
+        "note": "cake"
+      },
+      {
+        "type": "related",
+        "lemma": "das Eis",
+        "note": "ice cream"
+      },
+      {
+        "type": "related",
+        "lemma": "die Süßigkeit",
+        "note": "sweet"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Schokolade"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Schokolade"
+      }
+    ],
+    "content_key": "a1-batch-19-2026-12-28"
+  },
+  {
+    "entryId": "6efd2096-935a-4659-afc2-b7620718b153",
+    "lemma": "Spaß",
+    "level": "A1",
+    "where_you_see": "In everyday conversation about fun and jokes: Spaß machen, Spaß haben, viel Spaß!, aus Spaß.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Späße (meist Singular)",
+      "cases": {
+        "nominative": "der Spaß",
+        "accusative": "den Spaß",
+        "dative": "dem Spaß",
+        "genitive": "des Spaßes"
+      }
+    },
+    "memory_trick": "der Spaß means fun. It is masculine: der Spaß, den Spaß, dem Spaß, des Spaßes. Remember Viel Spaß! (Have fun!) and Das macht Spaß. (That's fun.)",
+    "common_pairings": [
+      {
+        "phrase": "Spaß machen",
+        "translation": "to be fun"
+      },
+      {
+        "phrase": "Spaß haben",
+        "translation": "to have fun"
+      },
+      {
+        "phrase": "viel Spaß!",
+        "translation": "have fun!"
+      },
+      {
+        "phrase": "aus Spaß",
+        "translation": "for fun"
+      }
+    ],
+    "ipa": "ʃpaːs",
+    "usage_note": "der Spaß means fun or a joke. It is masculine: der Spaß, den Spaß, dem Spaß, des Spaßes. It is usually singular in the meaning fun; plural die Späße means jokes. Common phrases are Spaß machen (to be fun), Spaß haben (to have fun), viel Spaß! (have fun!) and aus Spaß (for fun). Es macht mir Spaß means I enjoy it.",
+    "relations": [
+      {
+        "type": "antonym",
+        "lemma": "der Ernst",
+        "note": "seriousness"
+      },
+      {
+        "type": "related",
+        "lemma": "lustig",
+        "note": "funny"
+      },
+      {
+        "type": "related",
+        "lemma": "der Witz",
+        "note": "joke"
+      },
+      {
+        "type": "related",
+        "lemma": "die Freude",
+        "note": "joy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Spaß"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Spaß"
+      }
+    ],
+    "content_key": "a1-batch-19-2026-12-28"
+  },
+  {
+    "entryId": "18a4f237-d2af-44e9-a225-86955257bb4e",
+    "lemma": "Supermarkt",
+    "level": "A1",
+    "where_you_see": "In town and in everyday shopping: im Supermarkt einkaufen, zum Supermarkt gehen, der Supermarkt ist offen, an der Kasse im Supermarkt.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Supermärkte",
+      "cases": {
+        "nominative": "der Supermarkt",
+        "accusative": "den Supermarkt",
+        "dative": "dem Supermarkt",
+        "genitive": "des Supermarkts"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "super-",
+        "meaning": "super, large"
+      },
+      {
+        "part": "Markt",
+        "meaning": "market"
+      }
+    ],
+    "memory_trick": "super- (super, large) + Markt (market) = supermarket. The gender is masculine because der Markt is masculine: der Supermarkt, plural die Supermärkte.",
+    "common_pairings": [
+      {
+        "phrase": "im Supermarkt einkaufen",
+        "translation": "to shop at the supermarket"
+      },
+      {
+        "phrase": "zum Supermarkt gehen",
+        "translation": "to go to the supermarket"
+      },
+      {
+        "phrase": "der Supermarkt ist offen",
+        "translation": "the supermarket is open"
+      },
+      {
+        "phrase": "an der Kasse im Supermarkt",
+        "translation": "at the checkout in the supermarket"
+      }
+    ],
+    "ipa": "ˈzuːpɐˌmaʁkt",
+    "usage_note": "der Supermarkt is a supermarket. It is masculine: der Supermarkt, den Supermarkt, dem Supermarkt, des Supermarkts (also Supermarktes); plural die Supermärkte. Common phrases are im Supermarkt (in or at the supermarket), zum Supermarkt gehen and an der Kasse bezahlen. Related words: der Markt, das Geschäft, die Kasse.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "der Markt",
+        "note": "market"
+      },
+      {
+        "type": "related",
+        "lemma": "das Geschäft",
+        "note": "shop"
+      },
+      {
+        "type": "related",
+        "lemma": "die Kasse",
+        "note": "checkout, cash desk"
+      },
+      {
+        "type": "related",
+        "lemma": "der Einkaufswagen",
+        "note": "shopping cart"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Supermarkt"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Supermarkt"
+      }
+    ],
+    "content_key": "a1-batch-19-2026-12-28"
+  },
+  {
+    "entryId": "250b110f-26e7-4329-8789-40484a0d47c5",
+    "lemma": "Sushi",
+    "level": "A1",
+    "where_you_see": "In Japanese restaurants and when ordering food: Sushi essen, Sushi bestellen, Sushi mit Fisch, Sushi mit Reis.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "die Sushis (meist Singular)",
+      "cases": {
+        "nominative": "das Sushi",
+        "accusative": "das Sushi",
+        "dative": "dem Sushi",
+        "genitive": "des Sushis"
+      }
+    },
+    "memory_trick": "das Sushi is a Japanese dish of rice and fish. It is neuter: das Sushi, des Sushis. Remember Sushi essen and Sushi bestellen.",
+    "common_pairings": [
+      {
+        "phrase": "Sushi essen",
+        "translation": "to eat sushi"
+      },
+      {
+        "phrase": "Sushi bestellen",
+        "translation": "to order sushi"
+      },
+      {
+        "phrase": "Sushi mit Fisch",
+        "translation": "sushi with fish"
+      },
+      {
+        "phrase": "Sushi mit Reis",
+        "translation": "sushi with rice"
+      }
+    ],
+    "ipa": "ˈzuːʃi",
+    "usage_note": "das Sushi is a Japanese dish made with vinegared rice and often raw fish or vegetables. It is neuter: das Sushi, ein Sushi, des Sushis. It is usually singular; plural die Sushis is used for pieces or portions. Related words: der Reis, der Fisch, das Restaurant, die Sojasauce.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "der Reis",
+        "note": "rice"
+      },
+      {
+        "type": "related",
+        "lemma": "der Fisch",
+        "note": "fish"
+      },
+      {
+        "type": "related",
+        "lemma": "das Restaurant",
+        "note": "restaurant"
+      },
+      {
+        "type": "related",
+        "lemma": "die Sojasauce",
+        "note": "soy sauce"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Sushi"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Sushi"
+      }
+    ],
+    "content_key": "a1-batch-19-2026-12-28"
+  },
+  {
+    "entryId": "5d1010fe-c888-4cef-8dcc-98a1f97859e8",
+    "lemma": "Tee",
+    "level": "A1",
+    "where_you_see": "At home, in cafes and in shops: Tee trinken, eine Tasse Tee, schwarzer Tee, Tee mit Milch.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Tees",
+      "cases": {
+        "nominative": "der Tee",
+        "accusative": "den Tee",
+        "dative": "dem Tee",
+        "genitive": "des Tees"
+      }
+    },
+    "memory_trick": "der Tee means tea. It is masculine: der Tee, den Tee, dem Tee, des Tees. Plural: die Tees (types). Remember eine Tasse Tee.",
+    "common_pairings": [
+      {
+        "phrase": "Tee trinken",
+        "translation": "to drink tea"
+      },
+      {
+        "phrase": "eine Tasse Tee",
+        "translation": "a cup of tea"
+      },
+      {
+        "phrase": "schwarzer Tee",
+        "translation": "black tea"
+      },
+      {
+        "phrase": "Tee mit Milch",
+        "translation": "tea with milk"
+      }
+    ],
+    "ipa": "teː",
+    "usage_note": "der Tee means tea, either the drink or the dried leaves. It is masculine: der Tee, den Tee, dem Tee, des Tees. Plural die Tees is used for types or brands of tea. Common phrases are Tee trinken, schwarzer Tee, grüner Tee and eine Tasse Tee. Related words: die Tasse, der Kaffee, das Wasser.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "die Tasse",
+        "note": "cup"
+      },
+      {
+        "type": "related",
+        "lemma": "der Kaffee",
+        "note": "coffee"
+      },
+      {
+        "type": "word_family",
+        "lemma": "der Kräutertee",
+        "note": "herbal tea"
+      },
+      {
+        "type": "related",
+        "lemma": "das Wasser",
+        "note": "water"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Tee"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Tee"
+      }
+    ],
+    "content_key": "a1-batch-19-2026-12-28"
+  },
+  {
+    "entryId": "b6d4849f-bb6b-4a3b-9a14-adc856d8a45b",
+    "lemma": "Thema",
+    "level": "A1",
+    "where_you_see": "At school, in conversations and meetings: ein Thema besprechen, ein Thema haben, zum Thema kommen, ein interessantes Thema.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "die Themen",
+      "cases": {
+        "nominative": "das Thema",
+        "accusative": "das Thema",
+        "dative": "dem Thema",
+        "genitive": "des Themas"
+      }
+    },
+    "memory_trick": "das Thema means topic or subject. It is neuter: das Thema, des Themas. Plural: die Themen (rare: die Themata). Remember ein Thema besprechen.",
+    "common_pairings": [
+      {
+        "phrase": "ein Thema besprechen",
+        "translation": "to discuss a topic"
+      },
+      {
+        "phrase": "ein Thema haben",
+        "translation": "to have a topic"
+      },
+      {
+        "phrase": "zum Thema kommen",
+        "translation": "to get to the topic"
+      },
+      {
+        "phrase": "ein interessantes Thema",
+        "translation": "an interesting topic"
+      }
+    ],
+    "ipa": "ˈteːma",
+    "usage_note": "das Thema means topic, subject or theme. It is neuter: das Thema, ein Thema, dem Thema, des Themas. The normal plural is die Themen; die Themata is rare and formal. Common phrases are zum Thema kommen (to get to the topic), ein Thema besprechen (to discuss a topic) and Das ist kein Thema. (That's not an issue.)",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "das Gespräch",
+        "note": "conversation"
+      },
+      {
+        "type": "related",
+        "lemma": "die Frage",
+        "note": "question"
+      },
+      {
+        "type": "related",
+        "lemma": "der Text",
+        "note": "text"
+      },
+      {
+        "type": "related",
+        "lemma": "die Diskussion",
+        "note": "discussion"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Thema"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Thema"
+      }
+    ],
+    "content_key": "a1-batch-19-2026-12-28"
+  },
+  {
+    "entryId": "c778f5f1-f81f-4afa-b4e1-f5c2f5d6a5a1",
+    "lemma": "Tüte",
+    "level": "A1",
+    "where_you_see": "In shops and at home: eine Tüte kaufen, eine Tüte Obst, eine Tüte mitbringen, die Tüte ist voll.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Tüten",
+      "cases": {
+        "nominative": "die Tüte",
+        "accusative": "die Tüte",
+        "dative": "der Tüte",
+        "genitive": "der Tüte"
+      }
+    },
+    "memory_trick": "die Tüte is a bag, usually paper or plastic. It is feminine: die Tüte, plural die Tüten. Remember eine Tüte Obst (a bag of fruit).",
+    "common_pairings": [
+      {
+        "phrase": "eine Tüte kaufen",
+        "translation": "to buy a bag"
+      },
+      {
+        "phrase": "eine Tüte Obst",
+        "translation": "a bag of fruit"
+      },
+      {
+        "phrase": "eine Tüte mitbringen",
+        "translation": "to bring a bag"
+      },
+      {
+        "phrase": "die Tüte ist voll",
+        "translation": "the bag is full"
+      }
+    ],
+    "ipa": "ˈtyːtə",
+    "usage_note": "die Tüte means a bag, usually a paper or plastic bag for shopping. It is feminine: die Tüte, eine Tüte, plural die Tüten. In Germany, shops charge a small fee for plastic bags, so people often bring their own. A paper bag is die Papiertüte; a plastic bag is die Plastiktüte. Related: der Beutel, der Korb, die Verpackung.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "die Plastiktüte",
+        "note": "plastic bag"
+      },
+      {
+        "type": "related",
+        "lemma": "der Beutel",
+        "note": "bag"
+      },
+      {
+        "type": "related",
+        "lemma": "der Korb",
+        "note": "basket"
+      },
+      {
+        "type": "related",
+        "lemma": "die Verpackung",
+        "note": "packaging"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Tüte"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Tüte"
+      }
+    ],
+    "content_key": "a1-batch-19-2026-12-28"
+  },
+  {
+    "entryId": "f930091a-63b9-4a1e-ae89-b86937c961d9",
+    "lemma": "Wurst",
+    "level": "A1",
+    "where_you_see": "At the butcher's, in the supermarket and at a barbecue: Wurst kaufen, eine Wurst essen, Wurst mit Brot, Würstchen grillen.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Würste",
+      "cases": {
+        "nominative": "die Wurst",
+        "accusative": "die Wurst",
+        "dative": "der Wurst",
+        "genitive": "der Wurst"
+      }
+    },
+    "memory_trick": "die Wurst means sausage. It is feminine: die Wurst, eine Wurst, plural die Würste. Diminutive: das Würstchen (small sausage). Remember Wurst mit Brot.",
+    "common_pairings": [
+      {
+        "phrase": "Wurst kaufen",
+        "translation": "to buy sausage"
+      },
+      {
+        "phrase": "eine Wurst essen",
+        "translation": "to eat a sausage"
+      },
+      {
+        "phrase": "Wurst mit Brot",
+        "translation": "sausage with bread"
+      },
+      {
+        "phrase": "Würstchen grillen",
+        "translation": "to grill sausages"
+      }
+    ],
+    "ipa": "vʊʁst",
+    "usage_note": "die Wurst means sausage or cold cuts. It is feminine: die Wurst, eine Wurst, plural die Würste. A small sausage is das Würstchen; at a barbecue people often grill Würstchen. On bread, Wurst can also mean cold cuts (Aufschnitt). Related words: das Fleisch, das Brot, der Käse.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "das Würstchen",
+        "note": "small sausage"
+      },
+      {
+        "type": "related",
+        "lemma": "das Fleisch",
+        "note": "meat"
+      },
+      {
+        "type": "related",
+        "lemma": "das Brot",
+        "note": "bread"
+      },
+      {
+        "type": "related",
+        "lemma": "der Käse",
+        "note": "cheese"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Wurst"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Wurst"
+      }
+    ],
+    "content_key": "a1-batch-19-2026-12-28"
+  },
+  {
+    "entryId": "b3bced73-236c-4be5-9207-c2d3c6c338e8",
+    "lemma": "Zeit",
+    "level": "A1",
+    "where_you_see": "In everyday conversation about schedules and free time: Zeit haben, keine Zeit haben, Zeit für etw. haben, eine gute Zeit.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Zeiten",
+      "cases": {
+        "nominative": "die Zeit",
+        "accusative": "die Zeit",
+        "dative": "der Zeit",
+        "genitive": "der Zeit"
+      }
+    },
+    "memory_trick": "die Zeit means time. It is feminine: die Zeit, die Zeit, der Zeit, der Zeit. Plural: die Zeiten. Remember Ich habe keine Zeit. (I have no time.)",
+    "common_pairings": [
+      {
+        "phrase": "Zeit haben",
+        "translation": "to have time"
+      },
+      {
+        "phrase": "keine Zeit haben",
+        "translation": "to have no time"
+      },
+      {
+        "phrase": "Zeit für etw. haben",
+        "translation": "to have time for something"
+      },
+      {
+        "phrase": "eine gute Zeit",
+        "translation": "a good time"
+      }
+    ],
+    "ipa": "t͡saɪ̯t",
+    "usage_note": "die Zeit means time. It is feminine: die Zeit, eine Zeit, plural die Zeiten. Common phrases are Zeit haben (to have time), keine Zeit haben (to have no time), Zeit für etwas haben (to have time for something) and sich Zeit nehmen (to take one's time). Zeit is time in general or a period; die Uhrzeit is the time on the clock. Related words: die Uhr, der Tag, die Freizeit.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "die Uhr",
+        "note": "clock, watch"
+      },
+      {
+        "type": "related",
+        "lemma": "der Tag",
+        "note": "day"
+      },
+      {
+        "type": "word_family",
+        "lemma": "die Freizeit",
+        "note": "free time"
+      },
+      {
+        "type": "word_family",
+        "lemma": "die Uhrzeit",
+        "note": "time of day"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Zeit"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Zeit"
+      }
+    ],
+    "content_key": "a1-batch-19-2026-12-28"
+  }
+]

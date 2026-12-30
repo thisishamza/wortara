@@ -20,6 +20,8 @@ interface AudioPlayButtonProps {
   fallbackText?: string;
   label?: string;
   variant?: "icon" | "pill";
+  /** Icon glyph for the icon variant; speaker is the default in study cards. */
+  icon?: "speaker" | "play";
 }
 
 export function AudioPlayButton({
@@ -27,6 +29,7 @@ export function AudioPlayButton({
   fallbackText,
   label = "Play pronunciation",
   variant = "icon",
+  icon = "speaker",
 }: AudioPlayButtonProps) {
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const loadedSrcRef = useRef<string | null>(null);
@@ -101,21 +104,33 @@ export function AudioPlayButton({
       title={label}
       data-playing={playing ? "true" : "false"}
     >
-      <svg
-        width="18"
-        height="18"
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="2"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-        aria-hidden="true"
-      >
-        <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
-        <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
-        <path d="M19.07 4.93a10 10 0 0 1 0 14.14" />
-      </svg>
+      {icon === "play" ? (
+        <svg
+          width="18"
+          height="18"
+          viewBox="0 0 24 24"
+          fill="currentColor"
+          aria-hidden="true"
+        >
+          <path d="M8 5v14l11-7z" />
+        </svg>
+      ) : (
+        <svg
+          width="18"
+          height="18"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="2"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          aria-hidden="true"
+        >
+          <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+          <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
+          <path d="M19.07 4.93a10 10 0 0 1 0 14.14" />
+        </svg>
+      )}
       {variant === "pill" ? <span>{playing ? "Playing…" : "Listen"}</span> : null}
     </button>
   );

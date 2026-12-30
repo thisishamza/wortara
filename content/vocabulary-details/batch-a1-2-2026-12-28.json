@@ -1,0 +1,2175 @@
+[
+  {
+    "entryId": "09049ddb-ff01-4757-9c10-b55b94432271",
+    "lemma": "machen",
+    "level": "A1",
+    "where_you_see": "In class and at home: Was machst du?, Hausaufgaben machen, eine Pause machen.",
+    "verb_forms": {
+      "participle": "gemacht",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "mache",
+        "du": "machst",
+        "er/sie/es": "macht",
+        "wir": "machen",
+        "ihr": "macht",
+        "sie/Sie": "machen"
+      },
+      "simple_past": {
+        "ich": "machte",
+        "du": "machtest",
+        "er/sie/es": "machte",
+        "wir": "machten",
+        "ihr": "machtet",
+        "sie/Sie": "machten"
+      },
+      "present_perfect": {
+        "ich": "habe gemacht",
+        "du": "hast gemacht",
+        "er/sie/es": "hat gemacht",
+        "wir": "haben gemacht",
+        "ihr": "habt gemacht",
+        "sie/Sie": "haben gemacht"
+      },
+      "imperative": {
+        "singular": "mach! / mache!",
+        "plural": "macht!",
+        "polite": "machen Sie!"
+      },
+      "government": [
+        {
+          "pattern": "etw. machen (Akkusativ)",
+          "example": "Wir machen eine Pause."
+        }
+      ]
+    },
+    "memory_trick": "machen is a cousin of English “make”: both come from the same old Germanic word. Use machen for most everyday “do” and “make” ideas.",
+    "common_pairings": [
+      {
+        "phrase": "Was machst du?",
+        "translation": "What are you doing?"
+      },
+      {
+        "phrase": "eine Pause machen",
+        "translation": "to take a break"
+      },
+      {
+        "phrase": "Hausaufgaben machen",
+        "translation": "to do homework"
+      },
+      {
+        "phrase": "Das macht nichts.",
+        "translation": "That's all right. / It doesn't matter."
+      }
+    ],
+    "ipa": "ˈmaxən",
+    "usage_note": "machen is the default verb for “to do” and “to make”. For “That's all right” say Das macht nichts. The verb is regular and takes haben in the perfect.",
+    "relations": [
+      {
+        "type": "confusable",
+        "lemma": "tun",
+        "note": "to do (similar, less common in everyday speech)"
+      },
+      {
+        "type": "word_family",
+        "lemma": "der Macher",
+        "note": "doer, maker"
+      },
+      {
+        "type": "related",
+        "lemma": "die Hausaufgabe",
+        "note": "homework"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/machen"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/machen"
+      }
+    ],
+    "content_key": "a1-batch-2-2026-12-28"
+  },
+  {
+    "entryId": "ce19f9d6-683f-4002-a03a-2998d97ee204",
+    "lemma": "schreiben",
+    "level": "A1",
+    "where_you_see": "In class, in emails and in chats: Wie schreibt man das?, eine E-Mail schreiben, Schreib mir!",
+    "verb_forms": {
+      "participle": "geschrieben",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "schreibe",
+        "du": "schreibst",
+        "er/sie/es": "schreibt",
+        "wir": "schreiben",
+        "ihr": "schreibt",
+        "sie/Sie": "schreiben"
+      },
+      "simple_past": {
+        "ich": "schrieb",
+        "du": "schriebst",
+        "er/sie/es": "schrieb",
+        "wir": "schrieben",
+        "ihr": "schriebt",
+        "sie/Sie": "schrieben"
+      },
+      "present_perfect": {
+        "ich": "habe geschrieben",
+        "du": "hast geschrieben",
+        "er/sie/es": "hat geschrieben",
+        "wir": "haben geschrieben",
+        "ihr": "habt geschrieben",
+        "sie/Sie": "haben geschrieben"
+      },
+      "imperative": {
+        "singular": "schreib! / schreibe!",
+        "plural": "schreibt!",
+        "polite": "schreiben Sie!"
+      },
+      "government": [
+        {
+          "pattern": "jdm etw. schreiben (Dativ + Akkusativ)",
+          "example": "Ich schreibe dir eine E-Mail."
+        },
+        {
+          "pattern": "an jdn schreiben (Akkusativ)",
+          "example": "Ich schreibe an meine Freundin."
+        }
+      ]
+    },
+    "memory_trick": "schreiben shares a root with English “scribe” and “script”. Think of a script: you write it down.",
+    "common_pairings": [
+      {
+        "phrase": "eine E-Mail schreiben",
+        "translation": "to write an email"
+      },
+      {
+        "phrase": "Wie schreibt man das?",
+        "translation": "How do you spell that?"
+      },
+      {
+        "phrase": "Schreib mir!",
+        "translation": "Write to me!"
+      },
+      {
+        "phrase": "einen Text schreiben",
+        "translation": "to write a text"
+      }
+    ],
+    "ipa": "ˈʃʁaɪ̯bən",
+    "usage_note": "Use Wie schreibt man das? to ask how a word is spelled. schreiben is strong: it changes to schrieb in the simple past and takes haben in the perfect.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "die Schrift",
+        "note": "writing, script"
+      },
+      {
+        "type": "word_family",
+        "lemma": "beschreiben",
+        "note": "to describe"
+      },
+      {
+        "type": "related",
+        "lemma": "der Brief",
+        "note": "letter"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/schreiben"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/schreiben"
+      }
+    ],
+    "content_key": "a1-batch-2-2026-12-28"
+  },
+  {
+    "entryId": "1610fe72-286d-4db5-a885-2b0944906fb9",
+    "lemma": "lernen",
+    "level": "A1",
+    "where_you_see": "At school and in language courses: Deutsch lernen, Vokabeln lernen, für die Prüfung lernen.",
+    "verb_forms": {
+      "participle": "gelernt",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "lerne",
+        "du": "lernst",
+        "er/sie/es": "lernt",
+        "wir": "lernen",
+        "ihr": "lernt",
+        "sie/Sie": "lernen"
+      },
+      "simple_past": {
+        "ich": "lernte",
+        "du": "lerntest",
+        "er/sie/es": "lernte",
+        "wir": "lernten",
+        "ihr": "lerntet",
+        "sie/Sie": "lernten"
+      },
+      "present_perfect": {
+        "ich": "habe gelernt",
+        "du": "hast gelernt",
+        "er/sie/es": "hat gelernt",
+        "wir": "haben gelernt",
+        "ihr": "habt gelernt",
+        "sie/Sie": "haben gelernt"
+      },
+      "imperative": {
+        "singular": "lern! / lerne!",
+        "plural": "lernt!",
+        "polite": "lernen Sie!"
+      },
+      "government": [
+        {
+          "pattern": "etw. lernen (Akkusativ)",
+          "example": "Ich lerne Deutsch."
+        }
+      ]
+    },
+    "memory_trick": "lernen and English “learn” are cousins: same old Germanic word. German lernen means both “to learn” and “to study”.",
+    "common_pairings": [
+      {
+        "phrase": "Deutsch lernen",
+        "translation": "to learn German"
+      },
+      {
+        "phrase": "Vokabeln lernen",
+        "translation": "to learn vocabulary"
+      },
+      {
+        "phrase": "für die Prüfung lernen",
+        "translation": "to study for the exam"
+      },
+      {
+        "phrase": "auswendig lernen",
+        "translation": "to learn by heart"
+      }
+    ],
+    "ipa": "ˈlɛʁnən",
+    "usage_note": "lernen covers learning at school and studying for a test. For studying at a university say studieren. To teach is lehren, not lernen.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "kennenlernen",
+        "note": "to get to know"
+      },
+      {
+        "type": "confusable",
+        "lemma": "lehren",
+        "note": "to teach (the opposite job)"
+      },
+      {
+        "type": "related",
+        "lemma": "studieren",
+        "note": "to study at a university"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/lernen"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/lernen"
+      }
+    ],
+    "content_key": "a1-batch-2-2026-12-28"
+  },
+  {
+    "entryId": "b775e7e3-4274-460c-8a45-240e286731c5",
+    "lemma": "verstehen",
+    "level": "A1",
+    "where_you_see": "In class when you ask for help: Ich verstehe nicht., Verstehst du?, Jetzt verstehe ich!",
+    "verb_forms": {
+      "participle": "verstanden",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "verstehe",
+        "du": "verstehst",
+        "er/sie/es": "versteht",
+        "wir": "verstehen",
+        "ihr": "versteht",
+        "sie/Sie": "verstehen"
+      },
+      "simple_past": {
+        "ich": "verstand",
+        "du": "verstandst",
+        "er/sie/es": "verstand",
+        "wir": "verstanden",
+        "ihr": "verstandet",
+        "sie/Sie": "verstanden"
+      },
+      "present_perfect": {
+        "ich": "habe verstanden",
+        "du": "hast verstanden",
+        "er/sie/es": "hat verstanden",
+        "wir": "haben verstanden",
+        "ihr": "habt verstanden",
+        "sie/Sie": "haben verstanden"
+      },
+      "imperative": {
+        "singular": "versteh! / verstehe!",
+        "plural": "versteht!",
+        "polite": "verstehen Sie!"
+      },
+      "government": [
+        {
+          "pattern": "jdn/etw. verstehen (Akkusativ)",
+          "example": "Ich verstehe die Frage nicht."
+        },
+        {
+          "pattern": "sich mit jdm verstehen (Dativ)",
+          "example": "Wir verstehen uns gut."
+        }
+      ]
+    },
+    "memory_trick": "verstehen is like English “understand”: ver- + stehen (to stand) matches under + stand. If you can “stand under” an idea, you understand it.",
+    "common_pairings": [
+      {
+        "phrase": "Ich verstehe nicht.",
+        "translation": "I don't understand."
+      },
+      {
+        "phrase": "Verstehst du mich?",
+        "translation": "Do you understand me?"
+      },
+      {
+        "phrase": "Jetzt verstehe ich!",
+        "translation": "Now I understand!"
+      },
+      {
+        "phrase": "sich gut verstehen",
+        "translation": "to get along well"
+      }
+    ],
+    "ipa": "fɛɐ̯ˈʃteːən",
+    "usage_note": "verstehen is strong: verstand in the simple past, verstanden in the perfect. With mit + Dativ it means to get along with someone: Wir verstehen uns gut.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "das Verständnis",
+        "note": "understanding"
+      },
+      {
+        "type": "word_family",
+        "lemma": "missverstehen",
+        "note": "to misunderstand"
+      },
+      {
+        "type": "related",
+        "lemma": "die Frage",
+        "note": "question"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/verstehen"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/verstehen"
+      }
+    ],
+    "content_key": "a1-batch-2-2026-12-28"
+  },
+  {
+    "entryId": "88da3040-f709-43ba-a2ad-607b4897aca1",
+    "lemma": "fragen",
+    "level": "A1",
+    "where_you_see": "In class and in the street: Darf ich fragen?, nach dem Weg fragen, Ich frage dich etwas.",
+    "verb_forms": {
+      "participle": "gefragt",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "frage",
+        "du": "fragst",
+        "er/sie/es": "fragt",
+        "wir": "fragen",
+        "ihr": "fragt",
+        "sie/Sie": "fragen"
+      },
+      "simple_past": {
+        "ich": "fragte",
+        "du": "fragtest",
+        "er/sie/es": "fragte",
+        "wir": "fragten",
+        "ihr": "fragtet",
+        "sie/Sie": "fragten"
+      },
+      "present_perfect": {
+        "ich": "habe gefragt",
+        "du": "hast gefragt",
+        "er/sie/es": "hat gefragt",
+        "wir": "haben gefragt",
+        "ihr": "habt gefragt",
+        "sie/Sie": "haben gefragt"
+      },
+      "imperative": {
+        "singular": "frag! / frage!",
+        "plural": "fragt!",
+        "polite": "fragen Sie!"
+      },
+      "government": [
+        {
+          "pattern": "jdn etw. fragen (Akkusativ + Akkusativ)",
+          "example": "Ich frage dich etwas."
+        },
+        {
+          "pattern": "nach + Dativ fragen",
+          "example": "Er fragt nach dem Weg."
+        }
+      ]
+    },
+    "memory_trick": "Frage (question) appears in FAQ, “frequently asked questions”. The verb fragen keeps the same stem in every tense.",
+    "common_pairings": [
+      {
+        "phrase": "Darf ich fragen?",
+        "translation": "May I ask?"
+      },
+      {
+        "phrase": "Ich frage dich.",
+        "translation": "I'm asking you."
+      },
+      {
+        "phrase": "nach dem Weg fragen",
+        "translation": "to ask the way"
+      },
+      {
+        "phrase": "Frag nicht!",
+        "translation": "Don't ask!"
+      }
+    ],
+    "ipa": "ˈfʁaːɡən",
+    "usage_note": "fragen is weak and regular. It can take two accusative objects: Ich frage dich etwas. To ask about something, use nach + Dativ: Er fragt nach dem Weg.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "die Frage",
+        "note": "question"
+      },
+      {
+        "type": "confusable",
+        "lemma": "bitten",
+        "note": "to ask for, to request (not a question)"
+      },
+      {
+        "type": "word_family",
+        "lemma": "die Nachfrage",
+        "note": "follow-up question; demand"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/fragen"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/fragen"
+      }
+    ],
+    "content_key": "a1-batch-2-2026-12-28"
+  },
+  {
+    "entryId": "0c127cf6-4f03-4e96-9b43-667f515f072b",
+    "lemma": "hören",
+    "level": "A1",
+    "where_you_see": "In listening exercises, with music and on the phone: Hör mal!, Ich höre Musik., Hörst du mich?",
+    "verb_forms": {
+      "participle": "gehört",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "höre",
+        "du": "hörst",
+        "er/sie/es": "hört",
+        "wir": "hören",
+        "ihr": "hört",
+        "sie/Sie": "hören"
+      },
+      "simple_past": {
+        "ich": "hörte",
+        "du": "hörtest",
+        "er/sie/es": "hörte",
+        "wir": "hörten",
+        "ihr": "hörtet",
+        "sie/Sie": "hörten"
+      },
+      "present_perfect": {
+        "ich": "habe gehört",
+        "du": "hast gehört",
+        "er/sie/es": "hat gehört",
+        "wir": "haben gehört",
+        "ihr": "habt gehört",
+        "sie/Sie": "haben gehört"
+      },
+      "imperative": {
+        "singular": "hör! / höre!",
+        "plural": "hört!",
+        "polite": "hören Sie!"
+      },
+      "government": [
+        {
+          "pattern": "etw. hören (Akkusativ)",
+          "example": "Ich höre Musik."
+        },
+        {
+          "pattern": "von jdm hören (Dativ)",
+          "example": "Ich habe lange nichts von ihm gehört."
+        }
+      ]
+    },
+    "memory_trick": "hören is a cousin of English “hear”: just add umlaut ö and -en. The German word and the English word come from the same root.",
+    "common_pairings": [
+      {
+        "phrase": "Hör mal!",
+        "translation": "Listen!"
+      },
+      {
+        "phrase": "Ich höre Musik.",
+        "translation": "I'm listening to music."
+      },
+      {
+        "phrase": "Hörst du mich?",
+        "translation": "Can you hear me?"
+      },
+      {
+        "phrase": "von jemandem hören",
+        "translation": "to hear from someone"
+      }
+    ],
+    "ipa": "ˈhøːʁən",
+    "usage_note": "hören means to hear or listen; zuhören means to listen carefully to someone. The verb is regular and takes haben in the perfect.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "zuhören",
+        "note": "to listen (attentively)"
+      },
+      {
+        "type": "related",
+        "lemma": "das Ohr",
+        "note": "ear"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/hören"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/hören"
+      }
+    ],
+    "content_key": "a1-batch-2-2026-12-28"
+  },
+  {
+    "entryId": "d4182b87-baf8-4f3e-a4f7-d571ba44e386",
+    "lemma": "spielen",
+    "level": "A1",
+    "where_you_see": "In free time: Fußball spielen, Karten spielen, Klavier spielen, mit Freunden spielen.",
+    "verb_forms": {
+      "participle": "gespielt",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "spiele",
+        "du": "spielst",
+        "er/sie/es": "spielt",
+        "wir": "spielen",
+        "ihr": "spielt",
+        "sie/Sie": "spielen"
+      },
+      "simple_past": {
+        "ich": "spielte",
+        "du": "spieltest",
+        "er/sie/es": "spielte",
+        "wir": "spielten",
+        "ihr": "spieltet",
+        "sie/Sie": "spielten"
+      },
+      "present_perfect": {
+        "ich": "habe gespielt",
+        "du": "hast gespielt",
+        "er/sie/es": "hat gespielt",
+        "wir": "haben gespielt",
+        "ihr": "habt gespielt",
+        "sie/Sie": "haben gespielt"
+      },
+      "imperative": {
+        "singular": "spiel! / spiele!",
+        "plural": "spielt!",
+        "polite": "spielen Sie!"
+      },
+      "government": [
+        {
+          "pattern": "etw. spielen (Akkusativ)",
+          "example": "Wir spielen Fußball."
+        }
+      ]
+    },
+    "memory_trick": "spielen and Spiel (game) share the same stem. If you see -spiel-, think play.",
+    "common_pairings": [
+      {
+        "phrase": "Fußball spielen",
+        "translation": "to play football"
+      },
+      {
+        "phrase": "Klavier spielen",
+        "translation": "to play the piano"
+      },
+      {
+        "phrase": "Karten spielen",
+        "translation": "to play cards"
+      },
+      {
+        "phrase": "eine Rolle spielen",
+        "translation": "to play a role"
+      }
+    ],
+    "ipa": "ˈʃpiːlən",
+    "usage_note": "Use spielen for sports, games, cards, music and roles. Sports and instruments usually take no article: Fußball spielen, Klavier spielen. The verb is regular and takes haben.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "das Spiel",
+        "note": "game"
+      },
+      {
+        "type": "word_family",
+        "lemma": "der Spieler",
+        "note": "player"
+      },
+      {
+        "type": "related",
+        "lemma": "der Sport",
+        "note": "sport"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/spielen"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/spielen"
+      }
+    ],
+    "content_key": "a1-batch-2-2026-12-28"
+  },
+  {
+    "entryId": "40d52e2e-be1b-4d38-8749-99ce8ecff800",
+    "lemma": "kennen",
+    "level": "A1",
+    "where_you_see": "When you meet people: Kennst du ...?, Ich kenne ihn., Wir kennen uns schon lange.",
+    "verb_forms": {
+      "participle": "gekannt",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "kenne",
+        "du": "kennst",
+        "er/sie/es": "kennt",
+        "wir": "kennen",
+        "ihr": "kennt",
+        "sie/Sie": "kennen"
+      },
+      "simple_past": {
+        "ich": "kannte",
+        "du": "kanntest",
+        "er/sie/es": "kannte",
+        "wir": "kannten",
+        "ihr": "kanntet",
+        "sie/Sie": "kannten"
+      },
+      "present_perfect": {
+        "ich": "habe gekannt",
+        "du": "hast gekannt",
+        "er/sie/es": "hat gekannt",
+        "wir": "haben gekannt",
+        "ihr": "habt gekannt",
+        "sie/Sie": "haben gekannt"
+      },
+      "imperative": {
+        "singular": "kenn! / kenne!",
+        "plural": "kennt!",
+        "polite": "kennen Sie!"
+      },
+      "government": [
+        {
+          "pattern": "jdn/etw. kennen (Akkusativ)",
+          "example": "Kennst du meinen Bruder?"
+        }
+      ]
+    },
+    "memory_trick": "kennen and können share an old root; both come from “know”. Remember: kennen = know a person or place, wissen = know a fact.",
+    "common_pairings": [
+      {
+        "phrase": "Kennst du ...?",
+        "translation": "Do you know ...?"
+      },
+      {
+        "phrase": "Ich kenne ihn.",
+        "translation": "I know him."
+      },
+      {
+        "phrase": "sich kennenlernen",
+        "translation": "to get to know each other"
+      },
+      {
+        "phrase": "gut kennen",
+        "translation": "to know well"
+      }
+    ],
+    "ipa": "ˈkɛnən",
+    "usage_note": "kennen takes a direct object: Ich kenne die Stadt. Use wissen for facts: Ich weiß das nicht. kennen is irregular in the simple past (kannte) and takes haben.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "kennenlernen",
+        "note": "to get to know"
+      },
+      {
+        "type": "confusable",
+        "lemma": "wissen",
+        "note": "to know (a fact)"
+      },
+      {
+        "type": "confusable",
+        "lemma": "können",
+        "note": "can, to be able to"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/kennen"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/kennen"
+      }
+    ],
+    "content_key": "a1-batch-2-2026-12-28"
+  },
+  {
+    "entryId": "671cc455-1d84-4648-b7ba-db55e69e0cec",
+    "lemma": "Sprache",
+    "level": "A1",
+    "where_you_see": "When talking about what you speak: Ich spreche Deutsch., Welche Sprachen sprichst du?",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Sprachen",
+      "cases": {
+        "nominative": "die Sprache",
+        "accusative": "die Sprache",
+        "dative": "der Sprache",
+        "genitive": "der Sprache"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "Sprach-",
+        "meaning": "from sprechen, to speak",
+        "note": "The same stem shows in sprach (spoke)."
+      }
+    ],
+    "memory_trick": "Sprache is a cousin of English “speech”. It also shares its stem with German sprechen (to speak).",
+    "common_pairings": [
+      {
+        "phrase": "eine Sprache sprechen",
+        "translation": "to speak a language"
+      },
+      {
+        "phrase": "Welche Sprachen sprichst du?",
+        "translation": "Which languages do you speak?"
+      },
+      {
+        "phrase": "Deutsch als Fremdsprache",
+        "translation": "German as a foreign language"
+      },
+      {
+        "phrase": "eine Fremdsprache lernen",
+        "translation": "to learn a foreign language"
+      }
+    ],
+    "ipa": "ˈʃpʁaːxə",
+    "usage_note": "Sprache is feminine: die Sprache. The plural is die Sprachen. Say Ich spreche Deutsch; the language name takes no article.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "sprechen",
+        "note": "to speak"
+      },
+      {
+        "type": "word_family",
+        "lemma": "die Muttersprache",
+        "note": "native language"
+      },
+      {
+        "type": "related",
+        "lemma": "das Wort",
+        "note": "word"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Sprache"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Sprache"
+      }
+    ],
+    "content_key": "a1-batch-2-2026-12-28"
+  },
+  {
+    "entryId": "b17f1130-0a09-42b6-a056-65eddc9317b6",
+    "lemma": "Frage",
+    "level": "A1",
+    "where_you_see": "In class, interviews and forms: Ich habe eine Frage., auf eine Frage antworten.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Fragen",
+      "cases": {
+        "nominative": "die Frage",
+        "accusative": "die Frage",
+        "dative": "der Frage",
+        "genitive": "der Frage"
+      }
+    },
+    "memory_trick": "Frage is the noun of fragen (to ask) and shows up in FAQ, “frequently asked questions”.",
+    "common_pairings": [
+      {
+        "phrase": "Ich habe eine Frage.",
+        "translation": "I have a question."
+      },
+      {
+        "phrase": "Eine gute Frage!",
+        "translation": "Good question!"
+      },
+      {
+        "phrase": "eine Frage stellen",
+        "translation": "to ask a question"
+      },
+      {
+        "phrase": "auf eine Frage antworten",
+        "translation": "to answer a question"
+      }
+    ],
+    "ipa": "ˈfʁaːɡə",
+    "usage_note": "Frage is feminine: die Frage. Typical phrases: eine Frage stellen (to ask a question) and auf eine Frage antworten (to answer a question).",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "fragen",
+        "note": "to ask"
+      },
+      {
+        "type": "word_family",
+        "lemma": "das Fragewort",
+        "note": "question word"
+      },
+      {
+        "type": "antonym",
+        "lemma": "die Antwort",
+        "note": "answer"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Frage"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Frage"
+      }
+    ],
+    "content_key": "a1-batch-2-2026-12-28"
+  },
+  {
+    "entryId": "b9c97134-9b25-4ff1-8455-bf1825bec538",
+    "lemma": "Antwort",
+    "level": "A1",
+    "where_you_see": "In class, emails and interviews: Danke für die Antwort., eine Antwort geben.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Antworten",
+      "cases": {
+        "nominative": "die Antwort",
+        "accusative": "die Antwort",
+        "dative": "der Antwort",
+        "genitive": "der Antwort"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "Ant-",
+        "meaning": "back, against",
+        "note": "Old prefix with the idea of “back”."
+      },
+      {
+        "part": "Wort",
+        "meaning": "word",
+        "note": "An answer is the word you give back."
+      }
+    ],
+    "memory_trick": "Antwort hides the word Wort (word) inside it: an answer is the word you give back to a question.",
+    "common_pairings": [
+      {
+        "phrase": "Danke für die Antwort.",
+        "translation": "Thanks for the answer."
+      },
+      {
+        "phrase": "eine Antwort geben",
+        "translation": "to give an answer"
+      },
+      {
+        "phrase": "Keine Antwort.",
+        "translation": "No answer."
+      },
+      {
+        "phrase": "die Antwort auf eine Frage",
+        "translation": "the answer to a question"
+      }
+    ],
+    "ipa": "ˈantvɔʁt",
+    "usage_note": "The preposition is auf + Akkusativ: die Antwort auf die Frage. The verb is antworten: Ich antworte dir (Dativ).",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "antworten",
+        "note": "to answer"
+      },
+      {
+        "type": "word_family",
+        "lemma": "beantworten",
+        "note": "to answer (a question)"
+      },
+      {
+        "type": "antonym",
+        "lemma": "die Frage",
+        "note": "question"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Antwort"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Antwort"
+      }
+    ],
+    "content_key": "a1-batch-2-2026-12-28"
+  },
+  {
+    "entryId": "81568d9e-38c5-400f-a46c-ebffe0e42c64",
+    "lemma": "Adresse",
+    "level": "A1",
+    "where_you_see": "On forms, envelopes and in emails: meine Adresse, die E-Mail-Adresse.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Adressen",
+      "cases": {
+        "nominative": "die Adresse",
+        "accusative": "die Adresse",
+        "dative": "der Adresse",
+        "genitive": "der Adresse"
+      }
+    },
+    "memory_trick": "Adresse is the same word as English “address”. German spelling is shorter: one d, then ss.",
+    "common_pairings": [
+      {
+        "phrase": "meine Adresse",
+        "translation": "my address"
+      },
+      {
+        "phrase": "Wie ist deine Adresse?",
+        "translation": "What is your address?"
+      },
+      {
+        "phrase": "die E-Mail-Adresse",
+        "translation": "the email address"
+      },
+      {
+        "phrase": "die Adresse aufschreiben",
+        "translation": "to write down the address"
+      }
+    ],
+    "ipa": "aˈdʁɛsə",
+    "usage_note": "Adresse is feminine: die Adresse. On forms, an address often has Straße (street), Hausnummer (house number) and PLZ (postcode). The verb is adressieren (to address).",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "die E-Mail-Adresse",
+        "note": "email address"
+      },
+      {
+        "type": "word_family",
+        "lemma": "adressieren",
+        "note": "to address"
+      },
+      {
+        "type": "related",
+        "lemma": "die Anschrift",
+        "note": "address (formal, on letters)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Adresse"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Adresse"
+      }
+    ],
+    "content_key": "a1-batch-2-2026-12-28"
+  },
+  {
+    "entryId": "c67ede45-5135-457a-82f5-b9571b5d096b",
+    "lemma": "Vorname",
+    "level": "A1",
+    "where_you_see": "On forms and when meeting people: Wie ist dein Vorname?, Vor- und Nachname.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Vornamen",
+      "cases": {
+        "nominative": "der Vorname",
+        "accusative": "den Vornamen",
+        "dative": "dem Vornamen",
+        "genitive": "des Vornamens"
+      },
+      "weak_noun": true,
+      "note": "Weak noun: den/dem Vornamen, des Vornamens."
+    },
+    "breakdown": [
+      {
+        "part": "vor-",
+        "meaning": "before, in front",
+        "note": "The name that comes before the family name."
+      },
+      {
+        "part": "Name",
+        "meaning": "name"
+      }
+    ],
+    "memory_trick": "vor (before) + Name: the Vorname is the name that comes first. Think of “forename” in English.",
+    "common_pairings": [
+      {
+        "phrase": "mein Vorname",
+        "translation": "my first name"
+      },
+      {
+        "phrase": "Wie ist dein Vorname?",
+        "translation": "What is your first name?"
+      },
+      {
+        "phrase": "Vor- und Nachname",
+        "translation": "first and last name"
+      },
+      {
+        "phrase": "den Vornamen angeben",
+        "translation": "to give your first name"
+      }
+    ],
+    "ipa": "ˈfoːɐ̯naːmə",
+    "usage_note": "Vorname is a weak noun: den Vornamen, dem Vornamen, des Vornamens. It is the name your parents give you; the family name is the Nachname or Familienname.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "der Name",
+        "note": "name"
+      },
+      {
+        "type": "related",
+        "lemma": "der Nachname",
+        "note": "last name"
+      },
+      {
+        "type": "related",
+        "lemma": "der Familienname",
+        "note": "family name"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Vorname"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Vorname"
+      }
+    ],
+    "content_key": "a1-batch-2-2026-12-28"
+  },
+  {
+    "entryId": "afea121d-a7e9-4892-a7c2-b39fe474d914",
+    "lemma": "Nachname",
+    "level": "A1",
+    "where_you_see": "On forms and when introducing yourself: Mein Nachname ist ..., Wie schreibt man deinen Nachnamen?",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Nachnamen",
+      "cases": {
+        "nominative": "der Nachname",
+        "accusative": "den Nachnamen",
+        "dative": "dem Nachnamen",
+        "genitive": "des Nachnamens"
+      },
+      "weak_noun": true,
+      "note": "Weak noun: den/dem Nachnamen, des Nachnamens."
+    },
+    "breakdown": [
+      {
+        "part": "nach-",
+        "meaning": "after",
+        "note": "The name that comes after the first name."
+      },
+      {
+        "part": "Name",
+        "meaning": "name"
+      }
+    ],
+    "memory_trick": "nach (after) + Name: the Nachname comes after your Vorname. Family name → last name.",
+    "common_pairings": [
+      {
+        "phrase": "mein Nachname",
+        "translation": "my last name"
+      },
+      {
+        "phrase": "Wie ist dein Nachname?",
+        "translation": "What is your last name?"
+      },
+      {
+        "phrase": "Wie schreibt man deinen Nachnamen?",
+        "translation": "How do you spell your last name?"
+      },
+      {
+        "phrase": "Vor- und Nachname",
+        "translation": "first and last name"
+      }
+    ],
+    "ipa": "ˈnaːxnaːmə",
+    "usage_note": "Nachname is a weak noun: den Nachnamen, dem Nachnamen, des Nachnamens. In everyday German people also say Familienname.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "der Name",
+        "note": "name"
+      },
+      {
+        "type": "related",
+        "lemma": "der Vorname",
+        "note": "first name"
+      },
+      {
+        "type": "word_family",
+        "lemma": "der Familienname",
+        "note": "family name"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Nachname"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Nachname"
+      }
+    ],
+    "content_key": "a1-batch-2-2026-12-28"
+  },
+  {
+    "entryId": "4feb2306-29f5-4b10-8928-fcd89a78196e",
+    "lemma": "Telefonnummer",
+    "level": "A1",
+    "where_you_see": "On forms and when sharing contacts: Wie ist deine Telefonnummer?, meine Handynummer.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Telefonnummern",
+      "cases": {
+        "nominative": "die Telefonnummer",
+        "accusative": "die Telefonnummer",
+        "dative": "der Telefonnummer",
+        "genitive": "der Telefonnummer"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "Telefon",
+        "meaning": "telephone"
+      },
+      {
+        "part": "Nummer",
+        "meaning": "number"
+      }
+    ],
+    "memory_trick": "A clear compound: Telefon (telephone) + Nummer (number). The article comes from Nummer: die Telefonnummer.",
+    "common_pairings": [
+      {
+        "phrase": "meine Telefonnummer",
+        "translation": "my telephone number"
+      },
+      {
+        "phrase": "Wie ist deine Telefonnummer?",
+        "translation": "What is your telephone number?"
+      },
+      {
+        "phrase": "die Handynummer",
+        "translation": "the mobile number"
+      },
+      {
+        "phrase": "die Nummer wählen",
+        "translation": "to dial the number"
+      }
+    ],
+    "ipa": "teleˈfoːnnʊmɐ",
+    "usage_note": "The compound is feminine because Nummer is feminine: die Telefonnummer. For a mobile number say die Handynummer.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "das Telefon",
+        "note": "telephone"
+      },
+      {
+        "type": "word_family",
+        "lemma": "telefonieren",
+        "note": "to telephone"
+      },
+      {
+        "type": "related",
+        "lemma": "die Nummer",
+        "note": "number"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Telefonnummer"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Telefonnummer"
+      }
+    ],
+    "content_key": "a1-batch-2-2026-12-28"
+  },
+  {
+    "entryId": "24a18d76-97f4-4426-a079-c0e45de779b3",
+    "lemma": "Buchstabe",
+    "level": "A1",
+    "where_you_see": "When spelling a name or word: Buchstabe für Buchstabe, Wie schreibt man das?",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Buchstaben",
+      "cases": {
+        "nominative": "der Buchstabe",
+        "accusative": "den Buchstaben",
+        "dative": "dem Buchstaben",
+        "genitive": "des Buchstabens"
+      },
+      "weak_noun": true,
+      "note": "Weak noun: den/dem Buchstaben, des Buchstabens."
+    },
+    "breakdown": [
+      {
+        "part": "Buch-",
+        "meaning": "book",
+        "note": "The same Buch as in English “book”."
+      },
+      {
+        "part": "-stabe",
+        "meaning": "old word for staff, stick",
+        "note": "A letter was a staff-like mark used for writing."
+      }
+    ],
+    "memory_trick": "Buchstabe starts with Buch (book) and ends like English “staff”. A letter is a small mark you write in a book.",
+    "common_pairings": [
+      {
+        "phrase": "ein großer Buchstabe",
+        "translation": "a capital letter"
+      },
+      {
+        "phrase": "Buchstabe für Buchstabe",
+        "translation": "letter by letter"
+      },
+      {
+        "phrase": "einen Buchstaben schreiben",
+        "translation": "to write a letter"
+      },
+      {
+        "phrase": "das Alphabet hat 26 Buchstaben",
+        "translation": "the alphabet has 26 letters"
+      }
+    ],
+    "ipa": "ˈbuːxʃtaːbə",
+    "usage_note": "Buchstabe is a weak masculine noun: den Buchstaben, dem Buchstaben, des Buchstabens. The verb buchstabieren means to spell.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "buchstabieren",
+        "note": "to spell"
+      },
+      {
+        "type": "word_family",
+        "lemma": "das Alphabet",
+        "note": "alphabet"
+      },
+      {
+        "type": "related",
+        "lemma": "der Brief",
+        "note": "letter (mail)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Buchstabe"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Buchstabe"
+      }
+    ],
+    "content_key": "a1-batch-2-2026-12-28"
+  },
+  {
+    "entryId": "a01e24f0-25d3-40e7-b340-1e9fda9de963",
+    "lemma": "Gespräch",
+    "level": "A1",
+    "where_you_see": "In class dialogues and on the phone: ein Gespräch führen, ein Telefongespräch.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "die Gespräche",
+      "cases": {
+        "nominative": "das Gespräch",
+        "accusative": "das Gespräch",
+        "dative": "dem Gespräch",
+        "genitive": "des Gesprächs"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "Ge-",
+        "meaning": "together",
+        "note": "Prefix that often groups things."
+      },
+      {
+        "part": "spräch",
+        "meaning": "from sprechen, to speak",
+        "note": "Like the English “speech” root."
+      }
+    ],
+    "memory_trick": "Ge- (together) + spräch (from sprechen, to speak): speaking together is a Gespräch.",
+    "common_pairings": [
+      {
+        "phrase": "ein Gespräch führen",
+        "translation": "to have a conversation"
+      },
+      {
+        "phrase": "ein kurzes Gespräch",
+        "translation": "a short conversation"
+      },
+      {
+        "phrase": "ein Telefongespräch",
+        "translation": "a phone call"
+      },
+      {
+        "phrase": "ein Gespräch mit Freunden",
+        "translation": "a conversation with friends"
+      }
+    ],
+    "ipa": "ɡəˈʃpʁɛːç",
+    "usage_note": "Gespräch is neuter: das Gespräch, plural die Gespräche. In everyday speech sich unterhalten (to chat) is often more natural than ein Gespräch führen.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "sprechen",
+        "note": "to speak"
+      },
+      {
+        "type": "word_family",
+        "lemma": "das Telefongespräch",
+        "note": "telephone call"
+      },
+      {
+        "type": "related",
+        "lemma": "die Unterhaltung",
+        "note": "conversation, chat"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Gespräch"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Gespräch"
+      }
+    ],
+    "content_key": "a1-batch-2-2026-12-28"
+  },
+  {
+    "entryId": "c6a737b4-6ad7-4b7a-ac73-b44b6777a9eb",
+    "lemma": "Wort",
+    "level": "A1",
+    "where_you_see": "When learning vocabulary: Was bedeutet dieses Wort?, ein Wort sagen, Wörter lernen.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "die Wörter",
+      "cases": {
+        "nominative": "das Wort",
+        "accusative": "das Wort",
+        "dative": "dem Wort",
+        "genitive": "des Worts"
+      },
+      "note": "Plural die Wörter = single words; die Worte = connected words or a statement. Genitive also des Wortes."
+    },
+    "memory_trick": "Wort is the same word as English “word”. The plural changes the vowel: die Wörter.",
+    "common_pairings": [
+      {
+        "phrase": "Was bedeutet dieses Wort?",
+        "translation": "What does this word mean?"
+      },
+      {
+        "phrase": "ein Wort sagen",
+        "translation": "to say a word"
+      },
+      {
+        "phrase": "Wörter lernen",
+        "translation": "to learn words"
+      },
+      {
+        "phrase": "kein Wort verstehen",
+        "translation": "not understand a word"
+      }
+    ],
+    "ipa": "vɔʁt",
+    "usage_note": "Wort is neuter: das Wort. The plural die Wörter means single words, while die Worte means connected words or a statement. Genitive: des Worts or des Wortes.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "das Wörterbuch",
+        "note": "dictionary"
+      },
+      {
+        "type": "word_family",
+        "lemma": "der Wortschatz",
+        "note": "vocabulary"
+      },
+      {
+        "type": "related",
+        "lemma": "der Satz",
+        "note": "sentence"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Wort"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Wort"
+      }
+    ],
+    "content_key": "a1-batch-2-2026-12-28"
+  },
+  {
+    "entryId": "9ee3e3cf-be7a-4f49-a6d6-e411ea8aa34f",
+    "lemma": "Mann",
+    "level": "A1",
+    "where_you_see": "When talking about people and family: ein junger Mann, mein Mann.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Männer",
+      "cases": {
+        "nominative": "der Mann",
+        "accusative": "den Mann",
+        "dative": "dem Mann",
+        "genitive": "des Mannes"
+      }
+    },
+    "memory_trick": "Mann and English “man” are the same word. Do not mix it up with man (one, you), which has one n and no capital letter in the middle of a sentence.",
+    "common_pairings": [
+      {
+        "phrase": "ein junger Mann",
+        "translation": "a young man"
+      },
+      {
+        "phrase": "mein Mann",
+        "translation": "my husband"
+      },
+      {
+        "phrase": "der erste Mann",
+        "translation": "the first man"
+      },
+      {
+        "phrase": "ein Mann aus ...",
+        "translation": "a man from ..."
+      }
+    ],
+    "ipa": "man",
+    "usage_note": "Mann is masculine: der Mann, plural die Männer. Note the difference between Mann (man) and man (impersonal pronoun: Man sagt ... = People say ...).",
+    "relations": [
+      {
+        "type": "confusable",
+        "lemma": "man",
+        "note": "one, you (impersonal pronoun)"
+      },
+      {
+        "type": "word_family",
+        "lemma": "männlich",
+        "note": "male, masculine"
+      },
+      {
+        "type": "word_family",
+        "lemma": "der Ehemann",
+        "note": "husband"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Mann"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Mann"
+      }
+    ],
+    "content_key": "a1-batch-2-2026-12-28"
+  },
+  {
+    "entryId": "cdafbaf8-70c6-4497-914b-08bf6916299d",
+    "lemma": "Leute",
+    "level": "A1",
+    "where_you_see": "When talking about groups of people: viele Leute, junge Leute, Was sagen die Leute?",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Leute",
+      "cases": {
+        "nominative": "die Leute",
+        "accusative": "die Leute",
+        "dative": "den Leuten",
+        "genitive": "der Leute"
+      },
+      "note": "Plural only. Singular: die Person or der Mensch."
+    },
+    "memory_trick": "Leute is always plural and means “people”. If you need one person, say die Person or der Mensch.",
+    "common_pairings": [
+      {
+        "phrase": "viele Leute",
+        "translation": "many people"
+      },
+      {
+        "phrase": "junge Leute",
+        "translation": "young people"
+      },
+      {
+        "phrase": "fremde Leute",
+        "translation": "strangers"
+      },
+      {
+        "phrase": "Ich mag diese Leute.",
+        "translation": "I like these people."
+      }
+    ],
+    "ipa": "ˈlɔɪ̯tə",
+    "usage_note": "Leute has no singular. It takes a plural verb: Die Leute sind nett. In formal writing, die Menschen or die Personen is often better.",
+    "relations": [
+      {
+        "type": "confusable",
+        "lemma": "läuten",
+        "note": "to ring (sounds like Leute)"
+      },
+      {
+        "type": "related",
+        "lemma": "der Mensch",
+        "note": "person, human"
+      },
+      {
+        "type": "related",
+        "lemma": "die Person",
+        "note": "person"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Leute"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Leute"
+      }
+    ],
+    "content_key": "a1-batch-2-2026-12-28"
+  },
+  {
+    "entryId": "14f27f65-4263-40cf-8dad-efd8f80e55fb",
+    "lemma": "Uhr",
+    "level": "A1",
+    "where_you_see": "When telling time and making appointments: um acht Uhr, Wie viel Uhr ist es?, meine Uhr.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Uhren",
+      "cases": {
+        "nominative": "die Uhr",
+        "accusative": "die Uhr",
+        "dative": "der Uhr",
+        "genitive": "der Uhr"
+      }
+    },
+    "memory_trick": "Uhr and English “hour” are cousins: both come from Latin hora. German Uhr means both clock and o'clock.",
+    "common_pairings": [
+      {
+        "phrase": "um acht Uhr",
+        "translation": "at eight o'clock"
+      },
+      {
+        "phrase": "Wie viel Uhr ist es?",
+        "translation": "What time is it?"
+      },
+      {
+        "phrase": "meine Uhr",
+        "translation": "my watch"
+      },
+      {
+        "phrase": "die Uhr geht nach",
+        "translation": "the clock is slow"
+      }
+    ],
+    "ipa": "uːɐ̯",
+    "usage_note": "Use Uhr after a number for clock time: um acht Uhr. A length of time uses Stunde: zwei Stunden (two hours). Uhr is feminine: die Uhr.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "die Uhrzeit",
+        "note": "time of day"
+      },
+      {
+        "type": "related",
+        "lemma": "die Stunde",
+        "note": "hour"
+      },
+      {
+        "type": "related",
+        "lemma": "der Wecker",
+        "note": "alarm clock"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Uhr"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Uhr"
+      }
+    ],
+    "content_key": "a1-batch-2-2026-12-28"
+  },
+  {
+    "entryId": "01f07d3e-b3ab-4bd3-9c40-2f188b699636",
+    "lemma": "kurz",
+    "level": "A1",
+    "where_you_see": "When describing length or time: ein kurzes Gespräch, kurz warten, kurz vor acht.",
+    "adjective_forms": {
+      "comparative": "kürzer",
+      "superlative": "am kürzesten",
+      "predicative": "kurz",
+      "note": "Short vowel → umlaut in the comparative: kürzer."
+    },
+    "memory_trick": "kurz is related to English “curt” (brief). The adjective is one syllable and gets an umlaut when compared: kürzer.",
+    "common_pairings": [
+      {
+        "phrase": "ein kurzes Gespräch",
+        "translation": "a short conversation"
+      },
+      {
+        "phrase": "kurz warten",
+        "translation": "to wait a moment"
+      },
+      {
+        "phrase": "kurz vor acht",
+        "translation": "just before eight"
+      },
+      {
+        "phrase": "kurz und knapp",
+        "translation": "short and sweet"
+      }
+    ],
+    "ipa": "kʊʁt͡s",
+    "usage_note": "kurz has a short vowel, so the comparative takes an umlaut: kürzer, am kürzesten. As an adverb it means briefly: Ich komme kurz vorbei.",
+    "relations": [
+      {
+        "type": "antonym",
+        "lemma": "lang",
+        "note": "long"
+      },
+      {
+        "type": "word_family",
+        "lemma": "kürzen",
+        "note": "to shorten"
+      },
+      {
+        "type": "word_family",
+        "lemma": "die Kurzform",
+        "note": "short form"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/kurz"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/kurz"
+      }
+    ],
+    "content_key": "a1-batch-2-2026-12-28"
+  },
+  {
+    "entryId": "aee7787b-61aa-40b2-a99b-7d428eb52039",
+    "lemma": "langsam",
+    "level": "A1",
+    "where_you_see": "When asking someone to speak or drive slowly: Bitte langsam!, langsam fahren, ganz langsam.",
+    "adjective_forms": {
+      "comparative": "langsamer",
+      "superlative": "am langsamsten",
+      "predicative": "langsam",
+      "note": "Regular comparison."
+    },
+    "breakdown": [
+      {
+        "part": "lang",
+        "meaning": "long"
+      },
+      {
+        "part": "-sam",
+        "meaning": "suffix: having the quality of",
+        "note": "Like the English suffix -some."
+      }
+    ],
+    "memory_trick": "lang (long) + -sam: something that takes a long time is langsam (slow).",
+    "common_pairings": [
+      {
+        "phrase": "langsam fahren",
+        "translation": "to drive slowly"
+      },
+      {
+        "phrase": "Langsam!",
+        "translation": "Slow down!"
+      },
+      {
+        "phrase": "ganz langsam",
+        "translation": "very slowly"
+      },
+      {
+        "phrase": "langsam sprechen",
+        "translation": "to speak slowly"
+      }
+    ],
+    "ipa": "ˈlaŋzaːm",
+    "usage_note": "langsam is the opposite of schnell and has a regular comparison. As an adverb it means slowly: Bitte sprechen Sie langsam.",
+    "relations": [
+      {
+        "type": "antonym",
+        "lemma": "schnell",
+        "note": "fast"
+      },
+      {
+        "type": "word_family",
+        "lemma": "die Langsamkeit",
+        "note": "slowness"
+      },
+      {
+        "type": "related",
+        "lemma": "gemütlich",
+        "note": "leisurely, cosy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/langsam"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/langsam"
+      }
+    ],
+    "content_key": "a1-batch-2-2026-12-28"
+  },
+  {
+    "entryId": "338063a4-475a-4cb9-be92-1dd34ca07b75",
+    "lemma": "laut",
+    "level": "A1",
+    "where_you_see": "In class and at home: laut sprechen, Die Musik ist zu laut., laut und leise.",
+    "adjective_forms": {
+      "comparative": "lauter",
+      "superlative": "am lautesten",
+      "predicative": "laut",
+      "note": "Regular comparison."
+    },
+    "memory_trick": "laut and English “loud” are cousins: same meaning, almost the same sound. Note that laut also has a second job as a preposition.",
+    "common_pairings": [
+      {
+        "phrase": "laut sprechen",
+        "translation": "to speak loudly"
+      },
+      {
+        "phrase": "zu laut",
+        "translation": "too loud"
+      },
+      {
+        "phrase": "laut und leise",
+        "translation": "loud and quiet"
+      }
+    ],
+    "ipa": "laʊ̯t",
+    "usage_note": "laut is the opposite of leise. The comparison is regular: lauter, am lautesten. The same spelling is a preposition with Dativ meaning “according to”: laut Gesetz.",
+    "relations": [
+      {
+        "type": "antonym",
+        "lemma": "leise",
+        "note": "quiet"
+      },
+      {
+        "type": "word_family",
+        "lemma": "die Lautstärke",
+        "note": "volume"
+      },
+      {
+        "type": "confusable",
+        "lemma": "laut (preposition)",
+        "note": "according to (same spelling, different job)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/laut"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/laut"
+      }
+    ],
+    "content_key": "a1-batch-2-2026-12-28"
+  },
+  {
+    "entryId": "a0801dda-7b62-4042-af63-09576c47d953",
+    "lemma": "bekannt",
+    "level": "A1",
+    "where_you_see": "When describing people, places and brands: ein bekannter Film, bekannt für ..., bekannt sein mit ...",
+    "adjective_forms": {
+      "comparative": "bekannter",
+      "superlative": "am bekanntesten",
+      "predicative": "bekannt",
+      "note": "Regular comparison."
+    },
+    "breakdown": [
+      {
+        "part": "be-",
+        "meaning": "prefix that makes a verb or adjective"
+      },
+      {
+        "part": "kannt",
+        "meaning": "from kennen, to know",
+        "note": "Same stem as kannte (knew)."
+      }
+    ],
+    "memory_trick": "bekannt has kannt, the past stem of kennen (to know): something bekannt is something you know.",
+    "common_pairings": [
+      {
+        "phrase": "ein bekannter Film",
+        "translation": "a well-known film"
+      },
+      {
+        "phrase": "bekannt sein",
+        "translation": "to be known"
+      },
+      {
+        "phrase": "bekannt für etwas",
+        "translation": "known for something"
+      },
+      {
+        "phrase": "bekannt mit etwas",
+        "translation": "familiar with something"
+      }
+    ],
+    "ipa": "bəˈkant",
+    "usage_note": "The adjective is regular: bekannter, am bekanntesten. Use bekannt für + Akkusativ (known for) and bekannt mit + Dativ (familiar with). For famous, berühmt is stronger.",
+    "relations": [
+      {
+        "type": "antonym",
+        "lemma": "unbekannt",
+        "note": "unknown"
+      },
+      {
+        "type": "word_family",
+        "lemma": "kennen",
+        "note": "to know"
+      },
+      {
+        "type": "confusable",
+        "lemma": "berühmt",
+        "note": "famous (stronger than bekannt)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/bekannt"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/bekannt"
+      }
+    ],
+    "content_key": "a1-batch-2-2026-12-28"
+  },
+  {
+    "entryId": "ccc07462-ed59-4076-ae94-f37afcd70d83",
+    "lemma": "sehr",
+    "level": "A1",
+    "where_you_see": "For strong opinions and polite thanks: sehr gut, sehr gern, Danke sehr!",
+    "memory_trick": "sehr comes from the same old root as English “sore”. It lost the “painful” meaning and became the everyday word for “very”.",
+    "common_pairings": [
+      {
+        "phrase": "sehr gut",
+        "translation": "very good"
+      },
+      {
+        "phrase": "sehr gern",
+        "translation": "very gladly / with pleasure"
+      },
+      {
+        "phrase": "sehr viel",
+        "translation": "very much"
+      },
+      {
+        "phrase": "Danke sehr!",
+        "translation": "Thank you very much!"
+      }
+    ],
+    "ipa": "zeːɐ̯",
+    "usage_note": "sehr goes before adjectives and adverbs (sehr gut, sehr gern), not before nouns: for “very much money” say viel Geld. nicht sehr means not very.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "besonders",
+        "note": "especially"
+      },
+      {
+        "type": "related",
+        "lemma": "äußerst",
+        "note": "extremely"
+      },
+      {
+        "type": "related",
+        "lemma": "viel",
+        "note": "much"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/sehr"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/sehr"
+      }
+    ],
+    "content_key": "a1-batch-2-2026-12-28"
+  },
+  {
+    "entryId": "5b301f65-e005-418e-a7b7-11119b54df92",
+    "lemma": "bitte",
+    "level": "A1",
+    "where_you_see": "Everywhere for politeness: Bitte!, Ja, bitte., Wie bitte?, Bitte schön!",
+    "memory_trick": "bitte comes from bitten (to ask). You say it when you ask for something, and also when you hand something over.",
+    "common_pairings": [
+      {
+        "phrase": "Ja, bitte.",
+        "translation": "Yes, please."
+      },
+      {
+        "phrase": "Bitte schön!",
+        "translation": "You're welcome! / Here you are."
+      },
+      {
+        "phrase": "Wie bitte?",
+        "translation": "Pardon?"
+      },
+      {
+        "phrase": "Danke! – Bitte!",
+        "translation": "Thanks! – You're welcome!"
+      }
+    ],
+    "ipa": "ˈbɪtə",
+    "usage_note": "bitte has three jobs: please (Bitte, noch ein Wasser.), you're welcome (Danke! – Bitte!), and pardon? (Wie bitte?). The verb bitten means to ask or request.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "bitten",
+        "note": "to ask, to request"
+      },
+      {
+        "type": "word_family",
+        "lemma": "die Bitte",
+        "note": "request"
+      },
+      {
+        "type": "related",
+        "lemma": "danke",
+        "note": "thanks"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/bitte"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/bitte"
+      }
+    ],
+    "content_key": "a1-batch-2-2026-12-28"
+  },
+  {
+    "entryId": "9cdba30e-9d51-4071-ada4-c65b94ca2d1c",
+    "lemma": "nicht",
+    "level": "A1",
+    "where_you_see": "In every negative sentence: nicht so gut, noch nicht, gar nicht, nicht wahr?",
+    "memory_trick": "nicht and English “not” are cousins from the same old Germanic word. Same job, small spelling change.",
+    "common_pairings": [
+      {
+        "phrase": "nicht so gut",
+        "translation": "not so good"
+      },
+      {
+        "phrase": "noch nicht",
+        "translation": "not yet"
+      },
+      {
+        "phrase": "gar nicht",
+        "translation": "not at all"
+      },
+      {
+        "phrase": "nicht wahr?",
+        "translation": "isn't it? / right?"
+      }
+    ],
+    "ipa": "nɪçt",
+    "usage_note": "nicht negates verbs, adjectives and whole sentences. For a noun with no article use kein instead: Ich habe kein Geld. Position: nicht comes before the word it stresses, or at the end for the whole sentence.",
+    "relations": [
+      {
+        "type": "confusable",
+        "lemma": "kein",
+        "note": "no, not a (negates nouns)"
+      },
+      {
+        "type": "confusable",
+        "lemma": "nichts",
+        "note": "nothing"
+      },
+      {
+        "type": "related",
+        "lemma": "nie",
+        "note": "never"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/nicht"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/nicht"
+      }
+    ],
+    "content_key": "a1-batch-2-2026-12-28"
+  },
+  {
+    "entryId": "65833df2-35da-4592-8e54-35d6a380392e",
+    "lemma": "wie",
+    "level": "A1",
+    "where_you_see": "In questions: Wie geht's?, Wie heißt du?, Wie viel?, Wie bitte?",
+    "memory_trick": "wie is the question word for “how” and “what ... like”. Learn the fixed phrases as whole chunks: Wie geht's? and Wie heißt du?",
+    "common_pairings": [
+      {
+        "phrase": "Wie geht's?",
+        "translation": "How are you?"
+      },
+      {
+        "phrase": "Wie heißt du?",
+        "translation": "What's your name? (word for word: How are you called?)"
+      },
+      {
+        "phrase": "Wie viel?",
+        "translation": "How much?"
+      },
+      {
+        "phrase": "Wie bitte?",
+        "translation": "Pardon?"
+      }
+    ],
+    "ipa": "viː",
+    "usage_note": "wie asks about manner or quality (how) and degree with adjectives (wie viel, wie groß). It also means “as” in comparisons: so groß wie ich. For “than” use als: größer als ich.",
+    "relations": [
+      {
+        "type": "confusable",
+        "lemma": "als",
+        "note": "than (in comparisons)"
+      },
+      {
+        "type": "related",
+        "lemma": "wo",
+        "note": "where"
+      },
+      {
+        "type": "related",
+        "lemma": "was",
+        "note": "what"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/wie"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/wie"
+      }
+    ],
+    "content_key": "a1-batch-2-2026-12-28"
+  }
+]

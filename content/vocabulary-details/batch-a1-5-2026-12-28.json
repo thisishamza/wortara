@@ -1,0 +1,2439 @@
+[
+  {
+    "entryId": "9a34c16d-612a-4277-a7fc-5f6bf9ac228c",
+    "lemma": "brauchen",
+    "level": "A1",
+    "where_you_see": "At the shop, in a restaurant and at home: Ich brauche Milch., Was brauchst du?, Wir brauchen noch Brot.",
+    "verb_forms": {
+      "participle": "gebraucht",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "brauche",
+        "du": "brauchst",
+        "er/sie/es": "braucht",
+        "wir": "brauchen",
+        "ihr": "braucht",
+        "sie/Sie": "brauchen"
+      },
+      "simple_past": {
+        "ich": "brauchte",
+        "du": "brauchtest",
+        "er/sie/es": "brauchte",
+        "wir": "brauchten",
+        "ihr": "brauchtet",
+        "sie/Sie": "brauchten"
+      },
+      "present_perfect": {
+        "ich": "habe gebraucht",
+        "du": "hast gebraucht",
+        "er/sie/es": "hat gebraucht",
+        "wir": "haben gebraucht",
+        "ihr": "habt gebraucht",
+        "sie/Sie": "haben gebraucht"
+      },
+      "imperative": {
+        "singular": "brauch! / brauche!",
+        "plural": "braucht!",
+        "polite": "brauchen Sie!"
+      },
+      "government": [
+        {
+          "pattern": "jdn./etw. brauchen (Akkusativ)",
+          "example": "Ich brauche deine Hilfe."
+        },
+        {
+          "pattern": "nicht brauchen zu + Infinitiv",
+          "example": "Du brauchst nicht zu kommen."
+        }
+      ]
+    },
+    "memory_trick": "Learn it as a chunk: Ich brauche ... = I need ... . It rhymes with rauchen (to smoke), but means to need.",
+    "common_pairings": [
+      {
+        "phrase": "Ich brauche deine Hilfe.",
+        "translation": "I need your help."
+      },
+      {
+        "phrase": "Wir brauchen noch Milch.",
+        "translation": "We still need milk."
+      },
+      {
+        "phrase": "Was brauchst du?",
+        "translation": "What do you need?"
+      },
+      {
+        "phrase": "jemanden brauchen",
+        "translation": "to need someone"
+      }
+    ],
+    "ipa": "ˈbʁaʊ̯xn̩",
+    "usage_note": "brauchen is regular and takes haben: Ich habe ein Brot gebraucht. The thing you need is in the accusative: Ich brauche einen Stift. With negation it often means “need not”: Du brauchst nicht zu kommen.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "das Brauchen",
+        "note": "the need (rare)"
+      },
+      {
+        "type": "related",
+        "lemma": "nötig sein",
+        "note": "to be necessary"
+      },
+      {
+        "type": "confusable",
+        "lemma": "rauchen",
+        "note": "to smoke (sounds similar)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/brauchen"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/brauchen"
+      }
+    ],
+    "content_key": "a1-batch-5-2026-12-28"
+  },
+  {
+    "entryId": "53be154d-8d5f-45f0-aa3e-1fefac16d68d",
+    "lemma": "frühstücken",
+    "level": "A1",
+    "where_you_see": "In the morning and in hotel descriptions: Ich frühstücke um 7 Uhr., Was frühstückst du?, in Ruhe frühstücken.",
+    "verb_forms": {
+      "participle": "gefrühstückt",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "frühstücke",
+        "du": "frühstückst",
+        "er/sie/es": "frühstückt",
+        "wir": "frühstücken",
+        "ihr": "frühstückt",
+        "sie/Sie": "frühstücken"
+      },
+      "simple_past": {
+        "ich": "frühstückte",
+        "du": "frühstücktest",
+        "er/sie/es": "frühstückte",
+        "wir": "frühstückten",
+        "ihr": "frühstücktet",
+        "sie/Sie": "frühstückten"
+      },
+      "present_perfect": {
+        "ich": "habe gefrühstückt",
+        "du": "hast gefrühstückt",
+        "er/sie/es": "hat gefrühstückt",
+        "wir": "haben gefrühstückt",
+        "ihr": "habt gefrühstückt",
+        "sie/Sie": "haben gefrühstückt"
+      },
+      "imperative": {
+        "singular": "frühstück! / frühstücke!",
+        "plural": "frühstückt!",
+        "polite": "frühstücken Sie!"
+      },
+      "government": [
+        {
+          "pattern": "etw. frühstücken (Akkusativ)",
+          "example": "Ich frühstücke ein Brötchen."
+        }
+      ]
+    },
+    "memory_trick": "Frühstück (breakfast) + -en makes the verb: to eat breakfast. Like Arbeit → arbeiten.",
+    "common_pairings": [
+      {
+        "phrase": "Ich frühstücke um 7 Uhr.",
+        "translation": "I have breakfast at 7 o'clock."
+      },
+      {
+        "phrase": "Was frühstückst du?",
+        "translation": "What do you have for breakfast?"
+      },
+      {
+        "phrase": "in Ruhe frühstücken",
+        "translation": "to have breakfast in peace"
+      },
+      {
+        "phrase": "ausgiebig frühstücken",
+        "translation": "to have a big breakfast"
+      }
+    ],
+    "ipa": "ˈfʁyːʃtʏkn̩",
+    "usage_note": "frühstücken comes from Frühstück and is not separable: Ich frühstücke, ich habe gefrühstückt. You can add what you eat in the accusative: Ich frühstücke ein Brötchen. For lunch and dinner say zu Mittag / zu Abend essen.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "das Frühstück",
+        "note": "breakfast"
+      },
+      {
+        "type": "related",
+        "lemma": "zu Mittag essen",
+        "note": "to have lunch"
+      },
+      {
+        "type": "related",
+        "lemma": "zu Abend essen",
+        "note": "to have dinner"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/frühstücken"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/frühstücken"
+      }
+    ],
+    "content_key": "a1-batch-5-2026-12-28"
+  },
+  {
+    "entryId": "1c7b4d84-25af-41ed-8641-c42eca7d454b",
+    "lemma": "grillen",
+    "level": "A1",
+    "where_you_see": "In summer, at parties and in the park: Wir grillen im Park., Würstchen grillen, zum Grillen einladen.",
+    "verb_forms": {
+      "participle": "gegrillt",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "grille",
+        "du": "grillst",
+        "er/sie/es": "grillt",
+        "wir": "grillen",
+        "ihr": "grillt",
+        "sie/Sie": "grillen"
+      },
+      "simple_past": {
+        "ich": "grillte",
+        "du": "grilltest",
+        "er/sie/es": "grillte",
+        "wir": "grillten",
+        "ihr": "grilltet",
+        "sie/Sie": "grillten"
+      },
+      "present_perfect": {
+        "ich": "habe gegrillt",
+        "du": "hast gegrillt",
+        "er/sie/es": "hat gegrillt",
+        "wir": "haben gegrillt",
+        "ihr": "habt gegrillt",
+        "sie/Sie": "haben gegrillt"
+      },
+      "imperative": {
+        "singular": "grill! / grille!",
+        "plural": "grillt!",
+        "polite": "grillen Sie!"
+      },
+      "government": [
+        {
+          "pattern": "etw. grillen (Akkusativ)",
+          "example": "Wir grillen Würstchen und Gemüse."
+        }
+      ]
+    },
+    "memory_trick": "grillen is almost the same word as English “grill”: the g is hard, as in “go”.",
+    "common_pairings": [
+      {
+        "phrase": "Wir grillen im Park.",
+        "translation": "We barbecue in the park."
+      },
+      {
+        "phrase": "Würstchen grillen",
+        "translation": "to grill sausages"
+      },
+      {
+        "phrase": "Gemüse grillen",
+        "translation": "to grill vegetables"
+      },
+      {
+        "phrase": "zum Grillen einladen",
+        "translation": "to invite someone to a barbecue"
+      }
+    ],
+    "ipa": "ˈɡʁɪlən",
+    "usage_note": "grillen is regular: ich grillte, ich habe gegrillt. The thing on the grill is in the accusative: Ich grille Fisch. The noun is die Grillparty or das Grillen.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "der Grill",
+        "note": "barbecue, grill"
+      },
+      {
+        "type": "word_family",
+        "lemma": "die Grillparty",
+        "note": "barbecue party"
+      },
+      {
+        "type": "related",
+        "lemma": "braten",
+        "note": "to fry, to roast"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/grillen"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/grillen"
+      }
+    ],
+    "content_key": "a1-batch-5-2026-12-28"
+  },
+  {
+    "entryId": "2adbc925-15a7-427d-b9b0-9605db4943c7",
+    "lemma": "kaufen",
+    "level": "A1",
+    "where_you_see": "At the shop and online: Ich kaufe ein Brot., Was möchtest du kaufen?, jdm ein Geschenk kaufen.",
+    "verb_forms": {
+      "participle": "gekauft",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "kaufe",
+        "du": "kaufst",
+        "er/sie/es": "kauft",
+        "wir": "kaufen",
+        "ihr": "kauft",
+        "sie/Sie": "kaufen"
+      },
+      "simple_past": {
+        "ich": "kaufte",
+        "du": "kauftest",
+        "er/sie/es": "kaufte",
+        "wir": "kauften",
+        "ihr": "kauftet",
+        "sie/Sie": "kauften"
+      },
+      "present_perfect": {
+        "ich": "habe gekauft",
+        "du": "hast gekauft",
+        "er/sie/es": "hat gekauft",
+        "wir": "haben gekauft",
+        "ihr": "habt gekauft",
+        "sie/Sie": "haben gekauft"
+      },
+      "imperative": {
+        "singular": "kauf! / kaufe!",
+        "plural": "kauft!",
+        "polite": "kaufen Sie!"
+      },
+      "government": [
+        {
+          "pattern": "etw. kaufen (Akkusativ)",
+          "example": "Ich kaufe ein Brot."
+        },
+        {
+          "pattern": "jdm etw. kaufen (Dativ + Akkusativ)",
+          "example": "Ich kaufe dir ein Eis."
+        }
+      ]
+    },
+    "memory_trick": "kaufen is the verb of der Kauf (purchase). Think of “to buy” → kaufen; verkaufen is to sell.",
+    "common_pairings": [
+      {
+        "phrase": "ein Brot kaufen",
+        "translation": "to buy a loaf of bread"
+      },
+      {
+        "phrase": "Ich möchte ... kaufen.",
+        "translation": "I would like to buy ..."
+      },
+      {
+        "phrase": "jdm ein Geschenk kaufen",
+        "translation": "to buy someone a gift"
+      },
+      {
+        "phrase": "einkaufen gehen",
+        "translation": "to go shopping"
+      }
+    ],
+    "ipa": "ˈkaʊ̯fn̩",
+    "usage_note": "kaufen is regular: ich kaufte, ich habe gekauft. The thing bought is in the accusative. kaufen = to buy one thing; einkaufen = to go shopping in general.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "der Kauf",
+        "note": "purchase"
+      },
+      {
+        "type": "word_family",
+        "lemma": "verkaufen",
+        "note": "to sell"
+      },
+      {
+        "type": "related",
+        "lemma": "der Einkauf",
+        "note": "shopping"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/kaufen"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/kaufen"
+      }
+    ],
+    "content_key": "a1-batch-5-2026-12-28"
+  },
+  {
+    "entryId": "cf96d612-0016-48cf-9f47-c487d605662c",
+    "lemma": "möchten",
+    "level": "A1",
+    "where_you_see": "In polite requests at the shop, in a restaurant and at home: Ich möchte einen Kaffee, bitte., Was möchtest du trinken?, Ich möchte gern ...",
+    "verb_forms": {
+      "participle": "gewollt",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "möchte",
+        "du": "möchtest",
+        "er/sie/es": "möchte",
+        "wir": "möchten",
+        "ihr": "möchtet",
+        "sie/Sie": "möchten"
+      },
+      "simple_past": {
+        "ich": "wollte",
+        "du": "wolltest",
+        "er/sie/es": "wollte",
+        "wir": "wollten",
+        "ihr": "wolltet",
+        "sie/Sie": "wollten"
+      },
+      "present_perfect": {
+        "ich": "habe gewollt",
+        "du": "hast gewollt",
+        "er/sie/es": "hat gewollt",
+        "wir": "haben gewollt",
+        "ihr": "habt gewollt",
+        "sie/Sie": "haben gewollt"
+      },
+      "government": [
+        {
+          "pattern": "etw. möchten (Akkusativ)",
+          "example": "Ich möchte einen Kaffee, bitte."
+        },
+        {
+          "pattern": "Infinitiv ohne zu",
+          "example": "Ich möchte nach Hause gehen."
+        }
+      ]
+    },
+    "memory_trick": "möchten is the polite cousin of mögen: mögen = to like, möchte = would like. Use möchte for polite wishes: Ich möchte einen Kaffee, bitte.",
+    "common_pairings": [
+      {
+        "phrase": "Ich möchte ..., bitte.",
+        "translation": "I would like ..., please."
+      },
+      {
+        "phrase": "Was möchtest du trinken?",
+        "translation": "What would you like to drink?"
+      },
+      {
+        "phrase": "Ich möchte gern ...",
+        "translation": "I would like ..."
+      },
+      {
+        "phrase": "Möchtest du mitkommen?",
+        "translation": "Would you like to come along?"
+      }
+    ],
+    "ipa": "ˈmœçtn̩",
+    "usage_note": "möchten is the polite Konjunktiv II form of mögen. It has no simple past of its own: use wollte (ich wollte). The Perfekt uses the participle gewollt: Ich habe ein Eis gewollt. There is no imperative. In the present it works like a modal verb: Ich möchte schwimmen gehen (no zu).",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "mögen",
+        "note": "to like"
+      },
+      {
+        "type": "word_family",
+        "lemma": "wollen",
+        "note": "to want"
+      },
+      {
+        "type": "confusable",
+        "lemma": "mögen vs. möchten",
+        "note": "to like vs. would like (more polite)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/möchten"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/möchten"
+      }
+    ],
+    "content_key": "a1-batch-5-2026-12-28"
+  },
+  {
+    "entryId": "fdbac6fc-8b80-4353-b9c2-11dcb3f01063",
+    "lemma": "nehmen",
+    "level": "A1",
+    "where_you_see": "When ordering food, choosing something or using transport: Ich nehme die Suppe., Was nimmst du?, den Bus nehmen.",
+    "verb_forms": {
+      "participle": "genommen",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "nehme",
+        "du": "nimmst",
+        "er/sie/es": "nimmt",
+        "wir": "nehmen",
+        "ihr": "nehmt",
+        "sie/Sie": "nehmen"
+      },
+      "simple_past": {
+        "ich": "nahm",
+        "du": "nahmst",
+        "er/sie/es": "nahm",
+        "wir": "nahmen",
+        "ihr": "nahmt",
+        "sie/Sie": "nahmen"
+      },
+      "present_perfect": {
+        "ich": "habe genommen",
+        "du": "hast genommen",
+        "er/sie/es": "hat genommen",
+        "wir": "haben genommen",
+        "ihr": "habt genommen",
+        "sie/Sie": "haben genommen"
+      },
+      "imperative": {
+        "singular": "nimm!",
+        "plural": "nehmt!",
+        "polite": "nehmen Sie!"
+      },
+      "government": [
+        {
+          "pattern": "etw. nehmen (Akkusativ)",
+          "example": "Ich nehme die Suppe."
+        },
+        {
+          "pattern": "sich (Dativ) etw. nehmen",
+          "example": "Ich nehme mir Zeit für das Frühstück."
+        }
+      ]
+    },
+    "memory_trick": "nehmen is strong, like sprechen: du nimmst, er nimmt. Learn du nimmst and er nimmt as a pair.",
+    "common_pairings": [
+      {
+        "phrase": "Ich nehme die Suppe.",
+        "translation": "I'll have the soup."
+      },
+      {
+        "phrase": "den Bus nehmen",
+        "translation": "to take the bus"
+      },
+      {
+        "phrase": "sich Zeit nehmen",
+        "translation": "to take time"
+      },
+      {
+        "phrase": "Platz nehmen",
+        "translation": "to take a seat"
+      }
+    ],
+    "ipa": "ˈneːmən",
+    "usage_note": "nehmen is strong: du nimmst, er nimmt, simple past nahm, Perfekt hat genommen. In a restaurant Ich nehme ... is a common way to order. Nehmen Sie Platz! means Please sit down.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "geben",
+        "note": "to give"
+      },
+      {
+        "type": "word_family",
+        "lemma": "die Einnahme",
+        "note": "intake (medicine)"
+      },
+      {
+        "type": "confusable",
+        "lemma": "bringen",
+        "note": "to bring (not to take)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/nehmen"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/nehmen"
+      }
+    ],
+    "content_key": "a1-batch-5-2026-12-28"
+  },
+  {
+    "entryId": "db4a7e9f-ab9b-4fc1-b7b6-6263128406f3",
+    "lemma": "probieren",
+    "level": "A1",
+    "where_you_see": "When tasting food or trying something new: Kann ich das mal probieren?, ein Gericht probieren, es mal probieren.",
+    "verb_forms": {
+      "participle": "probiert",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "probiere",
+        "du": "probierst",
+        "er/sie/es": "probiert",
+        "wir": "probieren",
+        "ihr": "probiert",
+        "sie/Sie": "probieren"
+      },
+      "simple_past": {
+        "ich": "probierte",
+        "du": "probiertest",
+        "er/sie/es": "probierte",
+        "wir": "probierten",
+        "ihr": "probiertet",
+        "sie/Sie": "probierten"
+      },
+      "present_perfect": {
+        "ich": "habe probiert",
+        "du": "hast probiert",
+        "er/sie/es": "hat probiert",
+        "wir": "haben probiert",
+        "ihr": "habt probiert",
+        "sie/Sie": "haben probiert"
+      },
+      "imperative": {
+        "singular": "probier! / probiere!",
+        "plural": "probiert!",
+        "polite": "probieren Sie!"
+      },
+      "government": [
+        {
+          "pattern": "etw. probieren (Akkusativ)",
+          "example": "Kann ich das mal probieren?"
+        }
+      ]
+    },
+    "memory_trick": "probieren looks like English “probe” or “try out”: probiere = try it! It belongs to die Probe (test, sample).",
+    "common_pairings": [
+      {
+        "phrase": "Kann ich das mal probieren?",
+        "translation": "Can I try that?"
+      },
+      {
+        "phrase": "ein Gericht probieren",
+        "translation": "to try a dish"
+      },
+      {
+        "phrase": "ein Kleidungsstück probieren",
+        "translation": "to try on a piece of clothing"
+      },
+      {
+        "phrase": "es mal probieren",
+        "translation": "to give it a try"
+      }
+    ],
+    "ipa": "pʁoˈbiːʁən",
+    "usage_note": "probieren is regular: ich probierte, ich habe probiert. The thing you try is in the accusative: Ich probiere den Kuchen. For food, probieren and kosten are close in meaning.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "die Probe",
+        "note": "test, sample"
+      },
+      {
+        "type": "related",
+        "lemma": "versuchen",
+        "note": "to try"
+      },
+      {
+        "type": "related",
+        "lemma": "schmecken",
+        "note": "to taste"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/probieren"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/probieren"
+      }
+    ],
+    "content_key": "a1-batch-5-2026-12-28"
+  },
+  {
+    "entryId": "72118722-a021-4af2-8af6-65c853d054af",
+    "lemma": "schmecken",
+    "level": "A1",
+    "where_you_see": "At the table and in a restaurant: Wie schmeckt das?, Das schmeckt gut., Es schmeckt mir nicht., nach etwas schmecken.",
+    "verb_forms": {
+      "participle": "geschmeckt",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "schmecke",
+        "du": "schmeckst",
+        "er/sie/es": "schmeckt",
+        "wir": "schmecken",
+        "ihr": "schmeckt",
+        "sie/Sie": "schmecken"
+      },
+      "simple_past": {
+        "ich": "schmeckte",
+        "du": "schmecktest",
+        "er/sie/es": "schmeckte",
+        "wir": "schmeckten",
+        "ihr": "schmecktet",
+        "sie/Sie": "schmeckten"
+      },
+      "present_perfect": {
+        "ich": "habe geschmeckt",
+        "du": "hast geschmeckt",
+        "er/sie/es": "hat geschmeckt",
+        "wir": "haben geschmeckt",
+        "ihr": "habt geschmeckt",
+        "sie/Sie": "haben geschmeckt"
+      },
+      "government": [
+        {
+          "pattern": "jdm schmecken (Dativ)",
+          "example": "Das Essen schmeckt mir gut."
+        },
+        {
+          "pattern": "nach + Dativ schmecken",
+          "example": "Es schmeckt nach Vanille."
+        }
+      ]
+    },
+    "memory_trick": "schmecken is about taste; think of “smacking your lips” when food is good. It belongs to der Geschmack (taste).",
+    "common_pairings": [
+      {
+        "phrase": "Wie schmeckt das?",
+        "translation": "How does that taste?"
+      },
+      {
+        "phrase": "Das schmeckt gut.",
+        "translation": "That tastes good."
+      },
+      {
+        "phrase": "Es schmeckt mir nicht.",
+        "translation": "I don't like the taste of it."
+      },
+      {
+        "phrase": "nach etwas schmecken",
+        "translation": "to taste of something"
+      }
+    ],
+    "ipa": "ˈʃmɛkn̩",
+    "usage_note": "When you say that you like a food, the person is in the dative: Das Essen schmeckt mir (not mich). schmecken is regular: ich schmeckte, es hat geschmeckt. For “to try” a food use probieren.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "der Geschmack",
+        "note": "taste"
+      },
+      {
+        "type": "related",
+        "lemma": "probieren",
+        "note": "to try, to taste"
+      },
+      {
+        "type": "related",
+        "lemma": "lecker",
+        "note": "tasty"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/schmecken"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/schmecken"
+      }
+    ],
+    "content_key": "a1-batch-5-2026-12-28"
+  },
+  {
+    "entryId": "b6ff8e1b-af43-4a87-8bfb-dc10941ea009",
+    "lemma": "Abendessen",
+    "level": "A1",
+    "where_you_see": "At home and in restaurants: Was gibt es zum Abendessen?, vor dem Abendessen, zu Abend essen.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "die Abendessen",
+      "cases": {
+        "nominative": "das Abendessen",
+        "accusative": "das Abendessen",
+        "dative": "dem Abendessen",
+        "genitive": "des Abendessens"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "Abend",
+        "meaning": "evening"
+      },
+      {
+        "part": "Essen",
+        "meaning": "meal, food"
+      }
+    ],
+    "memory_trick": "Abend (evening) + Essen (meal) = evening meal, dinner.",
+    "common_pairings": [
+      {
+        "phrase": "Was gibt es zum Abendessen?",
+        "translation": "What is for dinner?"
+      },
+      {
+        "phrase": "zu Abend essen",
+        "translation": "to have dinner"
+      },
+      {
+        "phrase": "ein warmes Abendessen",
+        "translation": "a warm dinner"
+      },
+      {
+        "phrase": "nach dem Abendessen",
+        "translation": "after dinner"
+      }
+    ],
+    "ipa": "ˈaːbn̩tˌɛsn̩",
+    "usage_note": "das Abendessen is neuter. The phrase is zu Abend essen (to have dinner). The plural is die Abendessen: die Abendessen in dieser Woche.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "das Mittagessen",
+        "note": "lunch"
+      },
+      {
+        "type": "word_family",
+        "lemma": "das Frühstück",
+        "note": "breakfast"
+      },
+      {
+        "type": "related",
+        "lemma": "zu Abend essen",
+        "note": "to have dinner"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Abendessen"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Abendessen"
+      }
+    ],
+    "content_key": "a1-batch-5-2026-12-28"
+  },
+  {
+    "entryId": "4c5e28a2-4d5f-4e0c-9cdd-3c7d129060ce",
+    "lemma": "Apfelsaft",
+    "level": "A1",
+    "where_you_see": "At the shop, café and restaurant: ein Glas Apfelsaft, Apfelsaft bestellen, Apfelsaft mit Wasser.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Apfelsäfte",
+      "cases": {
+        "nominative": "der Apfelsaft",
+        "accusative": "den Apfelsaft",
+        "dative": "dem Apfelsaft",
+        "genitive": "des Apfelsafts"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "Apfel",
+        "meaning": "apple"
+      },
+      {
+        "part": "-s-",
+        "meaning": "linking sound between the two parts"
+      },
+      {
+        "part": "Saft",
+        "meaning": "juice"
+      }
+    ],
+    "memory_trick": "Apfel (apple) + s + Saft (juice) = apple juice. The -s- is only a link between the words.",
+    "common_pairings": [
+      {
+        "phrase": "ein Glas Apfelsaft",
+        "translation": "a glass of apple juice"
+      },
+      {
+        "phrase": "Apfelsaft mit Wasser",
+        "translation": "apple juice with water (a spritzer)"
+      },
+      {
+        "phrase": "einen Apfelsaft bestellen",
+        "translation": "to order an apple juice"
+      },
+      {
+        "phrase": "Apfelsaftschorle",
+        "translation": "apple juice spritzer"
+      }
+    ],
+    "ipa": "ˈapfl̩sˌzaft",
+    "usage_note": "der Apfelsaft is masculine. The plural die Apfelsäfte takes an umlaut. Mixed with sparkling water it is called Apfelschorle (or Apfelsaftschorle).",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "der Saft",
+        "note": "juice"
+      },
+      {
+        "type": "word_family",
+        "lemma": "der Apfel",
+        "note": "apple"
+      },
+      {
+        "type": "related",
+        "lemma": "die Apfelschorle",
+        "note": "apple juice spritzer"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Apfelsaft"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Apfelsaft"
+      }
+    ],
+    "content_key": "a1-batch-5-2026-12-28"
+  },
+  {
+    "entryId": "a0a1cb24-5f14-437f-b404-64afd0fbf9c2",
+    "lemma": "Bäckerei",
+    "level": "A1",
+    "where_you_see": "In town: Ich gehe zur Bäckerei., frisches Brot aus der Bäckerei, beim Bäcker.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Bäckereien",
+      "cases": {
+        "nominative": "die Bäckerei",
+        "accusative": "die Bäckerei",
+        "dative": "der Bäckerei",
+        "genitive": "der Bäckerei"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "Bäcker",
+        "meaning": "baker"
+      },
+      {
+        "part": "-ei",
+        "meaning": "place or shop"
+      }
+    ],
+    "memory_trick": "Bäcker (baker) + -ei (place) = bakery. The same -ei appears in Metzgerei and Bücherei.",
+    "common_pairings": [
+      {
+        "phrase": "zur Bäckerei gehen",
+        "translation": "to go to the bakery"
+      },
+      {
+        "phrase": "in der Bäckerei",
+        "translation": "at the bakery"
+      },
+      {
+        "phrase": "frische Brötchen aus der Bäckerei",
+        "translation": "fresh rolls from the bakery"
+      },
+      {
+        "phrase": "die Bäckerei öffnet um 7 Uhr",
+        "translation": "the bakery opens at 7 o'clock"
+      }
+    ],
+    "ipa": "bɛkəˈʁaɪ̯",
+    "usage_note": "die Bäckerei is feminine. -ei names a place: die Metzgerei (butcher's shop), die Bücherei (library). People often say beim Bäcker (at the baker's) instead.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "der Bäcker",
+        "note": "baker"
+      },
+      {
+        "type": "word_family",
+        "lemma": "backen",
+        "note": "to bake"
+      },
+      {
+        "type": "related",
+        "lemma": "das Brot",
+        "note": "bread"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Bäckerei"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Bäckerei"
+      }
+    ],
+    "content_key": "a1-batch-5-2026-12-28"
+  },
+  {
+    "entryId": "d35174f9-0000-4190-858b-7c9efb4bb9f7",
+    "lemma": "Brot",
+    "level": "A1",
+    "where_you_see": "At meals and in the shop: ein Brot kaufen, Brot backen, eine Scheibe Brot, Brot und Butter.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "die Brote",
+      "cases": {
+        "nominative": "das Brot",
+        "accusative": "das Brot",
+        "dative": "dem Brot",
+        "genitive": "des Brotes"
+      }
+    },
+    "memory_trick": "Brot and English “bread” are cousins: both come from the same old Germanic word. Note the regular plural die Brote.",
+    "common_pairings": [
+      {
+        "phrase": "ein Brot backen",
+        "translation": "to bake a loaf of bread"
+      },
+      {
+        "phrase": "eine Scheibe Brot",
+        "translation": "a slice of bread"
+      },
+      {
+        "phrase": "belegtes Brot",
+        "translation": "bread with a topping"
+      },
+      {
+        "phrase": "Brot und Butter",
+        "translation": "bread and butter"
+      }
+    ],
+    "ipa": "bʁoːt",
+    "usage_note": "das Brot is neuter and usually means bread in general (no plural). The plural die Brote means loaves: Ich kaufe zwei Brote. A slice is eine Scheibe Brot.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "das Brötchen",
+        "note": "bread roll"
+      },
+      {
+        "type": "word_family",
+        "lemma": "das Vollkornbrot",
+        "note": "wholemeal bread"
+      },
+      {
+        "type": "related",
+        "lemma": "backen",
+        "note": "to bake"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Brot"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Brot"
+      }
+    ],
+    "content_key": "a1-batch-5-2026-12-28"
+  },
+  {
+    "entryId": "ad776e9c-f1fc-43c5-bacb-2433eece8124",
+    "lemma": "Brötchen",
+    "level": "A1",
+    "where_you_see": "At the bakery and for breakfast: Brötchen holen, frische Brötchen, ein Brötchen mit Käse.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "die Brötchen",
+      "cases": {
+        "nominative": "das Brötchen",
+        "accusative": "das Brötchen",
+        "dative": "dem Brötchen",
+        "genitive": "des Brötchens"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "Brot",
+        "meaning": "bread"
+      },
+      {
+        "part": "-chen",
+        "meaning": "small: makes the word a diminutive"
+      }
+    ],
+    "memory_trick": "Brot + -chen (small) = a small bread, a bread roll. All -chen words are neuter: das Brötchen.",
+    "common_pairings": [
+      {
+        "phrase": "Brötchen holen",
+        "translation": "to go and get rolls"
+      },
+      {
+        "phrase": "frische Brötchen",
+        "translation": "fresh rolls"
+      },
+      {
+        "phrase": "ein Brötchen mit Käse",
+        "translation": "a roll with cheese"
+      },
+      {
+        "phrase": "Brötchen backen",
+        "translation": "to bake rolls"
+      }
+    ],
+    "ipa": "ˈbʁøːtçən",
+    "usage_note": "das Brötchen is the usual word in northern and central Germany. In Austria people say die Semmel, in Switzerland das Brötli. The plural is die Brötchen, the same as the singular.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "das Brot",
+        "note": "bread"
+      },
+      {
+        "type": "word_family",
+        "lemma": "backen",
+        "note": "to bake"
+      },
+      {
+        "type": "related",
+        "lemma": "die Bäckerei",
+        "note": "bakery"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Brötchen"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Brötchen"
+      }
+    ],
+    "content_key": "a1-batch-5-2026-12-28"
+  },
+  {
+    "entryId": "cb14c128-b512-447c-aa5c-7d5356384e5c",
+    "lemma": "Butter",
+    "level": "A1",
+    "where_you_see": "At breakfast and in the kitchen: Butter und Marmelade, Butter aufs Brot, ein Stück Butter, in der Pfanne.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "meist Singular",
+      "cases": {
+        "nominative": "die Butter",
+        "accusative": "die Butter",
+        "dative": "der Butter",
+        "genitive": "der Butter"
+      },
+      "note": "The plural die Butter is rare and means kinds of butter."
+    },
+    "memory_trick": "Butter is the same word as English “butter”. Only the gender is different: die Butter, not “der”.",
+    "common_pairings": [
+      {
+        "phrase": "Butter aufs Brot",
+        "translation": "butter on bread"
+      },
+      {
+        "phrase": "ein Stück Butter",
+        "translation": "a piece of butter"
+      },
+      {
+        "phrase": "in Butter braten",
+        "translation": "to fry in butter"
+      },
+      {
+        "phrase": "Butter und Marmelade",
+        "translation": "butter and jam"
+      }
+    ],
+    "ipa": "ˈbʊtɐ",
+    "usage_note": "die Butter is feminine. It is usually used only in the singular. Say Butter aufs Brot for butter on bread. Store it in the fridge: im Kühlschrank.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "das Brot",
+        "note": "bread"
+      },
+      {
+        "type": "related",
+        "lemma": "die Margarine",
+        "note": "margarine"
+      },
+      {
+        "type": "word_family",
+        "lemma": "butterweich",
+        "note": "soft as butter"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Butter"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Butter"
+      }
+    ],
+    "content_key": "a1-batch-5-2026-12-28"
+  },
+  {
+    "entryId": "e1160f50-1194-4d31-bb3f-bdff9c6ed83d",
+    "lemma": "Ei",
+    "level": "A1",
+    "where_you_see": "At breakfast and in the kitchen: ein gekochtes Ei, ein Ei zum Frühstück, Eier kaufen, Spiegelei.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "die Eier",
+      "cases": {
+        "nominative": "das Ei",
+        "accusative": "das Ei",
+        "dative": "dem Ei",
+        "genitive": "des Eies"
+      }
+    },
+    "memory_trick": "Ei is short and round like an egg. Remember the plural Eier and do not mix it up with das Eis (ice cream).",
+    "common_pairings": [
+      {
+        "phrase": "ein gekochtes Ei",
+        "translation": "a boiled egg"
+      },
+      {
+        "phrase": "ein Ei zum Frühstück",
+        "translation": "an egg for breakfast"
+      },
+      {
+        "phrase": "Spiegelei",
+        "translation": "fried egg"
+      },
+      {
+        "phrase": "Eier kaufen",
+        "translation": "to buy eggs"
+      }
+    ],
+    "ipa": "aɪ̯",
+    "usage_note": "das Ei is neuter, plural die Eier, genitive des Eies. Do not confuse Ei (egg) with Eis (ice cream, ice): das Eis. A fried egg is das Spiegelei, a boiled egg is das gekochte Ei.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "das Spiegelei",
+        "note": "fried egg"
+      },
+      {
+        "type": "word_family",
+        "lemma": "das Eigelb",
+        "note": "egg yolk"
+      },
+      {
+        "type": "confusable",
+        "lemma": "das Eis",
+        "note": "ice cream, ice"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Ei"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Ei"
+      }
+    ],
+    "content_key": "a1-batch-5-2026-12-28"
+  },
+  {
+    "entryId": "c74a0621-6e8a-420d-9887-c4b554e3e9c9",
+    "lemma": "Fisch",
+    "level": "A1",
+    "where_you_see": "On the menu, in the shop and at the market: Fisch essen, frischer Fisch, Fisch mit Kartoffeln.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Fische",
+      "cases": {
+        "nominative": "der Fisch",
+        "accusative": "den Fisch",
+        "dative": "dem Fisch",
+        "genitive": "des Fisches"
+      }
+    },
+    "memory_trick": "Fisch and English “fish” are cousins: both start with f- and end with -sh. Just say Fisch with a German i.",
+    "common_pairings": [
+      {
+        "phrase": "Fisch essen",
+        "translation": "to eat fish"
+      },
+      {
+        "phrase": "frischer Fisch",
+        "translation": "fresh fish"
+      },
+      {
+        "phrase": "Fisch mit Kartoffeln",
+        "translation": "fish with potatoes"
+      },
+      {
+        "phrase": "freitags gibt es Fisch",
+        "translation": "there is fish on Fridays"
+      }
+    ],
+    "ipa": "fɪʃ",
+    "usage_note": "der Fisch is masculine, plural die Fische. It means both the live fish and the food. On a menu a fish dish is der Fisch or das Fischgericht.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "das Fischgericht",
+        "note": "fish dish"
+      },
+      {
+        "type": "word_family",
+        "lemma": "das Fischstäbchen",
+        "note": "fish finger"
+      },
+      {
+        "type": "related",
+        "lemma": "das Fleisch",
+        "note": "meat"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Fisch"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Fisch"
+      }
+    ],
+    "content_key": "a1-batch-5-2026-12-28"
+  },
+  {
+    "entryId": "53af2e92-bdaf-4e2c-a24c-e38a6cad7ebd",
+    "lemma": "Fleisch",
+    "level": "A1",
+    "where_you_see": "On the menu and in the shop: Fleisch essen, Fleisch mit Gemüse, ein Stück Fleisch, kein Fleisch essen.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "die Fleische",
+      "cases": {
+        "nominative": "das Fleisch",
+        "accusative": "das Fleisch",
+        "dative": "dem Fleisch",
+        "genitive": "des Fleisches"
+      },
+      "note": "The plural die Fleische is rare; Fleisch is usually singular."
+    },
+    "memory_trick": "Fleisch sounds like English “fresh” — but it means meat. Remember: Fleisch is the food on your plate, frisch means fresh.",
+    "common_pairings": [
+      {
+        "phrase": "Fleisch essen",
+        "translation": "to eat meat"
+      },
+      {
+        "phrase": "ein Stück Fleisch",
+        "translation": "a piece of meat"
+      },
+      {
+        "phrase": "Fleisch mit Gemüse",
+        "translation": "meat with vegetables"
+      },
+      {
+        "phrase": "mageres Fleisch",
+        "translation": "lean meat"
+      }
+    ],
+    "ipa": "flaɪ̯ʃ",
+    "usage_note": "das Fleisch is neuter and is usually used only in the singular. The plural die Fleische exists but is rare. A person who sells meat is der Fleischer or die Metzgerei.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "der Fleischer",
+        "note": "butcher"
+      },
+      {
+        "type": "related",
+        "lemma": "das Hähnchen",
+        "note": "chicken"
+      },
+      {
+        "type": "related",
+        "lemma": "der Fisch",
+        "note": "fish"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Fleisch"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Fleisch"
+      }
+    ],
+    "content_key": "a1-batch-5-2026-12-28"
+  },
+  {
+    "entryId": "8fcbbe35-b2e1-4d1f-80ad-23b263d9b642",
+    "lemma": "Frühstück",
+    "level": "A1",
+    "where_you_see": "In the morning and in hotel descriptions: zum Frühstück, ein deutsches Frühstück, beim Frühstück.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "die Frühstücke",
+      "cases": {
+        "nominative": "das Frühstück",
+        "accusative": "das Frühstück",
+        "dative": "dem Frühstück",
+        "genitive": "des Frühstücks"
+      },
+      "note": "The plural die Frühstücke is rare."
+    },
+    "breakdown": [
+      {
+        "part": "früh",
+        "meaning": "early"
+      },
+      {
+        "part": "Stück",
+        "meaning": "piece"
+      },
+      {
+        "part": "Origin",
+        "meaning": "the first piece of bread in the morning"
+      }
+    ],
+    "memory_trick": "früh (early) + Stück (piece) = the early piece of bread, the first meal of the day.",
+    "common_pairings": [
+      {
+        "phrase": "zum Frühstück",
+        "translation": "for breakfast"
+      },
+      {
+        "phrase": "ein Frühstück machen",
+        "translation": "to make breakfast"
+      },
+      {
+        "phrase": "beim Frühstück",
+        "translation": "at breakfast"
+      },
+      {
+        "phrase": "Frühstück mit Brötchen",
+        "translation": "breakfast with rolls"
+      }
+    ],
+    "ipa": "ˈfʁyːʃtʏk",
+    "usage_note": "das Frühstück is neuter. Say zum Frühstück for at or for breakfast. The verb is frühstücken: Ich frühstücke um 7 Uhr.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "frühstücken",
+        "note": "to have breakfast"
+      },
+      {
+        "type": "word_family",
+        "lemma": "das Mittagessen",
+        "note": "lunch"
+      },
+      {
+        "type": "word_family",
+        "lemma": "das Abendessen",
+        "note": "dinner"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Frühstück"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Frühstück"
+      }
+    ],
+    "content_key": "a1-batch-5-2026-12-28"
+  },
+  {
+    "entryId": "6926dcdd-94e0-4410-92a0-9687b33a4a90",
+    "lemma": "Gemüse",
+    "level": "A1",
+    "where_you_see": "When cooking and shopping: frisches Gemüse, Gemüse kochen, viel Obst und Gemüse essen.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "die Gemüse",
+      "cases": {
+        "nominative": "das Gemüse",
+        "accusative": "das Gemüse",
+        "dative": "dem Gemüse",
+        "genitive": "des Gemüses"
+      },
+      "note": "The plural die Gemüse is rare; Gemüse is usually singular."
+    },
+    "memory_trick": "Gemüse is a collective word: think of a bowl full of vegetables. It is neuter: das Gemüse.",
+    "common_pairings": [
+      {
+        "phrase": "frisches Gemüse",
+        "translation": "fresh vegetables"
+      },
+      {
+        "phrase": "Gemüse kochen",
+        "translation": "to cook vegetables"
+      },
+      {
+        "phrase": "viel Obst und Gemüse",
+        "translation": "a lot of fruit and vegetables"
+      },
+      {
+        "phrase": "Gemüse aus dem Ofen",
+        "translation": "oven-roasted vegetables"
+      }
+    ],
+    "ipa": "ɡəˈmyːzə",
+    "usage_note": "das Gemüse is neuter and usually has no plural. It is a collective word for all vegetables. The opposite group is das Obst (fruit).",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "das Obst",
+        "note": "fruit"
+      },
+      {
+        "type": "word_family",
+        "lemma": "die Gemüsesuppe",
+        "note": "vegetable soup"
+      },
+      {
+        "type": "related",
+        "lemma": "der Salat",
+        "note": "salad, lettuce"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Gemüse"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Gemüse"
+      }
+    ],
+    "content_key": "a1-batch-5-2026-12-28"
+  },
+  {
+    "entryId": "01595e62-42ba-4804-aec1-22b318fc295f",
+    "lemma": "Kartoffel",
+    "level": "A1",
+    "where_you_see": "At meals and in the shop: Kartoffeln kochen, Kartoffelsalat, Bratkartoffeln, Kartoffeln schälen.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Kartoffeln",
+      "cases": {
+        "nominative": "die Kartoffel",
+        "accusative": "die Kartoffel",
+        "dative": "der Kartoffel",
+        "genitive": "der Kartoffel"
+      }
+    },
+    "memory_trick": "Kartoffel came into German from Italian tartufolo (truffle): the potato was compared to a truffle. Remember the plural -n: die Kartoffeln.",
+    "common_pairings": [
+      {
+        "phrase": "Kartoffeln kochen",
+        "translation": "to boil potatoes"
+      },
+      {
+        "phrase": "Kartoffelsalat",
+        "translation": "potato salad"
+      },
+      {
+        "phrase": "Bratkartoffeln",
+        "translation": "fried potatoes"
+      },
+      {
+        "phrase": "Kartoffeln schälen",
+        "translation": "to peel potatoes"
+      }
+    ],
+    "ipa": "kaʁˈtɔfl̩",
+    "usage_note": "die Kartoffel is feminine and takes -n in the plural: die Kartoffeln. In Austria and southern Germany people also say der Erdapfel.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "die Kartoffelsuppe",
+        "note": "potato soup"
+      },
+      {
+        "type": "word_family",
+        "lemma": "der Kartoffelsalat",
+        "note": "potato salad"
+      },
+      {
+        "type": "related",
+        "lemma": "das Gemüse",
+        "note": "vegetables"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Kartoffel"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Kartoffel"
+      }
+    ],
+    "content_key": "a1-batch-5-2026-12-28"
+  },
+  {
+    "entryId": "728ca2fb-2df1-4172-a20d-851a1d5681c3",
+    "lemma": "Käse",
+    "level": "A1",
+    "where_you_see": "At breakfast, in the shop and on a cheese platter: Käse essen, ein Stück Käse, Käse aufs Brot, Käse und Wurst.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Käse",
+      "cases": {
+        "nominative": "der Käse",
+        "accusative": "den Käse",
+        "dative": "dem Käse",
+        "genitive": "des Käses"
+      },
+      "note": "The plural die Käse is used for kinds of cheese."
+    },
+    "memory_trick": "Käse and English “cheese” come from the same Latin word caseus. Both start with a k/cheese sound.",
+    "common_pairings": [
+      {
+        "phrase": "ein Stück Käse",
+        "translation": "a piece of cheese"
+      },
+      {
+        "phrase": "Käse aufs Brot",
+        "translation": "cheese on bread"
+      },
+      {
+        "phrase": "Käse und Wurst",
+        "translation": "cheese and sausage"
+      },
+      {
+        "phrase": "Käse schneiden",
+        "translation": "to cut cheese"
+      }
+    ],
+    "ipa": "ˈkɛːzə",
+    "usage_note": "der Käse is masculine. The plural die Käse is used for kinds: zwei Käse, bitte = two kinds of cheese, please. The word comes from Latin caseus, like English cheese.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "die Käsesorte",
+        "note": "kind of cheese"
+      },
+      {
+        "type": "related",
+        "lemma": "die Wurst",
+        "note": "sausage"
+      },
+      {
+        "type": "related",
+        "lemma": "die Butter",
+        "note": "butter"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Käse"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Käse"
+      }
+    ],
+    "content_key": "a1-batch-5-2026-12-28"
+  },
+  {
+    "entryId": "72b6f177-6b07-4ed7-a514-3b18b781ecf6",
+    "lemma": "Kuchen",
+    "level": "A1",
+    "where_you_see": "At birthdays and in the café: ein Stück Kuchen, Kuchen backen, zum Kuchen einladen, Kuchen mit Sahne.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Kuchen",
+      "cases": {
+        "nominative": "der Kuchen",
+        "accusative": "den Kuchen",
+        "dative": "dem Kuchen",
+        "genitive": "des Kuchens"
+      }
+    },
+    "memory_trick": "Kuchen and English “cake” are cousins: both come from the same old Germanic word for something cooked.",
+    "common_pairings": [
+      {
+        "phrase": "ein Stück Kuchen",
+        "translation": "a piece of cake"
+      },
+      {
+        "phrase": "Kuchen backen",
+        "translation": "to bake a cake"
+      },
+      {
+        "phrase": "zum Kuchen einladen",
+        "translation": "to invite someone for cake"
+      },
+      {
+        "phrase": "Kuchen mit Sahne",
+        "translation": "cake with cream"
+      }
+    ],
+    "ipa": "ˈkuːxn̩",
+    "usage_note": "der Kuchen is masculine, plural die Kuchen. It is a baked sweet cake, often baked on a tray. Small sweet biscuits are die Kekse or die Plätzchen.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "backen",
+        "note": "to bake"
+      },
+      {
+        "type": "related",
+        "lemma": "der Keks",
+        "note": "biscuit, cookie"
+      },
+      {
+        "type": "related",
+        "lemma": "die Sahne",
+        "note": "cream"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Kuchen"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Kuchen"
+      }
+    ],
+    "content_key": "a1-batch-5-2026-12-28"
+  },
+  {
+    "entryId": "cd1e1998-527e-43f8-925f-ad266f7a1d92",
+    "lemma": "Milch",
+    "level": "A1",
+    "where_you_see": "At breakfast, in coffee and in the shop: Milch kaufen, Kaffee mit Milch, ein Glas Milch, frische Milch.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "meist Singular",
+      "cases": {
+        "nominative": "die Milch",
+        "accusative": "die Milch",
+        "dative": "der Milch",
+        "genitive": "der Milch"
+      },
+      "note": "The plural die Milchen is rare and means kinds of milk."
+    },
+    "memory_trick": "Milch and English “milk” are cousins: both come from the same old Germanic word.",
+    "common_pairings": [
+      {
+        "phrase": "ein Glas Milch",
+        "translation": "a glass of milk"
+      },
+      {
+        "phrase": "Kaffee mit Milch",
+        "translation": "coffee with milk"
+      },
+      {
+        "phrase": "Milch in den Kaffee",
+        "translation": "milk in the coffee"
+      },
+      {
+        "phrase": "frische Milch",
+        "translation": "fresh milk"
+      }
+    ],
+    "ipa": "mɪlç",
+    "usage_note": "die Milch is feminine and is usually used only in the singular. Say Kaffee mit Milch for coffee with milk. Plant drinks are called Hafermilch, Sojamilch and so on.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "der Käse",
+        "note": "cheese"
+      },
+      {
+        "type": "related",
+        "lemma": "die Butter",
+        "note": "butter"
+      },
+      {
+        "type": "word_family",
+        "lemma": "die Milchstraße",
+        "note": "Milky Way"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Milch"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Milch"
+      }
+    ],
+    "content_key": "a1-batch-5-2026-12-28"
+  },
+  {
+    "entryId": "a61b918e-b3a4-42de-a335-94776a4cb90c",
+    "lemma": "Obst",
+    "level": "A1",
+    "where_you_see": "When shopping and talking about food: Obst kaufen, frisches Obst, Obst und Gemüse, Obst essen.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "meist Singular",
+      "cases": {
+        "nominative": "das Obst",
+        "accusative": "das Obst",
+        "dative": "dem Obst",
+        "genitive": "des Obstes"
+      },
+      "note": "There is no common plural; use Obstsorten for kinds of fruit."
+    },
+    "memory_trick": "Obst is a collective word like Gemüse: one word for all fruit. It is neuter: das Obst.",
+    "common_pairings": [
+      {
+        "phrase": "frisches Obst",
+        "translation": "fresh fruit"
+      },
+      {
+        "phrase": "Obst kaufen",
+        "translation": "to buy fruit"
+      },
+      {
+        "phrase": "Obst essen",
+        "translation": "to eat fruit"
+      },
+      {
+        "phrase": "Obst und Gemüse",
+        "translation": "fruit and vegetables"
+      }
+    ],
+    "ipa": "oːpst",
+    "usage_note": "das Obst is neuter and is used only in the singular. It is a collective word for fruit in general. For kinds of fruit use Obstsorten, or name the fruit: der Apfel, die Banane, die Birne.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "das Gemüse",
+        "note": "vegetables"
+      },
+      {
+        "type": "word_family",
+        "lemma": "der Obstsalat",
+        "note": "fruit salad"
+      },
+      {
+        "type": "related",
+        "lemma": "der Apfel",
+        "note": "apple"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Obst"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Obst"
+      }
+    ],
+    "content_key": "a1-batch-5-2026-12-28"
+  },
+  {
+    "entryId": "23e0b41d-5c07-42ae-b14f-11a7db6233cf",
+    "lemma": "Salat",
+    "level": "A1",
+    "where_you_see": "On the menu and at home: einen Salat bestellen, grüner Salat, Salat mit Tomaten, den Salat waschen.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Salate",
+      "cases": {
+        "nominative": "der Salat",
+        "accusative": "den Salat",
+        "dative": "dem Salat",
+        "genitive": "des Salats"
+      }
+    },
+    "memory_trick": "Salat sounds close to English “salad”. It came into German from Italian insalata via French salade.",
+    "common_pairings": [
+      {
+        "phrase": "einen Salat bestellen",
+        "translation": "to order a salad"
+      },
+      {
+        "phrase": "grüner Salat",
+        "translation": "green salad, lettuce"
+      },
+      {
+        "phrase": "Salat mit Tomaten",
+        "translation": "salad with tomatoes"
+      },
+      {
+        "phrase": "den Salat waschen",
+        "translation": "to wash the lettuce"
+      }
+    ],
+    "ipa": "zaˈlaːt",
+    "usage_note": "der Salat is masculine. It means the dish (der Salat) and also the lettuce (der Kopfsalat). The plural die Salate is used for dishes: zwei Salate, bitte.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "der Kartoffelsalat",
+        "note": "potato salad"
+      },
+      {
+        "type": "related",
+        "lemma": "die Tomate",
+        "note": "tomato"
+      },
+      {
+        "type": "related",
+        "lemma": "das Gemüse",
+        "note": "vegetables"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Salat"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Salat"
+      }
+    ],
+    "content_key": "a1-batch-5-2026-12-28"
+  },
+  {
+    "entryId": "1109cd54-804a-4cb7-947b-4a877536652c",
+    "lemma": "Suppe",
+    "level": "A1",
+    "where_you_see": "On the menu and at home: eine heiße Suppe, Suppe essen, eine Suppe kochen, die Tagessuppe.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Suppen",
+      "cases": {
+        "nominative": "die Suppe",
+        "accusative": "die Suppe",
+        "dative": "der Suppe",
+        "genitive": "der Suppe"
+      }
+    },
+    "memory_trick": "Suppe and English “soup” are cousins: same word, German p instead of English o-u. Say Suppe with a short u.",
+    "common_pairings": [
+      {
+        "phrase": "eine heiße Suppe",
+        "translation": "a hot soup"
+      },
+      {
+        "phrase": "Suppe essen",
+        "translation": "to eat soup"
+      },
+      {
+        "phrase": "eine Suppe kochen",
+        "translation": "to cook a soup"
+      },
+      {
+        "phrase": "die Tagessuppe",
+        "translation": "the soup of the day"
+      }
+    ],
+    "ipa": "ˈzʊpə",
+    "usage_note": "die Suppe is feminine, plural die Suppen. You always essen soup, not trinken: Ich esse eine Suppe. A thick soup with many ingredients is der Eintopf.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "die Tomatensuppe",
+        "note": "tomato soup"
+      },
+      {
+        "type": "related",
+        "lemma": "der Eintopf",
+        "note": "stew, one-pot dish"
+      },
+      {
+        "type": "related",
+        "lemma": "das Gemüse",
+        "note": "vegetables"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Suppe"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Suppe"
+      }
+    ],
+    "content_key": "a1-batch-5-2026-12-28"
+  },
+  {
+    "entryId": "9a04b419-6a64-44b8-96fb-a3255a1ad3d7",
+    "lemma": "Wasser",
+    "level": "A1",
+    "where_you_see": "Everywhere: ein Glas Wasser, Wasser trinken, stilles Wasser, Wasser mit Kohlensäure.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "die Wasser",
+      "cases": {
+        "nominative": "das Wasser",
+        "accusative": "das Wasser",
+        "dative": "dem Wasser",
+        "genitive": "des Wassers"
+      },
+      "note": "The plural die Wasser is rare; it is used for types of water or seas."
+    },
+    "memory_trick": "Wasser and English “water” are cousins: both come from the same old Germanic word. Note the German a and the -ss-.",
+    "common_pairings": [
+      {
+        "phrase": "ein Glas Wasser",
+        "translation": "a glass of water"
+      },
+      {
+        "phrase": "Wasser trinken",
+        "translation": "to drink water"
+      },
+      {
+        "phrase": "stilles Wasser",
+        "translation": "still water"
+      },
+      {
+        "phrase": "Wasser mit Kohlensäure",
+        "translation": "sparkling water"
+      }
+    ],
+    "ipa": "ˈvasɐ",
+    "usage_note": "das Wasser is neuter and is usually used only in the singular. Stilles Wasser has no bubbles; Wasser mit Kohlensäure is sparkling. At a restaurant you can order Leitungswasser (tap water).",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "das Getränk",
+        "note": "drink"
+      },
+      {
+        "type": "related",
+        "lemma": "der Saft",
+        "note": "juice"
+      },
+      {
+        "type": "word_family",
+        "lemma": "die Wassermelone",
+        "note": "watermelon"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Wasser"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Wasser"
+      }
+    ],
+    "content_key": "a1-batch-5-2026-12-28"
+  },
+  {
+    "entryId": "21010eb1-aa20-4cdb-932a-e893ca973f33",
+    "lemma": "Zwiebel",
+    "level": "A1",
+    "where_you_see": "When cooking: Zwiebeln schneiden, eine Zwiebel hacken, Zwiebelsuppe, mit Zwiebeln braten.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Zwiebeln",
+      "cases": {
+        "nominative": "die Zwiebel",
+        "accusative": "die Zwiebel",
+        "dative": "der Zwiebel",
+        "genitive": "der Zwiebel"
+      }
+    },
+    "memory_trick": "Zwiebel and the English word “onion” are not related, so learn it by sound: Zwiebel sounds like “tsvee-bel”. The plural adds -n: die Zwiebeln.",
+    "common_pairings": [
+      {
+        "phrase": "Zwiebeln schneiden",
+        "translation": "to cut onions"
+      },
+      {
+        "phrase": "eine Zwiebel hacken",
+        "translation": "to chop an onion"
+      },
+      {
+        "phrase": "Zwiebelsuppe",
+        "translation": "onion soup"
+      },
+      {
+        "phrase": "mit Zwiebeln braten",
+        "translation": "to fry with onions"
+      }
+    ],
+    "ipa": "ˈtsviːbl̩",
+    "usage_note": "die Zwiebel is feminine, plural die Zwiebeln. It means the onion and also the bulb of a plant: eine Blumenzwiebel. Cutting onions can make you cry: Zwiebeln schneiden macht Tränen.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "die Zwiebelsuppe",
+        "note": "onion soup"
+      },
+      {
+        "type": "related",
+        "lemma": "der Knoblauch",
+        "note": "garlic"
+      },
+      {
+        "type": "related",
+        "lemma": "das Gemüse",
+        "note": "vegetables"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Zwiebel"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Zwiebel"
+      }
+    ],
+    "content_key": "a1-batch-5-2026-12-28"
+  },
+  {
+    "entryId": "c3ebc1b8-64d6-4cca-8d12-d8e9978f73c0",
+    "lemma": "frisch",
+    "level": "A1",
+    "where_you_see": "About food, air and bread: frisches Brot, frische Brötchen, frische Luft, frisch gekocht.",
+    "adjective_forms": {
+      "comparative": "frischer",
+      "superlative": "am frischsten",
+      "predicative": "frisch",
+      "note": "Regular comparison."
+    },
+    "memory_trick": "frisch and English “fresh” are the same word. Only the spelling is German: sch at the end.",
+    "common_pairings": [
+      {
+        "phrase": "frisches Brot",
+        "translation": "fresh bread"
+      },
+      {
+        "phrase": "frische Luft",
+        "translation": "fresh air"
+      },
+      {
+        "phrase": "frisch gekocht",
+        "translation": "freshly cooked"
+      },
+      {
+        "phrase": "frische Brötchen",
+        "translation": "fresh rolls"
+      }
+    ],
+    "ipa": "fʁɪʃ",
+    "usage_note": "frisch has a regular comparison: frischer, am frischsten. Before a noun it takes the normal adjective endings: frisches Gemüse, frische Luft. The opposite for food is alt or verdorben.",
+    "relations": [
+      {
+        "type": "antonym",
+        "lemma": "alt",
+        "note": "old, stale"
+      },
+      {
+        "type": "word_family",
+        "lemma": "die Frische",
+        "note": "freshness"
+      },
+      {
+        "type": "related",
+        "lemma": "kühl",
+        "note": "cool"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/frisch"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/frisch"
+      }
+    ],
+    "content_key": "a1-batch-5-2026-12-28"
+  },
+  {
+    "entryId": "90b41707-6394-4147-8491-e941628deaea",
+    "lemma": "gesund",
+    "level": "A1",
+    "where_you_see": "About food, habits and health: gesund essen, gesund leben, gesund bleiben, gesund und fit.",
+    "adjective_forms": {
+      "comparative": "gesünder",
+      "superlative": "am gesündesten",
+      "predicative": "gesund",
+      "note": "Umlaut in the comparative is common: gesünder, am gesündesten. Forms without umlaut also exist."
+    },
+    "memory_trick": "gesund and English “sound” (healthy) are cousins: both come from the same old Germanic word.",
+    "common_pairings": [
+      {
+        "phrase": "gesund essen",
+        "translation": "to eat healthily"
+      },
+      {
+        "phrase": "gesund leben",
+        "translation": "to live healthily"
+      },
+      {
+        "phrase": "gesund bleiben",
+        "translation": "to stay healthy"
+      },
+      {
+        "phrase": "gesund und fit",
+        "translation": "healthy and fit"
+      }
+    ],
+    "ipa": "ɡəˈzʊnt",
+    "usage_note": "gesund is the opposite of krank (ill). The comparison is gesünder, am gesündesten, but forms without umlaut (gesunder, am gesundesten) are also correct. The noun is die Gesundheit.",
+    "relations": [
+      {
+        "type": "antonym",
+        "lemma": "krank",
+        "note": "ill, sick"
+      },
+      {
+        "type": "word_family",
+        "lemma": "die Gesundheit",
+        "note": "health"
+      },
+      {
+        "type": "related",
+        "lemma": "fit",
+        "note": "fit"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/gesund"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/gesund"
+      }
+    ],
+    "content_key": "a1-batch-5-2026-12-28"
+  },
+  {
+    "entryId": "ea933a58-18dc-4313-b165-327846f2f89c",
+    "lemma": "lecker",
+    "level": "A1",
+    "where_you_see": "About food and meals: Das ist lecker!, ein leckeres Essen, lecker frühstücken, total lecker.",
+    "adjective_forms": {
+      "comparative": "leckerer",
+      "superlative": "am leckersten",
+      "predicative": "lecker",
+      "note": "Regular comparison."
+    },
+    "memory_trick": "lecker comes from lecken (to lick): food that is so good you lick your lips. The -er is part of the word.",
+    "common_pairings": [
+      {
+        "phrase": "Das ist lecker!",
+        "translation": "That is tasty!"
+      },
+      {
+        "phrase": "ein leckeres Essen",
+        "translation": "a tasty meal"
+      },
+      {
+        "phrase": "lecker frühstücken",
+        "translation": "to have a tasty breakfast"
+      },
+      {
+        "phrase": "total lecker",
+        "translation": "really tasty"
+      }
+    ],
+    "ipa": "ˈlɛkɐ",
+    "usage_note": "lecker is informal and very common for food. More neutral words are gut or schmackhaft. The comparison is regular: leckerer, am leckersten. It belongs to the verb lecken (to lick).",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "lecken",
+        "note": "to lick"
+      },
+      {
+        "type": "related",
+        "lemma": "schmecken",
+        "note": "to taste"
+      },
+      {
+        "type": "related",
+        "lemma": "schmackhaft",
+        "note": "tasty (more formal)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/lecker"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/lecker"
+      }
+    ],
+    "content_key": "a1-batch-5-2026-12-28"
+  },
+  {
+    "entryId": "6ce4b0aa-d387-41cf-9cb9-68bf68fba24f",
+    "lemma": "süß",
+    "level": "A1",
+    "where_you_see": "About taste and about cute things: etwas Süßes, süße Früchte, zu süß, ein süßes Baby.",
+    "adjective_forms": {
+      "comparative": "süßer",
+      "superlative": "am süßesten",
+      "predicative": "süß",
+      "note": "Umlaut in the comparative: süßer, am süßesten."
+    },
+    "memory_trick": "süß and English “sweet” are cousins: German süß, English sweet. Remember the umlaut and the ß.",
+    "common_pairings": [
+      {
+        "phrase": "etwas Süßes",
+        "translation": "something sweet"
+      },
+      {
+        "phrase": "süße Früchte",
+        "translation": "sweet fruit"
+      },
+      {
+        "phrase": "zu süß",
+        "translation": "too sweet"
+      },
+      {
+        "phrase": "süßer Kuchen",
+        "translation": "sweet cake"
+      }
+    ],
+    "ipa": "zyːs",
+    "usage_note": "süß has an umlaut in the comparison: süßer, am süßesten. The opposite of sweet taste is sauer (sour) or salzig (salty). Germans also use süß for cute: ein süßes Baby.",
+    "relations": [
+      {
+        "type": "antonym",
+        "lemma": "sauer",
+        "note": "sour"
+      },
+      {
+        "type": "word_family",
+        "lemma": "die Süßigkeit",
+        "note": "sweet, candy"
+      },
+      {
+        "type": "related",
+        "lemma": "der Zucker",
+        "note": "sugar"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/süß"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/süß"
+      }
+    ],
+    "content_key": "a1-batch-5-2026-12-28"
+  },
+  {
+    "entryId": "7ab67bc1-c023-4f09-a90b-0b54de5c0c8c",
+    "lemma": "guten Appetit",
+    "level": "A1",
+    "where_you_see": "Before a meal at home, in a restaurant or at a party: Guten Appetit!, Danke, gleichfalls!",
+    "breakdown": [
+      {
+        "part": "guten",
+        "meaning": "good (accusative, masculine)"
+      },
+      {
+        "part": "Appetit",
+        "meaning": "appetite"
+      }
+    ],
+    "memory_trick": "guten (good) + Appetit (appetite) = enjoy your meal. Literally: (have a) good appetite!",
+    "common_pairings": [
+      {
+        "phrase": "Guten Appetit!",
+        "translation": "Enjoy your meal!"
+      },
+      {
+        "phrase": "Danke, gleichfalls!",
+        "translation": "Thanks, the same to you!"
+      },
+      {
+        "phrase": "Danke, dir auch!",
+        "translation": "Thanks, you too!"
+      },
+      {
+        "phrase": "Mahlzeit!",
+        "translation": "Enjoy your meal! (informal, at work)"
+      }
+    ],
+    "ipa": "ɡuːtn̩ apeˈtiːt",
+    "usage_note": "Say Guten Appetit! before people start eating. The reply is Danke, gleichfalls! or Danke, dir auch!. In the south of Germany and in Austria people say Mahlzeit! at lunch. The word Appetit is masculine: der Appetit.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "der Appetit",
+        "note": "appetite"
+      },
+      {
+        "type": "related",
+        "lemma": "die Mahlzeit",
+        "note": "meal; enjoy your meal"
+      },
+      {
+        "type": "related",
+        "lemma": "zum Wohl",
+        "note": "cheers"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/guten_Appetit"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Appetit"
+      }
+    ],
+    "content_key": "a1-batch-5-2026-12-28"
+  }
+]

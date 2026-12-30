@@ -1,0 +1,3830 @@
+[
+  {
+    "entryId": "53d355a8-6603-4d6f-be52-092ef2163b24",
+    "lemma": "Anschluss",
+    "level": "A1",
+    "where_you_see": "At train stations, on the phone and when talking about connections or links. You often see it in phrases such as einen Anschluss haben, den Anschluss verpassen, im Anschluss an and kein Anschluss unter dieser Nummer.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Anschlüsse",
+      "cases": {
+        "nominative": "der Anschluss",
+        "accusative": "den Anschluss",
+        "dative": "dem Anschluss",
+        "genitive": "des Anschlusses"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "an-",
+        "meaning": "on, to"
+      },
+      {
+        "part": "Schluss",
+        "meaning": "end, close"
+      }
+    ],
+    "memory_trick": "Anschluss comes from anschließen (to connect). Masculine: der Anschluss; remember den Anschluss verpassen (to miss the connection).",
+    "common_pairings": [
+      {
+        "phrase": "einen Anschluss haben",
+        "translation": "to have a connection"
+      },
+      {
+        "phrase": "den Anschluss verpassen",
+        "translation": "to miss the connection"
+      },
+      {
+        "phrase": "im Anschluss an",
+        "translation": "following, after"
+      },
+      {
+        "phrase": "kein Anschluss unter dieser Nummer",
+        "translation": "no connection on this number"
+      }
+    ],
+    "ipa": "ˈanʃlʊs",
+    "usage_note": "Anschluss means connection. Use der Anschluss for a train or flight connection, a phone line, or a link between things. The phrase im Anschluss an takes the dative. The verb is anschließen (to connect). It is masculine: der Anschluss, den Anschluss, dem Anschluss, des Anschlusses; plural die Anschlüsse. Related: anschließen, die Verbindung and der Bahnhof.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "anschließen",
+        "note": "to connect"
+      },
+      {
+        "type": "related",
+        "lemma": "die Verbindung",
+        "note": "connection"
+      },
+      {
+        "type": "related",
+        "lemma": "der Bahnhof",
+        "note": "train station"
+      },
+      {
+        "type": "related",
+        "lemma": "der Flug",
+        "note": "flight"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Anschluss"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Anschluss"
+      }
+    ],
+    "content_key": "a1-batch-22-2026-12-28"
+  },
+  {
+    "entryId": "ac9c2a95-5d80-4834-98cc-f64f89185ff4",
+    "lemma": "Attraktion",
+    "level": "A1",
+    "where_you_see": "When describing sights, events and places that draw visitors. You often see it in phrases such as eine Attraktion besuchen, die Hauptattraktion der Stadt, eine touristische Attraktion and viele Attraktionen bieten.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Attraktionen",
+      "cases": {
+        "nominative": "die Attraktion",
+        "accusative": "die Attraktion",
+        "dative": "der Attraktion",
+        "genitive": "der Attraktion"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "attraktiv",
+        "meaning": "attractive"
+      },
+      {
+        "part": "-ion",
+        "meaning": "Latin noun ending"
+      }
+    ],
+    "memory_trick": "Attraktion is something attractive that draws visitors. Feminine die Attraktion, plural die Attraktionen.",
+    "common_pairings": [
+      {
+        "phrase": "eine Attraktion besuchen",
+        "translation": "to visit an attraction"
+      },
+      {
+        "phrase": "die Hauptattraktion der Stadt",
+        "translation": "the main attraction of the city"
+      },
+      {
+        "phrase": "eine touristische Attraktion",
+        "translation": "a tourist attraction"
+      },
+      {
+        "phrase": "viele Attraktionen bieten",
+        "translation": "to offer many attractions"
+      }
+    ],
+    "ipa": "atʁakˈt͡si̯oːn",
+    "usage_note": "Attraktion means attraction. A tourist sight or exciting feature is eine Attraktion. It is often used in the plural for the sights in a city. The adjective is attraktiv (attractive). It is feminine: die Attraktion, die Attraktion, der Attraktion, der Attraktion; plural die Attraktionen. Related: attraktiv, die Sehenswürdigkeit and der Ort.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "attraktiv",
+        "note": "attractive"
+      },
+      {
+        "type": "related",
+        "lemma": "die Sehenswürdigkeit",
+        "note": "sight"
+      },
+      {
+        "type": "related",
+        "lemma": "der Ort",
+        "note": "place"
+      },
+      {
+        "type": "related",
+        "lemma": "der Besucher",
+        "note": "visitor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Attraktion"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Attraktion"
+      }
+    ],
+    "content_key": "a1-batch-22-2026-12-28"
+  },
+  {
+    "entryId": "d5905705-bc89-4159-bfb9-3856c2181863",
+    "lemma": "Baustelle",
+    "level": "A1",
+    "where_you_see": "In the city and on the road when talking about construction work. You often see it in phrases such as eine Baustelle einrichten, an einer Baustelle vorbeifahren, die Baustelle ist gesperrt and auf der Baustelle arbeiten.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Baustellen",
+      "cases": {
+        "nominative": "die Baustelle",
+        "accusative": "die Baustelle",
+        "dative": "der Baustelle",
+        "genitive": "der Baustelle"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "Bau",
+        "meaning": "building, construction"
+      },
+      {
+        "part": "Stelle",
+        "meaning": "site, place"
+      }
+    ],
+    "memory_trick": "Bau (construction) + Stelle (site) = Baustelle. Feminine die Baustelle, plural die Baustellen.",
+    "common_pairings": [
+      {
+        "phrase": "eine Baustelle einrichten",
+        "translation": "to set up a construction site"
+      },
+      {
+        "phrase": "an einer Baustelle vorbeifahren",
+        "translation": "to drive past a construction site"
+      },
+      {
+        "phrase": "die Baustelle ist gesperrt",
+        "translation": "the construction site is closed"
+      },
+      {
+        "phrase": "auf der Baustelle arbeiten",
+        "translation": "to work on the construction site"
+      }
+    ],
+    "ipa": "ˈbaʊ̯ˌʃtɛlə",
+    "usage_note": "Baustelle means construction site. Use die Baustelle for a place where a building or road is being built or repaired. Signs often say Baustelle, and traffic news reports Baustellen. It is feminine: die Baustelle, die Baustelle, der Baustelle, der Baustelle; plural die Baustellen. Related: bauen, die Straße and das Haus.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "bauen",
+        "note": "to build"
+      },
+      {
+        "type": "related",
+        "lemma": "die Straße",
+        "note": "street"
+      },
+      {
+        "type": "related",
+        "lemma": "das Haus",
+        "note": "house"
+      },
+      {
+        "type": "related",
+        "lemma": "die Arbeit",
+        "note": "work"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Baustelle"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Baustelle"
+      }
+    ],
+    "content_key": "a1-batch-22-2026-12-28"
+  },
+  {
+    "entryId": "c0112c28-ae91-4cc4-b18f-39dde32df998",
+    "lemma": "berühmt",
+    "level": "A1",
+    "where_you_see": "When talking about famous people, places, films and sights. You often see it in phrases such as berühmt sein, ein berühmter Künstler, berühmt für etwas sein and weltberühmt werden.",
+    "adjective_forms": {
+      "comparative": "berühmter",
+      "superlative": "am berühmtesten",
+      "predicative": "berühmt",
+      "note": "Regular comparison. Often used predicatively with sein: Das Hotel ist berühmt."
+    },
+    "memory_trick": "berühmt is related to Ruhm (fame). It is an adjective, so it takes normal adjective endings: ein berühmter Mann.",
+    "common_pairings": [
+      {
+        "phrase": "berühmt sein",
+        "translation": "to be famous"
+      },
+      {
+        "phrase": "ein berühmter Künstler",
+        "translation": "a famous artist"
+      },
+      {
+        "phrase": "berühmt für etwas sein",
+        "translation": "to be famous for something"
+      },
+      {
+        "phrase": "weltberühmt werden",
+        "translation": "to become world-famous"
+      }
+    ],
+    "ipa": "bəˈʁyːmt",
+    "usage_note": "berühmt means famous. Use berühmt for a person, place or thing that many people know. The preposition is für + accusative: berühmt für seine Museen. Do not confuse it with bekannt (well-known), which is less strong. Comparative: berühmter; superlative: am berühmtesten. Related: der Ruhm, bekannt and unbekannt.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "der Ruhm",
+        "note": "fame"
+      },
+      {
+        "type": "synonym",
+        "lemma": "bekannt",
+        "note": "well-known"
+      },
+      {
+        "type": "antonym",
+        "lemma": "unbekannt",
+        "note": "unknown"
+      },
+      {
+        "type": "related",
+        "lemma": "die Berühmtheit",
+        "note": "celebrity"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/berühmt"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/berühmt"
+      }
+    ],
+    "content_key": "a1-batch-22-2026-12-28"
+  },
+  {
+    "entryId": "ba3a4216-1dbe-4538-a1be-d4f9f43a1f1b",
+    "lemma": "Bühne",
+    "level": "A1",
+    "where_you_see": "In theatres, concert halls and at events with performances. You often see it in phrases such as auf der Bühne stehen, die Bühne betreten, hinter der Bühne and eine große Bühne.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Bühnen",
+      "cases": {
+        "nominative": "die Bühne",
+        "accusative": "die Bühne",
+        "dative": "der Bühne",
+        "genitive": "der Bühne"
+      }
+    },
+    "memory_trick": "Die Bühne is the stage. Remember auf der Bühne = on stage; plural die Bühnen.",
+    "common_pairings": [
+      {
+        "phrase": "auf der Bühne stehen",
+        "translation": "to stand on stage"
+      },
+      {
+        "phrase": "die Bühne betreten",
+        "translation": "to step onto the stage"
+      },
+      {
+        "phrase": "hinter der Bühne",
+        "translation": "behind the stage"
+      },
+      {
+        "phrase": "eine große Bühne",
+        "translation": "a big stage"
+      }
+    ],
+    "ipa": "ˈbyːnə",
+    "usage_note": "Bühne means stage. Use die Bühne for the raised platform where actors or musicians perform. The preposition phrase is auf der Bühne (on stage) and hinter der Bühne (backstage). It is feminine: die Bühne, die Bühne, der Bühne, der Bühne; plural die Bühnen. Related: das Theater, das Konzert and der Auftritt.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "das Theater",
+        "note": "theatre"
+      },
+      {
+        "type": "related",
+        "lemma": "das Konzert",
+        "note": "concert"
+      },
+      {
+        "type": "related",
+        "lemma": "der Auftritt",
+        "note": "performance"
+      },
+      {
+        "type": "related",
+        "lemma": "der Vorhang",
+        "note": "curtain"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Bühne"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Bühne"
+      }
+    ],
+    "content_key": "a1-batch-22-2026-12-28"
+  },
+  {
+    "entryId": "483c5533-55b5-4dc4-8976-8cf4e55f95ac",
+    "lemma": "Computerfirma",
+    "level": "A1",
+    "where_you_see": "When talking about jobs, companies and information technology. You often see it in phrases such as bei einer Computerfirma arbeiten, eine Computerfirma gründen, die Computerfirma sucht Mitarbeiter and eine bekannte Computerfirma.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Computerfirmen",
+      "cases": {
+        "nominative": "die Computerfirma",
+        "accusative": "die Computerfirma",
+        "dative": "der Computerfirma",
+        "genitive": "der Computerfirma"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "Computer",
+        "meaning": "computer"
+      },
+      {
+        "part": "Firma",
+        "meaning": "company"
+      }
+    ],
+    "memory_trick": "Computer + Firma = Computerfirma. The first part is English, but the compound is feminine because die Firma is feminine.",
+    "common_pairings": [
+      {
+        "phrase": "bei einer Computerfirma arbeiten",
+        "translation": "to work at a computer company"
+      },
+      {
+        "phrase": "eine Computerfirma gründen",
+        "translation": "to found a computer company"
+      },
+      {
+        "phrase": "die Computerfirma sucht Mitarbeiter",
+        "translation": "the computer company is looking for staff"
+      },
+      {
+        "phrase": "eine bekannte Computerfirma",
+        "translation": "a well-known computer company"
+      }
+    ],
+    "ipa": "kɔmˈpjuːtɐˌfɪʁma",
+    "usage_note": "Computerfirma means computer company. Use die Computerfirma for a company that makes, sells or repairs computers and IT. The plural is die Computerfirmen. It is feminine: die Computerfirma, die Computerfirma, der Computerfirma, der Computerfirma; plural die Computerfirmen. Related: der Computer, die Firma and die Software.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "der Computer",
+        "note": "computer"
+      },
+      {
+        "type": "related",
+        "lemma": "die Firma",
+        "note": "company"
+      },
+      {
+        "type": "related",
+        "lemma": "die Software",
+        "note": "software"
+      },
+      {
+        "type": "related",
+        "lemma": "die Arbeit",
+        "note": "work"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Computerfirma"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Computerfirma"
+      }
+    ],
+    "content_key": "a1-batch-22-2026-12-28"
+  },
+  {
+    "entryId": "d62d7dc4-2bf8-4d54-bf1e-3c208d06a94f",
+    "lemma": "Computerproblem",
+    "level": "A1",
+    "where_you_see": "When a computer is not working and you need help. You often see it in phrases such as ein Computerproblem haben, ein Computerproblem lösen, bei einem Computerproblem helfen and ein kleines Computerproblem.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "die Computerprobleme",
+      "cases": {
+        "nominative": "das Computerproblem",
+        "accusative": "das Computerproblem",
+        "dative": "dem Computerproblem",
+        "genitive": "des Computerproblems"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "Computer",
+        "meaning": "computer"
+      },
+      {
+        "part": "Problem",
+        "meaning": "problem"
+      }
+    ],
+    "memory_trick": "Computer + Problem = das Computerproblem, because das Problem is neuter.",
+    "common_pairings": [
+      {
+        "phrase": "ein Computerproblem haben",
+        "translation": "to have a computer problem"
+      },
+      {
+        "phrase": "ein Computerproblem lösen",
+        "translation": "to solve a computer problem"
+      },
+      {
+        "phrase": "bei einem Computerproblem helfen",
+        "translation": "to help with a computer problem"
+      },
+      {
+        "phrase": "ein kleines Computerproblem",
+        "translation": "a small computer problem"
+      }
+    ],
+    "ipa": "kɔmˈpjuːtɐpʁoˌbleːm",
+    "usage_note": "Computerproblem means computer problem. Use das Computerproblem for any difficulty with a computer, such as a slow program or an error message. Plural die Computerprobleme. It is neuter: das Computerproblem, das Computerproblem, dem Computerproblem, des Computerproblems; plural die Computerprobleme. Related: der Computer, das Problem and die Hilfe.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "der Computer",
+        "note": "computer"
+      },
+      {
+        "type": "related",
+        "lemma": "das Problem",
+        "note": "problem"
+      },
+      {
+        "type": "related",
+        "lemma": "die Hilfe",
+        "note": "help"
+      },
+      {
+        "type": "related",
+        "lemma": "die Lösung",
+        "note": "solution"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Computerproblem"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Computerproblem"
+      }
+    ],
+    "content_key": "a1-batch-22-2026-12-28"
+  },
+  {
+    "entryId": "d5a8f3a8-232a-49da-b693-394e19aa9126",
+    "lemma": "ebenso",
+    "level": "A1",
+    "where_you_see": "When comparing two things that are equal or similar. You often see it in phrases such as ebenso wie, ebenso gut, ebenso gern and ebenso wichtig.",
+    "breakdown": [
+      {
+        "part": "eben",
+        "meaning": "just, exactly"
+      },
+      {
+        "part": "so",
+        "meaning": "so, as"
+      }
+    ],
+    "memory_trick": "ebenso = equally, just as. Think eben (just, exactly) + so (so); compare genauso.",
+    "common_pairings": [
+      {
+        "phrase": "ebenso wie",
+        "translation": "just as, as well as"
+      },
+      {
+        "phrase": "ebenso gut",
+        "translation": "equally good"
+      },
+      {
+        "phrase": "ebenso gern",
+        "translation": "just as gladly"
+      },
+      {
+        "phrase": "ebenso wichtig",
+        "translation": "equally important"
+      }
+    ],
+    "ipa": "ˈeːbn̩zoː",
+    "usage_note": "ebenso means equally / just as. ebenso compares two things as equal: Sie spricht ebenso gut Deutsch wie Englisch. It is common in written and formal German; genauso is more common in speech. ebenso wie can also mean as well as. Related: genauso, gleichermaßen and wie.",
+    "relations": [
+      {
+        "type": "synonym",
+        "lemma": "genauso",
+        "note": "just as"
+      },
+      {
+        "type": "synonym",
+        "lemma": "gleichermaßen",
+        "note": "equally"
+      },
+      {
+        "type": "related",
+        "lemma": "wie",
+        "note": "as, like"
+      },
+      {
+        "type": "related",
+        "lemma": "auch",
+        "note": "also"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/ebenso"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/ebenso"
+      }
+    ],
+    "content_key": "a1-batch-22-2026-12-28"
+  },
+  {
+    "entryId": "e9a93ee3-cd8d-4e28-b1ba-f6181684c1f0",
+    "lemma": "Ehefrau",
+    "level": "A1",
+    "where_you_see": "In family and personal information: talking about a married woman and her husband. You often see it in phrases such as meine Ehefrau, seine Ehefrau, mit seiner Ehefrau and die Ehefrau von Herrn Weber.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Ehefrauen",
+      "cases": {
+        "nominative": "die Ehefrau",
+        "accusative": "die Ehefrau",
+        "dative": "der Ehefrau",
+        "genitive": "der Ehefrau"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "Ehe",
+        "meaning": "marriage"
+      },
+      {
+        "part": "Frau",
+        "meaning": "woman, wife"
+      }
+    ],
+    "memory_trick": "Ehe (marriage) + Frau (woman) = wife. The plural changes both parts: die Ehefrauen.",
+    "common_pairings": [
+      {
+        "phrase": "meine Ehefrau",
+        "translation": "my wife"
+      },
+      {
+        "phrase": "seine Ehefrau",
+        "translation": "his wife"
+      },
+      {
+        "phrase": "mit seiner Ehefrau",
+        "translation": "with his wife"
+      },
+      {
+        "phrase": "die Ehefrau von Herrn Weber",
+        "translation": "Mr Weber's wife"
+      }
+    ],
+    "ipa": "ˈeːəˌfʁaʊ̯",
+    "usage_note": "Ehefrau means wife. Ehefrau is a formal or clear way to say wife; in everyday speech many people simply say meine Frau. The male counterpart is der Ehemann. Plural die Ehefrauen. It is feminine: die Ehefrau, die Ehefrau, der Ehefrau, der Ehefrau; plural die Ehefrauen. Related: die Frau, der Ehemann and die Ehe.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "die Frau",
+        "note": "woman, wife"
+      },
+      {
+        "type": "related",
+        "lemma": "der Ehemann",
+        "note": "husband"
+      },
+      {
+        "type": "related",
+        "lemma": "die Ehe",
+        "note": "marriage"
+      },
+      {
+        "type": "related",
+        "lemma": "verheiratet",
+        "note": "married"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Ehefrau"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Ehefrau"
+      }
+    ],
+    "content_key": "a1-batch-22-2026-12-28"
+  },
+  {
+    "entryId": "ebe542ab-4cfa-4ef2-8773-5bd8d3e8b84c",
+    "lemma": "Ehemann",
+    "level": "A1",
+    "where_you_see": "In family and personal information: talking about a married man and his wife. You often see it in phrases such as mein Ehemann, ihr Ehemann, mit ihrem Ehemann and der Ehemann von Frau Klein.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Ehemänner",
+      "cases": {
+        "nominative": "der Ehemann",
+        "accusative": "den Ehemann",
+        "dative": "dem Ehemann",
+        "genitive": "des Ehemannes"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "Ehe",
+        "meaning": "marriage"
+      },
+      {
+        "part": "Mann",
+        "meaning": "man, husband"
+      }
+    ],
+    "memory_trick": "Ehe (marriage) + Mann (man) = husband. Plural die Ehemänner, with an umlaut in the plural.",
+    "common_pairings": [
+      {
+        "phrase": "mein Ehemann",
+        "translation": "my husband"
+      },
+      {
+        "phrase": "ihr Ehemann",
+        "translation": "her husband"
+      },
+      {
+        "phrase": "mit ihrem Ehemann",
+        "translation": "with her husband"
+      },
+      {
+        "phrase": "der Ehemann von Frau Klein",
+        "translation": "Mrs Klein's husband"
+      }
+    ],
+    "ipa": "ˈeːəˌman",
+    "usage_note": "Ehemann means husband. Ehemann is the formal or clear word for husband; in everyday speech many people say mein Mann. Genitive des Ehemannes. The female counterpart is die Ehefrau. It is masculine: der Ehemann, den Ehemann, dem Ehemann, des Ehemannes; plural die Ehemänner. Related: der Mann, die Ehefrau and die Ehe.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "der Mann",
+        "note": "man, husband"
+      },
+      {
+        "type": "related",
+        "lemma": "die Ehefrau",
+        "note": "wife"
+      },
+      {
+        "type": "related",
+        "lemma": "die Ehe",
+        "note": "marriage"
+      },
+      {
+        "type": "related",
+        "lemma": "verheiratet",
+        "note": "married"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Ehemann"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Ehemann"
+      }
+    ],
+    "content_key": "a1-batch-22-2026-12-28"
+  },
+  {
+    "entryId": "20c96c9d-11c4-479f-9188-9b7455d01692",
+    "lemma": "Festspiel",
+    "level": "A1",
+    "where_you_see": "At cultural festivals, especially theatre and music festivals. You often see it in phrases such as die Festspiele besuchen, bei den Festspielen auftreten, die Salzburger Festspiele and ein Festspiel sehen.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "die Festspiele",
+      "cases": {
+        "nominative": "das Festspiel",
+        "accusative": "das Festspiel",
+        "dative": "dem Festspiel",
+        "genitive": "des Festspieles"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "Fest",
+        "meaning": "festival, celebration"
+      },
+      {
+        "part": "Spiel",
+        "meaning": "play, performance"
+      }
+    ],
+    "memory_trick": "Fest (festival) + Spiel (play) = das Festspiel, a festival performance. Plural die Festspiele.",
+    "common_pairings": [
+      {
+        "phrase": "die Festspiele besuchen",
+        "translation": "to attend the festival"
+      },
+      {
+        "phrase": "bei den Festspielen auftreten",
+        "translation": "to perform at the festival"
+      },
+      {
+        "phrase": "die Salzburger Festspiele",
+        "translation": "the Salzburg Festival"
+      },
+      {
+        "phrase": "ein Festspiel sehen",
+        "translation": "to see a festival play"
+      }
+    ],
+    "ipa": "ˈfɛstˌʃpiːl",
+    "usage_note": "Festspiel means festival. Festspiele are organized series of theatre, opera or music performances, often in summer. In names like die Salzburger Festspiele the word is usually plural. It is neuter: das Festspiel, das Festspiel, dem Festspiel, des Festspieles; plural die Festspiele. Related: das Fest, das Spiel and das Theater.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "das Fest",
+        "note": "festival"
+      },
+      {
+        "type": "related",
+        "lemma": "das Spiel",
+        "note": "play"
+      },
+      {
+        "type": "related",
+        "lemma": "das Theater",
+        "note": "theatre"
+      },
+      {
+        "type": "related",
+        "lemma": "die Oper",
+        "note": "opera"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Festspiel"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Festspiel"
+      }
+    ],
+    "content_key": "a1-batch-22-2026-12-28"
+  },
+  {
+    "entryId": "564e2c08-6adb-4a2d-897d-a0a2c11386de",
+    "lemma": "früher",
+    "level": "A1",
+    "where_you_see": "When comparing the past with the present or saying something happened earlier. You often see it in phrases such as früher oder später, früher als geplant, früher einmal and früher war alles anders.",
+    "breakdown": [
+      {
+        "part": "früh",
+        "meaning": "early"
+      },
+      {
+        "part": "-er",
+        "meaning": "comparative ending"
+      }
+    ],
+    "memory_trick": "früher is the comparative of früh (early), but it also means formerly or in the past.",
+    "common_pairings": [
+      {
+        "phrase": "früher oder später",
+        "translation": "sooner or later"
+      },
+      {
+        "phrase": "früher als geplant",
+        "translation": "earlier than planned"
+      },
+      {
+        "phrase": "früher einmal",
+        "translation": "once, in the past"
+      },
+      {
+        "phrase": "früher war alles anders",
+        "translation": "things used to be different"
+      }
+    ],
+    "ipa": "ˈfʁyːɐ",
+    "usage_note": "früher means formerly, in the past. früher has two jobs: it can mean earlier in time (Der Zug kommt früher.) or in the past, formerly (Früher gab es hier einen Laden.). The opposite of the time sense is später. Related: früh, später and damals.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "früh",
+        "note": "early"
+      },
+      {
+        "type": "antonym",
+        "lemma": "später",
+        "note": "later"
+      },
+      {
+        "type": "related",
+        "lemma": "damals",
+        "note": "back then"
+      },
+      {
+        "type": "related",
+        "lemma": "heute",
+        "note": "today"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/früher"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/früher"
+      }
+    ],
+    "content_key": "a1-batch-22-2026-12-28"
+  },
+  {
+    "entryId": "24568bd5-5cd0-4474-a54c-1a1d1001ba83",
+    "lemma": "Händler",
+    "level": "A1",
+    "where_you_see": "In shops, markets and business: a person or business that buys and sells goods. You often see it in phrases such as ein Händler aus der Region, der Händler verkauft Obst, mit einem Händler sprechen and ein Online-Händler.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Händler",
+      "cases": {
+        "nominative": "der Händler",
+        "accusative": "den Händler",
+        "dative": "dem Händler",
+        "genitive": "des Händlers"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "handeln",
+        "meaning": "to trade"
+      },
+      {
+        "part": "-er",
+        "meaning": "person who does something"
+      }
+    ],
+    "memory_trick": "Handel (trade) + -er = Händler. Masculine der Händler; plural die Händler (same form).",
+    "common_pairings": [
+      {
+        "phrase": "ein Händler aus der Region",
+        "translation": "a dealer from the region"
+      },
+      {
+        "phrase": "der Händler verkauft Obst",
+        "translation": "the merchant sells fruit"
+      },
+      {
+        "phrase": "mit einem Händler sprechen",
+        "translation": "to speak with a dealer"
+      },
+      {
+        "phrase": "ein Online-Händler",
+        "translation": "an online retailer"
+      }
+    ],
+    "ipa": "ˈhɛndlɐ",
+    "usage_note": "Händler means merchant. Use der Händler for a person or company that trades in goods. The female form is die Händlerin. The related verb is handeln (to trade, to act). It is masculine: der Händler, den Händler, dem Händler, des Händlers; plural die Händler. Related: handeln, der Handel and der Verkäufer.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "handeln",
+        "note": "to trade"
+      },
+      {
+        "type": "related",
+        "lemma": "der Handel",
+        "note": "trade"
+      },
+      {
+        "type": "related",
+        "lemma": "der Verkäufer",
+        "note": "seller"
+      },
+      {
+        "type": "related",
+        "lemma": "die Händlerin",
+        "note": "female dealer"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Händler"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Händler"
+      }
+    ],
+    "content_key": "a1-batch-22-2026-12-28"
+  },
+  {
+    "entryId": "b330fe23-6482-4cc7-bdec-789005d47eb4",
+    "lemma": "Händlerin",
+    "level": "A1",
+    "where_you_see": "For a woman who buys and sells goods in a shop, market or online business. You often see it in phrases such as die Händlerin verkauft Blumen, mit der Händlerin sprechen, eine Händlerin aus der Region and die Händlerin heißt Frau Berg.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Händlerinnen",
+      "cases": {
+        "nominative": "die Händlerin",
+        "accusative": "die Händlerin",
+        "dative": "der Händlerin",
+        "genitive": "der Händlerin"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "Händler",
+        "meaning": "dealer, merchant"
+      },
+      {
+        "part": "-in",
+        "meaning": "female ending"
+      }
+    ],
+    "memory_trick": "Händler + -in = die Händlerin; plural die Händlerinnen.",
+    "common_pairings": [
+      {
+        "phrase": "die Händlerin verkauft Blumen",
+        "translation": "the female merchant sells flowers"
+      },
+      {
+        "phrase": "mit der Händlerin sprechen",
+        "translation": "to speak with the female merchant"
+      },
+      {
+        "phrase": "eine Händlerin aus der Region",
+        "translation": "a female dealer from the region"
+      },
+      {
+        "phrase": "die Händlerin heißt Frau Berg",
+        "translation": "the female merchant's name is Ms Berg"
+      }
+    ],
+    "ipa": "ˈhɛndləʁɪn",
+    "usage_note": "Händlerin means merchant. Händlerin is the female form of der Händler. All nouns ending in -in add -nen in the plural: die Händlerinnen. It is feminine: die Händlerin, die Händlerin, der Händlerin, der Händlerin; plural die Händlerinnen. Related: der Händler, der Handel and die Verkäuferin.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "der Händler",
+        "note": "merchant"
+      },
+      {
+        "type": "related",
+        "lemma": "der Handel",
+        "note": "trade"
+      },
+      {
+        "type": "related",
+        "lemma": "die Verkäuferin",
+        "note": "female seller"
+      },
+      {
+        "type": "related",
+        "lemma": "der Laden",
+        "note": "shop"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Händlerin"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Händlerin"
+      }
+    ],
+    "content_key": "a1-batch-22-2026-12-28"
+  },
+  {
+    "entryId": "6acf6a91-1cb3-46d8-a32a-02fa8398d33a",
+    "lemma": "Heimat",
+    "level": "A1",
+    "where_you_see": "When talking about the country or place where you come from and feel at home. You often see it in phrases such as meine Heimat, in der Heimat leben, die Heimat verlassen and zurück in die Heimat.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Heimaten",
+      "cases": {
+        "nominative": "die Heimat",
+        "accusative": "die Heimat",
+        "dative": "der Heimat",
+        "genitive": "der Heimat"
+      }
+    },
+    "memory_trick": "Heimat is the place you feel you belong to, not just the building where you live. Feminine die Heimat, plural die Heimaten.",
+    "common_pairings": [
+      {
+        "phrase": "meine Heimat",
+        "translation": "my home country"
+      },
+      {
+        "phrase": "in der Heimat leben",
+        "translation": "to live in one's homeland"
+      },
+      {
+        "phrase": "die Heimat verlassen",
+        "translation": "to leave one's homeland"
+      },
+      {
+        "phrase": "zurück in die Heimat",
+        "translation": "back to one's homeland"
+      }
+    ],
+    "ipa": "ˈhaɪ̯maːt",
+    "usage_note": "Heimat means home. Heimat is emotional and cultural: the place where you grew up or feel you belong. For your current home, say zu Hause or das Zuhause. The adjective is heimisch (local, native). It is feminine: die Heimat, die Heimat, der Heimat, der Heimat; plural die Heimaten. Related: heimisch, das Zuhause and das Land.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "heimisch",
+        "note": "local, native"
+      },
+      {
+        "type": "related",
+        "lemma": "das Zuhause",
+        "note": "home"
+      },
+      {
+        "type": "related",
+        "lemma": "das Land",
+        "note": "country"
+      },
+      {
+        "type": "related",
+        "lemma": "die Heimatstadt",
+        "note": "hometown"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Heimat"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Heimat"
+      }
+    ],
+    "content_key": "a1-batch-22-2026-12-28"
+  },
+  {
+    "entryId": "be2a7e3e-9a00-4c15-b25e-ce8feb8f4a16",
+    "lemma": "Hotelchef",
+    "level": "A1",
+    "where_you_see": "In hotels and when talking about jobs in tourism. You often see it in phrases such as der Hotelchef empfängt die Gäste, mit dem Hotelchef sprechen, der Hotelchef ist nicht da and einen neuen Hotelchef suchen.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Hotelchefs",
+      "cases": {
+        "nominative": "der Hotelchef",
+        "accusative": "den Hotelchef",
+        "dative": "dem Hotelchef",
+        "genitive": "des Hotelchefs"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "Hotel",
+        "meaning": "hotel"
+      },
+      {
+        "part": "Chef",
+        "meaning": "boss, manager"
+      }
+    ],
+    "memory_trick": "Hotel + Chef = Hotelchef. The plural is die Hotelchefs, with -s because Chef ends in a French-style borrowed word.",
+    "common_pairings": [
+      {
+        "phrase": "der Hotelchef empfängt die Gäste",
+        "translation": "the hotel manager welcomes the guests"
+      },
+      {
+        "phrase": "mit dem Hotelchef sprechen",
+        "translation": "to speak with the hotel manager"
+      },
+      {
+        "phrase": "der Hotelchef ist nicht da",
+        "translation": "the hotel manager is not there"
+      },
+      {
+        "phrase": "einen neuen Hotelchef suchen",
+        "translation": "to look for a new hotel manager"
+      }
+    ],
+    "ipa": "hoˈtɛlˌʃɛf",
+    "usage_note": "Hotelchef means hotel boss. Use der Hotelchef for the man in charge of a hotel. The female form is die Hotelchefin. Genitive des Hotelchefs, plural die Hotelchefs. It is masculine: der Hotelchef, den Hotelchef, dem Hotelchef, des Hotelchefs; plural die Hotelchefs. Related: das Hotel, der Chef and die Hotelchefin.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "das Hotel",
+        "note": "hotel"
+      },
+      {
+        "type": "related",
+        "lemma": "der Chef",
+        "note": "boss"
+      },
+      {
+        "type": "related",
+        "lemma": "die Hotelchefin",
+        "note": "female hotel manager"
+      },
+      {
+        "type": "related",
+        "lemma": "die Rezeption",
+        "note": "reception"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Hotelchef"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Hotelchef"
+      }
+    ],
+    "content_key": "a1-batch-22-2026-12-28"
+  },
+  {
+    "entryId": "62912d0e-cce3-470e-9391-5adc2cc88f96",
+    "lemma": "Hotelchefin",
+    "level": "A1",
+    "where_you_see": "For the woman who manages a hotel. You often see it in phrases such as die Hotelchefin begrüßt die Gäste, mit der Hotelchefin sprechen, die Hotelchefin ist heute nicht da and eine neue Hotelchefin suchen.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Hotelchefinnen",
+      "cases": {
+        "nominative": "die Hotelchefin",
+        "accusative": "die Hotelchefin",
+        "dative": "der Hotelchefin",
+        "genitive": "der Hotelchefin"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "Hotel",
+        "meaning": "hotel"
+      },
+      {
+        "part": "Chefin",
+        "meaning": "female boss"
+      }
+    ],
+    "memory_trick": "Hotel + Chefin = die Hotelchefin; plural die Hotelchefinnen.",
+    "common_pairings": [
+      {
+        "phrase": "die Hotelchefin begrüßt die Gäste",
+        "translation": "the hotel manager welcomes the guests"
+      },
+      {
+        "phrase": "mit der Hotelchefin sprechen",
+        "translation": "to speak with the hotel manager"
+      },
+      {
+        "phrase": "die Hotelchefin ist heute nicht da",
+        "translation": "the hotel manager is not here today"
+      },
+      {
+        "phrase": "eine neue Hotelchefin suchen",
+        "translation": "to look for a new hotel manager"
+      }
+    ],
+    "ipa": "hoˈtɛlˌʃɛfɪn",
+    "usage_note": "Hotelchefin means hotel boss. Hotelchefin is the female form of der Hotelchef. It means the woman who runs or manages the hotel, not a female guest. It is feminine: die Hotelchefin, die Hotelchefin, der Hotelchefin, der Hotelchefin; plural die Hotelchefinnen. Related: das Hotel, die Chefin and der Hotelchef.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "das Hotel",
+        "note": "hotel"
+      },
+      {
+        "type": "related",
+        "lemma": "die Chefin",
+        "note": "female boss"
+      },
+      {
+        "type": "related",
+        "lemma": "der Hotelchef",
+        "note": "hotel manager"
+      },
+      {
+        "type": "related",
+        "lemma": "die Rezeption",
+        "note": "reception"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Hotelchefin"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Hotelchefin"
+      }
+    ],
+    "content_key": "a1-batch-22-2026-12-28"
+  },
+  {
+    "entryId": "22cf4fb1-9f25-4669-8d9f-94b06fb04f4e",
+    "lemma": "insgesamt",
+    "level": "A1",
+    "where_you_see": "When adding amounts, numbers or facts together. You often see it in phrases such as insgesamt zehn Euro, insgesamt besser, insgesamt gibt es 20 Teilnehmer and alles insgesamt.",
+    "breakdown": [
+      {
+        "part": "ins",
+        "meaning": "in the"
+      },
+      {
+        "part": "gesamt",
+        "meaning": "whole, total"
+      }
+    ],
+    "memory_trick": "insgesamt = altogether, in total. Think in(s) + gesamt (whole).",
+    "common_pairings": [
+      {
+        "phrase": "insgesamt zehn Euro",
+        "translation": "ten euros in total"
+      },
+      {
+        "phrase": "insgesamt besser",
+        "translation": "better overall"
+      },
+      {
+        "phrase": "insgesamt gibt es 20 Teilnehmer",
+        "translation": "there are 20 participants in total"
+      },
+      {
+        "phrase": "alles insgesamt",
+        "translation": "all together"
+      }
+    ],
+    "ipa": "ˈɪnsɡəˌzamt",
+    "usage_note": "insgesamt means altogether, in total. Use insgesamt to sum up an amount or to give a general assessment: Insgesamt war der Tag schön. (Overall, the day was nice.) In prices and numbers it means in total. Related: zusammen, gesamt and die Summe.",
+    "relations": [
+      {
+        "type": "synonym",
+        "lemma": "zusammen",
+        "note": "together"
+      },
+      {
+        "type": "related",
+        "lemma": "gesamt",
+        "note": "whole, total"
+      },
+      {
+        "type": "related",
+        "lemma": "die Summe",
+        "note": "sum"
+      },
+      {
+        "type": "related",
+        "lemma": "alles in allem",
+        "note": "all in all"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/insgesamt"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/insgesamt"
+      }
+    ],
+    "content_key": "a1-batch-22-2026-12-28"
+  },
+  {
+    "entryId": "6682fa6a-f0cc-4bb4-a957-8656320a8584",
+    "lemma": "Internet",
+    "level": "A1",
+    "where_you_see": "Everyday technology, computers, phones and online information. You often see it in phrases such as im Internet sein, ins Internet gehen, etwas im Internet suchen and das Internet nutzen.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "meist Singular",
+      "cases": {
+        "nominative": "das Internet",
+        "accusative": "das Internet",
+        "dative": "dem Internet",
+        "genitive": "des Internets"
+      },
+      "note": "Usually used only in the singular; genitive des Internets. The plural die Internets is very rare."
+    },
+    "breakdown": [
+      {
+        "part": "inter-",
+        "meaning": "between"
+      },
+      {
+        "part": "Netz",
+        "meaning": "network"
+      }
+    ],
+    "memory_trick": "das Internet is neuter; say im Internet (on the internet) and ins Internet gehen (to go online). Usually no plural.",
+    "common_pairings": [
+      {
+        "phrase": "im Internet sein",
+        "translation": "to be on the internet"
+      },
+      {
+        "phrase": "ins Internet gehen",
+        "translation": "to go online"
+      },
+      {
+        "phrase": "etwas im Internet suchen",
+        "translation": "to search for something online"
+      },
+      {
+        "phrase": "das Internet nutzen",
+        "translation": "to use the internet"
+      }
+    ],
+    "ipa": "ˈɪntɐnɛt",
+    "usage_note": "Internet means internet. das Internet is normally used only in the singular. The genitive is des Internets. Note the prepositions: im Internet (on the internet), ins Internet (onto the internet), aus dem Internet (from the internet). It is neuter: das Internet, das Internet, dem Internet, des Internets; plural meist Singular. Related: online, das Netz and die Webseite.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "online",
+        "note": "online"
+      },
+      {
+        "type": "related",
+        "lemma": "das Netz",
+        "note": "network, net"
+      },
+      {
+        "type": "related",
+        "lemma": "die Webseite",
+        "note": "website"
+      },
+      {
+        "type": "related",
+        "lemma": "der Computer",
+        "note": "computer"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Internet"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Internet"
+      }
+    ],
+    "content_key": "a1-batch-22-2026-12-28"
+  },
+  {
+    "entryId": "c11f4fa6-1827-4551-971e-d651049e11ea",
+    "lemma": "Karussell",
+    "level": "A1",
+    "where_you_see": "At fairs, Christmas markets and amusement parks. You often see it in phrases such as Karussell fahren, ein buntes Karussell, am Karussell stehen and mit dem Karussell fahren.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "die Karussells / Karusselle",
+      "cases": {
+        "nominative": "das Karussell",
+        "accusative": "das Karussell",
+        "dative": "dem Karussell",
+        "genitive": "des Karussells"
+      },
+      "note": "Plural die Karussells or die Karusselle."
+    },
+    "memory_trick": "Karussell is a carousel or merry-go-round. Neuter das Karussell; plural die Karussells or die Karusselle.",
+    "common_pairings": [
+      {
+        "phrase": "Karussell fahren",
+        "translation": "to ride the carousel"
+      },
+      {
+        "phrase": "ein buntes Karussell",
+        "translation": "a colourful carousel"
+      },
+      {
+        "phrase": "am Karussell stehen",
+        "translation": "to stand by the carousel"
+      },
+      {
+        "phrase": "mit dem Karussell fahren",
+        "translation": "to ride on the carousel"
+      }
+    ],
+    "ipa": "ˌkaʁʊˈsɛl",
+    "usage_note": "Karussell means carousel. Use das Karussell for the round ride with horses or seats at a fair. The plural is usually die Karussells; die Karusselle is also possible. It is neuter: das Karussell, das Karussell, dem Karussell, des Karussells; plural die Karussells / Karusselle. Related: der Jahrmarkt, der Weihnachtsmarkt and die Fahrt.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "der Jahrmarkt",
+        "note": "fair"
+      },
+      {
+        "type": "related",
+        "lemma": "der Weihnachtsmarkt",
+        "note": "Christmas market"
+      },
+      {
+        "type": "related",
+        "lemma": "die Fahrt",
+        "note": "ride"
+      },
+      {
+        "type": "related",
+        "lemma": "das Rad",
+        "note": "wheel"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Karussell"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Karussell"
+      }
+    ],
+    "content_key": "a1-batch-22-2026-12-28"
+  },
+  {
+    "entryId": "2d5026ba-ee3b-4f89-8c4e-a479a5b306db",
+    "lemma": "Kaufhaus",
+    "level": "A1",
+    "where_you_see": "In town when shopping for clothes, furniture and many other things. You often see it in phrases such as in ein Kaufhaus gehen, ein Kaufhaus in der Innenstadt, im Kaufhaus einkaufen and das Kaufhaus schließt um acht.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "die Kaufhäuser",
+      "cases": {
+        "nominative": "das Kaufhaus",
+        "accusative": "das Kaufhaus",
+        "dative": "dem Kaufhaus",
+        "genitive": "des Kaufhauses"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "kaufen",
+        "meaning": "to buy"
+      },
+      {
+        "part": "Haus",
+        "meaning": "house"
+      }
+    ],
+    "memory_trick": "kaufen (to buy) + Haus (house) = Kaufhaus, a large shop with many departments. Neuter das Kaufhaus, plural die Kaufhäuser.",
+    "common_pairings": [
+      {
+        "phrase": "in ein Kaufhaus gehen",
+        "translation": "to go to a department store"
+      },
+      {
+        "phrase": "ein Kaufhaus in der Innenstadt",
+        "translation": "a department store downtown"
+      },
+      {
+        "phrase": "im Kaufhaus einkaufen",
+        "translation": "to shop in a department store"
+      },
+      {
+        "phrase": "das Kaufhaus schließt um acht",
+        "translation": "the department store closes at eight"
+      }
+    ],
+    "ipa": "ˈkaʊ̯fˌhaʊ̯s",
+    "usage_note": "Kaufhaus means department store. A Kaufhaus is a large department store with several sections; a smaller shop is ein Geschäft or ein Laden. Genitive des Kaufhauses. It is neuter: das Kaufhaus, das Kaufhaus, dem Kaufhaus, des Kaufhauses; plural die Kaufhäuser. Related: kaufen, das Geschäft and die Abteilung.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "kaufen",
+        "note": "to buy"
+      },
+      {
+        "type": "related",
+        "lemma": "das Geschäft",
+        "note": "shop"
+      },
+      {
+        "type": "related",
+        "lemma": "die Abteilung",
+        "note": "department"
+      },
+      {
+        "type": "related",
+        "lemma": "die Innenstadt",
+        "note": "city centre"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Kaufhaus"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Kaufhaus"
+      }
+    ],
+    "content_key": "a1-batch-22-2026-12-28"
+  },
+  {
+    "entryId": "805b38c6-3c45-460b-910c-020666202f31",
+    "lemma": "kaum",
+    "level": "A1",
+    "where_you_see": "When something is almost not true or almost does not happen. You often see it in phrases such as kaum Zeit haben, kaum zu glauben, kaum noch and kaum etwas sehen.",
+    "memory_trick": "kaum = hardly, barely. Remember kaum Zeit = hardly any time.",
+    "common_pairings": [
+      {
+        "phrase": "kaum Zeit haben",
+        "translation": "to hardly have time"
+      },
+      {
+        "phrase": "kaum zu glauben",
+        "translation": "hardly believable"
+      },
+      {
+        "phrase": "kaum noch",
+        "translation": "hardly any left"
+      },
+      {
+        "phrase": "kaum etwas sehen",
+        "translation": "to see hardly anything"
+      }
+    ],
+    "ipa": "kaʊ̯m",
+    "usage_note": "kaum means hardly / barely. Use kaum for a very small degree: Ich habe kaum geschlafen. (I hardly slept.) It can also mean as soon as in literary narrative: Kaum war er angekommen, klingelte das Telefon. Related: fast nicht, selten and knapp.",
+    "relations": [
+      {
+        "type": "synonym",
+        "lemma": "fast nicht",
+        "note": "hardly"
+      },
+      {
+        "type": "related",
+        "lemma": "selten",
+        "note": "rarely"
+      },
+      {
+        "type": "related",
+        "lemma": "knapp",
+        "note": "barely"
+      },
+      {
+        "type": "antonym",
+        "lemma": "viel",
+        "note": "much"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/kaum"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/kaum"
+      }
+    ],
+    "content_key": "a1-batch-22-2026-12-28"
+  },
+  {
+    "entryId": "5da85e52-54e5-4125-98f3-f1885d056817",
+    "lemma": "Kulturfestival",
+    "level": "A1",
+    "where_you_see": "At events with music, theatre, art and dance. You often see it in phrases such as ein Kulturfestival besuchen, das Kulturfestival findet im Sommer statt, beim Kulturfestival auftreten and ein internationales Kulturfestival.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "die Kulturfestivals",
+      "cases": {
+        "nominative": "das Kulturfestival",
+        "accusative": "das Kulturfestival",
+        "dative": "dem Kulturfestival",
+        "genitive": "des Kulturfestivals"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "Kultur",
+        "meaning": "culture"
+      },
+      {
+        "part": "Festival",
+        "meaning": "festival"
+      }
+    ],
+    "memory_trick": "Kultur + Festival = das Kulturfestival, because das Festival is neuter. Plural die Kulturfestivals.",
+    "common_pairings": [
+      {
+        "phrase": "ein Kulturfestival besuchen",
+        "translation": "to attend a culture festival"
+      },
+      {
+        "phrase": "das Kulturfestival findet im Sommer statt",
+        "translation": "the culture festival takes place in summer"
+      },
+      {
+        "phrase": "beim Kulturfestival auftreten",
+        "translation": "to perform at the culture festival"
+      },
+      {
+        "phrase": "ein internationales Kulturfestival",
+        "translation": "an international culture festival"
+      }
+    ],
+    "ipa": "kʊlˈtuːɐ̯fɛstiˌvaːl",
+    "usage_note": "Kulturfestival means culture festival. Use das Kulturfestival for a festival devoted to culture, often with several venues and programmes. Plural die Kulturfestivals. It is neuter: das Kulturfestival, das Kulturfestival, dem Kulturfestival, des Kulturfestivals; plural die Kulturfestivals. Related: die Kultur, das Festival and die Veranstaltung.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "die Kultur",
+        "note": "culture"
+      },
+      {
+        "type": "related",
+        "lemma": "das Festival",
+        "note": "festival"
+      },
+      {
+        "type": "related",
+        "lemma": "die Veranstaltung",
+        "note": "event"
+      },
+      {
+        "type": "related",
+        "lemma": "die Bühne",
+        "note": "stage"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Kulturfestival"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Kulturfestival"
+      }
+    ],
+    "content_key": "a1-batch-22-2026-12-28"
+  },
+  {
+    "entryId": "481e0216-2ed2-408f-958d-ad8bbd49c7c4",
+    "lemma": "Künstler",
+    "level": "A1",
+    "where_you_see": "When talking about painters, musicians, actors and other people who make art. You often see it in phrases such as ein bekannter Künstler, als Künstler arbeiten, der Künstler malt ein Bild and ein junger Künstler.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Künstler",
+      "cases": {
+        "nominative": "der Künstler",
+        "accusative": "den Künstler",
+        "dative": "dem Künstler",
+        "genitive": "des Künstlers"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "Kunst",
+        "meaning": "art"
+      },
+      {
+        "part": "-ler",
+        "meaning": "person connected with something"
+      }
+    ],
+    "memory_trick": "Kunst (art) + -ler = Künstler. Masculine der Künstler; plural die Künstler (same form).",
+    "common_pairings": [
+      {
+        "phrase": "ein bekannter Künstler",
+        "translation": "a famous artist"
+      },
+      {
+        "phrase": "als Künstler arbeiten",
+        "translation": "to work as an artist"
+      },
+      {
+        "phrase": "der Künstler malt ein Bild",
+        "translation": "the artist paints a picture"
+      },
+      {
+        "phrase": "ein junger Künstler",
+        "translation": "a young artist"
+      }
+    ],
+    "ipa": "ˈkʏnstlɐ",
+    "usage_note": "Künstler means artist. der Künstler can mean a visual artist, musician, actor or performer. The female form is die Künstlerin. The adjective is künstlerisch. It is masculine: der Künstler, den Künstler, dem Künstler, des Künstlers; plural die Künstler. Related: die Kunst, die Künstlerin and künstlerisch.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "die Kunst",
+        "note": "art"
+      },
+      {
+        "type": "related",
+        "lemma": "die Künstlerin",
+        "note": "female artist"
+      },
+      {
+        "type": "related",
+        "lemma": "künstlerisch",
+        "note": "artistic"
+      },
+      {
+        "type": "related",
+        "lemma": "das Bild",
+        "note": "picture"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Künstler"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Künstler"
+      }
+    ],
+    "content_key": "a1-batch-22-2026-12-28"
+  },
+  {
+    "entryId": "6a4f34f1-5ceb-4f6a-bacf-3d924b2c8df3",
+    "lemma": "letzte",
+    "level": "A1",
+    "where_you_see": "When talking about the final item in a series or the most recent past. You often see it in phrases such as der letzte Zug, die letzte Woche, das letzte Mal and als Letzter kommen.",
+    "adjective_forms": {
+      "comparative": null,
+      "superlative": null,
+      "note": "No comparative or superlative. Used attributively with adjective endings: der letzte Tag, die letzte Woche, das letzte Mal. The form letzte already contains an adjective ending."
+    },
+    "memory_trick": "letzte is an adjective meaning last. It takes normal adjective endings: der letzte Zug, die letzte Woche, das letzte Mal.",
+    "common_pairings": [
+      {
+        "phrase": "der letzte Zug",
+        "translation": "the last train"
+      },
+      {
+        "phrase": "die letzte Woche",
+        "translation": "last week"
+      },
+      {
+        "phrase": "das letzte Mal",
+        "translation": "the last time"
+      },
+      {
+        "phrase": "als Letzter kommen",
+        "translation": "to come last"
+      }
+    ],
+    "ipa": "ˈlɛt͡stə",
+    "usage_note": "letzte means last. letzte is used attributively with an adjective ending: der letzte Tag, am letzten Tag, die letzten Jahre. For 'last week' say letzte Woche without an article. For 'finally' say schließlich or endlich, not letzte. It has no comparative or superlative. No comparative or superlative. Used attributively with adjective endings: der letzte Tag, die letzte Woche, das letzte Mal. The form letzte already contains an adjective ending. Related: zuerst, vorher and der Anfang.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "zuerst",
+        "note": "first"
+      },
+      {
+        "type": "related",
+        "lemma": "vorher",
+        "note": "before"
+      },
+      {
+        "type": "related",
+        "lemma": "der Anfang",
+        "note": "beginning"
+      },
+      {
+        "type": "related",
+        "lemma": "endlich",
+        "note": "finally"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/letzte"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/letzte"
+      }
+    ],
+    "content_key": "a1-batch-22-2026-12-28"
+  },
+  {
+    "entryId": "090dafbd-5abc-4ac5-aa4b-31710e72f686",
+    "lemma": "Liste",
+    "level": "A1",
+    "where_you_see": "When writing down names, things to do or items to buy. You often see it in phrases such as eine Liste machen, auf der Liste stehen, eine Einkaufsliste schreiben and die Liste ist lang.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Listen",
+      "cases": {
+        "nominative": "die Liste",
+        "accusative": "die Liste",
+        "dative": "der Liste",
+        "genitive": "der Liste"
+      }
+    },
+    "memory_trick": "Liste is a list; feminine die Liste, plural die Listen. Think Einkaufsliste (shopping list).",
+    "common_pairings": [
+      {
+        "phrase": "eine Liste machen",
+        "translation": "to make a list"
+      },
+      {
+        "phrase": "auf der Liste stehen",
+        "translation": "to be on the list"
+      },
+      {
+        "phrase": "eine Einkaufsliste schreiben",
+        "translation": "to write a shopping list"
+      },
+      {
+        "phrase": "die Liste ist lang",
+        "translation": "the list is long"
+      }
+    ],
+    "ipa": "ˈlɪstə",
+    "usage_note": "Liste means list. Use die Liste for an ordered series of names, things or tasks. The verb is auflisten (to list). Lists of items are often compounds: Einkaufsliste, Gästeliste. It is feminine: die Liste, die Liste, der Liste, der Liste; plural die Listen. Related: auflisten, der Eintrag and die Tabelle.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "auflisten",
+        "note": "to list"
+      },
+      {
+        "type": "related",
+        "lemma": "der Eintrag",
+        "note": "entry"
+      },
+      {
+        "type": "related",
+        "lemma": "die Tabelle",
+        "note": "table"
+      },
+      {
+        "type": "related",
+        "lemma": "das Verzeichnis",
+        "note": "directory"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Liste"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Liste"
+      }
+    ],
+    "content_key": "a1-batch-22-2026-12-28"
+  },
+  {
+    "entryId": "b17ba404-e151-4018-8aea-a27dc4e55b56",
+    "lemma": "mischen",
+    "level": "A1",
+    "where_you_see": "In the kitchen, with colours and materials, and when cards are shuffled. You often see it in phrases such as Farben mischen, den Salat mischen, sich unter die Leute mischen and Karten mischen.",
+    "verb_forms": {
+      "participle": "gemischt",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "mische",
+        "du": "mischst",
+        "er/sie/es": "mischt",
+        "wir": "mischen",
+        "ihr": "mischt",
+        "sie/Sie": "mischen"
+      },
+      "simple_past": {
+        "ich": "mischte",
+        "du": "mischtest",
+        "er/sie/es": "mischte",
+        "wir": "mischten",
+        "ihr": "mischtet",
+        "sie/Sie": "mischten"
+      },
+      "present_perfect": {
+        "ich": "habe gemischt",
+        "du": "hast gemischt",
+        "er/sie/es": "hat gemischt",
+        "wir": "haben gemischt",
+        "ihr": "habt gemischt",
+        "sie/Sie": "haben gemischt"
+      },
+      "imperative": {
+        "singular": "misch!",
+        "plural": "mischt!",
+        "polite": "mischen Sie!"
+      },
+      "government": [
+        {
+          "pattern": "etw. mit etw. mischen (Akkusativ + mit + Dativ)",
+          "example": "Ich mische den Saft mit Wasser."
+        },
+        {
+          "pattern": "sich unter etw. mischen",
+          "example": "Sie mischt sich unter die Gäste."
+        }
+      ]
+    },
+    "breakdown": [
+      {
+        "part": "misch-",
+        "meaning": "mix (stem)"
+      },
+      {
+        "part": "-en",
+        "meaning": "infinitive ending"
+      }
+    ],
+    "memory_trick": "mischen is a regular weak verb: mischen – mischte – hat gemischt. Think Farben mischen = to mix colours.",
+    "common_pairings": [
+      {
+        "phrase": "Farben mischen",
+        "translation": "to mix colours"
+      },
+      {
+        "phrase": "den Salat mischen",
+        "translation": "to mix the salad"
+      },
+      {
+        "phrase": "sich unter die Leute mischen",
+        "translation": "to mix with people"
+      },
+      {
+        "phrase": "Karten mischen",
+        "translation": "to shuffle cards"
+      }
+    ],
+    "ipa": "ˈmɪʃn̩",
+    "usage_note": "mischen means to mix. Regular weak verb: mischen – mischte – hat gemischt. Use mit for the second ingredient: Ich mische Mehl mit Milch. In the kitchen the noun is die Mischung (mixture). Related: die Mischung, der Mixer and rühren.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "die Mischung",
+        "note": "mixture"
+      },
+      {
+        "type": "related",
+        "lemma": "der Mixer",
+        "note": "mixer"
+      },
+      {
+        "type": "related",
+        "lemma": "rühren",
+        "note": "to stir"
+      },
+      {
+        "type": "related",
+        "lemma": "vermischen",
+        "note": "to mix together"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/mischen"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/mischen"
+      }
+    ],
+    "content_key": "a1-batch-22-2026-12-28"
+  },
+  {
+    "entryId": "2b6fee88-5b64-4d97-9ee2-7953f04759a2",
+    "lemma": "Nachrichten",
+    "level": "A1",
+    "where_you_see": "On TV, radio, the internet and when exchanging messages. You often see it in phrases such as die Nachrichten hören, die Nachrichten lesen, gute Nachrichten and eine Nachricht schicken.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Nachrichten",
+      "cases": {
+        "nominative": "die Nachrichten",
+        "accusative": "die Nachrichten",
+        "dative": "den Nachrichten",
+        "genitive": "der Nachrichten"
+      },
+      "note": "Plural only. Singular die Nachricht means a message or a single news item."
+    },
+    "breakdown": [
+      {
+        "part": "Nachricht",
+        "meaning": "news item, message"
+      },
+      {
+        "part": "-en",
+        "meaning": "plural ending"
+      }
+    ],
+    "memory_trick": "Nachrichten are the news (plural). A single message is die Nachricht.",
+    "common_pairings": [
+      {
+        "phrase": "die Nachrichten hören",
+        "translation": "to listen to the news"
+      },
+      {
+        "phrase": "die Nachrichten lesen",
+        "translation": "to read the news"
+      },
+      {
+        "phrase": "gute Nachrichten",
+        "translation": "good news"
+      },
+      {
+        "phrase": "eine Nachricht schicken",
+        "translation": "to send a message"
+      }
+    ],
+    "ipa": "ˈnaːxˌʁɪçtn̩",
+    "usage_note": "Nachrichten means news. As a plural-only word die Nachrichten means the news. The singular die Nachricht is a single message or a piece of news: eine gute Nachricht. Use plural-only forms: den Nachrichten, der Nachrichten. It is plural-only: die Nachrichten. Dative den Nachrichten, genitive der Nachrichten. Related: die Nachricht, die Meldung and die Zeitung.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "die Nachricht",
+        "note": "message, news item"
+      },
+      {
+        "type": "related",
+        "lemma": "die Meldung",
+        "note": "report"
+      },
+      {
+        "type": "related",
+        "lemma": "die Zeitung",
+        "note": "newspaper"
+      },
+      {
+        "type": "related",
+        "lemma": "die Information",
+        "note": "information"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Nachrichten"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Nachrichten"
+      }
+    ],
+    "content_key": "a1-batch-22-2026-12-28"
+  },
+  {
+    "entryId": "d325c0d2-77bb-4fae-84f5-a270d13611eb",
+    "lemma": "nur noch",
+    "level": "A1",
+    "where_you_see": "When almost nothing is left or something happens one last time. You often see it in phrases such as nur noch fünf Minuten, nur noch ein bisschen, nur noch einmal and nur noch schnell.",
+    "breakdown": [
+      {
+        "part": "nur",
+        "meaning": "only"
+      },
+      {
+        "part": "noch",
+        "meaning": "still, yet"
+      }
+    ],
+    "memory_trick": "nur (only) + noch (still) = only ... left; often stresses that almost nothing remains.",
+    "common_pairings": [
+      {
+        "phrase": "nur noch fünf Minuten",
+        "translation": "only five minutes left"
+      },
+      {
+        "phrase": "nur noch ein bisschen",
+        "translation": "just a little left"
+      },
+      {
+        "phrase": "nur noch einmal",
+        "translation": "just once more"
+      },
+      {
+        "phrase": "nur noch schnell",
+        "translation": "just quickly"
+      }
+    ],
+    "ipa": "nuːɐ̯ nɔx",
+    "usage_note": "nur noch means only. Use nur noch when only a small amount or a short time remains: Wir haben nur noch zehn Minuten. It also means 'just one more': Lies die Aufgabe nur noch einmal. Do not confuse it with noch nur, which is not standard. Related: nur, noch and mehr.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "nur",
+        "note": "only"
+      },
+      {
+        "type": "related",
+        "lemma": "noch",
+        "note": "still, yet"
+      },
+      {
+        "type": "related",
+        "lemma": "mehr",
+        "note": "more, anymore"
+      },
+      {
+        "type": "related",
+        "lemma": "noch einmal",
+        "note": "once more"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/nur noch"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/nur noch"
+      }
+    ],
+    "content_key": "a1-batch-22-2026-12-28"
+  },
+  {
+    "entryId": "47c58bf5-071d-46ff-bc55-73a07787feb1",
+    "lemma": "Oper",
+    "level": "A1",
+    "where_you_see": "In cultural life when talking about opera performances and opera houses. You often see it in phrases such as in die Oper gehen, eine Oper von Mozart, in der Oper arbeiten and die Oper beginnt um acht.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Opern",
+      "cases": {
+        "nominative": "die Oper",
+        "accusative": "die Oper",
+        "dative": "der Oper",
+        "genitive": "der Oper"
+      }
+    },
+    "memory_trick": "Die Oper is both the opera and the opera house; plural die Opern.",
+    "common_pairings": [
+      {
+        "phrase": "in die Oper gehen",
+        "translation": "to go to the opera"
+      },
+      {
+        "phrase": "eine Oper von Mozart",
+        "translation": "an opera by Mozart"
+      },
+      {
+        "phrase": "in der Oper arbeiten",
+        "translation": "to work at the opera house"
+      },
+      {
+        "phrase": "die Oper beginnt um acht",
+        "translation": "the opera starts at eight"
+      }
+    ],
+    "ipa": "ˈoːpɐ",
+    "usage_note": "Oper means opera. Use die Oper for the art form and the building. The preposition is in die Oper (direction) and in der Oper (location). A person who sings is der Opernsänger. It is feminine: die Oper, die Oper, der Oper, der Oper; plural die Opern. Related: das Theater, die Bühne and der Sänger.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "das Theater",
+        "note": "theatre"
+      },
+      {
+        "type": "related",
+        "lemma": "die Bühne",
+        "note": "stage"
+      },
+      {
+        "type": "related",
+        "lemma": "der Sänger",
+        "note": "singer"
+      },
+      {
+        "type": "related",
+        "lemma": "die Musik",
+        "note": "music"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Oper"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Oper"
+      }
+    ],
+    "content_key": "a1-batch-22-2026-12-28"
+  },
+  {
+    "entryId": "ec6f4132-0318-4f75-a584-a693d4004897",
+    "lemma": "Partizip",
+    "level": "A1",
+    "where_you_see": "In German grammar lessons when learning tenses and verb forms. You often see it in phrases such as Partizip II, das Partizip bilden, das Partizip von gehen and Partizipien erkennen.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "die Partizipien",
+      "cases": {
+        "nominative": "das Partizip",
+        "accusative": "das Partizip",
+        "dative": "dem Partizip",
+        "genitive": "des Partizips"
+      }
+    },
+    "memory_trick": "Partizip = participle, a verb form used in tenses and as an adjective. Plural die Partizipien.",
+    "common_pairings": [
+      {
+        "phrase": "Partizip II",
+        "translation": "past participle (Partizip II)"
+      },
+      {
+        "phrase": "das Partizip bilden",
+        "translation": "to form the participle"
+      },
+      {
+        "phrase": "das Partizip von gehen",
+        "translation": "the participle of gehen"
+      },
+      {
+        "phrase": "Partizipien erkennen",
+        "translation": "to recognise participles"
+      }
+    ],
+    "ipa": "paʁtiˈt͡siːp",
+    "usage_note": "Partizip means participle. German has two participles: Partizip I (present, e.g. lachend) and Partizip II (past, e.g. gelacht, gegangen). The Partizip II is used with haben or sein for the perfect tenses and in the passive. It is neuter: das Partizip, das Partizip, dem Partizip, des Partizips; plural die Partizipien. Related: das Verb, das Perfekt and die Vergangenheit.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "das Verb",
+        "note": "verb"
+      },
+      {
+        "type": "related",
+        "lemma": "das Perfekt",
+        "note": "perfect tense"
+      },
+      {
+        "type": "related",
+        "lemma": "die Vergangenheit",
+        "note": "past"
+      },
+      {
+        "type": "related",
+        "lemma": "die Form",
+        "note": "form"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Partizip"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Partizip"
+      }
+    ],
+    "content_key": "a1-batch-22-2026-12-28"
+  },
+  {
+    "entryId": "ca41bb06-c564-40d0-8fa4-309df585da79",
+    "lemma": "Profil",
+    "level": "A1",
+    "where_you_see": "On websites, apps and when describing a person or account. You often see it in phrases such as ein Profil anlegen, das Profil ändern, ein Foto als Profil and das Profil zeigt die Angaben.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "die Profile",
+      "cases": {
+        "nominative": "das Profil",
+        "accusative": "das Profil",
+        "dative": "dem Profil",
+        "genitive": "des Profils"
+      }
+    },
+    "memory_trick": "Profil = profile; neuter das Profil, plural die Profile. Think of a profile photo or description.",
+    "common_pairings": [
+      {
+        "phrase": "ein Profil anlegen",
+        "translation": "to create a profile"
+      },
+      {
+        "phrase": "das Profil ändern",
+        "translation": "to change the profile"
+      },
+      {
+        "phrase": "ein Foto als Profil",
+        "translation": "a photo as a profile picture"
+      },
+      {
+        "phrase": "das Profil zeigt die Angaben",
+        "translation": "the profile shows the information"
+      }
+    ],
+    "ipa": "pʁoˈfiːl",
+    "usage_note": "Profil means profile. In everyday digital language das Profil is a personal page or description, often on a website or app. It also means a side view or a tread pattern in other contexts. The plural is die Profile. It is neuter: das Profil, das Profil, dem Profil, des Profils; plural die Profile. Related: die Beschreibung, das Foto and die Internetseite.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "die Beschreibung",
+        "note": "description"
+      },
+      {
+        "type": "related",
+        "lemma": "das Foto",
+        "note": "photo"
+      },
+      {
+        "type": "related",
+        "lemma": "die Internetseite",
+        "note": "website"
+      },
+      {
+        "type": "related",
+        "lemma": "die Angabe",
+        "note": "piece of information"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Profil"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Profil"
+      }
+    ],
+    "content_key": "a1-batch-22-2026-12-28"
+  },
+  {
+    "entryId": "28748abf-d57e-426a-a9d9-32560afde00d",
+    "lemma": "Radiosendung",
+    "level": "A1",
+    "where_you_see": "When talking about radio programmes and broadcasts. You often see it in phrases such as eine Radiosendung hören, die Radiosendung beginnt um acht, eine Radiosendung moderieren and in der Radiosendung sprechen.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Radiosendungen",
+      "cases": {
+        "nominative": "die Radiosendung",
+        "accusative": "die Radiosendung",
+        "dative": "der Radiosendung",
+        "genitive": "der Radiosendung"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "Radio",
+        "meaning": "radio"
+      },
+      {
+        "part": "Sendung",
+        "meaning": "broadcast, programme"
+      }
+    ],
+    "memory_trick": "Radio + Sendung = die Radiosendung. Sendung comes from senden (to broadcast/send).",
+    "common_pairings": [
+      {
+        "phrase": "eine Radiosendung hören",
+        "translation": "to listen to a radio programme"
+      },
+      {
+        "phrase": "die Radiosendung beginnt um acht",
+        "translation": "the radio programme starts at eight"
+      },
+      {
+        "phrase": "eine Radiosendung moderieren",
+        "translation": "to present a radio programme"
+      },
+      {
+        "phrase": "in der Radiosendung sprechen",
+        "translation": "to speak on the radio programme"
+      }
+    ],
+    "ipa": "ˈʁaːdi̯oˌzɛndʊŋ",
+    "usage_note": "Radiosendung means radio programme. Use die Radiosendung for a single broadcast or programme on the radio. The related noun die Sendung means broadcast or shipment; der Sender is the station. It is feminine: die Radiosendung, die Radiosendung, der Radiosendung, der Radiosendung; plural die Radiosendungen. Related: senden, das Radio and die Sendung.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "senden",
+        "note": "to broadcast"
+      },
+      {
+        "type": "related",
+        "lemma": "das Radio",
+        "note": "radio"
+      },
+      {
+        "type": "related",
+        "lemma": "die Sendung",
+        "note": "programme, broadcast"
+      },
+      {
+        "type": "related",
+        "lemma": "der Sender",
+        "note": "station"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Radiosendung"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Radiosendung"
+      }
+    ],
+    "content_key": "a1-batch-22-2026-12-28"
+  },
+  {
+    "entryId": "65bf037b-9eb9-40bb-b1a1-76449bff9372",
+    "lemma": "Saison-Job",
+    "level": "A1",
+    "where_you_see": "When talking about temporary work in tourism, agriculture or holiday seasons. You often see it in phrases such as einen Saison-Job suchen, einen Saison-Job haben, im Sommer als Saison-Job arbeiten and der Saison-Job dauert drei Monate.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Saison-Jobs",
+      "cases": {
+        "nominative": "der Saison-Job",
+        "accusative": "den Saison-Job",
+        "dative": "dem Saison-Job",
+        "genitive": "des Saison-Jobs"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "Saison",
+        "meaning": "season"
+      },
+      {
+        "part": "Job",
+        "meaning": "job"
+      }
+    ],
+    "memory_trick": "Saison + Job = der Saison-Job. Because Job ends in a borrowed word, the plural adds -s: die Saison-Jobs.",
+    "common_pairings": [
+      {
+        "phrase": "einen Saison-Job suchen",
+        "translation": "to look for a seasonal job"
+      },
+      {
+        "phrase": "einen Saison-Job haben",
+        "translation": "to have a seasonal job"
+      },
+      {
+        "phrase": "im Sommer als Saison-Job arbeiten",
+        "translation": "to work in a seasonal job in summer"
+      },
+      {
+        "phrase": "der Saison-Job dauert drei Monate",
+        "translation": "the seasonal job lasts three months"
+      }
+    ],
+    "ipa": "zɛˈzoːnˌdʒɔp",
+    "usage_note": "Saison-Job means seasonal job. A Saison-Job is work that exists only during a particular season, for example in tourism or agriculture. The word Saison is usually stressed on the second syllable. Alternative without hyphen: der Saisonjob. It is masculine: der Saison-Job, den Saison-Job, dem Saison-Job, des Saison-Jobs; plural die Saison-Jobs. Related: die Saison, der Job and die Arbeit.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "die Saison",
+        "note": "season"
+      },
+      {
+        "type": "related",
+        "lemma": "der Job",
+        "note": "job"
+      },
+      {
+        "type": "related",
+        "lemma": "die Arbeit",
+        "note": "work"
+      },
+      {
+        "type": "related",
+        "lemma": "der Ferienjob",
+        "note": "holiday job"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Saison-Job"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Saison-Job"
+      }
+    ],
+    "content_key": "a1-batch-22-2026-12-28"
+  },
+  {
+    "entryId": "75e55242-12c5-4d73-9eee-ecb6952e3874",
+    "lemma": "Segellehrer",
+    "level": "A1",
+    "where_you_see": "At a sailing school or holiday course when talking about instructors. You often see it in phrases such as Segellehrer werden, der Segellehrer erklärt die Regeln, bei einem Segellehrer lernen and einen Segellehrer fragen.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Segellehrer",
+      "cases": {
+        "nominative": "der Segellehrer",
+        "accusative": "den Segellehrer",
+        "dative": "dem Segellehrer",
+        "genitive": "des Segellehrers"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "segeln",
+        "meaning": "to sail"
+      },
+      {
+        "part": "Lehrer",
+        "meaning": "teacher"
+      }
+    ],
+    "memory_trick": "segeln (to sail) + Lehrer (teacher) = Segellehrer. Masculine der Segellehrer; plural die Segellehrer.",
+    "common_pairings": [
+      {
+        "phrase": "Segellehrer werden",
+        "translation": "to become a sailing instructor"
+      },
+      {
+        "phrase": "der Segellehrer erklärt die Regeln",
+        "translation": "the sailing instructor explains the rules"
+      },
+      {
+        "phrase": "bei einem Segellehrer lernen",
+        "translation": "to learn from a sailing instructor"
+      },
+      {
+        "phrase": "einen Segellehrer fragen",
+        "translation": "to ask a sailing instructor"
+      }
+    ],
+    "ipa": "ˈzeːɡl̩ˌleːʁɐ",
+    "usage_note": "Segellehrer means sailing instructor. Use der Segellehrer for a man who teaches sailing. The female form is die Segellehrerin. Genitive des Segellehrers; plural die Segellehrer. It is masculine: der Segellehrer, den Segellehrer, dem Segellehrer, des Segellehrers; plural die Segellehrer. Related: segeln, das Segel and der Lehrer.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "segeln",
+        "note": "to sail"
+      },
+      {
+        "type": "related",
+        "lemma": "das Segel",
+        "note": "sail"
+      },
+      {
+        "type": "related",
+        "lemma": "der Lehrer",
+        "note": "teacher"
+      },
+      {
+        "type": "related",
+        "lemma": "die Segellehrerin",
+        "note": "female sailing instructor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Segellehrer"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Segellehrer"
+      }
+    ],
+    "content_key": "a1-batch-22-2026-12-28"
+  },
+  {
+    "entryId": "d3d592b9-b471-44eb-816d-da1c9f9be987",
+    "lemma": "Segellehrerin",
+    "level": "A1",
+    "where_you_see": "For a woman who teaches sailing at a school or holiday course. You often see it in phrases such as die Segellehrerin erklärt die Regeln, bei der Segellehrerin lernen, die Segellehrerin hilft auf dem Boot and eine erfahrene Segellehrerin.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Segellehrerinnen",
+      "cases": {
+        "nominative": "die Segellehrerin",
+        "accusative": "die Segellehrerin",
+        "dative": "der Segellehrerin",
+        "genitive": "der Segellehrerin"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "Segellehrer",
+        "meaning": "sailing instructor"
+      },
+      {
+        "part": "-in",
+        "meaning": "female ending"
+      }
+    ],
+    "memory_trick": "Segellehrer + -in = die Segellehrerin; plural die Segellehrerinnen.",
+    "common_pairings": [
+      {
+        "phrase": "die Segellehrerin erklärt die Regeln",
+        "translation": "the sailing instructor explains the rules"
+      },
+      {
+        "phrase": "bei der Segellehrerin lernen",
+        "translation": "to learn from the sailing instructor"
+      },
+      {
+        "phrase": "die Segellehrerin hilft auf dem Boot",
+        "translation": "the sailing instructor helps on the boat"
+      },
+      {
+        "phrase": "eine erfahrene Segellehrerin",
+        "translation": "an experienced sailing instructor"
+      }
+    ],
+    "ipa": "ˈzeːɡl̩ˌleːʁəʁɪn",
+    "usage_note": "Segellehrerin means sailing instructor. Segellehrerin is the female form of der Segellehrer. It can be used for a sailing school teacher or an instructor on a boat. It is feminine: die Segellehrerin, die Segellehrerin, der Segellehrerin, der Segellehrerin; plural die Segellehrerinnen. Related: segeln, das Segel and die Lehrerin.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "segeln",
+        "note": "to sail"
+      },
+      {
+        "type": "related",
+        "lemma": "das Segel",
+        "note": "sail"
+      },
+      {
+        "type": "related",
+        "lemma": "die Lehrerin",
+        "note": "female teacher"
+      },
+      {
+        "type": "related",
+        "lemma": "der Segellehrer",
+        "note": "male sailing instructor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Segellehrerin"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Segellehrerin"
+      }
+    ],
+    "content_key": "a1-batch-22-2026-12-28"
+  },
+  {
+    "entryId": "19d7b1a6-631b-4482-940a-0e4f262aa24c",
+    "lemma": "Sekretär",
+    "level": "A1",
+    "where_you_see": "In an office when talking about administrative jobs and appointments. You often see it in phrases such as der Sekretär macht einen Termin, mit dem Sekretär sprechen, als Sekretär arbeiten and der Sekretär des Chefs.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Sekretäre",
+      "cases": {
+        "nominative": "der Sekretär",
+        "accusative": "den Sekretär",
+        "dative": "dem Sekretär",
+        "genitive": "des Sekretärs"
+      }
+    },
+    "memory_trick": "Sekretär is a secretary in an office; masculine der Sekretär, plural die Sekretäre.",
+    "common_pairings": [
+      {
+        "phrase": "der Sekretär macht einen Termin",
+        "translation": "the secretary makes an appointment"
+      },
+      {
+        "phrase": "mit dem Sekretär sprechen",
+        "translation": "to speak with the secretary"
+      },
+      {
+        "phrase": "als Sekretär arbeiten",
+        "translation": "to work as a secretary"
+      },
+      {
+        "phrase": "der Sekretär des Chefs",
+        "translation": "the boss's secretary"
+      }
+    ],
+    "ipa": "zekʁeˈtɛːɐ̯",
+    "usage_note": "Sekretär means secretary. Use der Sekretär for a male secretary or administrative assistant. The female form is die Sekretärin. In a company, the workplace is das Sekretariat. It is masculine: der Sekretär, den Sekretär, dem Sekretär, des Sekretärs; plural die Sekretäre. Related: die Sekretärin, das Sekretariat and das Büro.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "die Sekretärin",
+        "note": "female secretary"
+      },
+      {
+        "type": "related",
+        "lemma": "das Sekretariat",
+        "note": "secretariat, office"
+      },
+      {
+        "type": "related",
+        "lemma": "das Büro",
+        "note": "office"
+      },
+      {
+        "type": "related",
+        "lemma": "der Termin",
+        "note": "appointment"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Sekretär"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Sekretär"
+      }
+    ],
+    "content_key": "a1-batch-22-2026-12-28"
+  },
+  {
+    "entryId": "c551d44a-d9d2-4936-a8bf-fa0a08955026",
+    "lemma": "Sekretärin",
+    "level": "A1",
+    "where_you_see": "For a woman working as a secretary or administrative assistant. You often see it in phrases such as die Sekretärin macht einen Termin, mit der Sekretärin sprechen, als Sekretärin arbeiten and die Sekretärin des Chefs.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Sekretärinnen",
+      "cases": {
+        "nominative": "die Sekretärin",
+        "accusative": "die Sekretärin",
+        "dative": "der Sekretärin",
+        "genitive": "der Sekretärin"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "Sekretär",
+        "meaning": "secretary"
+      },
+      {
+        "part": "-in",
+        "meaning": "female ending"
+      }
+    ],
+    "memory_trick": "Sekretär + -in = die Sekretärin; plural die Sekretärinnen.",
+    "common_pairings": [
+      {
+        "phrase": "die Sekretärin macht einen Termin",
+        "translation": "the secretary makes an appointment"
+      },
+      {
+        "phrase": "mit der Sekretärin sprechen",
+        "translation": "to speak with the secretary"
+      },
+      {
+        "phrase": "als Sekretärin arbeiten",
+        "translation": "to work as a secretary"
+      },
+      {
+        "phrase": "die Sekretärin des Chefs",
+        "translation": "the boss's secretary"
+      }
+    ],
+    "ipa": "zekʁeˈtɛːʁɪn",
+    "usage_note": "Sekretärin means secretary. Sekretärin is the female form of der Sekretär. It means a woman who handles office work, appointments and phone calls. It is feminine: die Sekretärin, die Sekretärin, der Sekretärin, der Sekretärin; plural die Sekretärinnen. Related: der Sekretär, das Sekretariat and das Büro.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "der Sekretär",
+        "note": "male secretary"
+      },
+      {
+        "type": "related",
+        "lemma": "das Sekretariat",
+        "note": "secretariat, office"
+      },
+      {
+        "type": "related",
+        "lemma": "das Büro",
+        "note": "office"
+      },
+      {
+        "type": "related",
+        "lemma": "der Termin",
+        "note": "appointment"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Sekretärin"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Sekretärin"
+      }
+    ],
+    "content_key": "a1-batch-22-2026-12-28"
+  },
+  {
+    "entryId": "181fe9fd-61b2-46e1-ab3a-20aa05ce3640",
+    "lemma": "Spaziergang",
+    "level": "A1",
+    "where_you_see": "When going for a relaxed walk in a park, town or countryside. You often see it in phrases such as einen Spaziergang machen, ein Spaziergang durch den Park, ein kurzer Spaziergang and nach dem Essen einen Spaziergang machen.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Spaziergänge",
+      "cases": {
+        "nominative": "der Spaziergang",
+        "accusative": "den Spaziergang",
+        "dative": "dem Spaziergang",
+        "genitive": "des Spazierganges"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "spazieren",
+        "meaning": "to stroll"
+      },
+      {
+        "part": "Gang",
+        "meaning": "walk"
+      }
+    ],
+    "memory_trick": "spazieren (to stroll) + Gang (walk) = Spaziergang. Masculine der Spaziergang; plural die Spaziergänge.",
+    "common_pairings": [
+      {
+        "phrase": "einen Spaziergang machen",
+        "translation": "to go for a walk"
+      },
+      {
+        "phrase": "ein Spaziergang durch den Park",
+        "translation": "a walk through the park"
+      },
+      {
+        "phrase": "ein kurzer Spaziergang",
+        "translation": "a short walk"
+      },
+      {
+        "phrase": "nach dem Essen einen Spaziergang machen",
+        "translation": "to go for a walk after dinner"
+      }
+    ],
+    "ipa": "ʃpaˈt͡siːɐ̯ˌɡaŋ",
+    "usage_note": "Spaziergang means walk. Use der Spaziergang for a relaxed walk, usually for pleasure. The verb phrase is spazieren gehen; ein Spaziergang is a noun, so you say einen Spaziergang machen. It is masculine: der Spaziergang, den Spaziergang, dem Spaziergang, des Spazierganges; plural die Spaziergänge. Related: spazieren gehen, der Gang and der Weg.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "spazieren gehen",
+        "note": "to go for a walk"
+      },
+      {
+        "type": "related",
+        "lemma": "der Gang",
+        "note": "walk"
+      },
+      {
+        "type": "related",
+        "lemma": "der Weg",
+        "note": "path"
+      },
+      {
+        "type": "related",
+        "lemma": "die Runde",
+        "note": "lap, round"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Spaziergang"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Spaziergang"
+      }
+    ],
+    "content_key": "a1-batch-22-2026-12-28"
+  },
+  {
+    "entryId": "93b0cdd2-c715-4974-8532-1eb6553dafff",
+    "lemma": "Statistik",
+    "level": "A1",
+    "where_you_see": "When reading numbers, reports and data in study or the news. You often see it in phrases such as eine Statistik lesen, die Statistik zeigt, eine Statistik führen and laut Statistik.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Statistiken",
+      "cases": {
+        "nominative": "die Statistik",
+        "accusative": "die Statistik",
+        "dative": "der Statistik",
+        "genitive": "der Statistik"
+      }
+    },
+    "memory_trick": "Statistik = statistics; feminine die Statistik, plural die Statistiken. The adjective is statistisch.",
+    "common_pairings": [
+      {
+        "phrase": "eine Statistik lesen",
+        "translation": "to read a statistic"
+      },
+      {
+        "phrase": "die Statistik zeigt",
+        "translation": "the statistics show"
+      },
+      {
+        "phrase": "eine Statistik führen",
+        "translation": "to keep statistics"
+      },
+      {
+        "phrase": "laut Statistik",
+        "translation": "according to statistics"
+      }
+    ],
+    "ipa": "ʃtaˈtɪstɪk",
+    "usage_note": "Statistik means statistics. Use die Statistik for the science of collecting data and for a table or report of numbers. The plural Statistiken refers to several statistical reports or sets of data. The adjective is statistisch. It is feminine: die Statistik, die Statistik, der Statistik, der Statistik; plural die Statistiken. Related: statistisch, die Zahl and die Daten.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "statistisch",
+        "note": "statistical"
+      },
+      {
+        "type": "related",
+        "lemma": "die Zahl",
+        "note": "number"
+      },
+      {
+        "type": "related",
+        "lemma": "die Daten",
+        "note": "data"
+      },
+      {
+        "type": "related",
+        "lemma": "die Grafik",
+        "note": "graphic, chart"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Statistik"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Statistik"
+      }
+    ],
+    "content_key": "a1-batch-22-2026-12-28"
+  },
+  {
+    "entryId": "c3e9133c-fca8-4600-bd94-10a6b8212ca0",
+    "lemma": "Studio",
+    "level": "A1",
+    "where_you_see": "In media, photography and music when talking about production rooms. You often see it in phrases such as im Studio arbeiten, ein Studio für Fotografie, das Studio ist klein and eine Sendung aus dem Studio.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "die Studios",
+      "cases": {
+        "nominative": "das Studio",
+        "accusative": "das Studio",
+        "dative": "dem Studio",
+        "genitive": "des Studios"
+      }
+    },
+    "memory_trick": "Studio = studio; neuter das Studio, plural die Studios. Think Fernsehstudio or Fotostudio.",
+    "common_pairings": [
+      {
+        "phrase": "im Studio arbeiten",
+        "translation": "to work in the studio"
+      },
+      {
+        "phrase": "ein Studio für Fotografie",
+        "translation": "a photography studio"
+      },
+      {
+        "phrase": "das Studio ist klein",
+        "translation": "the studio is small"
+      },
+      {
+        "phrase": "eine Sendung aus dem Studio",
+        "translation": "a broadcast from the studio"
+      }
+    ],
+    "ipa": "ˈʃtuːdi̯o",
+    "usage_note": "Studio means studio. Use das Studio for a room where films, music, photos or broadcasts are made. Genitive des Studios; plural die Studios. It is neuter: das Studio, das Studio, dem Studio, des Studios; plural die Studios. Related: die Aufnahme, das Fernsehen and das Foto.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "die Aufnahme",
+        "note": "recording"
+      },
+      {
+        "type": "related",
+        "lemma": "das Fernsehen",
+        "note": "television"
+      },
+      {
+        "type": "related",
+        "lemma": "das Foto",
+        "note": "photo"
+      },
+      {
+        "type": "related",
+        "lemma": "der Raum",
+        "note": "room"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Studio"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Studio"
+      }
+    ],
+    "content_key": "a1-batch-22-2026-12-28"
+  },
+  {
+    "entryId": "5239f38a-ef91-4b3b-a1c6-cf278dba0f88",
+    "lemma": "Tennisplatz",
+    "level": "A1",
+    "where_you_see": "At a sports club or park when talking about playing tennis. You often see it in phrases such as einen Tennisplatz buchen, auf dem Tennisplatz spielen, der Tennisplatz ist frei and neben dem Tennisplatz wohnen.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Tennisplätze",
+      "cases": {
+        "nominative": "der Tennisplatz",
+        "accusative": "den Tennisplatz",
+        "dative": "dem Tennisplatz",
+        "genitive": "des Tennisplatzes"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "Tennis",
+        "meaning": "tennis"
+      },
+      {
+        "part": "Platz",
+        "meaning": "place, court"
+      }
+    ],
+    "memory_trick": "Tennis + Platz = Tennisplatz. Masculine der Tennisplatz; plural die Tennisplätze.",
+    "common_pairings": [
+      {
+        "phrase": "einen Tennisplatz buchen",
+        "translation": "to book a tennis court"
+      },
+      {
+        "phrase": "auf dem Tennisplatz spielen",
+        "translation": "to play on the tennis court"
+      },
+      {
+        "phrase": "der Tennisplatz ist frei",
+        "translation": "the tennis court is free"
+      },
+      {
+        "phrase": "neben dem Tennisplatz wohnen",
+        "translation": "to live next to the tennis court"
+      }
+    ],
+    "ipa": "ˈtɛnɪsˌplat͡s",
+    "usage_note": "Tennisplatz means tennis court. Use der Tennisplatz for the court where tennis is played. The preposition is auf dem Tennisplatz (on the court). It is masculine: der Tennisplatz, den Tennisplatz, dem Tennisplatz, des Tennisplatzes; plural die Tennisplätze. Related: das Tennis, der Platz and der Schläger.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "das Tennis",
+        "note": "tennis"
+      },
+      {
+        "type": "related",
+        "lemma": "der Platz",
+        "note": "court, place"
+      },
+      {
+        "type": "related",
+        "lemma": "der Schläger",
+        "note": "racket"
+      },
+      {
+        "type": "related",
+        "lemma": "der Ball",
+        "note": "ball"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Tennisplatz"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Tennisplatz"
+      }
+    ],
+    "content_key": "a1-batch-22-2026-12-28"
+  },
+  {
+    "entryId": "8a348107-d0d9-4d0e-9faa-20b1851d4c6f",
+    "lemma": "Unicafé",
+    "level": "A1",
+    "where_you_see": "On or near a university campus when talking about places to eat and drink. You often see it in phrases such as im Unicafé sitzen, am Unicafé warten, das Unicafé ist geöffnet and im Unicafé Kaffee trinken.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "die Unicafés",
+      "cases": {
+        "nominative": "das Unicafé",
+        "accusative": "das Unicafé",
+        "dative": "dem Unicafé",
+        "genitive": "des Unicafés"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "Uni",
+        "meaning": "university (short for Universität)"
+      },
+      {
+        "part": "Café",
+        "meaning": "café"
+      }
+    ],
+    "memory_trick": "Uni (university) + Café = das Unicafé, a café at or near the university. Plural die Unicafés.",
+    "common_pairings": [
+      {
+        "phrase": "im Unicafé sitzen",
+        "translation": "to sit in the university café"
+      },
+      {
+        "phrase": "am Unicafé warten",
+        "translation": "to wait at the university café"
+      },
+      {
+        "phrase": "das Unicafé ist geöffnet",
+        "translation": "the university café is open"
+      },
+      {
+        "phrase": "im Unicafé Kaffee trinken",
+        "translation": "to drink coffee in the university café"
+      }
+    ],
+    "ipa": "ˈuːnikaˌfeː",
+    "usage_note": "Unicafé means uni café. Unicafé is an informal compound for a café on or near campus. Uni is short for Universität. The spelling with capital C follows Café; genitive des Unicafés. It is neuter: das Unicafé, das Unicafé, dem Unicafé, des Unicafés; plural die Unicafés. Related: die Uni, das Café and der Kaffee.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "die Uni",
+        "note": "university"
+      },
+      {
+        "type": "related",
+        "lemma": "das Café",
+        "note": "café"
+      },
+      {
+        "type": "related",
+        "lemma": "der Kaffee",
+        "note": "coffee"
+      },
+      {
+        "type": "related",
+        "lemma": "der Campus",
+        "note": "campus"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Unicafé"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Unicafé"
+      }
+    ],
+    "content_key": "a1-batch-22-2026-12-28"
+  },
+  {
+    "entryId": "d6079811-a615-4f0e-9abc-4a438db8557f",
+    "lemma": "Unterricht",
+    "level": "A1",
+    "where_you_see": "At school, university and language courses when talking about lessons. You often see it in phrases such as Unterricht haben, am Unterricht teilnehmen, Unterricht geben and nach dem Unterricht.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "meist Singular",
+      "cases": {
+        "nominative": "der Unterricht",
+        "accusative": "den Unterricht",
+        "dative": "dem Unterricht",
+        "genitive": "des Unterrichts"
+      },
+      "note": "Usually used only in the singular; the plural die Unterrichte is rare and refers to different kinds of teaching."
+    },
+    "memory_trick": "Unterricht = lessons or teaching. Masculine der Unterricht; usually no plural. Remember Unterricht haben = to have class.",
+    "common_pairings": [
+      {
+        "phrase": "Unterricht haben",
+        "translation": "to have lessons"
+      },
+      {
+        "phrase": "am Unterricht teilnehmen",
+        "translation": "to take part in the lesson"
+      },
+      {
+        "phrase": "Unterricht geben",
+        "translation": "to teach, give lessons"
+      },
+      {
+        "phrase": "nach dem Unterricht",
+        "translation": "after class"
+      }
+    ],
+    "ipa": "ˈʊntɐˌʁɪçt",
+    "usage_note": "Unterricht means lessons / teaching. der Unterricht is the activity of teaching and learning in a class, not a single class period (that is die Stunde). Common phrases: Unterricht haben, Unterricht geben, am Unterricht teilnehmen. Plural die Unterrichte is rare. It is masculine: der Unterricht, den Unterricht, dem Unterricht, des Unterrichts; plural meist Singular. Related: unterrichten, die Stunde and die Schule.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "unterrichten",
+        "note": "to teach"
+      },
+      {
+        "type": "related",
+        "lemma": "die Stunde",
+        "note": "lesson, hour"
+      },
+      {
+        "type": "related",
+        "lemma": "die Schule",
+        "note": "school"
+      },
+      {
+        "type": "related",
+        "lemma": "der Kurs",
+        "note": "course"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Unterricht"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Unterricht"
+      }
+    ],
+    "content_key": "a1-batch-22-2026-12-28"
+  },
+  {
+    "entryId": "e085951b-7d5e-447d-aff1-fccb1e3969a4",
+    "lemma": "Veranstaltung",
+    "level": "A1",
+    "where_you_see": "When talking about concerts, lectures, festivals and organised public events. You often see it in phrases such as eine Veranstaltung besuchen, eine Veranstaltung organisieren, eine Veranstaltung im Kalender and zu einer Veranstaltung gehen.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Veranstaltungen",
+      "cases": {
+        "nominative": "die Veranstaltung",
+        "accusative": "die Veranstaltung",
+        "dative": "der Veranstaltung",
+        "genitive": "der Veranstaltung"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "veranstalten",
+        "meaning": "to organize"
+      },
+      {
+        "part": "-ung",
+        "meaning": "noun ending"
+      }
+    ],
+    "memory_trick": "veranstalten (to organise) + -ung = die Veranstaltung, an event. Plural die Veranstaltungen.",
+    "common_pairings": [
+      {
+        "phrase": "eine Veranstaltung besuchen",
+        "translation": "to attend an event"
+      },
+      {
+        "phrase": "eine Veranstaltung organisieren",
+        "translation": "to organise an event"
+      },
+      {
+        "phrase": "eine Veranstaltung im Kalender",
+        "translation": "an event in the calendar"
+      },
+      {
+        "phrase": "zu einer Veranstaltung gehen",
+        "translation": "to go to an event"
+      }
+    ],
+    "ipa": "fɛɐ̯ˈʔanʃtaltʊŋ",
+    "usage_note": "Veranstaltung means event. Use die Veranstaltung for an organised event such as a concert, lecture, festival or sports event. The verb is veranstalten (to organise). It is feminine: die Veranstaltung, die Veranstaltung, der Veranstaltung, der Veranstaltung; plural die Veranstaltungen. Related: veranstalten, das Ereignis and das Konzert.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "veranstalten",
+        "note": "to organise"
+      },
+      {
+        "type": "related",
+        "lemma": "das Ereignis",
+        "note": "event"
+      },
+      {
+        "type": "related",
+        "lemma": "das Konzert",
+        "note": "concert"
+      },
+      {
+        "type": "related",
+        "lemma": "die Bühne",
+        "note": "stage"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Veranstaltung"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Veranstaltung"
+      }
+    ],
+    "content_key": "a1-batch-22-2026-12-28"
+  },
+  {
+    "entryId": "aba9001a-35f0-4c23-a1e5-744c166d5ed2",
+    "lemma": "Ware",
+    "level": "A1",
+    "where_you_see": "In shops and deliveries when talking about goods and products. You often see it in phrases such as die Ware bezahlen, frische Ware, die Ware ist teuer and die Ware wird geliefert.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Waren",
+      "cases": {
+        "nominative": "die Ware",
+        "accusative": "die Ware",
+        "dative": "der Ware",
+        "genitive": "der Ware"
+      }
+    },
+    "memory_trick": "Ware = goods or merchandise; feminine die Ware, plural die Waren. Think bezahlte Ware = paid goods.",
+    "common_pairings": [
+      {
+        "phrase": "die Ware bezahlen",
+        "translation": "to pay for the goods"
+      },
+      {
+        "phrase": "frische Ware",
+        "translation": "fresh goods"
+      },
+      {
+        "phrase": "die Ware ist teuer",
+        "translation": "the goods are expensive"
+      },
+      {
+        "phrase": "die Ware wird geliefert",
+        "translation": "the goods are delivered"
+      }
+    ],
+    "ipa": "ˈvaːʁə",
+    "usage_note": "Ware means goods, merchandise. Use die Ware for goods or products in a shop or delivery, usually as a mass noun or in the plural Waren. It is more specific than das Produkt, which is a single product. It is feminine: die Ware, die Ware, der Ware, der Ware; plural die Waren. Related: verkaufen, der Laden and der Preis.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "verkaufen",
+        "note": "to sell"
+      },
+      {
+        "type": "related",
+        "lemma": "der Laden",
+        "note": "shop"
+      },
+      {
+        "type": "related",
+        "lemma": "der Preis",
+        "note": "price"
+      },
+      {
+        "type": "related",
+        "lemma": "das Produkt",
+        "note": "product"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Ware"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Ware"
+      }
+    ],
+    "content_key": "a1-batch-22-2026-12-28"
+  },
+  {
+    "entryId": "ec2e431a-78fd-4a17-a6cc-4e6b45933f1d",
+    "lemma": "Weihnachtsmarkt",
+    "level": "A1",
+    "where_you_see": "In December in many German towns and cities. You often see it in phrases such as den Weihnachtsmarkt besuchen, auf dem Weihnachtsmarkt, ein Glühwein auf dem Weihnachtsmarkt and der Weihnachtsmarkt öffnet im Dezember.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Weihnachtsmärkte",
+      "cases": {
+        "nominative": "der Weihnachtsmarkt",
+        "accusative": "den Weihnachtsmarkt",
+        "dative": "dem Weihnachtsmarkt",
+        "genitive": "des Weihnachtsmarkts"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "Weihnachten",
+        "meaning": "Christmas"
+      },
+      {
+        "part": "Markt",
+        "meaning": "market"
+      }
+    ],
+    "memory_trick": "Weihnachten (Christmas) + Markt (market) = Weihnachtsmarkt. Masculine der Weihnachtsmarkt; plural die Weihnachtsmärkte.",
+    "common_pairings": [
+      {
+        "phrase": "den Weihnachtsmarkt besuchen",
+        "translation": "to visit the Christmas market"
+      },
+      {
+        "phrase": "auf dem Weihnachtsmarkt",
+        "translation": "at the Christmas market"
+      },
+      {
+        "phrase": "ein Glühwein auf dem Weihnachtsmarkt",
+        "translation": "a mulled wine at the Christmas market"
+      },
+      {
+        "phrase": "der Weihnachtsmarkt öffnet im Dezember",
+        "translation": "the Christmas market opens in December"
+      }
+    ],
+    "ipa": "ˈvaɪ̯naxt͡sˌmaʁkt",
+    "usage_note": "Weihnachtsmarkt means Christmas market. Use der Weihnachtsmarkt for the seasonal street market with stalls, lights and food in December. The preposition is auf dem Weihnachtsmarkt (at the market). It is masculine: der Weihnachtsmarkt, den Weihnachtsmarkt, dem Weihnachtsmarkt, des Weihnachtsmarkts; plural die Weihnachtsmärkte. Related: Weihnachten, der Markt and der Glühwein.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "Weihnachten",
+        "note": "Christmas"
+      },
+      {
+        "type": "related",
+        "lemma": "der Markt",
+        "note": "market"
+      },
+      {
+        "type": "related",
+        "lemma": "der Glühwein",
+        "note": "mulled wine"
+      },
+      {
+        "type": "related",
+        "lemma": "der Stand",
+        "note": "stall"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Weihnachtsmarkt"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Weihnachtsmarkt"
+      }
+    ],
+    "content_key": "a1-batch-22-2026-12-28"
+  },
+  {
+    "entryId": "865c16a5-2bb8-4912-8100-bcdcc383bb52",
+    "lemma": "Werkstatt",
+    "level": "A1",
+    "where_you_see": "When talking about repairing cars, bicycles or making things by hand. You often see it in phrases such as in die Werkstatt gehen, eine Werkstatt für Fahrräder, das Auto ist in der Werkstatt and die Werkstatt ist geschlossen.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Werkstätten",
+      "cases": {
+        "nominative": "die Werkstatt",
+        "accusative": "die Werkstatt",
+        "dative": "der Werkstatt",
+        "genitive": "der Werkstatt"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "Werk",
+        "meaning": "work"
+      },
+      {
+        "part": "Statt",
+        "meaning": "place (old word)"
+      }
+    ],
+    "memory_trick": "Werk (work) + Statt (place) = Werkstatt, a workshop. Feminine die Werkstatt; plural die Werkstätten.",
+    "common_pairings": [
+      {
+        "phrase": "in die Werkstatt gehen",
+        "translation": "to go to the workshop or garage"
+      },
+      {
+        "phrase": "eine Werkstatt für Fahrräder",
+        "translation": "a bicycle repair workshop"
+      },
+      {
+        "phrase": "das Auto ist in der Werkstatt",
+        "translation": "the car is at the garage"
+      },
+      {
+        "phrase": "die Werkstatt ist geschlossen",
+        "translation": "the workshop is closed"
+      }
+    ],
+    "ipa": "ˈvɛʁkˌʃtat",
+    "usage_note": "Werkstatt means workshop. Use die Werkstatt for a room or business where things are made or repaired, such as a car repair garage or an artisan's workshop. Plural die Werkstätten. It is feminine: die Werkstatt, die Werkstatt, der Werkstatt, der Werkstatt; plural die Werkstätten. Related: das Werkzeug, reparieren and die Garage.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "das Werkzeug",
+        "note": "tool"
+      },
+      {
+        "type": "related",
+        "lemma": "reparieren",
+        "note": "to repair"
+      },
+      {
+        "type": "related",
+        "lemma": "die Garage",
+        "note": "garage"
+      },
+      {
+        "type": "related",
+        "lemma": "der Mechaniker",
+        "note": "mechanic"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Werkstatt"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Werkstatt"
+      }
+    ],
+    "content_key": "a1-batch-22-2026-12-28"
+  },
+  {
+    "entryId": "e3e271aa-8494-4918-be80-f12249ba9e60",
+    "lemma": "Zuschauer",
+    "level": "A1",
+    "where_you_see": "At sports events, concerts and shows when talking about the audience. You often see it in phrases such as ein Zuschauer im Stadion, die Zuschauer klatschen, vor vielen Zuschauern spielen and als Zuschauer dabei sein.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Zuschauer",
+      "cases": {
+        "nominative": "der Zuschauer",
+        "accusative": "den Zuschauer",
+        "dative": "dem Zuschauer",
+        "genitive": "des Zuschauers"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "zuschauen",
+        "meaning": "to watch"
+      },
+      {
+        "part": "-er",
+        "meaning": "person who does something"
+      }
+    ],
+    "memory_trick": "zuschauen (to watch) + -er = Zuschauer. Masculine der Zuschauer; plural die Zuschauer (same form).",
+    "common_pairings": [
+      {
+        "phrase": "ein Zuschauer im Stadion",
+        "translation": "a spectator in the stadium"
+      },
+      {
+        "phrase": "die Zuschauer klatschen",
+        "translation": "the spectators clap"
+      },
+      {
+        "phrase": "vor vielen Zuschauern spielen",
+        "translation": "to play in front of many spectators"
+      },
+      {
+        "phrase": "als Zuschauer dabei sein",
+        "translation": "to be there as a spectator"
+      }
+    ],
+    "ipa": "ˈt͡suːˌʃaʊ̯ɐ",
+    "usage_note": "Zuschauer means spectator. Use der Zuschauer for a person who watches an event, especially sport or a performance. The female form is die Zuschauerin. The plural die Zuschauer is the same as the singular. The verb is zuschauen. It is masculine: der Zuschauer, den Zuschauer, dem Zuschauer, des Zuschauers; plural die Zuschauer. Related: zuschauen, das Publikum and die Zuschauerin.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "zuschauen",
+        "note": "to watch"
+      },
+      {
+        "type": "related",
+        "lemma": "das Publikum",
+        "note": "audience"
+      },
+      {
+        "type": "related",
+        "lemma": "die Zuschauerin",
+        "note": "female spectator"
+      },
+      {
+        "type": "related",
+        "lemma": "das Stadion",
+        "note": "stadium"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Zuschauer"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Zuschauer"
+      }
+    ],
+    "content_key": "a1-batch-22-2026-12-28"
+  },
+  {
+    "entryId": "01994562-ad9a-4891-ba9b-78b151224a6c",
+    "lemma": "Zuschauerin",
+    "level": "A1",
+    "where_you_see": "For a woman watching a sports event, concert or show. You often see it in phrases such as eine Zuschauerin im Stadion, die Zuschauerin klatscht, vor vielen Zuschauerinnen spielen and als Zuschauerin dabei sein.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Zuschauerinnen",
+      "cases": {
+        "nominative": "die Zuschauerin",
+        "accusative": "die Zuschauerin",
+        "dative": "der Zuschauerin",
+        "genitive": "der Zuschauerin"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "Zuschauer",
+        "meaning": "spectator"
+      },
+      {
+        "part": "-in",
+        "meaning": "female ending"
+      }
+    ],
+    "memory_trick": "Zuschauer + -in = die Zuschauerin; plural die Zuschauerinnen.",
+    "common_pairings": [
+      {
+        "phrase": "eine Zuschauerin im Stadion",
+        "translation": "a female spectator in the stadium"
+      },
+      {
+        "phrase": "die Zuschauerin klatscht",
+        "translation": "the female spectator claps"
+      },
+      {
+        "phrase": "vor vielen Zuschauerinnen spielen",
+        "translation": "to play in front of many female spectators"
+      },
+      {
+        "phrase": "als Zuschauerin dabei sein",
+        "translation": "to be there as a female spectator"
+      }
+    ],
+    "ipa": "ˈt͡suːˌʃaʊ̯əʁɪn",
+    "usage_note": "Zuschauerin means spectator. Zuschauerin is the female form of der Zuschauer. It means a woman who watches an event; plural die Zuschauerinnen. It is feminine: die Zuschauerin, die Zuschauerin, der Zuschauerin, der Zuschauerin; plural die Zuschauerinnen. Related: zuschauen, das Publikum and der Zuschauer.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "zuschauen",
+        "note": "to watch"
+      },
+      {
+        "type": "related",
+        "lemma": "das Publikum",
+        "note": "audience"
+      },
+      {
+        "type": "related",
+        "lemma": "der Zuschauer",
+        "note": "male spectator"
+      },
+      {
+        "type": "related",
+        "lemma": "das Stadion",
+        "note": "stadium"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Zuschauerin"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Zuschauerin"
+      }
+    ],
+    "content_key": "a1-batch-22-2026-12-28"
+  }
+]

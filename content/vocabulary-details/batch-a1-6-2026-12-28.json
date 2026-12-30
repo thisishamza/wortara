@@ -1,0 +1,2487 @@
+[
+  {
+    "entryId": "5e5d65ad-35d7-4eec-8690-0c5f12979be7",
+    "lemma": "husten",
+    "level": "A1",
+    "where_you_see": "At the doctor and when you have a cold: Ich huste die ganze Nacht., viel husten, der Husten.",
+    "verb_forms": {
+      "participle": "gehustet",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "huste",
+        "du": "hustest",
+        "er/sie/es": "hustet",
+        "wir": "husten",
+        "ihr": "hustet",
+        "sie/Sie": "husten"
+      },
+      "simple_past": {
+        "ich": "hustete",
+        "du": "hustetest",
+        "er/sie/es": "hustete",
+        "wir": "husteten",
+        "ihr": "hustetet",
+        "sie/Sie": "husteten"
+      },
+      "present_perfect": {
+        "ich": "habe gehustet",
+        "du": "hast gehustet",
+        "er/sie/es": "hat gehustet",
+        "wir": "haben gehustet",
+        "ihr": "habt gehustet",
+        "sie/Sie": "haben gehustet"
+      },
+      "imperative": {
+        "singular": "hust(e)!",
+        "plural": "hustet!",
+        "polite": "husten Sie!"
+      },
+      "government": [
+        {
+          "pattern": "etw. husten (Akkusativ)",
+          "example": "Er hustet Schleim."
+        }
+      ]
+    },
+    "memory_trick": "husten and English “cough” are cousins: both come from the same old Germanic word. Say Husten with a long u.",
+    "common_pairings": [
+      {
+        "phrase": "Ich huste die ganze Nacht.",
+        "translation": "I cough all night."
+      },
+      {
+        "phrase": "viel husten",
+        "translation": "to cough a lot"
+      },
+      {
+        "phrase": "stark husten",
+        "translation": "to cough heavily"
+      },
+      {
+        "phrase": "der Husten",
+        "translation": "the cough"
+      }
+    ],
+    "ipa": "ˈhuːstn̩",
+    "usage_note": "husten is regular: ich hustete, ich habe gehustet. The noun is der Husten (cough). A cough syrup is der Hustensaft.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "der Husten",
+        "note": "cough"
+      },
+      {
+        "type": "word_family",
+        "lemma": "der Hustensaft",
+        "note": "cough syrup"
+      },
+      {
+        "type": "confusable",
+        "lemma": "husten vs. husten",
+        "note": "use the noun der Husten for the cough itself"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/husten"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/husten"
+      }
+    ],
+    "content_key": "a1-batch-6-2026-12-28"
+  },
+  {
+    "entryId": "3ce871ac-fe24-44cc-b4c8-78ed134facdb",
+    "lemma": "inhalieren",
+    "level": "A1",
+    "where_you_see": "At the doctor and for colds: ein Medikament inhalieren, Dampf inhalieren, inhalieren bei Husten.",
+    "verb_forms": {
+      "participle": "inhaliert",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "inhaliere",
+        "du": "inhalierst",
+        "er/sie/es": "inhaliert",
+        "wir": "inhalieren",
+        "ihr": "inhaliert",
+        "sie/Sie": "inhalieren"
+      },
+      "simple_past": {
+        "ich": "inhalierte",
+        "du": "inhaliertest",
+        "er/sie/es": "inhalierte",
+        "wir": "inhalierten",
+        "ihr": "inhaliertet",
+        "sie/Sie": "inhalierten"
+      },
+      "present_perfect": {
+        "ich": "habe inhaliert",
+        "du": "hast inhaliert",
+        "er/sie/es": "hat inhaliert",
+        "wir": "haben inhaliert",
+        "ihr": "habt inhaliert",
+        "sie/Sie": "haben inhaliert"
+      },
+      "imperative": {
+        "singular": "inhalier(e)!",
+        "plural": "inhaliert!",
+        "polite": "inhalieren Sie!"
+      },
+      "government": [
+        {
+          "pattern": "etw. inhalieren (Akkusativ)",
+          "example": "Ich inhaliere ein Medikament."
+        },
+        {
+          "pattern": "Dampf inhalieren",
+          "example": "Ich inhaliere heißen Dampf."
+        }
+      ]
+    },
+    "memory_trick": "inhalieren is the same word as English “to inhale”. Only the ending is German: -ieren.",
+    "common_pairings": [
+      {
+        "phrase": "ein Medikament inhalieren",
+        "translation": "to inhale a medicine"
+      },
+      {
+        "phrase": "Dampf inhalieren",
+        "translation": "to inhale steam"
+      },
+      {
+        "phrase": "bei Husten inhalieren",
+        "translation": "to inhale for a cough"
+      },
+      {
+        "phrase": "regelmäßig inhalieren",
+        "translation": "to inhale regularly"
+      }
+    ],
+    "ipa": "ɪnhaˈliːʁən",
+    "usage_note": "inhalieren is regular and ends in -ieren: ich inhalierte, ich habe inhaliert (no ge-). The thing you inhale is in the accusative: Ich inhaliere ein Medikament.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "das Inhalieren",
+        "note": "inhalation"
+      },
+      {
+        "type": "related",
+        "lemma": "einatmen",
+        "note": "to breathe in"
+      },
+      {
+        "type": "antonym",
+        "lemma": "ausatmen",
+        "note": "to breathe out"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/inhalieren"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/inhalieren"
+      }
+    ],
+    "content_key": "a1-batch-6-2026-12-28"
+  },
+  {
+    "entryId": "3ca761a0-4d4c-4e82-b5de-2fe4cf01d74f",
+    "lemma": "untersuchen",
+    "level": "A1",
+    "where_you_see": "At the doctor: Der Arzt untersucht den Patienten., mich untersuchen lassen, Blut untersuchen.",
+    "verb_forms": {
+      "participle": "untersucht",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "untersuche",
+        "du": "untersuchst",
+        "er/sie/es": "untersucht",
+        "wir": "untersuchen",
+        "ihr": "untersucht",
+        "sie/Sie": "untersuchen"
+      },
+      "simple_past": {
+        "ich": "untersuchte",
+        "du": "untersuchtest",
+        "er/sie/es": "untersuchte",
+        "wir": "untersuchten",
+        "ihr": "untersuchtet",
+        "sie/Sie": "untersuchten"
+      },
+      "present_perfect": {
+        "ich": "habe untersucht",
+        "du": "hast untersucht",
+        "er/sie/es": "hat untersucht",
+        "wir": "haben untersucht",
+        "ihr": "habt untersucht",
+        "sie/Sie": "haben untersucht"
+      },
+      "imperative": {
+        "singular": "untersuch(e)!",
+        "plural": "untersucht!",
+        "polite": "untersuchen Sie!"
+      },
+      "government": [
+        {
+          "pattern": "jdn./etw. untersuchen (Akkusativ)",
+          "example": "Der Arzt untersucht mich."
+        }
+      ]
+    },
+    "memory_trick": "unter (under) + suchen (to search) = to look under the surface, so to examine.",
+    "common_pairings": [
+      {
+        "phrase": "Der Arzt untersucht den Patienten.",
+        "translation": "The doctor examines the patient."
+      },
+      {
+        "phrase": "sich untersuchen lassen",
+        "translation": "to have oneself examined"
+      },
+      {
+        "phrase": "das Blut untersuchen",
+        "translation": "to test the blood"
+      },
+      {
+        "phrase": "gründlich untersuchen",
+        "translation": "to examine thoroughly"
+      }
+    ],
+    "ipa": "ʊntɐˈzuːxn̩",
+    "usage_note": "untersuchen has the inseparable prefix unter-: ich untersuchte, ich habe untersucht (no ge-). The person or thing examined is in the accusative: Der Arzt untersucht mich.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "die Untersuchung",
+        "note": "examination"
+      },
+      {
+        "type": "word_family",
+        "lemma": "suchen",
+        "note": "to search"
+      },
+      {
+        "type": "related",
+        "lemma": "der Arzt",
+        "note": "doctor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/untersuchen"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/untersuchen"
+      }
+    ],
+    "content_key": "a1-batch-6-2026-12-28"
+  },
+  {
+    "entryId": "d84da222-7a39-417e-9256-d4e23374b9cd",
+    "lemma": "rauchen",
+    "level": "A1",
+    "where_you_see": "Everywhere: Hier ist Rauchen verboten., eine Zigarette rauchen, nicht rauchen, mit dem Rauchen aufhören.",
+    "verb_forms": {
+      "participle": "geraucht",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "rauche",
+        "du": "rauchst",
+        "er/sie/es": "raucht",
+        "wir": "rauchen",
+        "ihr": "raucht",
+        "sie/Sie": "rauchen"
+      },
+      "simple_past": {
+        "ich": "rauchte",
+        "du": "rauchtest",
+        "er/sie/es": "rauchte",
+        "wir": "rauchten",
+        "ihr": "rauchtet",
+        "sie/Sie": "rauchten"
+      },
+      "present_perfect": {
+        "ich": "habe geraucht",
+        "du": "hast geraucht",
+        "er/sie/es": "hat geraucht",
+        "wir": "haben geraucht",
+        "ihr": "habt geraucht",
+        "sie/Sie": "haben geraucht"
+      },
+      "imperative": {
+        "singular": "rauch(e)!",
+        "plural": "raucht!",
+        "polite": "rauchen Sie!"
+      },
+      "government": [
+        {
+          "pattern": "etw. rauchen (Akkusativ)",
+          "example": "Er raucht eine Zigarette."
+        }
+      ]
+    },
+    "memory_trick": "rauchen belongs to der Rauch (smoke): to make smoke is to smoke. Do not mix it up with brauchen (to need).",
+    "common_pairings": [
+      {
+        "phrase": "Hier ist Rauchen verboten.",
+        "translation": "Smoking is not allowed here."
+      },
+      {
+        "phrase": "eine Zigarette rauchen",
+        "translation": "to smoke a cigarette"
+      },
+      {
+        "phrase": "nicht rauchen",
+        "translation": "not to smoke"
+      },
+      {
+        "phrase": "mit dem Rauchen aufhören",
+        "translation": "to stop smoking"
+      }
+    ],
+    "ipa": "ˈʁaʊ̯xn̩",
+    "usage_note": "rauchen is regular: ich rauchte, ich habe geraucht. The noun is das Rauchen (smoking) or der Rauch (smoke). On signs you often see Rauchen verboten! (No smoking!).",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "der Rauch",
+        "note": "smoke"
+      },
+      {
+        "type": "word_family",
+        "lemma": "der Raucher",
+        "note": "smoker"
+      },
+      {
+        "type": "confusable",
+        "lemma": "brauchen",
+        "note": "to need (sounds similar)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/rauchen"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/rauchen"
+      }
+    ],
+    "content_key": "a1-batch-6-2026-12-28"
+  },
+  {
+    "entryId": "9bf6e705-a630-44d2-bffa-cb40a0829755",
+    "lemma": "riechen",
+    "level": "A1",
+    "where_you_see": "In the kitchen, at the doctor and about flowers: Ich rieche den Kaffee., Es riecht gut., an etwas riechen.",
+    "verb_forms": {
+      "participle": "gerochen",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "rieche",
+        "du": "riechst",
+        "er/sie/es": "riecht",
+        "wir": "riechen",
+        "ihr": "riecht",
+        "sie/Sie": "riechen"
+      },
+      "simple_past": {
+        "ich": "roch",
+        "du": "rochst",
+        "er/sie/es": "roch",
+        "wir": "rochen",
+        "ihr": "rocht",
+        "sie/Sie": "rochen"
+      },
+      "present_perfect": {
+        "ich": "habe gerochen",
+        "du": "hast gerochen",
+        "er/sie/es": "hat gerochen",
+        "wir": "haben gerochen",
+        "ihr": "habt gerochen",
+        "sie/Sie": "haben gerochen"
+      },
+      "imperative": {
+        "singular": "riech(e)!",
+        "plural": "riecht!",
+        "polite": "riechen Sie!"
+      },
+      "government": [
+        {
+          "pattern": "etw. riechen (Akkusativ)",
+          "example": "Ich rieche den Kaffee."
+        },
+        {
+          "pattern": "an + Dativ riechen",
+          "example": "Ich rieche an der Blume."
+        },
+        {
+          "pattern": "nach + Dativ riechen",
+          "example": "Es riecht nach Kaffee."
+        }
+      ]
+    },
+    "memory_trick": "riechen is strong, like fliegen: du riechst, er riecht, past roch, Perfekt hat gerochen. The noun is der Geruch (smell).",
+    "common_pairings": [
+      {
+        "phrase": "Es riecht gut.",
+        "translation": "It smells good."
+      },
+      {
+        "phrase": "Ich rieche den Kaffee.",
+        "translation": "I can smell the coffee."
+      },
+      {
+        "phrase": "an etwas riechen",
+        "translation": "to smell something"
+      },
+      {
+        "phrase": "nach etwas riechen",
+        "translation": "to smell of something"
+      }
+    ],
+    "ipa": "ˈʁiːçn̩",
+    "usage_note": "riechen is strong: du riechst, er riecht, simple past roch, Perfekt hat gerochen. Use an + dative for the thing you smell with your nose: Ich rieche an der Blume. Use nach + dative for the smell itself: Es riecht nach Kaffee.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "der Geruch",
+        "note": "smell"
+      },
+      {
+        "type": "related",
+        "lemma": "schmecken",
+        "note": "to taste"
+      },
+      {
+        "type": "confusable",
+        "lemma": "riechen vs. schnuppern",
+        "note": "to smell vs. to sniff"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/riechen"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/riechen"
+      }
+    ],
+    "content_key": "a1-batch-6-2026-12-28"
+  },
+  {
+    "entryId": "6b0449dc-b379-401b-bf6b-22c39eacaae7",
+    "lemma": "wiegen",
+    "level": "A1",
+    "where_you_see": "At the market, at the doctor and in a recipe: Das Paket wiegt 2 Kilo., Ich wiege 70 Kilo., Mehl abwiegen.",
+    "verb_forms": {
+      "participle": "gewogen",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "wiege",
+        "du": "wiegst",
+        "er/sie/es": "wiegt",
+        "wir": "wiegen",
+        "ihr": "wiegt",
+        "sie/Sie": "wiegen"
+      },
+      "simple_past": {
+        "ich": "wog",
+        "du": "wogst",
+        "er/sie/es": "wog",
+        "wir": "wogen",
+        "ihr": "wogt",
+        "sie/Sie": "wogen"
+      },
+      "present_perfect": {
+        "ich": "habe gewogen",
+        "du": "hast gewogen",
+        "er/sie/es": "hat gewogen",
+        "wir": "haben gewogen",
+        "ihr": "habt gewogen",
+        "sie/Sie": "haben gewogen"
+      },
+      "imperative": {
+        "singular": "wieg(e)!",
+        "plural": "wiegt!",
+        "polite": "wiegen Sie!"
+      },
+      "government": [
+        {
+          "pattern": "etw. wiegen (Akkusativ)",
+          "example": "Ich wiege das Mehl."
+        },
+        {
+          "pattern": "ein Gewicht haben",
+          "example": "Der Koffer wiegt 20 Kilo."
+        }
+      ]
+    },
+    "memory_trick": "wiegen and English “weigh” are cousins: same word. Remember the strong past: wog, hat gewogen.",
+    "common_pairings": [
+      {
+        "phrase": "Wie viel wiegst du?",
+        "translation": "How much do you weigh?"
+      },
+      {
+        "phrase": "Der Koffer wiegt 20 Kilo.",
+        "translation": "The suitcase weighs 20 kilos."
+      },
+      {
+        "phrase": "das Mehl wiegen",
+        "translation": "to weigh the flour"
+      },
+      {
+        "phrase": "sich wiegen",
+        "translation": "to weigh oneself"
+      }
+    ],
+    "ipa": "ˈviːɡn̩",
+    "usage_note": "wiegen (to weigh) is strong: ich wog, ich habe gewogen. A second, weak verb wiegen means to rock or sway: ich wiegte, ich habe gewiegt. Use wog for weight. The noun is das Gewicht.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "das Gewicht",
+        "note": "weight"
+      },
+      {
+        "type": "related",
+        "lemma": "messen",
+        "note": "to measure"
+      },
+      {
+        "type": "confusable",
+        "lemma": "wiegen vs. wägen",
+        "note": "to weigh vs. to weigh (formal)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/wiegen"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/wiegen"
+      }
+    ],
+    "content_key": "a1-batch-6-2026-12-28"
+  },
+  {
+    "entryId": "4c803de8-e06f-4af0-bdee-f670676524a7",
+    "lemma": "versuchen",
+    "level": "A1",
+    "where_you_see": "At home, in sport and at work: Ich versuche es., etwas zu machen versuchen, es noch einmal versuchen.",
+    "verb_forms": {
+      "participle": "versucht",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "versuche",
+        "du": "versuchst",
+        "er/sie/es": "versucht",
+        "wir": "versuchen",
+        "ihr": "versucht",
+        "sie/Sie": "versuchen"
+      },
+      "simple_past": {
+        "ich": "versuchte",
+        "du": "versuchtest",
+        "er/sie/es": "versuchte",
+        "wir": "versuchten",
+        "ihr": "versuchtet",
+        "sie/Sie": "versuchten"
+      },
+      "present_perfect": {
+        "ich": "habe versucht",
+        "du": "hast versucht",
+        "er/sie/es": "hat versucht",
+        "wir": "haben versucht",
+        "ihr": "habt versucht",
+        "sie/Sie": "haben versucht"
+      },
+      "imperative": {
+        "singular": "versuch(e)!",
+        "plural": "versucht!",
+        "polite": "versuchen Sie!"
+      },
+      "government": [
+        {
+          "pattern": "etw. versuchen (Akkusativ)",
+          "example": "Ich versuche es noch einmal."
+        },
+        {
+          "pattern": "versuchen, etw. zu tun",
+          "example": "Ich versuche, mehr Sport zu machen."
+        }
+      ]
+    },
+    "memory_trick": "ver- + suchen (to search): you search for a way to do something, so you try it.",
+    "common_pairings": [
+      {
+        "phrase": "Ich versuche es.",
+        "translation": "I'll try it."
+      },
+      {
+        "phrase": "es noch einmal versuchen",
+        "translation": "to try again"
+      },
+      {
+        "phrase": "versuchen, etwas zu tun",
+        "translation": "to try to do something"
+      },
+      {
+        "phrase": "alles versuchen",
+        "translation": "to try everything"
+      }
+    ],
+    "ipa": "fɛɐ̯ˈzuːxn̩",
+    "usage_note": "versuchen has the inseparable prefix ver-: ich versuchte, ich habe versucht (no ge-). With a second verb use zu + infinitive: Ich versuche, mehr zu schlafen. The thing you try is in the accusative: Ich versuche es.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "der Versuch",
+        "note": "attempt"
+      },
+      {
+        "type": "word_family",
+        "lemma": "suchen",
+        "note": "to search"
+      },
+      {
+        "type": "related",
+        "lemma": "probieren",
+        "note": "to try (food, clothes)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/versuchen"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/versuchen"
+      }
+    ],
+    "content_key": "a1-batch-6-2026-12-28"
+  },
+  {
+    "entryId": "5f7ace42-593a-4a77-8a5e-52dcb037cdd7",
+    "lemma": "dürfen",
+    "level": "A1",
+    "where_you_see": "Asking for permission and reading rules: Darf ich hier rauchen?, Ich darf nicht kommen., Hier darf man nicht fotografieren.",
+    "verb_forms": {
+      "participle": "gedurft",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "darf",
+        "du": "darfst",
+        "er/sie/es": "darf",
+        "wir": "dürfen",
+        "ihr": "dürft",
+        "sie/Sie": "dürfen"
+      },
+      "simple_past": {
+        "ich": "durfte",
+        "du": "durftest",
+        "er/sie/es": "durfte",
+        "wir": "durften",
+        "ihr": "durftet",
+        "sie/Sie": "durften"
+      },
+      "present_perfect": {
+        "ich": "habe gedurft",
+        "du": "hast gedurft",
+        "er/sie/es": "hat gedurft",
+        "wir": "haben gedurft",
+        "ihr": "habt gedurft",
+        "sie/Sie": "haben gedurft"
+      },
+      "government": [
+        {
+          "pattern": "etw. tun dürfen (Modalverb + Infinitiv)",
+          "example": "Hier darf man nicht rauchen."
+        },
+        {
+          "pattern": "jdm etw. erlauben (Dativ)",
+          "example": "Der Arzt hat mir nichts erlaubt."
+        }
+      ]
+    },
+    "memory_trick": "dürfen and English “dare” are cousins: both are about what you are allowed to do. Learn du darfst and er darf.",
+    "common_pairings": [
+      {
+        "phrase": "Darf ich ...?",
+        "translation": "May I ...?"
+      },
+      {
+        "phrase": "Hier darf man nicht rauchen.",
+        "translation": "You are not allowed to smoke here."
+      },
+      {
+        "phrase": "Ich darf nicht kommen.",
+        "translation": "I am not allowed to come."
+      },
+      {
+        "phrase": "Du darfst das.",
+        "translation": "You are allowed to do that."
+      }
+    ],
+    "ipa": "ˈdʏʁfn̩",
+    "usage_note": "dürfen is a modal verb: the vowel changes in the present (ich darf, du darfst, er darf), the past is durfte. The second verb comes at the end without zu: Ich darf hier nicht rauchen. In the Perfekt with another verb use the double infinitive: Ich habe hier nicht rauchen dürfen. There is no imperative.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "die Erlaubnis",
+        "note": "permission"
+      },
+      {
+        "type": "related",
+        "lemma": "können",
+        "note": "to be able to"
+      },
+      {
+        "type": "related",
+        "lemma": "müssen",
+        "note": "to have to"
+      },
+      {
+        "type": "confusable",
+        "lemma": "dürfen vs. müssen",
+        "note": "may vs. must"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/dürfen"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/dürfen"
+      }
+    ],
+    "content_key": "a1-batch-6-2026-12-28"
+  },
+  {
+    "entryId": "216f3bc5-d052-48d8-9889-a6ade50b318f",
+    "lemma": "sollen",
+    "level": "A1",
+    "where_you_see": "When you give advice or repeat a task: Du sollst mehr trinken., Was soll ich machen?, Ich soll um 8 Uhr da sein.",
+    "verb_forms": {
+      "participle": "gesollt",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "soll",
+        "du": "sollst",
+        "er/sie/es": "soll",
+        "wir": "sollen",
+        "ihr": "sollt",
+        "sie/Sie": "sollen"
+      },
+      "simple_past": {
+        "ich": "sollte",
+        "du": "solltest",
+        "er/sie/es": "sollte",
+        "wir": "sollten",
+        "ihr": "solltet",
+        "sie/Sie": "sollten"
+      },
+      "present_perfect": {
+        "ich": "habe gesollt",
+        "du": "hast gesollt",
+        "er/sie/es": "hat gesollt",
+        "wir": "haben gesollt",
+        "ihr": "habt gesollt",
+        "sie/Sie": "haben gesollt"
+      },
+      "government": [
+        {
+          "pattern": "etw. tun sollen (Modalverb + Infinitiv)",
+          "example": "Du sollst mehr trinken."
+        }
+      ]
+    },
+    "memory_trick": "sollen and English “shall” are cousins: both come from the same old word.",
+    "common_pairings": [
+      {
+        "phrase": "Du sollst mehr trinken.",
+        "translation": "You should drink more."
+      },
+      {
+        "phrase": "Was soll ich machen?",
+        "translation": "What should I do?"
+      },
+      {
+        "phrase": "Ich soll um 8 Uhr da sein.",
+        "translation": "I am supposed to be there at 8 o'clock."
+      },
+      {
+        "phrase": "Soll ich ...?",
+        "translation": "Shall I ...?"
+      }
+    ],
+    "ipa": "ˈzɔlən",
+    "usage_note": "sollen is a modal verb: ich soll, du sollst, er soll; past sollte. The second verb comes at the end without zu: Du sollst mehr trinken. Use sollen for advice (should) and for tasks that other people want from you (is supposed to): Ich soll anrufen. In the Perfekt with another verb use the double infinitive: Ich habe anrufen sollen. There is no imperative.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "müssen",
+        "note": "to have to"
+      },
+      {
+        "type": "related",
+        "lemma": "sollte",
+        "note": "should (past form, for advice)"
+      },
+      {
+        "type": "related",
+        "lemma": "wollen",
+        "note": "to want"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/sollen"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/sollen"
+      }
+    ],
+    "content_key": "a1-batch-6-2026-12-28"
+  },
+  {
+    "entryId": "5e090ee6-2a96-495d-9716-9b810bd29155",
+    "lemma": "Apotheke",
+    "level": "A1",
+    "where_you_see": "In town and when you need medicine: in die Apotheke gehen, ein Rezept in der Apotheke einlösen, die Apotheke hat Notdienst.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Apotheken",
+      "cases": {
+        "nominative": "die Apotheke",
+        "accusative": "die Apotheke",
+        "dative": "der Apotheke",
+        "genitive": "der Apotheke"
+      }
+    },
+    "memory_trick": "Apotheke comes from Greek apothēkē (storehouse), like English “apothecary”. Remember the ending -e: die Apotheke.",
+    "common_pairings": [
+      {
+        "phrase": "in die Apotheke gehen",
+        "translation": "to go to the pharmacy"
+      },
+      {
+        "phrase": "in der Apotheke",
+        "translation": "at the pharmacy"
+      },
+      {
+        "phrase": "ein Rezept in der Apotheke einlösen",
+        "translation": "to fill a prescription at the pharmacy"
+      },
+      {
+        "phrase": "die Apotheke hat Notdienst",
+        "translation": "the pharmacy has an emergency service"
+      }
+    ],
+    "ipa": "apoˈteːkə",
+    "usage_note": "die Apotheke is feminine, plural die Apotheken. You go in die Apotheke (direction) and buy in der Apotheke (place). The person who works there is der Apotheker or die Apothekerin.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "der Apotheker",
+        "note": "pharmacist"
+      },
+      {
+        "type": "related",
+        "lemma": "das Rezept",
+        "note": "prescription"
+      },
+      {
+        "type": "related",
+        "lemma": "das Medikament",
+        "note": "medicine"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Apotheke"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Apotheke"
+      }
+    ],
+    "content_key": "a1-batch-6-2026-12-28"
+  },
+  {
+    "entryId": "937b9d84-3335-4ddb-8abe-a2cb2fd4067e",
+    "lemma": "Arztbesuch",
+    "level": "A1",
+    "where_you_see": "When talking about health and appointments: einen Arztbesuch machen, beim Arztbesuch, der nächste Arztbesuch.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Arztbesuche",
+      "cases": {
+        "nominative": "der Arztbesuch",
+        "accusative": "den Arztbesuch",
+        "dative": "dem Arztbesuch",
+        "genitive": "des Arztbesuchs"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "Arzt",
+        "meaning": "doctor"
+      },
+      {
+        "part": "Besuch",
+        "meaning": "visit"
+      }
+    ],
+    "memory_trick": "Arzt (doctor) + Besuch (visit) = visit to the doctor. Same pattern as der Kursbesuch or der Besuch bei Freunden.",
+    "common_pairings": [
+      {
+        "phrase": "einen Arztbesuch machen",
+        "translation": "to make a visit to the doctor"
+      },
+      {
+        "phrase": "beim Arztbesuch",
+        "translation": "at the doctor's visit"
+      },
+      {
+        "phrase": "ein Arztbesuch am Morgen",
+        "translation": "a doctor's visit in the morning"
+      },
+      {
+        "phrase": "einen Termin für den Arztbesuch machen",
+        "translation": "to make an appointment for the doctor's visit"
+      }
+    ],
+    "ipa": "ˈaːɐ̯t͡stbəˌzuːx",
+    "usage_note": "der Arztbesuch is masculine, plural die Arztbesuche. The shorter, more common phrase is beim Arzt (at the doctor's). The female doctor is die Ärztin, so her visit is der Ärztinnenbesuch (rare).",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "der Arzt",
+        "note": "doctor"
+      },
+      {
+        "type": "word_family",
+        "lemma": "der Besuch",
+        "note": "visit"
+      },
+      {
+        "type": "related",
+        "lemma": "die Praxis",
+        "note": "doctor's office"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Arztbesuch"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Arztbesuch"
+      }
+    ],
+    "content_key": "a1-batch-6-2026-12-28"
+  },
+  {
+    "entryId": "7a065fa3-92a6-48b3-87cd-917cbf817695",
+    "lemma": "Bauch",
+    "level": "A1",
+    "where_you_see": "At the doctor and in everyday talk: mein Bauch tut weh, sich den Bauch halten, ein runder Bauch, auf dem Bauch liegen.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Bäuche",
+      "cases": {
+        "nominative": "der Bauch",
+        "accusative": "den Bauch",
+        "dative": "dem Bauch",
+        "genitive": "des Bauches"
+      }
+    },
+    "memory_trick": "Bauch rhymes with auch and rauchen. The plural takes an umlaut: die Bäuche.",
+    "common_pairings": [
+      {
+        "phrase": "mein Bauch tut weh",
+        "translation": "my stomach hurts"
+      },
+      {
+        "phrase": "auf dem Bauch liegen",
+        "translation": "to lie on your stomach"
+      },
+      {
+        "phrase": "sich den Bauch halten",
+        "translation": "to hold one's stomach"
+      },
+      {
+        "phrase": "ein runder Bauch",
+        "translation": "a round belly"
+      }
+    ],
+    "ipa": "baʊ̯x",
+    "usage_note": "der Bauch is masculine, plural die Bäuche. It means the belly or stomach. Pain in the belly is Bauchschmerzen (plural). In formal medical German people say der Magen or der Unterleib.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "die Bauchschmerzen",
+        "note": "stomach pain"
+      },
+      {
+        "type": "related",
+        "lemma": "der Magen",
+        "note": "stomach"
+      },
+      {
+        "type": "related",
+        "lemma": "der Rücken",
+        "note": "back"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Bauch"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Bauch"
+      }
+    ],
+    "content_key": "a1-batch-6-2026-12-28"
+  },
+  {
+    "entryId": "49878962-8e98-445a-8f72-9f70daa7ac18",
+    "lemma": "Bauchschmerzen",
+    "level": "A1",
+    "where_you_see": "At the doctor and at home: Ich habe Bauchschmerzen., starke Bauchschmerzen, Bauchschmerzen haben.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Bauchschmerzen",
+      "cases": {
+        "nominative": "die Bauchschmerzen",
+        "accusative": "die Bauchschmerzen",
+        "dative": "den Bauchschmerzen",
+        "genitive": "der Bauchschmerzen"
+      },
+      "note": "Usually used in the plural. The singular der Bauchschmerz is rare."
+    },
+    "breakdown": [
+      {
+        "part": "Bauch",
+        "meaning": "belly, stomach"
+      },
+      {
+        "part": "Schmerzen",
+        "meaning": "pains"
+      }
+    ],
+    "memory_trick": "Bauch (belly) + Schmerzen (pains) = stomach ache. Almost all -schmerzen words are used in the plural only.",
+    "common_pairings": [
+      {
+        "phrase": "Ich habe Bauchschmerzen.",
+        "translation": "I have a stomach ache."
+      },
+      {
+        "phrase": "starke Bauchschmerzen",
+        "translation": "strong stomach pains"
+      },
+      {
+        "phrase": "Bauchschmerzen haben",
+        "translation": "to have a stomach ache"
+      },
+      {
+        "phrase": "plötzliche Bauchschmerzen",
+        "translation": "sudden stomach pains"
+      }
+    ],
+    "ipa": "ˈbaʊ̯xʃmɛʁt͡sn̩",
+    "usage_note": "die Bauchschmerzen is used in the plural: Ich habe Bauchschmerzen. The dative plural is den Bauchschmerzen. With haben the plural sounds natural; the singular der Bauchschmerz exists but is rare.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "der Bauch",
+        "note": "belly"
+      },
+      {
+        "type": "word_family",
+        "lemma": "der Schmerz",
+        "note": "pain"
+      },
+      {
+        "type": "related",
+        "lemma": "die Kopfschmerzen",
+        "note": "headache"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Bauchschmerzen"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Bauchschmerzen"
+      }
+    ],
+    "content_key": "a1-batch-6-2026-12-28"
+  },
+  {
+    "entryId": "cf1b65e5-31bd-465a-969d-7992fabf54a1",
+    "lemma": "Fieber",
+    "level": "A1",
+    "where_you_see": "At the doctor and at home: Fieber haben, hohes Fieber, das Fieber messen, Fieber und Husten.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "meist Singular",
+      "cases": {
+        "nominative": "das Fieber",
+        "accusative": "das Fieber",
+        "dative": "dem Fieber",
+        "genitive": "des Fiebers"
+      },
+      "note": "Usually used only in the singular. The plural die Fieber is rare."
+    },
+    "memory_trick": "Fieber and English “fever” come from the same Latin word febris. Both start with an f sound.",
+    "common_pairings": [
+      {
+        "phrase": "Fieber haben",
+        "translation": "to have a fever"
+      },
+      {
+        "phrase": "hohes Fieber",
+        "translation": "a high fever"
+      },
+      {
+        "phrase": "das Fieber messen",
+        "translation": "to take the temperature"
+      },
+      {
+        "phrase": "Fieber und Husten",
+        "translation": "fever and a cough"
+      }
+    ],
+    "ipa": "ˈfiːbɐ",
+    "usage_note": "das Fieber is neuter and is usually used only in the singular. It means a fever, high body temperature. To say the temperature is normal you say kein Fieber: Ich habe kein Fieber.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "fieberhaft",
+        "note": "feverish"
+      },
+      {
+        "type": "related",
+        "lemma": "die Erkältung",
+        "note": "cold"
+      },
+      {
+        "type": "related",
+        "lemma": "der Husten",
+        "note": "cough"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Fieber"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Fieber"
+      }
+    ],
+    "content_key": "a1-batch-6-2026-12-28"
+  },
+  {
+    "entryId": "f53a1bbb-fea6-4fd5-bb52-9c6fef9eaa09",
+    "lemma": "Hals",
+    "level": "A1",
+    "where_you_see": "At the doctor: mein Hals tut weh, Halsschmerzen haben, einen langen Hals machen, am Hals.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Hälse",
+      "cases": {
+        "nominative": "der Hals",
+        "accusative": "den Hals",
+        "dative": "dem Hals",
+        "genitive": "des Halses"
+      }
+    },
+    "memory_trick": "Hals means neck or throat. The plural changes the vowel: die Hälse. The two meanings are close: the throat is the front of the neck.",
+    "common_pairings": [
+      {
+        "phrase": "mein Hals tut weh",
+        "translation": "my throat hurts"
+      },
+      {
+        "phrase": "Halsschmerzen haben",
+        "translation": "to have a sore throat"
+      },
+      {
+        "phrase": "ein langer Hals",
+        "translation": "a long neck"
+      },
+      {
+        "phrase": "am Hals",
+        "translation": "at the neck"
+      }
+    ],
+    "ipa": "hals",
+    "usage_note": "der Hals is masculine, plural die Hälse (genitive des Halses). It means both neck and throat. Pain in the throat is Halsschmerzen. For the neck only, the formal word is der Nacken (back of the neck).",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "die Halsschmerzen",
+        "note": "sore throat"
+      },
+      {
+        "type": "related",
+        "lemma": "der Kopf",
+        "note": "head"
+      },
+      {
+        "type": "related",
+        "lemma": "der Nacken",
+        "note": "back of the neck"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Hals"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Hals"
+      }
+    ],
+    "content_key": "a1-batch-6-2026-12-28"
+  },
+  {
+    "entryId": "3bba0b75-f002-40bc-8408-814a57bfb24a",
+    "lemma": "Halsschmerzen",
+    "level": "A1",
+    "where_you_see": "At the doctor and at home: Ich habe Halsschmerzen., starke Halsschmerzen, bei Halsschmerzen gurgeln.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Halsschmerzen",
+      "cases": {
+        "nominative": "die Halsschmerzen",
+        "accusative": "die Halsschmerzen",
+        "dative": "den Halsschmerzen",
+        "genitive": "der Halsschmerzen"
+      },
+      "note": "Usually used in the plural. The singular der Halsschmerz is rare."
+    },
+    "breakdown": [
+      {
+        "part": "Hals",
+        "meaning": "throat, neck"
+      },
+      {
+        "part": "Schmerzen",
+        "meaning": "pains"
+      }
+    ],
+    "memory_trick": "Hals (throat) + Schmerzen (pains) = sore throat. Say it in the plural like most -schmerzen words.",
+    "common_pairings": [
+      {
+        "phrase": "Ich habe Halsschmerzen.",
+        "translation": "I have a sore throat."
+      },
+      {
+        "phrase": "starke Halsschmerzen",
+        "translation": "a bad sore throat"
+      },
+      {
+        "phrase": "Halsschmerzen haben",
+        "translation": "to have a sore throat"
+      },
+      {
+        "phrase": "bei Halsschmerzen gurgeln",
+        "translation": "to gargle for a sore throat"
+      }
+    ],
+    "ipa": "ˈhalsʃmɛʁt͡sn̩",
+    "usage_note": "die Halsschmerzen is used in the plural: Ich habe Halsschmerzen. The dative plural is den Halsschmerzen. Say bei Halsschmerzen for “for a sore throat”: Bei Halsschmerzen hilft warmer Tee.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "der Hals",
+        "note": "throat"
+      },
+      {
+        "type": "word_family",
+        "lemma": "der Schmerz",
+        "note": "pain"
+      },
+      {
+        "type": "related",
+        "lemma": "der Schnupfen",
+        "note": "cold"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Halsschmerzen"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Halsschmerzen"
+      }
+    ],
+    "content_key": "a1-batch-6-2026-12-28"
+  },
+  {
+    "entryId": "725a104c-003b-4637-bcce-4cd4cde2211c",
+    "lemma": "Hustensaft",
+    "level": "A1",
+    "where_you_see": "At the pharmacy and at home: einen Hustensaft nehmen, Hustensaft für Kinder, der Hustensaft hilft.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Hustensäfte",
+      "cases": {
+        "nominative": "der Hustensaft",
+        "accusative": "den Hustensaft",
+        "dative": "dem Hustensaft",
+        "genitive": "des Hustensafts"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "Husten",
+        "meaning": "cough"
+      },
+      {
+        "part": "Saft",
+        "meaning": "juice, syrup"
+      }
+    ],
+    "memory_trick": "Husten (cough) + Saft (juice) = cough syrup: the liquid medicine for a cough.",
+    "common_pairings": [
+      {
+        "phrase": "einen Hustensaft nehmen",
+        "translation": "to take a cough syrup"
+      },
+      {
+        "phrase": "Hustensaft für Kinder",
+        "translation": "cough syrup for children"
+      },
+      {
+        "phrase": "der Hustensaft hilft",
+        "translation": "the cough syrup helps"
+      },
+      {
+        "phrase": "Hustensaft in der Apotheke kaufen",
+        "translation": "to buy cough syrup at the pharmacy"
+      }
+    ],
+    "ipa": "ˈhʊstn̩zaft",
+    "usage_note": "der Hustensaft is masculine. The plural die Hustensäfte takes an umlaut, but the syrup is usually used in the singular. Compound nouns like this take the gender of the last part: der Saft → der Hustensaft.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "der Husten",
+        "note": "cough"
+      },
+      {
+        "type": "word_family",
+        "lemma": "der Saft",
+        "note": "juice"
+      },
+      {
+        "type": "related",
+        "lemma": "das Medikament",
+        "note": "medicine"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Hustensaft"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Hustensaft"
+      }
+    ],
+    "content_key": "a1-batch-6-2026-12-28"
+  },
+  {
+    "entryId": "2eda268f-3c58-4d30-8878-dd3f5e2eca9c",
+    "lemma": "Kopf",
+    "level": "A1",
+    "where_you_see": "At the doctor and in everyday talk: mein Kopf tut weh, sich den Kopf waschen, Kopf und Schultern, den Kopf drehen.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Köpfe",
+      "cases": {
+        "nominative": "der Kopf",
+        "accusative": "den Kopf",
+        "dative": "dem Kopf",
+        "genitive": "des Kopfes"
+      }
+    },
+    "memory_trick": "Kopf rhymes with Topf (pot). The plural takes an umlaut: die Köpfe.",
+    "common_pairings": [
+      {
+        "phrase": "mein Kopf tut weh",
+        "translation": "my head hurts"
+      },
+      {
+        "phrase": "sich den Kopf waschen",
+        "translation": "to wash one's head, to wash one's hair"
+      },
+      {
+        "phrase": "den Kopf drehen",
+        "translation": "to turn one's head"
+      },
+      {
+        "phrase": "von Kopf bis Fuß",
+        "translation": "from head to toe"
+      }
+    ],
+    "ipa": "kɔpf",
+    "usage_note": "der Kopf is masculine, plural die Köpfe (genitive des Kopfes). The hair on your head is die Haare, not “Kopf”. Pain in the head is Kopfschmerzen. The head of a person is der Kopf; the head of an organization is der Leiter.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "die Kopfschmerzen",
+        "note": "headache"
+      },
+      {
+        "type": "related",
+        "lemma": "das Haar",
+        "note": "hair"
+      },
+      {
+        "type": "related",
+        "lemma": "der Hals",
+        "note": "neck"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Kopf"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Kopf"
+      }
+    ],
+    "content_key": "a1-batch-6-2026-12-28"
+  },
+  {
+    "entryId": "9b62e76e-e1b5-47aa-9a4d-41bd6935b31d",
+    "lemma": "Kopfschmerzen",
+    "level": "A1",
+    "where_you_see": "At the doctor and at home: Ich habe Kopfschmerzen., leichte Kopfschmerzen, Tabletten gegen Kopfschmerzen.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Kopfschmerzen",
+      "cases": {
+        "nominative": "die Kopfschmerzen",
+        "accusative": "die Kopfschmerzen",
+        "dative": "den Kopfschmerzen",
+        "genitive": "der Kopfschmerzen"
+      },
+      "note": "Usually used in the plural. The singular der Kopfschmerz is rare."
+    },
+    "breakdown": [
+      {
+        "part": "Kopf",
+        "meaning": "head"
+      },
+      {
+        "part": "Schmerzen",
+        "meaning": "pains"
+      }
+    ],
+    "memory_trick": "Kopf (head) + Schmerzen (pains) = headache. Like all -schmerzen words, say it in the plural.",
+    "common_pairings": [
+      {
+        "phrase": "Ich habe Kopfschmerzen.",
+        "translation": "I have a headache."
+      },
+      {
+        "phrase": "leichte Kopfschmerzen",
+        "translation": "a slight headache"
+      },
+      {
+        "phrase": "starke Kopfschmerzen",
+        "translation": "a bad headache"
+      },
+      {
+        "phrase": "Tabletten gegen Kopfschmerzen",
+        "translation": "tablets for a headache"
+      }
+    ],
+    "ipa": "ˈkɔpfʃmɛʁt͡sn̩",
+    "usage_note": "die Kopfschmerzen is used in the plural: Ich habe Kopfschmerzen. The dative plural is den Kopfschmerzen. Use gegen + accusative for the medicine: Tabletten gegen Kopfschmerzen.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "der Kopf",
+        "note": "head"
+      },
+      {
+        "type": "word_family",
+        "lemma": "der Schmerz",
+        "note": "pain"
+      },
+      {
+        "type": "related",
+        "lemma": "die Tablette",
+        "note": "tablet"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Kopfschmerzen"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Kopfschmerzen"
+      }
+    ],
+    "content_key": "a1-batch-6-2026-12-28"
+  },
+  {
+    "entryId": "2e872f33-5c37-434c-a207-686c3776223f",
+    "lemma": "Körper",
+    "level": "A1",
+    "where_you_see": "At the doctor and in sport: der menschliche Körper, fit für den Körper, den Körper trainieren, Körper und Geist.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Körper",
+      "cases": {
+        "nominative": "der Körper",
+        "accusative": "den Körper",
+        "dative": "dem Körper",
+        "genitive": "des Körpers"
+      }
+    },
+    "memory_trick": "Körper comes from Latin corpus (body). English “corporal” and “corps” share that root.",
+    "common_pairings": [
+      {
+        "phrase": "der menschliche Körper",
+        "translation": "the human body"
+      },
+      {
+        "phrase": "den Körper trainieren",
+        "translation": "to train the body"
+      },
+      {
+        "phrase": "fit für den Körper",
+        "translation": "fit for the body"
+      },
+      {
+        "phrase": "Körper und Geist",
+        "translation": "body and mind"
+      }
+    ],
+    "ipa": "ˈkœʁpɐ",
+    "usage_note": "der Körper is masculine, plural die Körper. The adjective is körperlich (physical, bodily): körperliche Arbeit. A part of the body is der Körperteil.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "körperlich",
+        "note": "physical, bodily"
+      },
+      {
+        "type": "word_family",
+        "lemma": "der Körperteil",
+        "note": "body part"
+      },
+      {
+        "type": "related",
+        "lemma": "die Gesundheit",
+        "note": "health"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Körper"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Körper"
+      }
+    ],
+    "content_key": "a1-batch-6-2026-12-28"
+  },
+  {
+    "entryId": "11747177-ad5c-4f3d-ba38-703b798fbf55",
+    "lemma": "Nase",
+    "level": "A1",
+    "where_you_see": "At the doctor: meine Nase läuft, die Nase putzen, eine rote Nase, die Nase zuhalten.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Nasen",
+      "cases": {
+        "nominative": "die Nase",
+        "accusative": "die Nase",
+        "dative": "der Nase",
+        "genitive": "der Nase"
+      }
+    },
+    "memory_trick": "Nase and English “nose” are cousins: same old word with a long a.",
+    "common_pairings": [
+      {
+        "phrase": "meine Nase läuft",
+        "translation": "my nose is running"
+      },
+      {
+        "phrase": "die Nase putzen",
+        "translation": "to blow one's nose"
+      },
+      {
+        "phrase": "eine rote Nase",
+        "translation": "a red nose"
+      },
+      {
+        "phrase": "die Nase zuhalten",
+        "translation": "to hold one's nose"
+      }
+    ],
+    "ipa": "ˈnaːzə",
+    "usage_note": "die Nase is feminine, plural die Nasen. The dative and genitive singular are der Nase. When your nose runs because of a cold, you say meine Nase läuft; a runny nose is der Schnupfen.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "der Schnupfen",
+        "note": "cold"
+      },
+      {
+        "type": "related",
+        "lemma": "das Auge",
+        "note": "eye"
+      },
+      {
+        "type": "related",
+        "lemma": "das Ohr",
+        "note": "ear"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Nase"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Nase"
+      }
+    ],
+    "content_key": "a1-batch-6-2026-12-28"
+  },
+  {
+    "entryId": "a3051661-b5c7-42b1-ac45-8cb1f330709c",
+    "lemma": "Notarzt",
+    "level": "A1",
+    "where_you_see": "In emergencies: den Notarzt rufen, der Notarzt kommt, mit dem Notarzt sprechen.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Notärzte",
+      "cases": {
+        "nominative": "der Notarzt",
+        "accusative": "den Notarzt",
+        "dative": "dem Notarzt",
+        "genitive": "des Notarztes"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "Not",
+        "meaning": "emergency, need"
+      },
+      {
+        "part": "Arzt",
+        "meaning": "doctor"
+      }
+    ],
+    "memory_trick": "Not (emergency) + Arzt (doctor) = emergency doctor. The same Not is in der Notruf (emergency call) and in die Notaufnahme (emergency room).",
+    "common_pairings": [
+      {
+        "phrase": "den Notarzt rufen",
+        "translation": "to call the emergency doctor"
+      },
+      {
+        "phrase": "der Notarzt kommt",
+        "translation": "the emergency doctor comes"
+      },
+      {
+        "phrase": "mit dem Notarzt sprechen",
+        "translation": "to speak with the emergency doctor"
+      },
+      {
+        "phrase": "Nummer 112: der Notarzt",
+        "translation": "number 112: the emergency doctor"
+      }
+    ],
+    "ipa": "ˈnoːtˌaʁt͡st",
+    "usage_note": "der Notarzt is masculine. The plural is die Notärzte (umlaut). The female form is die Notärztin. In Germany you call the Notarzt on 112. The emergency room is die Notaufnahme.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "der Arzt",
+        "note": "doctor"
+      },
+      {
+        "type": "word_family",
+        "lemma": "die Notärztin",
+        "note": "emergency doctor (female)"
+      },
+      {
+        "type": "related",
+        "lemma": "die Notaufnahme",
+        "note": "emergency room"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Notarzt"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Notarzt"
+      }
+    ],
+    "content_key": "a1-batch-6-2026-12-28"
+  },
+  {
+    "entryId": "7f10a2cd-644a-43cc-8aa3-1ea9718a9ddf",
+    "lemma": "Pflaster",
+    "level": "A1",
+    "where_you_see": "At the pharmacy and at home: ein Pflaster auf die Wunde kleben, ein Pflaster brauchen, ein neues Pflaster.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "die Pflaster",
+      "cases": {
+        "nominative": "das Pflaster",
+        "accusative": "das Pflaster",
+        "dative": "dem Pflaster",
+        "genitive": "des Pflasters"
+      }
+    },
+    "memory_trick": "Pflaster and English “plaster” are the same word: a small sticky plaster for a cut.",
+    "common_pairings": [
+      {
+        "phrase": "ein Pflaster auf die Wunde kleben",
+        "translation": "to put a band-aid on the wound"
+      },
+      {
+        "phrase": "ein Pflaster brauchen",
+        "translation": "to need a band-aid"
+      },
+      {
+        "phrase": "ein neues Pflaster",
+        "translation": "a new band-aid"
+      },
+      {
+        "phrase": "ein Pflaster kaufen",
+        "translation": "to buy a band-aid"
+      }
+    ],
+    "ipa": "ˈpflastɐ",
+    "usage_note": "das Pflaster is neuter, plural die Pflaster. It means a band-aid. On the street, das Pflaster also means the paving stones: der Bürgersteig. The plural is the same as the singular.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "pflastern",
+        "note": "to pave"
+      },
+      {
+        "type": "related",
+        "lemma": "die Wunde",
+        "note": "wound"
+      },
+      {
+        "type": "related",
+        "lemma": "der Verband",
+        "note": "bandage"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Pflaster"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Pflaster"
+      }
+    ],
+    "content_key": "a1-batch-6-2026-12-28"
+  },
+  {
+    "entryId": "d43aee4b-1e94-4c62-b729-7fa2a1983b11",
+    "lemma": "Rezept",
+    "level": "A1",
+    "where_you_see": "At the doctor, at the pharmacy and in the kitchen: ein Rezept bekommen, ein Rezept einlösen, ein Rezept für einen Kuchen.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "die Rezepte",
+      "cases": {
+        "nominative": "das Rezept",
+        "accusative": "das Rezept",
+        "dative": "dem Rezept",
+        "genitive": "des Rezepts"
+      }
+    },
+    "memory_trick": "Rezept looks like English “recipe”: in Germany a Rezept is both a cooking recipe and a doctor's prescription. The doctor's Rezept lets you get medicine.",
+    "common_pairings": [
+      {
+        "phrase": "ein Rezept bekommen",
+        "translation": "to get a prescription"
+      },
+      {
+        "phrase": "ein Rezept einlösen",
+        "translation": "to fill a prescription"
+      },
+      {
+        "phrase": "ein Rezept schreiben",
+        "translation": "to write a prescription"
+      },
+      {
+        "phrase": "ein Rezept für einen Kuchen",
+        "translation": "a recipe for a cake"
+      }
+    ],
+    "ipa": "ʁeˈt͡sɛpt",
+    "usage_note": "das Rezept is neuter, plural die Rezepte. It has two meanings: the doctor's prescription (ein Rezept bekommen, ein Rezept in der Apotheke einlösen) and the cooking recipe (ein Rezept für einen Kuchen). Both are used the same way.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "verschreiben",
+        "note": "to prescribe"
+      },
+      {
+        "type": "related",
+        "lemma": "die Apotheke",
+        "note": "pharmacy"
+      },
+      {
+        "type": "related",
+        "lemma": "das Medikament",
+        "note": "medicine"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Rezept"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Rezept"
+      }
+    ],
+    "content_key": "a1-batch-6-2026-12-28"
+  },
+  {
+    "entryId": "ce6cae77-fd62-4727-9045-594bcaf379c2",
+    "lemma": "Rücken",
+    "level": "A1",
+    "where_you_see": "At the doctor and in sport: mein Rücken tut weh, Rückenschmerzen haben, auf dem Rücken liegen, den Rücken trainieren.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Rücken",
+      "cases": {
+        "nominative": "der Rücken",
+        "accusative": "den Rücken",
+        "dative": "dem Rücken",
+        "genitive": "des Rückens"
+      }
+    },
+    "memory_trick": "Rücken is the back. English “rucksack” comes from German Rücken + Sack: a sack for the back.",
+    "common_pairings": [
+      {
+        "phrase": "mein Rücken tut weh",
+        "translation": "my back hurts"
+      },
+      {
+        "phrase": "auf dem Rücken liegen",
+        "translation": "to lie on your back"
+      },
+      {
+        "phrase": "Rückenschmerzen haben",
+        "translation": "to have back pain"
+      },
+      {
+        "phrase": "den Rücken trainieren",
+        "translation": "to train the back"
+      }
+    ],
+    "ipa": "ˈʁʏkn̩",
+    "usage_note": "der Rücken is masculine, plural die Rücken (same as the singular; genitive des Rückens). Pain in the back is Rückenschmerzen. The front of the body is der Bauch.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "die Rückenschmerzen",
+        "note": "back pain"
+      },
+      {
+        "type": "related",
+        "lemma": "der Bauch",
+        "note": "belly"
+      },
+      {
+        "type": "related",
+        "lemma": "die Schulter",
+        "note": "shoulder"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Rücken"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Rücken"
+      }
+    ],
+    "content_key": "a1-batch-6-2026-12-28"
+  },
+  {
+    "entryId": "11d314a2-12c2-43f0-bb78-c3e041003260",
+    "lemma": "Schnupfen",
+    "level": "A1",
+    "where_you_see": "At the doctor and at home: einen Schnupfen haben, ein Schnupfen mit Husten, bei Schnupfen hilft Ruhe.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "meist Singular",
+      "cases": {
+        "nominative": "der Schnupfen",
+        "accusative": "den Schnupfen",
+        "dative": "dem Schnupfen",
+        "genitive": "des Schnupfens"
+      },
+      "note": "Usually used only in the singular. The plural die Schnupfen is rare."
+    },
+    "memory_trick": "Schnupfen comes from schnupfen (to sniff): the runny nose is the sniffing cold.",
+    "common_pairings": [
+      {
+        "phrase": "einen Schnupfen haben",
+        "translation": "to have a cold"
+      },
+      {
+        "phrase": "ein Schnupfen mit Husten",
+        "translation": "a cold with a cough"
+      },
+      {
+        "phrase": "bei Schnupfen",
+        "translation": "for a cold"
+      },
+      {
+        "phrase": "ein leichter Schnupfen",
+        "translation": "a slight cold"
+      }
+    ],
+    "ipa": "ˈʃnʊpfn̩",
+    "usage_note": "der Schnupfen is masculine and is usually used only in the singular. It means the common cold, mostly with a runny nose. The general word for a cold is die Erkältung. The adjective erkältet means to have a cold: Ich bin erkältet.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "erkältet",
+        "note": "to have a cold"
+      },
+      {
+        "type": "word_family",
+        "lemma": "die Erkältung",
+        "note": "cold"
+      },
+      {
+        "type": "related",
+        "lemma": "der Husten",
+        "note": "cough"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Schnupfen"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Schnupfen"
+      }
+    ],
+    "content_key": "a1-batch-6-2026-12-28"
+  },
+  {
+    "entryId": "97ebe2bf-95ae-4119-aa5f-a9a59bb7dbcc",
+    "lemma": "Zahnschmerzen",
+    "level": "A1",
+    "where_you_see": "At the dentist and at home: Ich habe Zahnschmerzen., starke Zahnschmerzen, Zahnschmerzen beim Kauen.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Zahnschmerzen",
+      "cases": {
+        "nominative": "die Zahnschmerzen",
+        "accusative": "die Zahnschmerzen",
+        "dative": "den Zahnschmerzen",
+        "genitive": "der Zahnschmerzen"
+      },
+      "note": "Usually used in the plural. The singular der Zahnschmerz is rare."
+    },
+    "breakdown": [
+      {
+        "part": "Zahn",
+        "meaning": "tooth"
+      },
+      {
+        "part": "Schmerzen",
+        "meaning": "pains"
+      }
+    ],
+    "memory_trick": "Zahn (tooth) + Schmerzen (pains) = toothache. Like all -schmerzen words, say it in the plural.",
+    "common_pairings": [
+      {
+        "phrase": "Ich habe Zahnschmerzen.",
+        "translation": "I have a toothache."
+      },
+      {
+        "phrase": "starke Zahnschmerzen",
+        "translation": "a bad toothache"
+      },
+      {
+        "phrase": "Zahnschmerzen haben",
+        "translation": "to have a toothache"
+      },
+      {
+        "phrase": "Zahnschmerzen beim Kauen",
+        "translation": "toothache when chewing"
+      }
+    ],
+    "ipa": "ˈt͡saːnʃmɛʁt͡sn̩",
+    "usage_note": "die Zahnschmerzen is used in the plural: Ich habe Zahnschmerzen. The dative plural is den Zahnschmerzen. For toothache you go to the dentist: zum Zahnarzt gehen.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "der Zahn",
+        "note": "tooth"
+      },
+      {
+        "type": "word_family",
+        "lemma": "der Schmerz",
+        "note": "pain"
+      },
+      {
+        "type": "related",
+        "lemma": "der Zahnarzt",
+        "note": "dentist"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Zahnschmerzen"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Zahnschmerzen"
+      }
+    ],
+    "content_key": "a1-batch-6-2026-12-28"
+  },
+  {
+    "entryId": "33c62dc4-c485-44c9-ad28-197c01104f65",
+    "lemma": "erkältet",
+    "level": "A1",
+    "where_you_see": "At the doctor and in everyday talk: Ich bin erkältet., erkältet sein, stark erkältet.",
+    "adjective_forms": {
+      "comparative": null,
+      "superlative": null,
+      "predicative": "erkältet",
+      "note": "No comparison. Used mainly with sein: erkältet sein (to have a cold)."
+    },
+    "memory_trick": "erkältet comes from kalt (cold): you caught a cold, so you are “becolded”. The noun is die Erkältung.",
+    "common_pairings": [
+      {
+        "phrase": "Ich bin erkältet.",
+        "translation": "I have a cold."
+      },
+      {
+        "phrase": "erkältet sein",
+        "translation": "to have a cold"
+      },
+      {
+        "phrase": "stark erkältet",
+        "translation": "to have a bad cold"
+      },
+      {
+        "phrase": "seit einer Woche erkältet",
+        "translation": "to have had a cold for a week"
+      }
+    ],
+    "ipa": "ɛɐ̯ˈkɛltət",
+    "usage_note": "erkältet is used almost only with sein: Ich bin erkältet. It has no comparison. The noun is die Erkältung (a cold); the common word for a cold with a runny nose is der Schnupfen.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "die Erkältung",
+        "note": "cold"
+      },
+      {
+        "type": "word_family",
+        "lemma": "kalt",
+        "note": "cold"
+      },
+      {
+        "type": "related",
+        "lemma": "der Schnupfen",
+        "note": "cold"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/erkältet"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/erkältet"
+      }
+    ],
+    "content_key": "a1-batch-6-2026-12-28"
+  },
+  {
+    "entryId": "47d5d564-c52f-4664-b6e2-ac484b302c94",
+    "lemma": "fit",
+    "level": "A1",
+    "where_you_see": "In sport and about health: fit sein, fit bleiben, fit und gesund, wieder fit werden.",
+    "adjective_forms": {
+      "comparative": "fitter",
+      "superlative": "am fittesten",
+      "predicative": "fit",
+      "note": "Regular comparison."
+    },
+    "memory_trick": "fit is the same word as English “fit”: fit sein = to be fit.",
+    "common_pairings": [
+      {
+        "phrase": "fit sein",
+        "translation": "to be fit"
+      },
+      {
+        "phrase": "fit bleiben",
+        "translation": "to stay fit"
+      },
+      {
+        "phrase": "wieder fit werden",
+        "translation": "to get fit again"
+      },
+      {
+        "phrase": "fit und gesund",
+        "translation": "fit and healthy"
+      }
+    ],
+    "ipa": "fɪt",
+    "usage_note": "fit has a regular comparison: fitter, am fittesten. It is used mostly with sein, bleiben and werden: Ich bin fit. The noun die Fitness means fitness: Fitness und Sport.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "die Fitness",
+        "note": "fitness"
+      },
+      {
+        "type": "related",
+        "lemma": "gesund",
+        "note": "healthy"
+      },
+      {
+        "type": "related",
+        "lemma": "sportlich",
+        "note": "athletic"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/fit"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/fit"
+      }
+    ],
+    "content_key": "a1-batch-6-2026-12-28"
+  },
+  {
+    "entryId": "d4564d31-f828-4c83-b7ea-b9535964996f",
+    "lemma": "hungrig",
+    "level": "A1",
+    "where_you_see": "At mealtimes and in a restaurant: Ich bin hungrig., hungrig sein, sehr hungrig, hungrig nach Hause kommen.",
+    "adjective_forms": {
+      "comparative": "hungriger",
+      "superlative": "am hungrigsten",
+      "predicative": "hungrig",
+      "note": "Regular comparison."
+    },
+    "memory_trick": "Hunger (hunger) + -ig = hungry. The English word “hunger” is the same word.",
+    "common_pairings": [
+      {
+        "phrase": "Ich bin hungrig.",
+        "translation": "I am hungry."
+      },
+      {
+        "phrase": "sehr hungrig",
+        "translation": "very hungry"
+      },
+      {
+        "phrase": "hungrig sein",
+        "translation": "to be hungry"
+      },
+      {
+        "phrase": "hungrig nach Hause kommen",
+        "translation": "to come home hungry"
+      }
+    ],
+    "ipa": "ˈhʊŋʁɪç",
+    "usage_note": "hungrig has a regular comparison: hungriger, am hungrigsten. It comes from der Hunger (hunger): Ich habe Hunger is the common way to say I am hungry. The opposite is satt (full).",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "der Hunger",
+        "note": "hunger"
+      },
+      {
+        "type": "antonym",
+        "lemma": "satt",
+        "note": "full (not hungry)"
+      },
+      {
+        "type": "related",
+        "lemma": "durstig",
+        "note": "thirsty"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/hungrig"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/hungrig"
+      }
+    ],
+    "content_key": "a1-batch-6-2026-12-28"
+  },
+  {
+    "entryId": "f783dc2c-3ba8-4fcc-8051-70422a938cb4",
+    "lemma": "müde",
+    "level": "A1",
+    "where_you_see": "In the evening, at work and at school: Ich bin müde., müde sein, sehr müde, wieder müde werden.",
+    "adjective_forms": {
+      "comparative": "müder",
+      "superlative": "am müdesten",
+      "predicative": "müde",
+      "note": "Regular comparison."
+    },
+    "memory_trick": "müde sounds like “moo-duh”; think of how a tired cow sounds at the end of the day.",
+    "common_pairings": [
+      {
+        "phrase": "Ich bin müde.",
+        "translation": "I am tired."
+      },
+      {
+        "phrase": "sehr müde",
+        "translation": "very tired"
+      },
+      {
+        "phrase": "müde werden",
+        "translation": "to get tired"
+      },
+      {
+        "phrase": "müde sein",
+        "translation": "to be tired"
+      }
+    ],
+    "ipa": "ˈmyːdə",
+    "usage_note": "müde has a regular comparison: müder, am müdesten. It is used mostly with sein and werden: Ich bin müde. The opposite is fit or wach (awake).",
+    "relations": [
+      {
+        "type": "antonym",
+        "lemma": "fit",
+        "note": "fit"
+      },
+      {
+        "type": "antonym",
+        "lemma": "wach",
+        "note": "awake"
+      },
+      {
+        "type": "related",
+        "lemma": "die Müdigkeit",
+        "note": "tiredness"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/müde"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/müde"
+      }
+    ],
+    "content_key": "a1-batch-6-2026-12-28"
+  },
+  {
+    "entryId": "62fd7bff-2085-47a6-9d0b-c393b9197d4b",
+    "lemma": "verletzt",
+    "level": "A1",
+    "where_you_see": "In sport and at the doctor: verletzt sein, leicht verletzt, ein verletzter Spieler.",
+    "adjective_forms": {
+      "comparative": null,
+      "superlative": null,
+      "predicative": "verletzt",
+      "note": "No comparison. Used mainly with sein: verletzt sein (to be injured)."
+    },
+    "memory_trick": "verletzt comes from verletzen (to injure). The ending -t makes it a past participle: injured.",
+    "common_pairings": [
+      {
+        "phrase": "verletzt sein",
+        "translation": "to be injured"
+      },
+      {
+        "phrase": "leicht verletzt",
+        "translation": "slightly injured"
+      },
+      {
+        "phrase": "ein verletzter Spieler",
+        "translation": "an injured player"
+      },
+      {
+        "phrase": "sich verletzen",
+        "translation": "to injure oneself"
+      }
+    ],
+    "ipa": "fɛɐ̯ˈlɛt͡st",
+    "usage_note": "verletzt is the past participle of verletzen (to injure) and works as an adjective: Ich bin verletzt. It has no comparison. The noun is die Verletzung (injury).",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "verletzen",
+        "note": "to injure"
+      },
+      {
+        "type": "word_family",
+        "lemma": "die Verletzung",
+        "note": "injury"
+      },
+      {
+        "type": "related",
+        "lemma": "der Unfall",
+        "note": "accident"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/verletzt"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/verletzt"
+      }
+    ],
+    "content_key": "a1-batch-6-2026-12-28"
+  },
+  {
+    "entryId": "c130d37b-cdbf-4f93-ab2b-1d09d4c3efd1",
+    "lemma": "gute Besserung",
+    "level": "A1",
+    "where_you_see": "When someone is ill: Gute Besserung!, Gute Besserung für dich!, Gute Besserung zum Geburtstag (rare).",
+    "breakdown": [
+      {
+        "part": "gute",
+        "meaning": "good (adjective ending)"
+      },
+      {
+        "part": "Besserung",
+        "meaning": "improvement, recovery"
+      },
+      {
+        "part": "Origin",
+        "meaning": "from sich bessern: to get better"
+      }
+    ],
+    "memory_trick": "gute (good) + Besserung (getting better) = get well soon. You wish someone a good recovery.",
+    "common_pairings": [
+      {
+        "phrase": "Gute Besserung!",
+        "translation": "Get well soon!"
+      },
+      {
+        "phrase": "Gute Besserung für dich!",
+        "translation": "Get well soon (to you)!"
+      },
+      {
+        "phrase": "Danke! Gute Besserung!",
+        "translation": "Thanks! Get well soon!"
+      },
+      {
+        "phrase": "Gute Besserung wünschen",
+        "translation": "to wish someone to get well soon"
+      }
+    ],
+    "ipa": "ɡuːtə bəˈzɛʁʊŋ",
+    "usage_note": "Say Gute Besserung! to someone who is ill. The reply is Danke!. Besserung is feminine and comes from sich bessern (to improve). The phrase has no plural.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "sich bessern",
+        "note": "to improve, to get better"
+      },
+      {
+        "type": "word_family",
+        "lemma": "die Besserung",
+        "note": "improvement"
+      },
+      {
+        "type": "related",
+        "lemma": "krank",
+        "note": "ill"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/gute_Besserung"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Besserung"
+      }
+    ],
+    "content_key": "a1-batch-6-2026-12-28"
+  }
+]

@@ -1,0 +1,2574 @@
+[
+  {
+    "entryId": "19747543-f16c-4e17-808d-bef85e50e1ab",
+    "lemma": "bestellen",
+    "level": "A1",
+    "where_you_see": "In a restaurant, café or online: eine Pizza bestellen, etwas zu trinken bestellen, einen Tisch bestellen, online bestellen.",
+    "verb_forms": {
+      "participle": "bestellt",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "bestelle",
+        "du": "bestellst",
+        "er/sie/es": "bestellt",
+        "wir": "bestellen",
+        "ihr": "bestellt",
+        "sie/Sie": "bestellen"
+      },
+      "simple_past": {
+        "ich": "bestellte",
+        "du": "bestelltest",
+        "er/sie/es": "bestellte",
+        "wir": "bestellten",
+        "ihr": "bestelltet",
+        "sie/Sie": "bestellten"
+      },
+      "present_perfect": {
+        "ich": "habe bestellt",
+        "du": "hast bestellt",
+        "er/sie/es": "hat bestellt",
+        "wir": "haben bestellt",
+        "ihr": "habt bestellt",
+        "sie/Sie": "haben bestellt"
+      },
+      "imperative": {
+        "singular": "bestell(e)!",
+        "plural": "bestellt!",
+        "polite": "bestellen Sie!"
+      },
+      "government": [
+        {
+          "pattern": "etw. bestellen (Akkusativ)",
+          "example": "Ich bestelle eine Pizza."
+        },
+        {
+          "pattern": "etw. bei jdm bestellen (Dativ)",
+          "example": "Wir bestellen das Essen beim Italiener."
+        }
+      ]
+    },
+    "memory_trick": "bestellen contains stellen (to place): you “place” an order. The inseparable prefix be- means the Perfekt has no ge-: Ich habe bestellt.",
+    "common_pairings": [
+      {
+        "phrase": "eine Pizza bestellen",
+        "translation": "to order a pizza"
+      },
+      {
+        "phrase": "etwas zu trinken bestellen",
+        "translation": "to order something to drink"
+      },
+      {
+        "phrase": "online bestellen",
+        "translation": "to order online"
+      },
+      {
+        "phrase": "beim Kellner bestellen",
+        "translation": "to order from the waiter"
+      }
+    ],
+    "ipa": "bəˈʃtɛlən",
+    "usage_note": "bestellen is regular with the inseparable prefix be-: ich bestellte, ich habe bestellt (no ge-). The thing you order is in the accusative: Wir bestellen zwei Kaffee. The noun is die Bestellung (the order).",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "die Bestellung",
+        "note": "order"
+      },
+      {
+        "type": "related",
+        "lemma": "stellen",
+        "note": "to place, to put"
+      },
+      {
+        "type": "related",
+        "lemma": "kaufen",
+        "note": "to buy"
+      },
+      {
+        "type": "confusable",
+        "lemma": "bestellen vs. befehlen",
+        "note": "to order (food) vs. to command"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/bestellen"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/bestellen"
+      }
+    ],
+    "content_key": "a1-batch-9-2026-12-28"
+  },
+  {
+    "entryId": "a7289f6e-271c-4ef3-9a69-29b988d29c21",
+    "lemma": "bringen",
+    "level": "A1",
+    "where_you_see": "When you bring something to someone or get something: Kannst du mir das Buch bringen?, Ich bringe dir einen Kaffee., das Geschenk bringen.",
+    "verb_forms": {
+      "participle": "gebracht",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "bringe",
+        "du": "bringst",
+        "er/sie/es": "bringt",
+        "wir": "bringen",
+        "ihr": "bringt",
+        "sie/Sie": "bringen"
+      },
+      "simple_past": {
+        "ich": "brachte",
+        "du": "brachtest",
+        "er/sie/es": "brachte",
+        "wir": "brachten",
+        "ihr": "brachtet",
+        "sie/Sie": "brachten"
+      },
+      "present_perfect": {
+        "ich": "habe gebracht",
+        "du": "hast gebracht",
+        "er/sie/es": "hat gebracht",
+        "wir": "haben gebracht",
+        "ihr": "habt gebracht",
+        "sie/Sie": "haben gebracht"
+      },
+      "imperative": {
+        "singular": "bring(e)!",
+        "plural": "bringt!",
+        "polite": "bringen Sie!"
+      },
+      "government": [
+        {
+          "pattern": "jdm etw. bringen (Dativ + Akkusativ)",
+          "example": "Ich bringe dir einen Kaffee."
+        }
+      ]
+    },
+    "memory_trick": "bringen is a mixed verb: it looks regular in the present, but the past is brachte and the Perfekt is gebracht. Think of English “bring” — similar sound and meaning.",
+    "common_pairings": [
+      {
+        "phrase": "Kannst du mir das Buch bringen?",
+        "translation": "Can you bring me the book?"
+      },
+      {
+        "phrase": "Ich bringe dir einen Kaffee.",
+        "translation": "I'll bring you a coffee."
+      },
+      {
+        "phrase": "das Geschenk bringen",
+        "translation": "to bring the present"
+      },
+      {
+        "phrase": "zurückbringen",
+        "translation": "to bring back"
+      }
+    ],
+    "ipa": "ˈbʁɪŋən",
+    "usage_note": "bringen is a mixed verb: simple past brachte, Perfekt hat gebracht. It takes a dative person and an accusative thing: Ich bringe dir (Dativ) das Buch (Akkusativ). Do not confuse bringen (to bring) with nehmen (to take).",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "die Bringschuld",
+        "note": "obligation to deliver"
+      },
+      {
+        "type": "related",
+        "lemma": "mitbringen",
+        "note": "to bring along"
+      },
+      {
+        "type": "related",
+        "lemma": "nehmen",
+        "note": "to take"
+      },
+      {
+        "type": "confusable",
+        "lemma": "bringen vs. nehmen",
+        "note": "to bring vs. to take"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/bringen"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/bringen"
+      }
+    ],
+    "content_key": "a1-batch-9-2026-12-28"
+  },
+  {
+    "entryId": "13a33732-f884-482c-b972-36a0a8b6ee8d",
+    "lemma": "einladen",
+    "level": "A1",
+    "where_you_see": "When you invite someone to a party or a meal: Freunde einladen, jdn. zum Essen einladen, zu einer Party einladen.",
+    "verb_forms": {
+      "participle": "eingeladen",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "lade ein",
+        "du": "lädst ein",
+        "er/sie/es": "lädt ein",
+        "wir": "laden ein",
+        "ihr": "ladet ein",
+        "sie/Sie": "laden ein"
+      },
+      "simple_past": {
+        "ich": "lud ein",
+        "du": "ludst ein",
+        "er/sie/es": "lud ein",
+        "wir": "luden ein",
+        "ihr": "ludet ein",
+        "sie/Sie": "luden ein"
+      },
+      "present_perfect": {
+        "ich": "habe eingeladen",
+        "du": "hast eingeladen",
+        "er/sie/es": "hat eingeladen",
+        "wir": "haben eingeladen",
+        "ihr": "habt eingeladen",
+        "sie/Sie": "haben eingeladen"
+      },
+      "imperative": {
+        "singular": "lad(e) ein!",
+        "plural": "ladet ein!",
+        "polite": "laden Sie ein!"
+      },
+      "government": [
+        {
+          "pattern": "jdn. einladen (Akkusativ)",
+          "example": "Ich lade meine Freunde ein."
+        },
+        {
+          "pattern": "jdn. zu etw. einladen (Dativ)",
+          "example": "Wir laden dich zum Essen ein."
+        }
+      ]
+    },
+    "breakdown": [
+      {
+        "part": "ein",
+        "meaning": "in, into (separable prefix)"
+      },
+      {
+        "part": "laden",
+        "meaning": "to load, to invite"
+      }
+    ],
+    "memory_trick": "ein (in) + laden (to invite/load): you “load” someone in — you invite them. The prefix ein- is separable: Ich lade dich ein. The past participle is eingeladen.",
+    "common_pairings": [
+      {
+        "phrase": "Freunde einladen",
+        "translation": "to invite friends"
+      },
+      {
+        "phrase": "jdn. zum Essen einladen",
+        "translation": "to invite someone to dinner"
+      },
+      {
+        "phrase": "zu einer Party einladen",
+        "translation": "to invite someone to a party"
+      },
+      {
+        "phrase": "Wir laden dich ein.",
+        "translation": "We're inviting you."
+      }
+    ],
+    "ipa": "ˈaɪ̯nˌlaːdən",
+    "usage_note": "einladen is strong and separable: du lädst ein, er lädt ein; simple past lud ein; Perfekt hat eingeladen. In the main clause the prefix goes to the end: Ich lade dich zum Geburtstag ein. The person invited is in the accusative: Ich lade meinen Bruder ein.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "die Einladung",
+        "note": "invitation"
+      },
+      {
+        "type": "word_family",
+        "lemma": "laden",
+        "note": "to invite, to load"
+      },
+      {
+        "type": "related",
+        "lemma": "besuchen",
+        "note": "to visit"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/einladen"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/einladen"
+      }
+    ],
+    "content_key": "a1-batch-9-2026-12-28"
+  },
+  {
+    "entryId": "33d255d1-ab7b-45de-a717-49c1429b3827",
+    "lemma": "feiern",
+    "level": "A1",
+    "where_you_see": "When celebrating a birthday, a party or a festival: Geburtstag feiern, ein Fest feiern, mit Freunden feiern.",
+    "verb_forms": {
+      "participle": "gefeiert",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "feiere",
+        "du": "feierst",
+        "er/sie/es": "feiert",
+        "wir": "feiern",
+        "ihr": "feiert",
+        "sie/Sie": "feiern"
+      },
+      "simple_past": {
+        "ich": "feierte",
+        "du": "feiertest",
+        "er/sie/es": "feierte",
+        "wir": "feierten",
+        "ihr": "feiertet",
+        "sie/Sie": "feierten"
+      },
+      "present_perfect": {
+        "ich": "habe gefeiert",
+        "du": "hast gefeiert",
+        "er/sie/es": "hat gefeiert",
+        "wir": "haben gefeiert",
+        "ihr": "habt gefeiert",
+        "sie/Sie": "haben gefeiert"
+      },
+      "imperative": {
+        "singular": "fei(e)r!",
+        "plural": "feiert!",
+        "polite": "feiern Sie!"
+      },
+      "government": [
+        {
+          "pattern": "etw. feiern (Akkusativ)",
+          "example": "Wir feiern Geburtstag."
+        },
+        {
+          "pattern": "mit jdm feiern (Dativ)",
+          "example": "Ich feiere mit meinen Freunden."
+        }
+      ]
+    },
+    "memory_trick": "feiern belongs to die Feier (celebration) and das Fest (festival). The word looks regular: ich feiere, du feierst, er feiert — and the Perfekt is hat gefeiert.",
+    "common_pairings": [
+      {
+        "phrase": "Geburtstag feiern",
+        "translation": "to celebrate a birthday"
+      },
+      {
+        "phrase": "ein Fest feiern",
+        "translation": "to celebrate a festival"
+      },
+      {
+        "phrase": "mit Freunden feiern",
+        "translation": "to celebrate with friends"
+      },
+      {
+        "phrase": "Wir feiern heute Abend.",
+        "translation": "We're celebrating tonight."
+      }
+    ],
+    "ipa": "ˈfaɪ̯ɐn",
+    "usage_note": "feiern is regular: ich feierte, ich habe gefeiert. The thing you celebrate is in the accusative: Wir feiern Weihnachten. You can also say mit + Dativ for the people: Ich feiere mit meiner Familie. The noun is die Feier (celebration) or das Fest (festival, party).",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "die Feier",
+        "note": "celebration"
+      },
+      {
+        "type": "word_family",
+        "lemma": "das Fest",
+        "note": "festival, party"
+      },
+      {
+        "type": "related",
+        "lemma": "der Feiertag",
+        "note": "public holiday"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/feiern"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/feiern"
+      }
+    ],
+    "content_key": "a1-batch-9-2026-12-28"
+  },
+  {
+    "entryId": "ba4bc1e3-db2f-403d-b73f-28089291928e",
+    "lemma": "holen",
+    "level": "A1",
+    "where_you_see": "When you fetch something or get someone: ein Glas holen, einen Kaffee holen, jdn. vom Bahnhof holen, sich etwas holen.",
+    "verb_forms": {
+      "participle": "geholt",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "hole",
+        "du": "holst",
+        "er/sie/es": "holt",
+        "wir": "holen",
+        "ihr": "holt",
+        "sie/Sie": "holen"
+      },
+      "simple_past": {
+        "ich": "holte",
+        "du": "holtest",
+        "er/sie/es": "holte",
+        "wir": "holten",
+        "ihr": "holtet",
+        "sie/Sie": "holten"
+      },
+      "present_perfect": {
+        "ich": "habe geholt",
+        "du": "hast geholt",
+        "er/sie/es": "hat geholt",
+        "wir": "haben geholt",
+        "ihr": "habt geholt",
+        "sie/Sie": "haben geholt"
+      },
+      "imperative": {
+        "singular": "hol(e)!",
+        "plural": "holt!",
+        "polite": "holen Sie!"
+      },
+      "government": [
+        {
+          "pattern": "jdn./etw. holen (Akkusativ)",
+          "example": "Ich hole ein Glas Wasser."
+        },
+        {
+          "pattern": "sich (Dativ) etw. holen",
+          "example": "Ich hole mir einen Kaffee."
+        }
+      ]
+    },
+    "memory_trick": "holen is a short, regular verb that means to fetch or go and get. Think of “hole” as going to get something: Ich hole ein Glas Wasser. It is not the same as English “hold”.",
+    "common_pairings": [
+      {
+        "phrase": "ein Glas holen",
+        "translation": "to fetch a glass"
+      },
+      {
+        "phrase": "einen Kaffee holen",
+        "translation": "to get a coffee"
+      },
+      {
+        "phrase": "jdn. vom Bahnhof holen",
+        "translation": "to pick someone up from the station"
+      },
+      {
+        "phrase": "sich etwas holen",
+        "translation": "to get oneself something"
+      }
+    ],
+    "ipa": "ˈhoːlən",
+    "usage_note": "holen is regular: ich holte, ich habe geholt. It means to go and get something or someone: Ich hole die Kinder ab. Note: holen often implies going there and coming back. Do not confuse it with halten (to hold/stop) or abholen (to pick up).",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "abholen",
+        "note": "to pick up"
+      },
+      {
+        "type": "word_family",
+        "lemma": "mitbringen",
+        "note": "to bring along"
+      },
+      {
+        "type": "related",
+        "lemma": "nehmen",
+        "note": "to take"
+      },
+      {
+        "type": "confusable",
+        "lemma": "halten",
+        "note": "to hold, to stop"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/holen"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/holen"
+      }
+    ],
+    "content_key": "a1-batch-9-2026-12-28"
+  },
+  {
+    "entryId": "eabd50c3-7d45-4762-8745-dc60b9c908df",
+    "lemma": "schenken",
+    "level": "A1",
+    "where_you_see": "When giving a present: jdm ein Geschenk schenken, Blumen schenken, sich nichts schenken, etwas zum Geburtstag schenken.",
+    "verb_forms": {
+      "participle": "geschenkt",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "schenke",
+        "du": "schenkst",
+        "er/sie/es": "schenkt",
+        "wir": "schenken",
+        "ihr": "schenkt",
+        "sie/Sie": "schenken"
+      },
+      "simple_past": {
+        "ich": "schenkte",
+        "du": "schenktest",
+        "er/sie/es": "schenkte",
+        "wir": "schenkten",
+        "ihr": "schenktet",
+        "sie/Sie": "schenkten"
+      },
+      "present_perfect": {
+        "ich": "habe geschenkt",
+        "du": "hast geschenkt",
+        "er/sie/es": "hat geschenkt",
+        "wir": "haben geschenkt",
+        "ihr": "habt geschenkt",
+        "sie/Sie": "haben geschenkt"
+      },
+      "imperative": {
+        "singular": "schenk(e)!",
+        "plural": "schenkt!",
+        "polite": "schenken Sie!"
+      },
+      "government": [
+        {
+          "pattern": "jdm etw. schenken (Dativ + Akkusativ)",
+          "example": "Ich schenke dir ein Buch."
+        }
+      ]
+    },
+    "memory_trick": "schenken is related to das Geschenk (present): to give a gift. It takes a dative person and an accusative thing: Ich schenke dir ein Buch.",
+    "common_pairings": [
+      {
+        "phrase": "jdm ein Geschenk schenken",
+        "translation": "to give someone a present"
+      },
+      {
+        "phrase": "Blumen schenken",
+        "translation": "to give flowers"
+      },
+      {
+        "phrase": "etwas zum Geburtstag schenken",
+        "translation": "to give something for a birthday"
+      },
+      {
+        "phrase": "Ich schenke dir ein Buch.",
+        "translation": "I'm giving you a book."
+      }
+    ],
+    "ipa": "ˈʃɛŋkən",
+    "usage_note": "schenken is regular: ich schenkte, ich habe geschenkt. It takes a dative person and an accusative thing: Ich schenke meiner Mutter (Dativ) Blumen (Akkusativ). The noun is das Geschenk (present). Note: schenken means to give as a gift; geben is the general word for to give.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "das Geschenk",
+        "note": "present, gift"
+      },
+      {
+        "type": "related",
+        "lemma": "geben",
+        "note": "to give"
+      },
+      {
+        "type": "related",
+        "lemma": "bekommen",
+        "note": "to receive"
+      },
+      {
+        "type": "confusable",
+        "lemma": "schenken vs. geben",
+        "note": "to give a gift vs. to give in general"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/schenken"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/schenken"
+      }
+    ],
+    "content_key": "a1-batch-9-2026-12-28"
+  },
+  {
+    "entryId": "1ac92a4d-4443-4937-90d5-a4060150d205",
+    "lemma": "zahlen",
+    "level": "A1",
+    "where_you_see": "In a restaurant or shop: die Rechnung zahlen, mit Karte zahlen, für etwas zahlen, viel Geld zahlen.",
+    "verb_forms": {
+      "participle": "gezahlt",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "zahle",
+        "du": "zahlst",
+        "er/sie/es": "zahlt",
+        "wir": "zahlen",
+        "ihr": "zahlt",
+        "sie/Sie": "zahlen"
+      },
+      "simple_past": {
+        "ich": "zahlte",
+        "du": "zahltest",
+        "er/sie/es": "zahlte",
+        "wir": "zahlten",
+        "ihr": "zahltet",
+        "sie/Sie": "zahlten"
+      },
+      "present_perfect": {
+        "ich": "habe gezahlt",
+        "du": "hast gezahlt",
+        "er/sie/es": "hat gezahlt",
+        "wir": "haben gezahlt",
+        "ihr": "habt gezahlt",
+        "sie/Sie": "haben gezahlt"
+      },
+      "imperative": {
+        "singular": "zahl(e)!",
+        "plural": "zahlt!",
+        "polite": "zahlen Sie!"
+      },
+      "government": [
+        {
+          "pattern": "etw. zahlen (Akkusativ)",
+          "example": "Ich zahle die Rechnung."
+        },
+        {
+          "pattern": "für etw. zahlen (Akkusativ)",
+          "example": "Wir zahlen für das Essen."
+        },
+        {
+          "pattern": "mit + Dativ zahlen",
+          "example": "Ich zahle mit Karte."
+        }
+      ]
+    },
+    "memory_trick": "zahlen means to pay and belongs to die Zahl (number) and bezahlen (to pay). Think: you “count out” the money — die Zahl → zahlen.",
+    "common_pairings": [
+      {
+        "phrase": "die Rechnung zahlen",
+        "translation": "to pay the bill"
+      },
+      {
+        "phrase": "mit Karte zahlen",
+        "translation": "to pay by card"
+      },
+      {
+        "phrase": "für etwas zahlen",
+        "translation": "to pay for something"
+      },
+      {
+        "phrase": "bar zahlen",
+        "translation": "to pay in cash"
+      }
+    ],
+    "ipa": "ˈtsaːlən",
+    "usage_note": "zahlen is regular: ich zahlte, ich habe gezahlt. Use die Rechnung zahlen (to pay the bill) and mit Karte zahlen (to pay by card). bezahlen is very similar: Ich bezahle das Essen. In a restaurant the waiter may ask Zahlen, bitte? or Sie können an der Kasse zahlen.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "bezahlen",
+        "note": "to pay"
+      },
+      {
+        "type": "word_family",
+        "lemma": "die Zahl",
+        "note": "number"
+      },
+      {
+        "type": "word_family",
+        "lemma": "die Rechnung",
+        "note": "bill"
+      },
+      {
+        "type": "related",
+        "lemma": "das Geld",
+        "note": "money"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/zahlen"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/zahlen"
+      }
+    ],
+    "content_key": "a1-batch-9-2026-12-28"
+  },
+  {
+    "entryId": "cebd859f-b53c-4b2e-a1b0-b59f5a0d1e8f",
+    "lemma": "Fest",
+    "level": "A1",
+    "where_you_see": "When celebrating with friends or in town: ein Fest feiern, zum Fest gehen, ein großes Fest, das Fest beginnt um 18 Uhr.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "die Feste",
+      "cases": {
+        "nominative": "das Fest",
+        "accusative": "das Fest",
+        "dative": "dem Fest",
+        "genitive": "des Festes"
+      },
+      "note": "Genitive also des Fests."
+    },
+    "memory_trick": "Fest looks like English “festival” and means a celebration or festival. It is neuter: das Fest, plural die Feste. Remember the verb feiern (to celebrate).",
+    "common_pairings": [
+      {
+        "phrase": "ein Fest feiern",
+        "translation": "to celebrate a festival"
+      },
+      {
+        "phrase": "zum Fest gehen",
+        "translation": "to go to the festival"
+      },
+      {
+        "phrase": "ein großes Fest",
+        "translation": "a big celebration"
+      },
+      {
+        "phrase": "das Fest beginnt",
+        "translation": "the party begins"
+      }
+    ],
+    "ipa": "fɛst",
+    "usage_note": "das Fest is neuter, plural die Feste. It means a celebration, party or festival. A birthday party is eine Geburtstagsfeier; ein Stadtfest is a town festival. The adjective fest means firm or solid — same spelling, different meaning.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "feiern",
+        "note": "to celebrate"
+      },
+      {
+        "type": "word_family",
+        "lemma": "das Stadtfest",
+        "note": "town festival"
+      },
+      {
+        "type": "related",
+        "lemma": "die Feier",
+        "note": "celebration"
+      },
+      {
+        "type": "confusable",
+        "lemma": "fest (adjective)",
+        "note": "firm, solid"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Fest"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Fest"
+      }
+    ],
+    "content_key": "a1-batch-9-2026-12-28"
+  },
+  {
+    "entryId": "1585f99a-9704-4474-a722-22f2ae44f423",
+    "lemma": "Geschenk",
+    "level": "A1",
+    "where_you_see": "At birthdays, Christmas and parties: ein Geschenk kaufen, ein Geschenk machen, ein schönes Geschenk, Geschenke öffnen.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "die Geschenke",
+      "cases": {
+        "nominative": "das Geschenk",
+        "accusative": "das Geschenk",
+        "dative": "dem Geschenk",
+        "genitive": "des Geschenks"
+      },
+      "note": "Genitive also des Geschenkes."
+    },
+    "memory_trick": "Geschenk comes from schenken (to give a gift): a Geschenk is what you give. It is neuter: das Geschenk. Think of the ge- prefix and the -k ending.",
+    "common_pairings": [
+      {
+        "phrase": "ein Geschenk kaufen",
+        "translation": "to buy a present"
+      },
+      {
+        "phrase": "ein Geschenk machen",
+        "translation": "to give a present"
+      },
+      {
+        "phrase": "ein schönes Geschenk",
+        "translation": "a nice present"
+      },
+      {
+        "phrase": "Geschenke öffnen",
+        "translation": "to open presents"
+      }
+    ],
+    "ipa": "ɡəˈʃɛŋk",
+    "usage_note": "das Geschenk is neuter, plural die Geschenke. It is a present you give. The verb is schenken: Ich schenke dir ein Geschenk. For a birthday present say das Geburtstagsgeschenk; for a Christmas present das Weihnachtsgeschenk.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "schenken",
+        "note": "to give a gift"
+      },
+      {
+        "type": "word_family",
+        "lemma": "das Geburtstagsgeschenk",
+        "note": "birthday present"
+      },
+      {
+        "type": "related",
+        "lemma": "die Überraschung",
+        "note": "surprise"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Geschenk"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Geschenk"
+      }
+    ],
+    "content_key": "a1-batch-9-2026-12-28"
+  },
+  {
+    "entryId": "13a2f091-9b96-4e44-8119-1880b04b3f2f",
+    "lemma": "Überraschung",
+    "level": "A1",
+    "where_you_see": "At parties and when something unexpected happens: eine Überraschung haben, eine Überraschung planen, Was für eine Überraschung!, als Überraschung.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Überraschungen",
+      "cases": {
+        "nominative": "die Überraschung",
+        "accusative": "die Überraschung",
+        "dative": "der Überraschung",
+        "genitive": "der Überraschung"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "überraschen",
+        "meaning": "to surprise"
+      },
+      {
+        "part": "-ung",
+        "meaning": "suffix that makes a noun"
+      }
+    ],
+    "memory_trick": "Überraschung comes from überraschen (to surprise) + -ung: a surprise. It is feminine: die Überraschung. The stress is on -RASCH-: über-RASCH-ung.",
+    "common_pairings": [
+      {
+        "phrase": "eine Überraschung haben",
+        "translation": "to have a surprise"
+      },
+      {
+        "phrase": "eine Überraschung planen",
+        "translation": "to plan a surprise"
+      },
+      {
+        "phrase": "Was für eine Überraschung!",
+        "translation": "What a surprise!"
+      },
+      {
+        "phrase": "eine schöne Überraschung",
+        "translation": "a nice surprise"
+      }
+    ],
+    "ipa": "yːbɐˈʁaʃʊŋ",
+    "usage_note": "die Überraschung is feminine, plural die Überraschungen. It comes from überraschen (to surprise). The exclamation Was für eine Überraschung! means What a surprise! The adjective überrascht means surprised.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "überraschen",
+        "note": "to surprise"
+      },
+      {
+        "type": "word_family",
+        "lemma": "überrascht",
+        "note": "surprised"
+      },
+      {
+        "type": "related",
+        "lemma": "das Geschenk",
+        "note": "present"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Überraschung"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Überraschung"
+      }
+    ],
+    "content_key": "a1-batch-9-2026-12-28"
+  },
+  {
+    "entryId": "8dc4bc52-f1db-4e04-928e-3591517212d4",
+    "lemma": "Besuch",
+    "level": "A1",
+    "where_you_see": "When guests come or you visit someone: Besuch haben, zu Besuch sein, einen Besuch machen, ein Besuch bei Freunden.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Besuche",
+      "cases": {
+        "nominative": "der Besuch",
+        "accusative": "den Besuch",
+        "dative": "dem Besuch",
+        "genitive": "des Besuchs"
+      },
+      "note": "Genitive also des Besuches."
+    },
+    "memory_trick": "Besuch comes from besuchen (to visit). It is masculine: der Besuch. Notice the long u: Be-SUCH. It means both the visit and the visitor/guests: Wir haben Besuch.",
+    "common_pairings": [
+      {
+        "phrase": "Besuch haben",
+        "translation": "to have visitors"
+      },
+      {
+        "phrase": "zu Besuch sein",
+        "translation": "to be visiting"
+      },
+      {
+        "phrase": "einen Besuch machen",
+        "translation": "to pay a visit"
+      },
+      {
+        "phrase": "ein Besuch bei Freunden",
+        "translation": "a visit to friends"
+      }
+    ],
+    "ipa": "bəˈzuːx",
+    "usage_note": "der Besuch is masculine, plural die Besuche. It means a visit or the guests themselves: Wir haben Besuch. The verb is besuchen (to visit): Ich besuche meine Großeltern. The person visiting is der Besucher or die Besucherin.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "besuchen",
+        "note": "to visit"
+      },
+      {
+        "type": "word_family",
+        "lemma": "der Besucher",
+        "note": "visitor"
+      },
+      {
+        "type": "related",
+        "lemma": "der Gast",
+        "note": "guest"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Besuch"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Besuch"
+      }
+    ],
+    "content_key": "a1-batch-9-2026-12-28"
+  },
+  {
+    "entryId": "8307fae7-e0d7-41a2-a24c-7751b8b770aa",
+    "lemma": "Ausflug",
+    "level": "A1",
+    "where_you_see": "When planning a day trip: einen Ausflug machen, ein Ausflug ans Meer, ein Ausflug in die Berge, ein schöner Ausflug.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Ausflüge",
+      "cases": {
+        "nominative": "der Ausflug",
+        "accusative": "den Ausflug",
+        "dative": "dem Ausflug",
+        "genitive": "des Ausflugs"
+      },
+      "note": "Genitive also des Ausfluges."
+    },
+    "breakdown": [
+      {
+        "part": "aus",
+        "meaning": "out"
+      },
+      {
+        "part": "Flug",
+        "meaning": "flight (here: a trip out)"
+      }
+    ],
+    "memory_trick": "aus (out) + Flug (flight) = a trip out, an excursion. It is not a flight — an Ausflug is usually a day trip by car, bus or train. Plural takes an umlaut: die Ausflüge.",
+    "common_pairings": [
+      {
+        "phrase": "einen Ausflug machen",
+        "translation": "to go on an excursion"
+      },
+      {
+        "phrase": "ein Ausflug ans Meer",
+        "translation": "a trip to the sea"
+      },
+      {
+        "phrase": "ein Ausflug in die Berge",
+        "translation": "a trip to the mountains"
+      },
+      {
+        "phrase": "ein schöner Ausflug",
+        "translation": "a nice trip"
+      }
+    ],
+    "ipa": "ˈaʊ̯sfluːk",
+    "usage_note": "der Ausflug is masculine, plural die Ausflüge. It is a short trip or excursion, usually for a day: Wir machen einen Ausflug an den See. You say einen Ausflug machen (to go on a trip). A longer holiday is der Urlaub or die Reise.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "der Tagesausflug",
+        "note": "day trip"
+      },
+      {
+        "type": "related",
+        "lemma": "die Reise",
+        "note": "journey, trip"
+      },
+      {
+        "type": "related",
+        "lemma": "der Urlaub",
+        "note": "holiday"
+      },
+      {
+        "type": "related",
+        "lemma": "die Fahrradtour",
+        "note": "bike tour"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Ausflug"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Ausflug"
+      }
+    ],
+    "content_key": "a1-batch-9-2026-12-28"
+  },
+  {
+    "entryId": "aff55fe7-05db-4eed-814d-a3c888f2276c",
+    "lemma": "Picknick",
+    "level": "A1",
+    "where_you_see": "In the park or countryside: ein Picknick machen, ein Picknick im Park, zum Picknick einladen, Essen für das Picknick.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "die Picknicks",
+      "cases": {
+        "nominative": "das Picknick",
+        "accusative": "das Picknick",
+        "dative": "dem Picknick",
+        "genitive": "des Picknicks"
+      },
+      "note": "Plural die Picknicks (also die Picknicke). Genitive also des Picknickes."
+    },
+    "memory_trick": "Picknick looks like English “picnic” and is neuter: das Picknick. In German you say ein Picknick machen (to have a picnic). Plural: die Picknicks.",
+    "common_pairings": [
+      {
+        "phrase": "ein Picknick machen",
+        "translation": "to have a picnic"
+      },
+      {
+        "phrase": "ein Picknick im Park",
+        "translation": "a picnic in the park"
+      },
+      {
+        "phrase": "zum Picknick einladen",
+        "translation": "to invite someone to a picnic"
+      },
+      {
+        "phrase": "die Picknickdecke",
+        "translation": "the picnic blanket"
+      }
+    ],
+    "ipa": "ˈpɪkˌnɪk",
+    "usage_note": "das Picknick is neuter, plural die Picknicks (also Picknicke). It is the meal you eat outdoors. The verb is picknicken (to have a picnic): Wir picknicken im Park. You say ein Picknick machen, not “ein Picknick haben”.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "picknicken",
+        "note": "to have a picnic"
+      },
+      {
+        "type": "word_family",
+        "lemma": "die Picknickdecke",
+        "note": "picnic blanket"
+      },
+      {
+        "type": "related",
+        "lemma": "der Park",
+        "note": "park"
+      },
+      {
+        "type": "related",
+        "lemma": "der Ausflug",
+        "note": "excursion"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Picknick"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Picknick"
+      }
+    ],
+    "content_key": "a1-batch-9-2026-12-28"
+  },
+  {
+    "entryId": "a99ad8e3-a719-43ca-b6bb-1b3f4228dae1",
+    "lemma": "Fahrradtour",
+    "level": "A1",
+    "where_you_see": "When cycling for fun: eine Fahrradtour machen, eine Fahrradtour durch die Stadt, eine lange Fahrradtour.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Fahrradtouren",
+      "cases": {
+        "nominative": "die Fahrradtour",
+        "accusative": "die Fahrradtour",
+        "dative": "der Fahrradtour",
+        "genitive": "der Fahrradtour"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "Fahrrad",
+        "meaning": "bicycle"
+      },
+      {
+        "part": "Tour",
+        "meaning": "tour, trip"
+      }
+    ],
+    "memory_trick": "Fahrrad (bicycle) + Tour (tour) = bike tour. The gender comes from the last part: die Tour → die Fahrradtour. The shorter synonym is die Radtour.",
+    "common_pairings": [
+      {
+        "phrase": "eine Fahrradtour machen",
+        "translation": "to go on a bike tour"
+      },
+      {
+        "phrase": "eine Fahrradtour durch die Stadt",
+        "translation": "a bike tour through the city"
+      },
+      {
+        "phrase": "eine lange Fahrradtour",
+        "translation": "a long bike tour"
+      },
+      {
+        "phrase": "die Fahrradtour beginnt um 9 Uhr",
+        "translation": "the bike tour starts at 9 o'clock"
+      }
+    ],
+    "ipa": "ˈfaːɐ̯raːtˌtuːɐ̯",
+    "usage_note": "die Fahrradtour is feminine, plural die Fahrradtouren. It is a bike ride or bike tour. You can also say die Radtour. The verb is Fahrrad fahren (to ride a bike): Ich fahre Fahrrad. Use eine Fahrradtour machen for going on a tour.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "das Fahrrad",
+        "note": "bicycle"
+      },
+      {
+        "type": "word_family",
+        "lemma": "die Tour",
+        "note": "tour"
+      },
+      {
+        "type": "word_family",
+        "lemma": "die Radtour",
+        "note": "bike tour"
+      },
+      {
+        "type": "related",
+        "lemma": "der Ausflug",
+        "note": "excursion"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Fahrradtour"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Fahrradtour"
+      }
+    ],
+    "content_key": "a1-batch-9-2026-12-28"
+  },
+  {
+    "entryId": "aa8d66fe-d1e3-4f78-9835-547a5ce9b467",
+    "lemma": "Treffpunkt",
+    "level": "A1",
+    "where_you_see": "When meeting friends in town: der Treffpunkt ist vor dem Kino, der Treffpunkt um 19 Uhr, einen Treffpunkt ausmachen.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Treffpunkte",
+      "cases": {
+        "nominative": "der Treffpunkt",
+        "accusative": "den Treffpunkt",
+        "dative": "dem Treffpunkt",
+        "genitive": "des Treffpunkts"
+      },
+      "note": "Genitive also des Treffpunktes."
+    },
+    "breakdown": [
+      {
+        "part": "treffen",
+        "meaning": "to meet"
+      },
+      {
+        "part": "Punkt",
+        "meaning": "point, spot"
+      }
+    ],
+    "memory_trick": "treffen (to meet) + Punkt (point) = meeting point. The last part gives the gender: der Punkt → der Treffpunkt.",
+    "common_pairings": [
+      {
+        "phrase": "der Treffpunkt ist vor dem Kino",
+        "translation": "the meeting point is in front of the cinema"
+      },
+      {
+        "phrase": "einen Treffpunkt ausmachen",
+        "translation": "to agree on a meeting point"
+      },
+      {
+        "phrase": "der Treffpunkt um 19 Uhr",
+        "translation": "the meeting point at 7 p.m."
+      },
+      {
+        "phrase": "am Treffpunkt warten",
+        "translation": "to wait at the meeting point"
+      }
+    ],
+    "ipa": "ˈtʁɛfpʊŋkt",
+    "usage_note": "der Treffpunkt is masculine, plural die Treffpunkte. It is the place where people meet. The verb is sich treffen (to meet): Wir treffen uns um 7 Uhr. Remember the spelling: treffen + Punkt → Treffpunkt, with two f's.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "treffen",
+        "note": "to meet"
+      },
+      {
+        "type": "word_family",
+        "lemma": "sich treffen",
+        "note": "to meet each other"
+      },
+      {
+        "type": "word_family",
+        "lemma": "der Punkt",
+        "note": "point"
+      },
+      {
+        "type": "related",
+        "lemma": "die Verabredung",
+        "note": "appointment, date"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Treffpunkt"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Treffpunkt"
+      }
+    ],
+    "content_key": "a1-batch-9-2026-12-28"
+  },
+  {
+    "entryId": "d0b39907-c9a1-4fbe-ae6e-2bf2124b32bc",
+    "lemma": "Programm",
+    "level": "A1",
+    "where_you_see": "At festivals, in cinemas and on trips: ein Programm haben, das Programm beginnt, ein Programm für den Abend, Was steht auf dem Programm?",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "die Programme",
+      "cases": {
+        "nominative": "das Programm",
+        "accusative": "das Programm",
+        "dative": "dem Programm",
+        "genitive": "des Programms"
+      },
+      "note": "Genitive also des Programmes."
+    },
+    "memory_trick": "Programm looks like English “program” or “programme” and is neuter: das Programm. Note the double m at the end: Pro-gramm.",
+    "common_pairings": [
+      {
+        "phrase": "ein Programm haben",
+        "translation": "to have a programme"
+      },
+      {
+        "phrase": "das Programm beginnt",
+        "translation": "the programme begins"
+      },
+      {
+        "phrase": "ein Programm für den Abend",
+        "translation": "an evening programme"
+      },
+      {
+        "phrase": "Was steht auf dem Programm?",
+        "translation": "What's on the programme?"
+      }
+    ],
+    "ipa": "pʁoˈɡʁam",
+    "usage_note": "das Programm is neuter, plural die Programme. It means a programme, schedule or event lineup. In a cinema it can mean the film showing: Heute läuft ein gutes Programm. In computing, das Programm means a computer program too.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "das Kinoprogramm",
+        "note": "cinema programme"
+      },
+      {
+        "type": "word_family",
+        "lemma": "das Fernsehprogramm",
+        "note": "TV programme"
+      },
+      {
+        "type": "related",
+        "lemma": "der Plan",
+        "note": "plan"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Programm"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Programm"
+      }
+    ],
+    "content_key": "a1-batch-9-2026-12-28"
+  },
+  {
+    "entryId": "3d8e7389-8546-4ba1-9441-d2e33fe7f9cf",
+    "lemma": "Speisekarte",
+    "level": "A1",
+    "where_you_see": "In a restaurant or café: die Speisekarte lesen, die Speisekarte bringen, Was steht auf der Speisekarte?, die Speisekarte bitte.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Speisekarten",
+      "cases": {
+        "nominative": "die Speisekarte",
+        "accusative": "die Speisekarte",
+        "dative": "der Speisekarte",
+        "genitive": "der Speisekarte"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "Speise",
+        "meaning": "dish, food"
+      },
+      {
+        "part": "Karte",
+        "meaning": "card, map"
+      }
+    ],
+    "memory_trick": "Speise (dish, food) + Karte (card) = menu, the “food card”. The last part gives the gender: die Karte → die Speisekarte.",
+    "common_pairings": [
+      {
+        "phrase": "die Speisekarte lesen",
+        "translation": "to read the menu"
+      },
+      {
+        "phrase": "die Speisekarte bringen",
+        "translation": "to bring the menu"
+      },
+      {
+        "phrase": "Was steht auf der Speisekarte?",
+        "translation": "What's on the menu?"
+      },
+      {
+        "phrase": "die Speisekarte, bitte",
+        "translation": "the menu, please"
+      }
+    ],
+    "ipa": "ˈʃpaɪ̯zəˌkaʁtə",
+    "usage_note": "die Speisekarte is feminine, plural die Speisekarten. It is the printed menu in a restaurant. The short word das Menü (plural die Menüs) means a set meal or menu. Say Die Speisekarte, bitte! to ask for the menu.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "die Speise",
+        "note": "dish, food"
+      },
+      {
+        "type": "word_family",
+        "lemma": "die Karte",
+        "note": "card, map"
+      },
+      {
+        "type": "related",
+        "lemma": "das Menü",
+        "note": "menu, set meal"
+      },
+      {
+        "type": "related",
+        "lemma": "bestellen",
+        "note": "to order"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Speisekarte"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Speisekarte"
+      }
+    ],
+    "content_key": "a1-batch-9-2026-12-28"
+  },
+  {
+    "entryId": "d67a768b-9afd-42ef-bb71-91cbf5c22485",
+    "lemma": "Bestellung",
+    "level": "A1",
+    "where_you_see": "In a restaurant, café or online shop: eine Bestellung aufgeben, die Bestellung kommt gleich, eine Bestellung bezahlen, Bestellungen annehmen.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Bestellungen",
+      "cases": {
+        "nominative": "die Bestellung",
+        "accusative": "die Bestellung",
+        "dative": "der Bestellung",
+        "genitive": "der Bestellung"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "bestellen",
+        "meaning": "to order"
+      },
+      {
+        "part": "-ung",
+        "meaning": "suffix that makes a noun"
+      }
+    ],
+    "memory_trick": "Bestellung comes from bestellen (to order) + -ung: the order. It is feminine: die Bestellung. Plural: die Bestellungen.",
+    "common_pairings": [
+      {
+        "phrase": "eine Bestellung aufgeben",
+        "translation": "to place an order"
+      },
+      {
+        "phrase": "die Bestellung kommt gleich",
+        "translation": "the order is coming soon"
+      },
+      {
+        "phrase": "eine Bestellung bezahlen",
+        "translation": "to pay for an order"
+      },
+      {
+        "phrase": "Bestellungen annehmen",
+        "translation": "to take orders"
+      }
+    ],
+    "ipa": "bəˈʃtɛlʊŋ",
+    "usage_note": "die Bestellung is feminine, plural die Bestellungen. It is the order you place in a restaurant or shop. The verb is bestellen (to order): Ich bestelle eine Pizza. A waiter may ask Ihre Bestellung, bitte? (Your order, please?).",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "bestellen",
+        "note": "to order"
+      },
+      {
+        "type": "related",
+        "lemma": "die Speisekarte",
+        "note": "menu"
+      },
+      {
+        "type": "related",
+        "lemma": "die Rechnung",
+        "note": "bill"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Bestellung"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Bestellung"
+      }
+    ],
+    "content_key": "a1-batch-9-2026-12-28"
+  },
+  {
+    "entryId": "ad1b4ec7-3053-42d7-8794-a112fb1f963d",
+    "lemma": "Trinkgeld",
+    "level": "A1",
+    "where_you_see": "In a restaurant, café or taxi: Trinkgeld geben, ein Trinkgeld für den Kellner, fünf Euro Trinkgeld, Trinkgeld ist nicht inklusive.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "die Trinkgelder",
+      "cases": {
+        "nominative": "das Trinkgeld",
+        "accusative": "das Trinkgeld",
+        "dative": "dem Trinkgeld",
+        "genitive": "des Trinkgelds"
+      },
+      "note": "Genitive also des Trinkgeldes."
+    },
+    "breakdown": [
+      {
+        "part": "trinken",
+        "meaning": "to drink"
+      },
+      {
+        "part": "Geld",
+        "meaning": "money"
+      }
+    ],
+    "memory_trick": "trinken (to drink) + Geld (money) = tip, the extra money you give for service. The last part gives the gender: das Geld → das Trinkgeld.",
+    "common_pairings": [
+      {
+        "phrase": "Trinkgeld geben",
+        "translation": "to give a tip"
+      },
+      {
+        "phrase": "fünf Euro Trinkgeld",
+        "translation": "a five-euro tip"
+      },
+      {
+        "phrase": "Trinkgeld ist nicht inklusive",
+        "translation": "the tip is not included"
+      },
+      {
+        "phrase": "ein Trinkgeld für den Kellner",
+        "translation": "a tip for the waiter"
+      }
+    ],
+    "ipa": "ˈtʁɪŋkˌɡɛlt",
+    "usage_note": "das Trinkgeld is neuter, plural die Trinkgelder. In German restaurants the tip is usually not included and you round up the bill: Stimmt so! (Keep the change!) is a common phrase when giving a tip. Trinkgeld geben = to tip.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "trinken",
+        "note": "to drink"
+      },
+      {
+        "type": "word_family",
+        "lemma": "das Geld",
+        "note": "money"
+      },
+      {
+        "type": "related",
+        "lemma": "zahlen",
+        "note": "to pay"
+      },
+      {
+        "type": "related",
+        "lemma": "die Rechnung",
+        "note": "bill"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Trinkgeld"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Trinkgeld"
+      }
+    ],
+    "content_key": "a1-batch-9-2026-12-28"
+  },
+  {
+    "entryId": "27dc7d64-9873-4b01-b424-f7857383ef8b",
+    "lemma": "Lokal",
+    "level": "A1",
+    "where_you_see": "When going out to eat or drink: in ein Lokal gehen, ein kleines Lokal, ein Lokal in der Altstadt, Wir treffen uns im Lokal.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "die Lokale",
+      "cases": {
+        "nominative": "das Lokal",
+        "accusative": "das Lokal",
+        "dative": "dem Lokal",
+        "genitive": "des Lokals"
+      },
+      "note": "Genitive also des Lokales."
+    },
+    "memory_trick": "Lokal looks like English “local”, but in German it is a noun meaning a restaurant or pub — a false friend! It is neuter: das Lokal. A local person is ein Einheimischer.",
+    "common_pairings": [
+      {
+        "phrase": "in ein Lokal gehen",
+        "translation": "to go to a restaurant/pub"
+      },
+      {
+        "phrase": "ein kleines Lokal",
+        "translation": "a small restaurant"
+      },
+      {
+        "phrase": "ein Lokal in der Altstadt",
+        "translation": "a restaurant in the old town"
+      },
+      {
+        "phrase": "Wir treffen uns im Lokal.",
+        "translation": "We're meeting at the restaurant."
+      }
+    ],
+    "ipa": "loˈkaːl",
+    "usage_note": "das Lokal is neuter, plural die Lokale. It means a restaurant, pub or inn that serves food and drink. Be careful: it does not mean “local” — that is ein Einheimischer (a local person). A bar without hot food is more often eine Kneipe.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "die Kneipe",
+        "note": "pub, bar"
+      },
+      {
+        "type": "related",
+        "lemma": "das Restaurant",
+        "note": "restaurant"
+      },
+      {
+        "type": "related",
+        "lemma": "das Café",
+        "note": "café"
+      },
+      {
+        "type": "confusable",
+        "lemma": "lokal (adjective)",
+        "note": "local"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Lokal"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Lokal"
+      }
+    ],
+    "content_key": "a1-batch-9-2026-12-28"
+  },
+  {
+    "entryId": "80c4fb61-cb83-49fa-a841-c7e864084511",
+    "lemma": "Kneipe",
+    "level": "A1",
+    "where_you_see": "When going out for a beer: in die Kneipe gehen, eine kleine Kneipe, in einer Kneipe sitzen, die Kneipe um die Ecke.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Kneipen",
+      "cases": {
+        "nominative": "die Kneipe",
+        "accusative": "die Kneipe",
+        "dative": "der Kneipe",
+        "genitive": "der Kneipe"
+      }
+    },
+    "memory_trick": "Kneipe is a casual pub or bar, usually without hot food. It is feminine: die Kneipe, plural die Kneipen. Think of a cozy corner pub where you go for a beer.",
+    "common_pairings": [
+      {
+        "phrase": "in die Kneipe gehen",
+        "translation": "to go to the pub"
+      },
+      {
+        "phrase": "eine kleine Kneipe",
+        "translation": "a small pub"
+      },
+      {
+        "phrase": "in einer Kneipe sitzen",
+        "translation": "to sit in a pub"
+      },
+      {
+        "phrase": "die Kneipe um die Ecke",
+        "translation": "the pub around the corner"
+      }
+    ],
+    "ipa": "ˈknaɪ̯pə",
+    "usage_note": "die Kneipe is feminine, plural die Kneipen. It is a pub or bar, usually casual and without hot food. A place that serves meals is more often ein Lokal or eine Gaststätte. Use in die Kneipe gehen for going there and in der Kneipe sein for being there.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "das Lokal",
+        "note": "restaurant, pub"
+      },
+      {
+        "type": "related",
+        "lemma": "die Bar",
+        "note": "bar"
+      },
+      {
+        "type": "related",
+        "lemma": "das Bier",
+        "note": "beer"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Kneipe"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Kneipe"
+      }
+    ],
+    "content_key": "a1-batch-9-2026-12-28"
+  },
+  {
+    "entryId": "b1b8217d-3c8f-473b-9b75-b6d14595fe59",
+    "lemma": "Biergarten",
+    "level": "A1",
+    "where_you_see": "In summer and in Munich: in den Biergarten gehen, im Biergarten sitzen, ein Bier im Biergarten trinken.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Biergärten",
+      "cases": {
+        "nominative": "der Biergarten",
+        "accusative": "den Biergarten",
+        "dative": "dem Biergarten",
+        "genitive": "des Biergartens"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "Bier",
+        "meaning": "beer"
+      },
+      {
+        "part": "Garten",
+        "meaning": "garden"
+      }
+    ],
+    "memory_trick": "Bier (beer) + Garten (garden) = beer garden, an outdoor area where you drink beer and eat. The last part gives the gender: der Garten → der Biergarten.",
+    "common_pairings": [
+      {
+        "phrase": "in den Biergarten gehen",
+        "translation": "to go to the beer garden"
+      },
+      {
+        "phrase": "im Biergarten sitzen",
+        "translation": "to sit in the beer garden"
+      },
+      {
+        "phrase": "ein Bier im Biergarten trinken",
+        "translation": "to drink a beer in the beer garden"
+      },
+      {
+        "phrase": "der Biergarten ist geöffnet",
+        "translation": "the beer garden is open"
+      }
+    ],
+    "ipa": "ˈbiːɐ̯ˌɡaʁtn̩",
+    "usage_note": "der Biergarten is masculine, plural die Biergärten (with umlaut). Use in den Biergarten for going there and im Biergarten for being there: Wir sitzen im Biergarten. Beer gardens are very common in southern Germany, especially in Munich.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "das Bier",
+        "note": "beer"
+      },
+      {
+        "type": "word_family",
+        "lemma": "der Garten",
+        "note": "garden"
+      },
+      {
+        "type": "related",
+        "lemma": "die Kneipe",
+        "note": "pub"
+      },
+      {
+        "type": "related",
+        "lemma": "das Lokal",
+        "note": "restaurant"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Biergarten"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Biergarten"
+      }
+    ],
+    "content_key": "a1-batch-9-2026-12-28"
+  },
+  {
+    "entryId": "3e1875c5-8fc5-4d80-a885-f10f96b1aeb7",
+    "lemma": "Kaffeehaus",
+    "level": "A1",
+    "where_you_see": "In Vienna and Austria: in ein Kaffeehaus gehen, im Kaffeehaus sitzen, ein Wiener Kaffeehaus, einen Kaffee im Kaffeehaus trinken.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "die Kaffeehäuser",
+      "cases": {
+        "nominative": "das Kaffeehaus",
+        "accusative": "das Kaffeehaus",
+        "dative": "dem Kaffeehaus",
+        "genitive": "des Kaffeehauses"
+      }
+    },
+    "breakdown": [
+      {
+        "part": "Kaffee",
+        "meaning": "coffee"
+      },
+      {
+        "part": "Haus",
+        "meaning": "house"
+      }
+    ],
+    "memory_trick": "Kaffee (coffee) + Haus (house) = coffeehouse, a traditional Viennese café. The last part gives the gender: das Haus → das Kaffeehaus. Plural: die Kaffeehäuser.",
+    "common_pairings": [
+      {
+        "phrase": "in ein Kaffeehaus gehen",
+        "translation": "to go to a coffeehouse"
+      },
+      {
+        "phrase": "im Kaffeehaus sitzen",
+        "translation": "to sit in a coffeehouse"
+      },
+      {
+        "phrase": "ein Wiener Kaffeehaus",
+        "translation": "a Viennese coffeehouse"
+      },
+      {
+        "phrase": "einen Kaffee im Kaffeehaus trinken",
+        "translation": "to drink a coffee in a coffeehouse"
+      }
+    ],
+    "ipa": "kaˈfeːˌhaʊ̯s",
+    "usage_note": "das Kaffeehaus is neuter, plural die Kaffeehäuser (with umlaut). It is the traditional Austrian word for a café, especially in Vienna. In Germany people usually say das Café. Kaffeehaus is also used for a coffee shop in some regions.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "der Kaffee",
+        "note": "coffee"
+      },
+      {
+        "type": "word_family",
+        "lemma": "das Haus",
+        "note": "house"
+      },
+      {
+        "type": "related",
+        "lemma": "das Café",
+        "note": "café"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Kaffeehaus"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Kaffeehaus"
+      }
+    ],
+    "content_key": "a1-batch-9-2026-12-28"
+  },
+  {
+    "entryId": "aeb3934d-6e0d-4b71-9846-94b80e44a591",
+    "lemma": "Eis",
+    "level": "A1",
+    "where_you_see": "At the ice cream parlour and in summer: ein Eis essen, ein Eis kaufen, eine Kugel Eis, Eis mit Sahne; in winter: Eis auf dem See.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "meist Singular",
+      "cases": {
+        "nominative": "das Eis",
+        "accusative": "das Eis",
+        "dative": "dem Eis",
+        "genitive": "des Eises"
+      },
+      "note": "Usually used only in the singular. Portions are counted with the unchanged form: zwei Eis; the plural die Eise is rare and means kinds of ice or ice cream."
+    },
+    "memory_trick": "Eis means both ice and ice cream. It is neuter: das Eis. In summer, ein Eis is an ice cream; in winter, Eis can be ice on a lake. Remember: das Eis ist kalt!",
+    "common_pairings": [
+      {
+        "phrase": "ein Eis essen",
+        "translation": "to eat an ice cream"
+      },
+      {
+        "phrase": "ein Eis kaufen",
+        "translation": "to buy an ice cream"
+      },
+      {
+        "phrase": "eine Kugel Eis",
+        "translation": "a scoop of ice cream"
+      },
+      {
+        "phrase": "Eis mit Sahne",
+        "translation": "ice cream with cream"
+      }
+    ],
+    "ipa": "aɪ̯s",
+    "usage_note": "das Eis is neuter and usually used only in the singular. It means both ice (frozen water) and ice cream: Ich esse ein Eis. A scoop is eine Kugel Eis. An ice cream parlour is das Eiscafé or die Eisdiele. Note: heiß (hot) has a similar sound — do not mix them up!",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "das Eiscafé",
+        "note": "ice cream parlour"
+      },
+      {
+        "type": "word_family",
+        "lemma": "die Eisdiele",
+        "note": "ice cream parlour"
+      },
+      {
+        "type": "related",
+        "lemma": "kalt",
+        "note": "cold"
+      },
+      {
+        "type": "confusable",
+        "lemma": "heiß",
+        "note": "hot"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Eis"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Eis"
+      }
+    ],
+    "content_key": "a1-batch-9-2026-12-28"
+  },
+  {
+    "entryId": "02287db3-94b3-4b76-917b-a10b160594a0",
+    "lemma": "Wetter",
+    "level": "A1",
+    "where_you_see": "Every day in small talk and in the weather report: Wie ist das Wetter?, Das Wetter ist schön., gutes Wetter, schlechtes Wetter.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "die Wetter",
+      "cases": {
+        "nominative": "das Wetter",
+        "accusative": "das Wetter",
+        "dative": "dem Wetter",
+        "genitive": "des Wetters"
+      }
+    },
+    "memory_trick": "Wetter looks like English “weather” and means exactly the same. It is neuter: das Wetter. The plural die Wetter is rare and mainly used in compounds or weather reports.",
+    "common_pairings": [
+      {
+        "phrase": "Wie ist das Wetter?",
+        "translation": "What's the weather like?"
+      },
+      {
+        "phrase": "Das Wetter ist schön.",
+        "translation": "The weather is nice."
+      },
+      {
+        "phrase": "gutes Wetter",
+        "translation": "good weather"
+      },
+      {
+        "phrase": "schlechtes Wetter",
+        "translation": "bad weather"
+      }
+    ],
+    "ipa": "ˈvɛtɐ",
+    "usage_note": "das Wetter is neuter. In everyday German the plural is not used; you say Das Wetter ist schön. The weather report is der Wetterbericht. Weather adjectives include sonnig, bewölkt, windig and regnerisch. The verb is regnen (to rain) or schneien (to snow).",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "der Wetterbericht",
+        "note": "weather report"
+      },
+      {
+        "type": "related",
+        "lemma": "die Sonne",
+        "note": "sun"
+      },
+      {
+        "type": "related",
+        "lemma": "der Regen",
+        "note": "rain"
+      },
+      {
+        "type": "related",
+        "lemma": "sonnig",
+        "note": "sunny"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Wetter"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Wetter"
+      }
+    ],
+    "content_key": "a1-batch-9-2026-12-28"
+  },
+  {
+    "entryId": "7c852d6e-c220-481f-854a-e03a1624d108",
+    "lemma": "Sonne",
+    "level": "A1",
+    "where_you_see": "In summer and in the weather report: die Sonne scheint, in der Sonne sitzen, die Sonne geht auf, Sonne und Strand.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Sonnen",
+      "cases": {
+        "nominative": "die Sonne",
+        "accusative": "die Sonne",
+        "dative": "der Sonne",
+        "genitive": "der Sonne"
+      }
+    },
+    "memory_trick": "Sonne is the sun and looks like English “sun”. It is feminine: die Sonne. The adjective is sonnig (sunny), and der Sonnenschein means sunshine.",
+    "common_pairings": [
+      {
+        "phrase": "die Sonne scheint",
+        "translation": "the sun is shining"
+      },
+      {
+        "phrase": "in der Sonne sitzen",
+        "translation": "to sit in the sun"
+      },
+      {
+        "phrase": "die Sonne geht auf",
+        "translation": "the sun rises"
+      },
+      {
+        "phrase": "Sonne und Strand",
+        "translation": "sun and beach"
+      }
+    ],
+    "ipa": "ˈzɔnə",
+    "usage_note": "die Sonne is feminine, plural die Sonnen. The plural is rare in everyday speech (except in astronomy or compounds). The sun shines = Die Sonne scheint. Remember the adjective sonnig (sunny) and the phrase in der Sonne sitzen (to sit in the sun).",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "sonnig",
+        "note": "sunny"
+      },
+      {
+        "type": "word_family",
+        "lemma": "der Sonnenschein",
+        "note": "sunshine"
+      },
+      {
+        "type": "related",
+        "lemma": "der Strand",
+        "note": "beach"
+      },
+      {
+        "type": "related",
+        "lemma": "warm",
+        "note": "warm"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Sonne"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Sonne"
+      }
+    ],
+    "content_key": "a1-batch-9-2026-12-28"
+  },
+  {
+    "entryId": "ef44f08b-2ced-4d3b-b73c-2ccc78e6c17f",
+    "lemma": "Nacht",
+    "level": "A1",
+    "where_you_see": "At night and when talking about parties: in der Nacht, gute Nacht!, eine Nacht im Hotel, heute Nacht.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Nächte",
+      "cases": {
+        "nominative": "die Nacht",
+        "accusative": "die Nacht",
+        "dative": "der Nacht",
+        "genitive": "der Nacht"
+      }
+    },
+    "memory_trick": "Nacht looks like English “night” (the gh is gone). It is feminine: die Nacht. The plural takes an umlaut: die Nächte. Remember Gute Nacht! (Good night!)",
+    "common_pairings": [
+      {
+        "phrase": "in der Nacht",
+        "translation": "at night"
+      },
+      {
+        "phrase": "Gute Nacht!",
+        "translation": "Good night!"
+      },
+      {
+        "phrase": "eine Nacht im Hotel",
+        "translation": "a night in the hotel"
+      },
+      {
+        "phrase": "heute Nacht",
+        "translation": "tonight, last night"
+      }
+    ],
+    "ipa": "naxt",
+    "usage_note": "die Nacht is feminine, plural die Nächte (with umlaut). Use in der Nacht for at night and gute Nacht when going to bed or ending the evening. The adjective nächtlich means nightly; a nightclub is der Nachtklub. Do not confuse Nacht with nackt (naked).",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "die Übernachtung",
+        "note": "overnight stay"
+      },
+      {
+        "type": "word_family",
+        "lemma": "der Nachtklub",
+        "note": "nightclub"
+      },
+      {
+        "type": "related",
+        "lemma": "der Tag",
+        "note": "day"
+      },
+      {
+        "type": "confusable",
+        "lemma": "nackt",
+        "note": "naked"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Nacht"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Nacht"
+      }
+    ],
+    "content_key": "a1-batch-9-2026-12-28"
+  },
+  {
+    "entryId": "6c710d53-af2c-42de-a74f-5f89aab0eef3",
+    "lemma": "geöffnet",
+    "level": "A1",
+    "where_you_see": "On shop doors, in opening hours and on signs: Das Geschäft ist geöffnet., geöffnet von 9 bis 18 Uhr, das Lokal ist geöffnet.",
+    "adjective_forms": {
+      "comparative": null,
+      "superlative": null,
+      "predicative": "geöffnet",
+      "note": "Past participle of öffnen used as an adjective; not normally compared."
+    },
+    "memory_trick": "geöffnet is the past participle of öffnen (to open): opened = open. Look for it on shop doors and signs: Geöffnet! The opposite is geschlossen (closed).",
+    "common_pairings": [
+      {
+        "phrase": "Das Geschäft ist geöffnet.",
+        "translation": "The shop is open."
+      },
+      {
+        "phrase": "geöffnet von 9 bis 18 Uhr",
+        "translation": "open from 9 to 6"
+      },
+      {
+        "phrase": "das Lokal ist geöffnet",
+        "translation": "the restaurant is open"
+      },
+      {
+        "phrase": "heute ist geöffnet",
+        "translation": "open today"
+      }
+    ],
+    "ipa": "ɡəˈʔœfnət",
+    "usage_note": "geöffnet is the past participle of öffnen used as an adjective: Das Geschäft ist geöffnet. On signs you often see just Geöffnet! The opposite is geschlossen (closed). It is not normally compared.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "öffnen",
+        "note": "to open"
+      },
+      {
+        "type": "antonym",
+        "lemma": "geschlossen",
+        "note": "closed"
+      },
+      {
+        "type": "related",
+        "lemma": "die Öffnungszeit",
+        "note": "opening time"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/geöffnet"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/geöffnet"
+      }
+    ],
+    "content_key": "a1-batch-9-2026-12-28"
+  },
+  {
+    "entryId": "dee94c27-3b81-4fbb-addf-116e76d46472",
+    "lemma": "herzlich",
+    "level": "A1",
+    "where_you_see": "In greetings and when welcoming guests: herzlich willkommen, ein herzliches Dankeschön, herzliche Grüße, ein herzlicher Empfang.",
+    "adjective_forms": {
+      "comparative": "herzlicher",
+      "superlative": "am herzlichsten",
+      "predicative": "herzlich",
+      "note": "Regular comparison."
+    },
+    "memory_trick": "herzlich comes from Herz (heart) + -lich: from the heart, heartfelt. Think of herzlich willkommen = warmly welcome.",
+    "common_pairings": [
+      {
+        "phrase": "herzlich willkommen",
+        "translation": "warmly welcome"
+      },
+      {
+        "phrase": "ein herzliches Dankeschön",
+        "translation": "a heartfelt thank you"
+      },
+      {
+        "phrase": "herzliche Grüße",
+        "translation": "warm regards"
+      },
+      {
+        "phrase": "ein herzlicher Empfang",
+        "translation": "a warm welcome"
+      }
+    ],
+    "ipa": "ˈhɛʁt͡slɪç",
+    "usage_note": "herzlich comes from das Herz (heart) and means warm, cordial or heartfelt. It is very common in set phrases: herzlich willkommen (warmly welcome), herzliche Grüße (warm regards) and ein herzliches Dankeschön (a heartfelt thank you). The noun is die Herzlichkeit (cordiality).",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "das Herz",
+        "note": "heart"
+      },
+      {
+        "type": "related",
+        "lemma": "warm",
+        "note": "warm"
+      },
+      {
+        "type": "related",
+        "lemma": "freundlich",
+        "note": "friendly"
+      },
+      {
+        "type": "related",
+        "lemma": "willkommen",
+        "note": "welcome"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/herzlich"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/herzlich"
+      }
+    ],
+    "content_key": "a1-batch-9-2026-12-28"
+  },
+  {
+    "entryId": "0120dde2-d8dc-4714-8c08-eb52c5283d65",
+    "lemma": "kalt",
+    "level": "A1",
+    "where_you_see": "In winter, with drinks and food: das Wetter ist kalt, ein kaltes Getränk, mir ist kalt, kaltes Wasser.",
+    "adjective_forms": {
+      "comparative": "kälter",
+      "superlative": "am kältesten",
+      "predicative": "kalt",
+      "note": "Umlaut in comparative and superlative."
+    },
+    "memory_trick": "kalt looks like English “cold” but with a k. The comparative changes the vowel: kälter, am kältesten. Remember: mir ist kalt = I'm cold (literally “to me is cold”).",
+    "common_pairings": [
+      {
+        "phrase": "das Wetter ist kalt",
+        "translation": "the weather is cold"
+      },
+      {
+        "phrase": "ein kaltes Getränk",
+        "translation": "a cold drink"
+      },
+      {
+        "phrase": "mir ist kalt",
+        "translation": "I'm cold"
+      },
+      {
+        "phrase": "kaltes Wasser",
+        "translation": "cold water"
+      }
+    ],
+    "ipa": "kalt",
+    "usage_note": "kalt means cold. The comparative is kälter and superlative am kältesten (with umlaut). For people feeling cold, German says mir ist kalt or ich habe es kalt, not “ich bin kalt” (which sounds unfriendly). The opposite is warm. The noun is die Kälte (cold).",
+    "relations": [
+      {
+        "type": "antonym",
+        "lemma": "warm",
+        "note": "warm"
+      },
+      {
+        "type": "word_family",
+        "lemma": "die Kälte",
+        "note": "cold, coldness"
+      },
+      {
+        "type": "related",
+        "lemma": "das Eis",
+        "note": "ice"
+      },
+      {
+        "type": "related",
+        "lemma": "frieren",
+        "note": "to freeze, to be cold"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/kalt"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/kalt"
+      }
+    ],
+    "content_key": "a1-batch-9-2026-12-28"
+  },
+  {
+    "entryId": "6bf34e7d-c92d-4178-8e4a-63719e2d72cf",
+    "lemma": "voll",
+    "level": "A1",
+    "where_you_see": "In a restaurant, on a train and with drinks: Das Lokal ist voll., der Zug ist voll, ein volles Glas, voll sein.",
+    "adjective_forms": {
+      "comparative": "voller",
+      "superlative": "am vollsten",
+      "predicative": "voll",
+      "note": "Regular comparison."
+    },
+    "memory_trick": "voll looks like English “full” and means full. Think of a full glass: ein volles Glas. The opposite is leer (empty).",
+    "common_pairings": [
+      {
+        "phrase": "Das Lokal ist voll.",
+        "translation": "The restaurant is full."
+      },
+      {
+        "phrase": "der Zug ist voll",
+        "translation": "the train is full"
+      },
+      {
+        "phrase": "ein volles Glas",
+        "translation": "a full glass"
+      },
+      {
+        "phrase": "voll sein",
+        "translation": "to be full"
+      }
+    ],
+    "ipa": "fɔl",
+    "usage_note": "voll means full and is the opposite of leer (empty). Use es ist voll or das Lokal ist voll for a crowded place. Remember the adjective endings: ein volles Glas, eine volle Flasche, der volle Zug. In colloquial German voll can also mean “really” or “totally” (Das ist voll gut), but that is informal.",
+    "relations": [
+      {
+        "type": "antonym",
+        "lemma": "leer",
+        "note": "empty"
+      },
+      {
+        "type": "related",
+        "lemma": "füllen",
+        "note": "to fill"
+      },
+      {
+        "type": "related",
+        "lemma": "satt",
+        "note": "full (after eating)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/voll"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/voll"
+      }
+    ],
+    "content_key": "a1-batch-9-2026-12-28"
+  },
+  {
+    "entryId": "1ee7d218-44c4-40f6-a1d2-05e9ee8675bd",
+    "lemma": "warm",
+    "level": "A1",
+    "where_you_see": "In summer, with drinks and clothes: das Wetter ist warm, ein warmes Getränk, eine warme Jacke, mir ist warm.",
+    "adjective_forms": {
+      "comparative": "wärmer",
+      "superlative": "am wärmsten",
+      "predicative": "warm",
+      "note": "Umlaut in comparative and superlative."
+    },
+    "memory_trick": "warm looks like English “warm” and means the same. The comparative changes the vowel: wärmer, am wärmsten. The opposite is kalt.",
+    "common_pairings": [
+      {
+        "phrase": "das Wetter ist warm",
+        "translation": "the weather is warm"
+      },
+      {
+        "phrase": "ein warmes Getränk",
+        "translation": "a warm drink"
+      },
+      {
+        "phrase": "eine warme Jacke",
+        "translation": "a warm jacket"
+      },
+      {
+        "phrase": "mir ist warm",
+        "translation": "I'm warm"
+      }
+    ],
+    "ipa": "vaʁm",
+    "usage_note": "warm means warm. The comparative is wärmer and superlative am wärmsten (with umlaut). Use mir ist warm for feeling warm. The opposite is kalt. The noun is die Wärme (warmth). Note: warm is similar to English “warm” but pronounced with a German w (like v).",
+    "relations": [
+      {
+        "type": "antonym",
+        "lemma": "kalt",
+        "note": "cold"
+      },
+      {
+        "type": "word_family",
+        "lemma": "die Wärme",
+        "note": "warmth"
+      },
+      {
+        "type": "word_family",
+        "lemma": "wärmen",
+        "note": "to warm"
+      },
+      {
+        "type": "related",
+        "lemma": "die Sonne",
+        "note": "sun"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/warm"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/warm"
+      }
+    ],
+    "content_key": "a1-batch-9-2026-12-28"
+  },
+  {
+    "entryId": "68974f28-8b33-43d1-bae1-9d11a71a5a94",
+    "lemma": "danke schön",
+    "level": "A1",
+    "where_you_see": "When someone helps you, gives you something or pays a compliment: Danke schön!, Danke schön für das Geschenk!, Danke schön für die Hilfe!",
+    "breakdown": [
+      {
+        "part": "danke",
+        "meaning": "thanks (from sich bedanken, to thank)"
+      },
+      {
+        "part": "schön",
+        "meaning": "beautiful, nice (here: “nicely”)"
+      }
+    ],
+    "memory_trick": "danke (thanks) + schön (nicely) = thank you very much / thanks a lot. It is a friendly, slightly stronger way to say danke. You can also say vielen Dank!",
+    "common_pairings": [
+      {
+        "phrase": "Danke schön!",
+        "translation": "Thank you!"
+      },
+      {
+        "phrase": "Danke schön für das Geschenk!",
+        "translation": "Thank you for the present!"
+      },
+      {
+        "phrase": "Danke schön für die Hilfe!",
+        "translation": "Thank you for the help!"
+      },
+      {
+        "phrase": "Danke schön, das ist sehr nett.",
+        "translation": "Thank you, that's very kind."
+      }
+    ],
+    "ipa": "ˈdaŋkə ʃøːn",
+    "usage_note": "danke schön is a friendly way to say thank you, stronger than plain danke. It is often used in everyday conversation and in shops. Vielen Dank is a little more formal. The reply is bitte or bitte schön (you're welcome). Note that danke schön is written in lower case when it means “thank you”, but Danke schön! at the start of a sentence is capitalized.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "danke",
+        "note": "thanks"
+      },
+      {
+        "type": "word_family",
+        "lemma": "sich bedanken",
+        "note": "to thank"
+      },
+      {
+        "type": "related",
+        "lemma": "vielen Dank",
+        "note": "many thanks"
+      },
+      {
+        "type": "related",
+        "lemma": "bitte schön",
+        "note": "you're welcome"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/danke_sch%C3%B6n"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/danke"
+      }
+    ],
+    "content_key": "a1-batch-9-2026-12-28"
+  }
+]

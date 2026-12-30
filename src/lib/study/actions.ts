@@ -19,6 +19,7 @@ import {
   dimensionScoresFromRow,
   loadReviewState,
   saveReview,
+  type SupabaseClient,
 } from "../learning/review-store";
 import {
   evaluateMastered,
@@ -31,6 +32,8 @@ import { isNoun } from "../learning/answer-check";
 import { localDateInTimeZone } from "../learning/streak";
 import { recordDailyActivity } from "../learning/activity";
 import { isStudyRating, studyRatingOption, type StudyRating } from "./ratings";
+import { loadPublishedDetails } from "../vocabulary/details-query";
+import type { VocabularyDetailContent } from "../vocabulary/details-schema";
 
 // ---------------------------------------------------------------------------
 // Types
@@ -74,6 +77,8 @@ export interface StudyWord {
   isHard: boolean;
   /** Introduced and the FSRS due date is still in the future. */
   notDueYet: boolean;
+  /** Optional published enrichment; null when the entry has none. */
+  detail: VocabularyDetailContent | null;
 }
 
 export interface StudyWordsResult {
@@ -88,6 +93,17 @@ export interface StudyWordsResult {
 // Helpers
 // ---------------------------------------------------------------------------
 
+/** Attach published detail rows for the final selected words in one query. */
+async function attachStudyDetails(
+  supabase: SupabaseClient,
+  words: StudyWord[],
+): Promise<StudyWord[]> {
+  const { details } = await loadPublishedDetails(
+    supabase,
+    words.map((word) => word.id),
+  );
+  return words.map((word) => ({ ...word, detail: details[word.id] ?? null }));
+}
 
 interface DbEntryRow {
   id: string;
@@ -186,6 +202,7 @@ export async function getStudyWords(
       isDue: Boolean(introduced && due),
       isHard: Boolean(introduced && progress?.weak),
       notDueYet: Boolean(introduced && !due),
+      detail: null,
     };
   });
 
@@ -202,7 +219,11 @@ export async function getStudyWords(
     }
     return {
       ok: true,
-      result: { words: hard, matched: words.length, hardCount },
+      result: {
+        words: await attachStudyDetails(supabase, hard),
+        matched: words.length,
+        hardCount,
+      },
     };
   }
 
@@ -219,7 +240,14 @@ export async function getStudyWords(
     return { ok: false, error: "No vocabulary matches this scope." };
   }
 
-  return { ok: true, result: { words: ordered, matched: words.length, hardCount } };
+  return {
+    ok: true,
+    result: {
+      words: await attachStudyDetails(supabase, ordered),
+      matched: words.length,
+      hardCount,
+    },
+  };
 }
 
 // ---------------------------------------------------------------------------
