@@ -1,0 +1,4305 @@
+[
+  {
+    "entryId": "6b960167-bd00-4f19-acd8-6da5fc9b4b4f",
+    "lemma": "Argument",
+    "level": "A2",
+    "where_you_see": "In discussions, opinions and debates: ein gutes Argument, ein Argument für oder gegen etwas, Gegenargumente austauschen, Das ist doch kein Argument!",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "die Argumente",
+      "cases": {
+        "nominative": "das Argument",
+        "accusative": "das Argument",
+        "dative": "dem Argument",
+        "genitive": "des Arguments"
+      },
+      "note": "Plural die Argumente; dative plural den Argumenten. Genitive des Arguments, also des Argumentes. The plural ending is -e."
+    },
+    "breakdown": [
+      {
+        "part": "Argument",
+        "meaning": "argument, reason, point"
+      }
+    ],
+    "memory_trick": "Argument is neuter: das Argument. The plural is die Argumente. Think of a discussion: ein gutes Argument bringen (to make a good point). It means a reason or point, not a quarrel.",
+    "common_pairings": [
+      {
+        "phrase": "ein gutes Argument",
+        "translation": "a good argument"
+      },
+      {
+        "phrase": "ein Argument für etwas",
+        "translation": "an argument for something"
+      },
+      {
+        "phrase": "ein Argument gegen etwas",
+        "translation": "an argument against something"
+      },
+      {
+        "phrase": "Das ist doch kein Argument!",
+        "translation": "But that's no argument!"
+      }
+    ],
+    "ipa": "aʁɡuˈmɛnt",
+    "usage_note": "das Argument means a reason or point in a discussion. It is a false friend for English quarrel: a quarrel is der Streit or die Auseinandersetzung. Use ein Argument für/gegen + Akkusativ for an argument for or against something. The verb is argumentieren; the opposite point is das Gegenargument.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "die Diskussion",
+        "note": "discussion"
+      },
+      {
+        "type": "related",
+        "lemma": "diskutieren",
+        "note": "to discuss"
+      },
+      {
+        "type": "related",
+        "lemma": "das Gegenargument",
+        "note": "counterargument"
+      },
+      {
+        "type": "confusable",
+        "lemma": "der Streit",
+        "note": "quarrel, argument (not a reason)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Argument"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Argument"
+      }
+    ],
+    "content_key": "a2-batch-1-2026-12-28"
+  },
+  {
+    "entryId": "042be8f7-b3e6-4154-ba6e-c1b2deb914e0",
+    "lemma": "aufeinander",
+    "level": "A2",
+    "where_you_see": "When talking about people or things affecting each other: aufeinander achten, aufeinander warten, aufeinander zugehen, aufeinander angewiesen sein.",
+    "breakdown": [
+      {
+        "part": "auf",
+        "meaning": "on, onto"
+      },
+      {
+        "part": "einander",
+        "meaning": "each other, one another"
+      }
+    ],
+    "memory_trick": "aufeinander = on or onto each other, one another. From auf + einander. Think: Wir müssen aufeinander achten. (We have to look out for each other.)",
+    "common_pairings": [
+      {
+        "phrase": "aufeinander achten",
+        "translation": "to look out for each other"
+      },
+      {
+        "phrase": "aufeinander warten",
+        "translation": "to wait for each other"
+      },
+      {
+        "phrase": "aufeinander zugehen",
+        "translation": "to approach one another"
+      },
+      {
+        "phrase": "Wir müssen aufeinander achten.",
+        "translation": "We have to look out for each other."
+      }
+    ],
+    "ipa": "aʊ̯fʔaɪ̯ˈnandɐ",
+    "usage_note": "aufeinander is an adverb meaning on each other or one another. It is a compound of auf and einander. Common verbs are aufeinander achten (to look out for each other), aufeinander warten (to wait for each other) and aufeinander zugehen (to approach one another). The related reciprocal adverbs are miteinander (with each other), voneinander (from each other) and füreinander (for each other).",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "miteinander",
+        "note": "with each other, together"
+      },
+      {
+        "type": "related",
+        "lemma": "voneinander",
+        "note": "from each other"
+      },
+      {
+        "type": "related",
+        "lemma": "füreinander",
+        "note": "for each other"
+      },
+      {
+        "type": "related",
+        "lemma": "einander",
+        "note": "each other, one another"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/aufeinander"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/aufeinander"
+      }
+    ],
+    "content_key": "a2-batch-1-2026-12-28"
+  },
+  {
+    "entryId": "247d0b83-48a2-46d7-ab66-32eae1003ec9",
+    "lemma": "Ausblick",
+    "level": "A2",
+    "where_you_see": "When describing a view, a lookout or future prospects: Der Ausblick ist so schön!, der Ausblick aufs Meer, der Ausblick auf die Zukunft.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Ausblicke",
+      "cases": {
+        "nominative": "der Ausblick",
+        "accusative": "den Ausblick",
+        "dative": "dem Ausblick",
+        "genitive": "des Ausblicks"
+      },
+      "note": "Plural die Ausblicke; dative plural den Ausblicken. Genitive des Ausblicks, also des Ausblickes. Compound of aus- (out) + der Blick (look)."
+    },
+    "breakdown": [
+      {
+        "part": "aus-",
+        "meaning": "out"
+      },
+      {
+        "part": "Blick",
+        "meaning": "look, view"
+      }
+    ],
+    "memory_trick": "Ausblick = the view out or the outlook. From aus (out) + Blick (look). Masculine der Ausblick; plural die Ausblicke. Think: Der Ausblick aufs Meer ist schön. (The view of the sea is beautiful.)",
+    "common_pairings": [
+      {
+        "phrase": "der Ausblick aufs Meer",
+        "translation": "the view of the sea"
+      },
+      {
+        "phrase": "einen schönen Ausblick haben",
+        "translation": "to have a beautiful view"
+      },
+      {
+        "phrase": "der Ausblick auf die Zukunft",
+        "translation": "the outlook for the future"
+      },
+      {
+        "phrase": "Der Ausblick ist so schön!",
+        "translation": "The view is so beautiful!"
+      }
+    ],
+    "ipa": "ˈaʊ̯sblɪk",
+    "usage_note": "der Ausblick means a view from a place, especially a wide or open view, and also an outlook on the future. Use Ausblick auf + Akkusativ: der Ausblick auf die Berge, der Ausblick auf die Zukunft. The similar word die Aussicht also means view or prospect; der Rückblick is a look back or review.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "der Blick",
+        "note": "look, view"
+      },
+      {
+        "type": "synonym",
+        "lemma": "die Aussicht",
+        "note": "view, prospect"
+      },
+      {
+        "type": "related",
+        "lemma": "die Perspektive",
+        "note": "perspective, prospect"
+      },
+      {
+        "type": "related",
+        "lemma": "der Rückblick",
+        "note": "look back, review"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Ausblick"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Ausblick"
+      }
+    ],
+    "content_key": "a2-batch-1-2026-12-28"
+  },
+  {
+    "entryId": "8db67cf1-2dc5-4d2f-ac8c-2d66faa17beb",
+    "lemma": "Brauch",
+    "level": "A2",
+    "where_you_see": "When talking about customs and traditions: Das ist ein alter Brauch., Bräuche und Traditionen, einen Brauch pflegen, es ist Brauch, ... zu ...",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Bräuche",
+      "cases": {
+        "nominative": "der Brauch",
+        "accusative": "den Brauch",
+        "dative": "dem Brauch",
+        "genitive": "des Brauchs"
+      },
+      "note": "Plural die Bräuche (with umlaut); dative plural den Bräuchen. Genitive des Brauchs, also des Brauches; dative singular also dem Brauche (formal)."
+    },
+    "breakdown": [
+      {
+        "part": "Brauch",
+        "meaning": "custom, tradition"
+      }
+    ],
+    "memory_trick": "Brauch = custom or tradition. Masculine der Brauch; plural die Bräuche with an umlaut. Think: Das ist ein alter Brauch. (That is an old custom.) Do not confuse it with brauchen (to need).",
+    "common_pairings": [
+      {
+        "phrase": "ein alter Brauch",
+        "translation": "an old custom"
+      },
+      {
+        "phrase": "Bräuche und Traditionen",
+        "translation": "customs and traditions"
+      },
+      {
+        "phrase": "einen Brauch pflegen",
+        "translation": "to keep up a custom"
+      },
+      {
+        "phrase": "Das ist ein Brauch.",
+        "translation": "That is a custom."
+      }
+    ],
+    "ipa": "bʁaʊ̯x",
+    "usage_note": "der Brauch means a custom or traditional practice. The plural die Bräuche often appears with Traditions: Bräuche und Traditionen. The adjective is bräuchlich (customary), though häufig and üblich are more common in everyday German. Do not confuse der Brauch with brauchen (to need) or der Bauch (belly).",
+    "relations": [
+      {
+        "type": "synonym",
+        "lemma": "die Tradition",
+        "note": "tradition"
+      },
+      {
+        "type": "synonym",
+        "lemma": "die Sitte",
+        "note": "custom, convention"
+      },
+      {
+        "type": "related",
+        "lemma": "das Ritual",
+        "note": "ritual"
+      },
+      {
+        "type": "related",
+        "lemma": "traditionell",
+        "note": "traditional"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Brauch"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Brauch"
+      }
+    ],
+    "content_key": "a2-batch-1-2026-12-28"
+  },
+  {
+    "entryId": "c21d7d32-f1b0-478d-adbd-f935186e8116",
+    "lemma": "Diskussion",
+    "level": "A2",
+    "where_you_see": "In class, meetings and opinions: eine Diskussion führen, an einer Diskussion teilnehmen, eine Diskussion über ein Thema, Beenden wir die Diskussion.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Diskussionen",
+      "cases": {
+        "nominative": "die Diskussion",
+        "accusative": "die Diskussion",
+        "dative": "der Diskussion",
+        "genitive": "der Diskussion"
+      },
+      "note": "Plural die Diskussionen; dative plural den Diskussionen. The ending -ion takes -en in the plural. Feminine die Diskussion."
+    },
+    "breakdown": [
+      {
+        "part": "Diskussion",
+        "meaning": "discussion"
+      }
+    ],
+    "memory_trick": "Diskussion is feminine: die Diskussion. It ends in -ion like Integration, Tradition and Information, and its plural adds -en: die Diskussionen. Think: eine Diskussion führen (to have a discussion).",
+    "common_pairings": [
+      {
+        "phrase": "eine Diskussion führen",
+        "translation": "to have a discussion"
+      },
+      {
+        "phrase": "an einer Diskussion teilnehmen",
+        "translation": "to take part in a discussion"
+      },
+      {
+        "phrase": "eine Diskussion über ein Thema",
+        "translation": "a discussion about a topic"
+      },
+      {
+        "phrase": "Beenden wir die Diskussion.",
+        "translation": "Let's end the discussion."
+      }
+    ],
+    "ipa": "dɪskʊˈsi̯oːn",
+    "usage_note": "die Diskussion means a discussion or debate. Use über + Akkusativ for the topic: eine Diskussion über das Problem. Common verbs are eine Diskussion führen (to have a discussion), beginnen, beenden and leiten. The verb is diskutieren; a person who takes part is diskutiert mit.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "diskutieren",
+        "note": "to discuss"
+      },
+      {
+        "type": "related",
+        "lemma": "das Gespräch",
+        "note": "conversation"
+      },
+      {
+        "type": "related",
+        "lemma": "die Debatte",
+        "note": "debate"
+      },
+      {
+        "type": "related",
+        "lemma": "das Argument",
+        "note": "argument, point"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Diskussion"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Diskussion"
+      }
+    ],
+    "content_key": "a2-batch-1-2026-12-28"
+  },
+  {
+    "entryId": "8ceda817-f432-471a-a9a3-85bd33fc88c7",
+    "lemma": "diskutieren",
+    "level": "A2",
+    "where_you_see": "In class, meetings and discussions: über ein Problem diskutieren, mit Freunden diskutieren, kontrovers diskutieren, ein Thema diskutieren.",
+    "verb_forms": {
+      "participle": "diskutiert",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "diskutiere",
+        "du": "diskutierst",
+        "er/sie/es": "diskutiert",
+        "wir": "diskutieren",
+        "ihr": "diskutiert",
+        "sie/Sie": "diskutieren"
+      },
+      "simple_past": {
+        "ich": "diskutierte",
+        "du": "diskutiertest",
+        "er/sie/es": "diskutierte",
+        "wir": "diskutierten",
+        "ihr": "diskutiertet",
+        "sie/Sie": "diskutierten"
+      },
+      "present_perfect": {
+        "ich": "habe diskutiert",
+        "du": "hast diskutiert",
+        "er/sie/es": "hat diskutiert",
+        "wir": "haben diskutiert",
+        "ihr": "habt diskutiert",
+        "sie/Sie": "haben diskutiert"
+      },
+      "imperative": {
+        "singular": "diskutier! / diskutiere!",
+        "plural": "diskutiert!",
+        "polite": "diskutieren Sie!"
+      },
+      "government": [
+        {
+          "pattern": "über etw. (Akkusativ) diskutieren",
+          "example": "Sie diskutieren über das Problem."
+        },
+        {
+          "pattern": "etw. diskutieren (Akkusativ)",
+          "example": "Wir diskutieren den Vorschlag."
+        }
+      ]
+    },
+    "breakdown": [
+      {
+        "part": "diskutieren",
+        "meaning": "to discuss"
+      }
+    ],
+    "memory_trick": "diskutieren is regular and ends in -ieren: ich diskutiere, ich diskutierte, ich habe diskutiert. The topic can take über + Akkusativ (über das Problem diskutieren) or a direct object (den Vorschlag diskutieren).",
+    "common_pairings": [
+      {
+        "phrase": "über ein Problem diskutieren",
+        "translation": "to discuss a problem"
+      },
+      {
+        "phrase": "mit Freunden diskutieren",
+        "translation": "to discuss with friends"
+      },
+      {
+        "phrase": "kontrovers diskutieren",
+        "translation": "to discuss controversially"
+      },
+      {
+        "phrase": "ein Thema diskutieren",
+        "translation": "to discuss a topic"
+      }
+    ],
+    "ipa": "dɪskuˈtiːrən",
+    "usage_note": "diskutieren is a regular verb with the ending -ieren. The participle is diskutiert, with no ge-: Wir haben lange diskutiert. Use über + Akkusativ for the topic (über das Problem diskutieren) or a direct accusative object (das Problem diskutieren). The noun is die Diskussion.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "die Diskussion",
+        "note": "discussion"
+      },
+      {
+        "type": "synonym",
+        "lemma": "besprechen",
+        "note": "to discuss, talk over"
+      },
+      {
+        "type": "related",
+        "lemma": "das Argument",
+        "note": "argument, point"
+      },
+      {
+        "type": "related",
+        "lemma": "die Debatte",
+        "note": "debate"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/diskutieren"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/diskutieren"
+      }
+    ],
+    "content_key": "a2-batch-1-2026-12-28"
+  },
+  {
+    "entryId": "e5470e75-b1cd-40ba-9164-2fbcab92bde2",
+    "lemma": "Ehrenamt",
+    "level": "A2",
+    "where_you_see": "When talking about voluntary work and community roles: ein Ehrenamt haben, ein Ehrenamt übernehmen, ehrenamtlich arbeiten, sich ehrenamtlich engagieren.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "die Ehrenämter",
+      "cases": {
+        "nominative": "das Ehrenamt",
+        "accusative": "das Ehrenamt",
+        "dative": "dem Ehrenamt",
+        "genitive": "des Ehrenamts"
+      },
+      "note": "Plural die Ehrenämter; dative plural den Ehrenämtern. Genitive des Ehrenamts, also des Ehrenamtes. Compound of Ehre(n) (honour) + das Amt (office, post)."
+    },
+    "breakdown": [
+      {
+        "part": "Ehren-",
+        "meaning": "honour; voluntary, unpaid"
+      },
+      {
+        "part": "Amt",
+        "meaning": "office, post"
+      }
+    ],
+    "memory_trick": "Ehrenamt = an honorary post or voluntary role. From Ehre (honour) + Amt (office). Neuter das Ehrenamt; plural die Ehrenämter. Think: Er hat ein Ehrenamt in der Gemeinde. (He has a voluntary role in the community.)",
+    "common_pairings": [
+      {
+        "phrase": "ein Ehrenamt haben",
+        "translation": "to have a voluntary role"
+      },
+      {
+        "phrase": "ein Ehrenamt übernehmen",
+        "translation": "to take on a voluntary role"
+      },
+      {
+        "phrase": "ein Ehrenamt in der Gemeinde",
+        "translation": "a voluntary role in the community"
+      },
+      {
+        "phrase": "ehrenamtlich arbeiten",
+        "translation": "to work voluntarily / unpaid"
+      }
+    ],
+    "ipa": "ˈeːʁənˌʔamt",
+    "usage_note": "das Ehrenamt is an office or role that someone does voluntarily and usually without payment. It is neuter: das Ehrenamt, die Ehrenämter. The adjective and adverb is ehrenamtlich: ehrenamtlich arbeiten, ehrenamtliches Engagement. Use im Ehrenamt arbeiten for working in a voluntary role.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "ehrenamtlich",
+        "note": "voluntary, honorary"
+      },
+      {
+        "type": "related",
+        "lemma": "das Engagement",
+        "note": "commitment, involvement"
+      },
+      {
+        "type": "related",
+        "lemma": "engagieren",
+        "note": "to get involved"
+      },
+      {
+        "type": "related",
+        "lemma": "die Freiwilligenarbeit",
+        "note": "volunteer work"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Ehrenamt"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Ehrenamt"
+      }
+    ],
+    "content_key": "a2-batch-1-2026-12-28"
+  },
+  {
+    "entryId": "a03d8f97-b274-422f-b5e6-09b67f803446",
+    "lemma": "ehrenamtlich",
+    "level": "A2",
+    "where_you_see": "When describing unpaid work for the community: ehrenamtlich arbeiten, sich ehrenamtlich engagieren, ehrenamtliche Arbeit, eine ehrenamtliche Tätigkeit.",
+    "adjective_forms": {
+      "comparative": null,
+      "superlative": null,
+      "predicative": "ehrenamtlich",
+      "note": "No comparative or superlative; ehrenamtlich is not normally graded."
+    },
+    "breakdown": [
+      {
+        "part": "Ehrenamt",
+        "meaning": "voluntary role, honorary post"
+      },
+      {
+        "part": "-lich",
+        "meaning": "adjectival suffix: relating to"
+      }
+    ],
+    "memory_trick": "ehrenamtlich means voluntary or unpaid. It comes from das Ehrenamt (voluntary role). Think: sich ehrenamtlich engagieren (to do voluntary work) and ehrenamtlich arbeiten (to work unpaid).",
+    "common_pairings": [
+      {
+        "phrase": "ehrenamtlich arbeiten",
+        "translation": "to work voluntarily / unpaid"
+      },
+      {
+        "phrase": "sich ehrenamtlich engagieren",
+        "translation": "to do voluntary work"
+      },
+      {
+        "phrase": "ehrenamtliche Arbeit",
+        "translation": "voluntary work"
+      },
+      {
+        "phrase": "eine ehrenamtliche Tätigkeit",
+        "translation": "a voluntary activity"
+      }
+    ],
+    "ipa": "ˈeːʁənˌʔamtlɪç",
+    "usage_note": "ehrenamtlich is an adjective and adverb meaning voluntary, unpaid or honorary. It comes from das Ehrenamt and is used for work done for the community without pay: ehrenamtlich arbeiten, sich ehrenamtlich engagieren. It is not normally compared. Do not confuse it with freiwillig (voluntary, optional), which has a wider meaning. Related: das Ehrenamt and das Engagement.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "das Ehrenamt",
+        "note": "voluntary role, honorary post"
+      },
+      {
+        "type": "related",
+        "lemma": "das Engagement",
+        "note": "commitment, involvement"
+      },
+      {
+        "type": "related",
+        "lemma": "engagieren",
+        "note": "to get involved"
+      },
+      {
+        "type": "related",
+        "lemma": "freiwillig",
+        "note": "voluntary, optional (wider meaning)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/ehrenamtlich"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/ehrenamtlich"
+      }
+    ],
+    "content_key": "a2-batch-1-2026-12-28"
+  },
+  {
+    "entryId": "5c1893f3-2262-4d8b-8d50-701ee75617df",
+    "lemma": "Engagement",
+    "level": "A2",
+    "where_you_see": "When talking about commitment, involvement and social action: ehrenamtliches Engagement, großes Engagement zeigen, sich mit Engagement einsetzen, gesellschaftliches Engagement.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "die Engagements",
+      "cases": {
+        "nominative": "das Engagement",
+        "accusative": "das Engagement",
+        "dative": "dem Engagement",
+        "genitive": "des Engagements"
+      },
+      "note": "Plural die Engagements; dative plural den Engagements. In the sense of commitment or involvement, the word is usually used in the singular. Neuter das Engagement."
+    },
+    "breakdown": [
+      {
+        "part": "Engagement",
+        "meaning": "commitment, involvement"
+      }
+    ],
+    "memory_trick": "Engagement = commitment or involvement. It comes from French, so the ending sounds nasal: [ɑ̃ɡaʒˈmɑ̃ː]. Neuter das Engagement; usually singular for commitment. Think: ehrenamtliches Engagement (voluntary commitment).",
+    "common_pairings": [
+      {
+        "phrase": "ehrenamtliches Engagement",
+        "translation": "voluntary commitment"
+      },
+      {
+        "phrase": "großes Engagement zeigen",
+        "translation": "to show great commitment"
+      },
+      {
+        "phrase": "sich mit Engagement einsetzen",
+        "translation": "to work with dedication"
+      },
+      {
+        "phrase": "gesellschaftliches Engagement",
+        "translation": "social commitment"
+      }
+    ],
+    "ipa": "ɑ̃ɡaʒˈmɑ̃ː",
+    "usage_note": "das Engagement means commitment, dedication or involvement, especially in a social or voluntary cause. In this sense it is usually singular. The plural die Engagements is used for specific commitments or bookings. It is a false friend for English engagement (= Verlobung): die Verlobung means engagement to be married. The verb is sich engagieren.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "engagieren",
+        "note": "to get involved"
+      },
+      {
+        "type": "related",
+        "lemma": "der Einsatz",
+        "note": "commitment, dedication"
+      },
+      {
+        "type": "related",
+        "lemma": "sich einsetzen",
+        "note": "to work for a cause"
+      },
+      {
+        "type": "related",
+        "lemma": "ehrenamtlich",
+        "note": "voluntary"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Engagement"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Engagement"
+      }
+    ],
+    "content_key": "a2-batch-1-2026-12-28"
+  },
+  {
+    "entryId": "6d9e9bec-92b4-40b8-b077-5604f59651e0",
+    "lemma": "engagieren",
+    "level": "A2",
+    "where_you_see": "When talking about commitment and involvement: sich politisch engagieren, sich ehrenamtlich engagieren, sich für die Umwelt engagieren, eine Band engagieren.",
+    "verb_forms": {
+      "participle": "engagiert",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "engagiere",
+        "du": "engagierst",
+        "er/sie/es": "engagiert",
+        "wir": "engagieren",
+        "ihr": "engagiert",
+        "sie/Sie": "engagieren"
+      },
+      "simple_past": {
+        "ich": "engagierte",
+        "du": "engagiertest",
+        "er/sie/es": "engagierte",
+        "wir": "engagierten",
+        "ihr": "engagiertet",
+        "sie/Sie": "engagierten"
+      },
+      "present_perfect": {
+        "ich": "habe engagiert",
+        "du": "hast engagiert",
+        "er/sie/es": "hat engagiert",
+        "wir": "haben engagiert",
+        "ihr": "habt engagiert",
+        "sie/Sie": "haben engagiert"
+      },
+      "imperative": {
+        "singular": "engagier! / engagiere!",
+        "plural": "engagiert!",
+        "polite": "engagieren Sie!"
+      },
+      "government": [
+        {
+          "pattern": "sich (Akkusativ) engagieren",
+          "example": "Möchtest du dich später politisch engagieren?"
+        },
+        {
+          "pattern": "sich für etw. (Akkusativ) engagieren",
+          "example": "Er engagiert sich für die Umwelt."
+        },
+        {
+          "pattern": "jdn. engagieren (Akkusativ)",
+          "example": "Die Firma engagiert eine neue Mitarbeiterin."
+        }
+      ]
+    },
+    "breakdown": [
+      {
+        "part": "engagieren",
+        "meaning": "to get involved; to engage, hire"
+      }
+    ],
+    "memory_trick": "engagieren is regular and ends in -ieren: ich engagiere, ich engagierte, ich habe engagiert. The most useful pattern is reflexive: sich für etwas engagieren (to get involved in something).",
+    "common_pairings": [
+      {
+        "phrase": "sich politisch engagieren",
+        "translation": "to be politically involved"
+      },
+      {
+        "phrase": "sich ehrenamtlich engagieren",
+        "translation": "to do voluntary work"
+      },
+      {
+        "phrase": "sich für die Umwelt engagieren",
+        "translation": "to work for the environment"
+      },
+      {
+        "phrase": "eine Band engagieren",
+        "translation": "to hire a band"
+      }
+    ],
+    "ipa": "ɑ̃ɡaˈʒiːrən",
+    "usage_note": "engagieren is a regular verb with the ending -ieren; the participle is engagiert, with no ge-. Most often it is reflexive: sich engagieren (to get involved), with für + Akkusativ for the cause: sich für die Umwelt engagieren. It can also be transitive and mean to hire or book someone: eine Band engagieren. The noun is das Engagement; the adjective engagiert means committed.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "das Engagement",
+        "note": "commitment, involvement"
+      },
+      {
+        "type": "related",
+        "lemma": "sich einsetzen",
+        "note": "to work for a cause"
+      },
+      {
+        "type": "related",
+        "lemma": "ehrenamtlich",
+        "note": "voluntary"
+      },
+      {
+        "type": "related",
+        "lemma": "verpflichten",
+        "note": "to commit, oblige"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/engagieren"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/engagieren"
+      }
+    ],
+    "content_key": "a2-batch-1-2026-12-28"
+  },
+  {
+    "entryId": "6ffc9609-b02f-493d-b145-d972811b7396",
+    "lemma": "Erfolg",
+    "level": "A2",
+    "where_you_see": "When talking about achieving a goal, exams and work: Erfolg haben, viel Erfolg!, ein großer Erfolg, Erfolg im Beruf, zum Erfolg führen.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Erfolge",
+      "cases": {
+        "nominative": "der Erfolg",
+        "accusative": "den Erfolg",
+        "dative": "dem Erfolg",
+        "genitive": "des Erfolgs"
+      },
+      "note": "Plural die Erfolge; dative plural den Erfolgen. Genitive des Erfolgs, also des Erfolges. Masculine der Erfolg."
+    },
+    "breakdown": [
+      {
+        "part": "Erfolg",
+        "meaning": "success, positive result"
+      }
+    ],
+    "memory_trick": "Erfolg = success. Masculine der Erfolg; plural die Erfolge. Think of what follows a good action: success. Say viel Erfolg! (Good luck! / Wishing you success!) and Erfolg haben (to be successful).",
+    "common_pairings": [
+      {
+        "phrase": "Erfolg haben",
+        "translation": "to be successful"
+      },
+      {
+        "phrase": "viel Erfolg!",
+        "translation": "good luck!"
+      },
+      {
+        "phrase": "ein großer Erfolg",
+        "translation": "a great success"
+      },
+      {
+        "phrase": "Erfolg im Beruf",
+        "translation": "success at work"
+      }
+    ],
+    "ipa": "ɛɐ̯ˈfɔlk",
+    "usage_note": "der Erfolg means success or a positive result. Use Erfolg haben (to be successful) usually without an article, and viel Erfolg! to wish someone luck before a test or a new start. The plural die Erfolge refers to individual successes. The opposite is der Misserfolg; the adjective is erfolgreich.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "erfolgreich",
+        "note": "successful"
+      },
+      {
+        "type": "related",
+        "lemma": "das Ziel",
+        "note": "goal"
+      },
+      {
+        "type": "related",
+        "lemma": "die Leistung",
+        "note": "achievement, performance"
+      },
+      {
+        "type": "antonym",
+        "lemma": "der Misserfolg",
+        "note": "failure"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Erfolg"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Erfolg"
+      }
+    ],
+    "content_key": "a2-batch-1-2026-12-28"
+  },
+  {
+    "entryId": "e9108ac2-7d95-44e7-9e7b-bf1aa7b6b1ee",
+    "lemma": "erfolgreich",
+    "level": "A2",
+    "where_you_see": "When describing success in work, sport, exams and life: erfolgreich sein, erfolgreich arbeiten, ein erfolgreiches Unternehmen, erfolgreich abschließen.",
+    "adjective_forms": {
+      "comparative": "erfolgreicher",
+      "superlative": "am erfolgreichsten",
+      "predicative": "erfolgreich",
+      "note": "Regular comparison: erfolgreich – erfolgreicher – am erfolgreichsten."
+    },
+    "breakdown": [
+      {
+        "part": "Erfolg",
+        "meaning": "success"
+      },
+      {
+        "part": "-reich",
+        "meaning": "rich in, full of"
+      }
+    ],
+    "memory_trick": "erfolgreich = successful. From der Erfolg (success) + -reich (rich in, full of). Regular comparison: erfolgreicher, am erfolgreichsten. Think: Das Experiment war erfolgreich.",
+    "common_pairings": [
+      {
+        "phrase": "erfolgreich sein",
+        "translation": "to be successful"
+      },
+      {
+        "phrase": "erfolgreich arbeiten",
+        "translation": "to work successfully"
+      },
+      {
+        "phrase": "ein erfolgreiches Unternehmen",
+        "translation": "a successful company"
+      },
+      {
+        "phrase": "Das Experiment war erfolgreich.",
+        "translation": "The experiment was successful."
+      }
+    ],
+    "ipa": "ɛɐ̯ˈfɔlkʁaɪ̯ç",
+    "usage_note": "erfolgreich means successful, achieving the desired result. It is formed from der Erfolg (success) + -reich. It is a regular adjective: erfolgreich – erfolgreicher – am erfolgreichsten. Use erfolgreich sein or erfolgreich arbeiten; the opposite is erfolglos (unsuccessful). Related: der Erfolg, erreichen and der Misserfolg.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "der Erfolg",
+        "note": "success"
+      },
+      {
+        "type": "related",
+        "lemma": "erreichen",
+        "note": "to reach, achieve"
+      },
+      {
+        "type": "antonym",
+        "lemma": "erfolglos",
+        "note": "unsuccessful"
+      },
+      {
+        "type": "related",
+        "lemma": "der Misserfolg",
+        "note": "failure"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/erfolgreich"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/erfolgreich"
+      }
+    ],
+    "content_key": "a2-batch-1-2026-12-28"
+  },
+  {
+    "entryId": "91eee262-6cfc-46b8-8059-ac60b6132257",
+    "lemma": "erreichen",
+    "level": "A2",
+    "where_you_see": "When reaching a place, a goal or a person: ein Ziel erreichen, den Zug erreichen, jdn. telefonisch erreichen, Sie haben ihr Ziel erreicht.",
+    "verb_forms": {
+      "participle": "erreicht",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "erreiche",
+        "du": "erreichst",
+        "er/sie/es": "erreicht",
+        "wir": "erreichen",
+        "ihr": "erreicht",
+        "sie/Sie": "erreichen"
+      },
+      "simple_past": {
+        "ich": "erreichte",
+        "du": "erreichtest",
+        "er/sie/es": "erreichte",
+        "wir": "erreichten",
+        "ihr": "erreichtet",
+        "sie/Sie": "erreichten"
+      },
+      "present_perfect": {
+        "ich": "habe erreicht",
+        "du": "hast erreicht",
+        "er/sie/es": "hat erreicht",
+        "wir": "haben erreicht",
+        "ihr": "habt erreicht",
+        "sie/Sie": "haben erreicht"
+      },
+      "imperative": {
+        "singular": "erreich! / erreiche!",
+        "plural": "erreicht!",
+        "polite": "erreichen Sie!"
+      },
+      "government": [
+        {
+          "pattern": "etw. erreichen (Akkusativ)",
+          "example": "Sie haben ihr Ziel erreicht."
+        },
+        {
+          "pattern": "jdn. erreichen (Akkusativ)",
+          "example": "Ich kann dich telefonisch nicht erreichen."
+        }
+      ]
+    },
+    "breakdown": [
+      {
+        "part": "erreichen",
+        "meaning": "to reach, achieve, contact"
+      }
+    ],
+    "memory_trick": "erreichen = to reach or achieve. The prefix er- is inseparable, so the perfect has no ge-: ich habe erreicht. Think: ein Ziel erreichen (to reach a goal), den Zug erreichen (to catch the train), jdn. erreichen (to reach someone).",
+    "common_pairings": [
+      {
+        "phrase": "ein Ziel erreichen",
+        "translation": "to reach a goal"
+      },
+      {
+        "phrase": "den Zug erreichen",
+        "translation": "to catch the train"
+      },
+      {
+        "phrase": "jdn. telefonisch erreichen",
+        "translation": "to reach someone by phone"
+      },
+      {
+        "phrase": "Sie haben ihr Ziel erreicht.",
+        "translation": "They have achieved their goal."
+      }
+    ],
+    "ipa": "ɛɐ̯ˈʁaɪ̯çn̩",
+    "usage_note": "erreichen is a regular verb with the inseparable prefix er-. The participle is erreicht, without ge-: Sie haben ihr Ziel erreicht. It takes the accusative: ein Ziel erreichen, den Zug erreichen, jemanden erreichen. It can mean to reach a place, to achieve a goal, or to get hold of someone by phone. The opposite of reaching a goal is verfehlen.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "das Ziel",
+        "note": "goal"
+      },
+      {
+        "type": "related",
+        "lemma": "erfolgreich",
+        "note": "successful"
+      },
+      {
+        "type": "related",
+        "lemma": "der Erfolg",
+        "note": "success"
+      },
+      {
+        "type": "antonym",
+        "lemma": "verfehlen",
+        "note": "to miss (a goal)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/erreichen"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/erreichen"
+      }
+    ],
+    "content_key": "a2-batch-1-2026-12-28"
+  },
+  {
+    "entryId": "298620d3-b335-4342-8ee0-9d6c5ec69ecc",
+    "lemma": "Feiertag",
+    "level": "A2",
+    "where_you_see": "On calendars and when making plans: Der nächste Montag ist ein Feiertag., ein gesetzlicher Feiertag, an einem Feiertag, Feiertage und Ferien.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Feiertage",
+      "cases": {
+        "nominative": "der Feiertag",
+        "accusative": "den Feiertag",
+        "dative": "dem Feiertag",
+        "genitive": "des Feiertags"
+      },
+      "note": "Plural die Feiertage; dative plural den Feiertagen. Genitive des Feiertags, also des Feiertages. Compound of die Feier (celebration) + der Tag (day)."
+    },
+    "breakdown": [
+      {
+        "part": "Feier",
+        "meaning": "celebration"
+      },
+      {
+        "part": "Tag",
+        "meaning": "day"
+      }
+    ],
+    "memory_trick": "Feiertag = holiday, a day for celebrating. From Feier (celebration) + Tag (day). Masculine der Feiertag; plural die Feiertage. Think: Der nächste Montag ist ein Feiertag. (Next Monday is a public holiday.)",
+    "common_pairings": [
+      {
+        "phrase": "ein gesetzlicher Feiertag",
+        "translation": "a public holiday"
+      },
+      {
+        "phrase": "Der nächste Montag ist ein Feiertag.",
+        "translation": "Next Monday is a public holiday."
+      },
+      {
+        "phrase": "an einem Feiertag",
+        "translation": "on a public holiday"
+      },
+      {
+        "phrase": "Feiertage und Ferien",
+        "translation": "public holidays and school holidays"
+      }
+    ],
+    "ipa": "ˈfaɪ̯ɐˌtaːk",
+    "usage_note": "der Feiertag is a public holiday, a day when many shops and offices are closed. Use an + Dativ for a date: an einem Feiertag, am Feiertag. Do not confuse Feiertag with Urlaub (vacation) or Ferien (school holidays). The verb is feiern; das Fest is a celebration or festival.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "feiern",
+        "note": "to celebrate"
+      },
+      {
+        "type": "related",
+        "lemma": "das Fest",
+        "note": "festival, celebration"
+      },
+      {
+        "type": "related",
+        "lemma": "der Sonntag",
+        "note": "Sunday"
+      },
+      {
+        "type": "antonym",
+        "lemma": "der Werktag",
+        "note": "working day"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Feiertag"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Feiertag"
+      }
+    ],
+    "content_key": "a2-batch-1-2026-12-28"
+  },
+  {
+    "entryId": "bf658903-e7f0-46c6-aa6a-afb7f3365ffa",
+    "lemma": "Flüchtling",
+    "level": "A2",
+    "where_you_see": "In news, social discussions and personal stories: ein Flüchtling aus Syrien, Flüchtlinge aufnehmen, unter den Flüchtlingen, ein politischer Flüchtling.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Flüchtlinge",
+      "cases": {
+        "nominative": "der Flüchtling",
+        "accusative": "den Flüchtling",
+        "dative": "dem Flüchtling",
+        "genitive": "des Flüchtlings"
+      },
+      "note": "Plural die Flüchtlinge; dative plural den Flüchtlingen. Genitive des Flüchtlings. It is a strong masculine noun, not a weak noun. Derived from die Flucht + the person suffix -ling."
+    },
+    "breakdown": [
+      {
+        "part": "Flucht",
+        "meaning": "escape, flight"
+      },
+      {
+        "part": "-ling",
+        "meaning": "person suffix, as in der Lehrling"
+      }
+    ],
+    "memory_trick": "Flüchtling = refugee, a person who had to flee. From die Flucht (escape) + -ling (person). Masculine der Flüchtling; plural die Flüchtlinge. The verb is fliehen (to flee), not fliegen (to fly).",
+    "common_pairings": [
+      {
+        "phrase": "ein Flüchtling aus Syrien",
+        "translation": "a refugee from Syria"
+      },
+      {
+        "phrase": "Flüchtlinge aufnehmen",
+        "translation": "to take in refugees"
+      },
+      {
+        "phrase": "unter den Flüchtlingen",
+        "translation": "among the refugees"
+      },
+      {
+        "phrase": "ein politischer Flüchtling",
+        "translation": "a political refugee"
+      }
+    ],
+    "ipa": "ˈflʏçtlɪŋ",
+    "usage_note": "der Flüchtling means a refugee, someone who has fled their home country. It is masculine (die Flüchtlingin for a woman, though many people use der Geflüchtete / die Geflüchtete as an alternative). The genitive is des Flüchtlings; the plural is die Flüchtlinge. Do not confuse die Flucht (escape) with der Flug (flight by plane) or fliehen (to flee) with fliegen (to fly).",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "die Flucht",
+        "note": "escape, flight"
+      },
+      {
+        "type": "word_family",
+        "lemma": "fliehen",
+        "note": "to flee"
+      },
+      {
+        "type": "related",
+        "lemma": "die Integration",
+        "note": "integration"
+      },
+      {
+        "type": "related",
+        "lemma": "der Geflüchtete",
+        "note": "refugee (alternative term)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Flüchtling"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Flüchtling"
+      }
+    ],
+    "content_key": "a2-batch-1-2026-12-28"
+  },
+  {
+    "entryId": "0953f0a9-a012-44eb-a275-b5aa3984a857",
+    "lemma": "Gesellschaft",
+    "level": "A2",
+    "where_you_see": "In social and political topics, and when talking about organizations: in der Gesellschaft, die moderne Gesellschaft, eine Gesellschaft gründen, jdm Gesellschaft leisten.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Gesellschaften",
+      "cases": {
+        "nominative": "die Gesellschaft",
+        "accusative": "die Gesellschaft",
+        "dative": "der Gesellschaft",
+        "genitive": "der Gesellschaft"
+      },
+      "note": "Plural die Gesellschaften; dative plural den Gesellschaften. Feminine die Gesellschaft. The plural often means companies, associations or different societies."
+    },
+    "breakdown": [
+      {
+        "part": "Gesellschaft",
+        "meaning": "society; company, association"
+      }
+    ],
+    "memory_trick": "Gesellschaft is feminine: die Gesellschaft. It means society as a whole and also a company or association. Think: in der Gesellschaft (in society) and jdm Gesellschaft leisten (to keep someone company).",
+    "common_pairings": [
+      {
+        "phrase": "in der Gesellschaft",
+        "translation": "in society"
+      },
+      {
+        "phrase": "die moderne Gesellschaft",
+        "translation": "modern society"
+      },
+      {
+        "phrase": "eine Gesellschaft gründen",
+        "translation": "to found a company/association"
+      },
+      {
+        "phrase": "jdm Gesellschaft leisten",
+        "translation": "to keep someone company"
+      }
+    ],
+    "ipa": "ɡəˈzɛlʃaft",
+    "usage_note": "die Gesellschaft means society, the people living together in a community. It can also mean a company or association (eine Gesellschaft gründen) and, in the phrase jdm Gesellschaft leisten, someone's company. The adjective is gesellschaftlich (social, societal). It is feminine: die Gesellschaft, die Gesellschaft, der Gesellschaft, der Gesellschaft.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "das Zusammenleben",
+        "note": "living together"
+      },
+      {
+        "type": "related",
+        "lemma": "die Gemeinschaft",
+        "note": "community"
+      },
+      {
+        "type": "related",
+        "lemma": "der Verein",
+        "note": "association, club"
+      },
+      {
+        "type": "related",
+        "lemma": "gesellschaftlich",
+        "note": "social, societal"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Gesellschaft"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Gesellschaft"
+      }
+    ],
+    "content_key": "a2-batch-1-2026-12-28"
+  },
+  {
+    "entryId": "243e33db-2084-4039-81e3-6a0ea2eb6570",
+    "lemma": "gratulieren",
+    "level": "A2",
+    "where_you_see": "For birthdays, exams and good news: jdm zum Geburtstag gratulieren, zum Erfolg gratulieren, jdm herzlich gratulieren, Ich gratuliere dir!",
+    "verb_forms": {
+      "participle": "gratuliert",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "gratuliere",
+        "du": "gratulierst",
+        "er/sie/es": "gratuliert",
+        "wir": "gratulieren",
+        "ihr": "gratuliert",
+        "sie/Sie": "gratulieren"
+      },
+      "simple_past": {
+        "ich": "gratulierte",
+        "du": "gratuliertest",
+        "er/sie/es": "gratulierte",
+        "wir": "gratulierten",
+        "ihr": "gratuliertet",
+        "sie/Sie": "gratulierten"
+      },
+      "present_perfect": {
+        "ich": "habe gratuliert",
+        "du": "hast gratuliert",
+        "er/sie/es": "hat gratuliert",
+        "wir": "haben gratuliert",
+        "ihr": "habt gratuliert",
+        "sie/Sie": "haben gratuliert"
+      },
+      "imperative": {
+        "singular": "gratulier! / gratuliere!",
+        "plural": "gratuliert!",
+        "polite": "gratulieren Sie!"
+      },
+      "government": [
+        {
+          "pattern": "jdm zu etw. (Dativ) gratulieren",
+          "example": "Ich gratuliere dir zum Geburtstag."
+        },
+        {
+          "pattern": "jdm gratulieren (Dativ)",
+          "example": "Wir gratulieren dir herzlich!"
+        }
+      ]
+    },
+    "breakdown": [
+      {
+        "part": "gratulieren",
+        "meaning": "to congratulate"
+      }
+    ],
+    "memory_trick": "gratulieren is regular and ends in -ieren: ich gratuliere, ich gratulierte, ich habe gratuliert. The person is in the dative (dir, ihm, ihr), and the occasion uses zu + Dativ: zum Geburtstag, zum Erfolg.",
+    "common_pairings": [
+      {
+        "phrase": "jdm zum Geburtstag gratulieren",
+        "translation": "to congratulate someone on their birthday"
+      },
+      {
+        "phrase": "jdm zum Erfolg gratulieren",
+        "translation": "to congratulate someone on their success"
+      },
+      {
+        "phrase": "jdm herzlich gratulieren",
+        "translation": "to congratulate someone warmly"
+      },
+      {
+        "phrase": "zum Geburtstag gratulieren",
+        "translation": "to congratulate on a birthday"
+      }
+    ],
+    "ipa": "ɡʁatuˈliːrən",
+    "usage_note": "gratulieren is a regular verb with the ending -ieren; the participle is gratuliert. The person you congratulate is in the dative: Ich gratuliere dir. The reason uses zu + Dativ: zum Geburtstag, zum Erfolg, zur Hochzeit. You can simply say Ich gratuliere! or Herzlichen Glückwunsch! The noun is die Gratulation; der Glückwunsch is a congratulation or good wish.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "der Glückwunsch",
+        "note": "congratulation, good wish"
+      },
+      {
+        "type": "word_family",
+        "lemma": "die Gratulation",
+        "note": "congratulation"
+      },
+      {
+        "type": "related",
+        "lemma": "der Geburtstag",
+        "note": "birthday"
+      },
+      {
+        "type": "related",
+        "lemma": "wünschen",
+        "note": "to wish"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/gratulieren"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/gratulieren"
+      }
+    ],
+    "content_key": "a2-batch-1-2026-12-28"
+  },
+  {
+    "entryId": "77da8654-e631-4b7c-8e44-796d75c70b49",
+    "lemma": "Integration",
+    "level": "A2",
+    "where_you_see": "In social and political discussions about inclusion: die Integration von Flüchtlingen, die gesellschaftliche Integration, Integration und Toleranz, die Integration in den Arbeitsmarkt.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Integrationen",
+      "cases": {
+        "nominative": "die Integration",
+        "accusative": "die Integration",
+        "dative": "der Integration",
+        "genitive": "der Integration"
+      },
+      "note": "Plural die Integrationen; dative plural den Integrationen. In the social sense the word is usually singular. Feminine die Integration; ending -ion."
+    },
+    "breakdown": [
+      {
+        "part": "Integration",
+        "meaning": "integration, inclusion"
+      }
+    ],
+    "memory_trick": "Integration is feminine: die Integration. It ends in -ion like Diskussion and Tradition; the verb is integrieren. Think: die Integration in die Gesellschaft (integration into society).",
+    "common_pairings": [
+      {
+        "phrase": "die Integration von Flüchtlingen",
+        "translation": "the integration of refugees"
+      },
+      {
+        "phrase": "die gesellschaftliche Integration",
+        "translation": "social integration"
+      },
+      {
+        "phrase": "Integration und Toleranz",
+        "translation": "integration and tolerance"
+      },
+      {
+        "phrase": "die Integration in den Arbeitsmarkt",
+        "translation": "integration into the labour market"
+      }
+    ],
+    "ipa": "ɪnteɡʁaˈt͡si̯oːn",
+    "usage_note": "die Integration means integration, the process of becoming part of a society or system. Use die Integration von + Dativ (the integration of someone) and die Integration in + Akkusativ (integration into something). The verb is integrieren; the related term die Inklusion is often used for inclusion, especially in education. It is usually singular in the social sense.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "integrieren",
+        "note": "to integrate"
+      },
+      {
+        "type": "related",
+        "lemma": "die Gesellschaft",
+        "note": "society"
+      },
+      {
+        "type": "synonym",
+        "lemma": "die Eingliederung",
+        "note": "integration, incorporation"
+      },
+      {
+        "type": "related",
+        "lemma": "die Inklusion",
+        "note": "inclusion"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Integration"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Integration"
+      }
+    ],
+    "content_key": "a2-batch-1-2026-12-28"
+  },
+  {
+    "entryId": "7f0d0133-8225-49c7-88c0-dbe9cd436b5a",
+    "lemma": "integrieren",
+    "level": "A2",
+    "where_you_see": "In social and school contexts: sich in die Gesellschaft integrieren, jdn. in eine Gruppe integrieren, gut integriert sein, Flüchtlinge integrieren.",
+    "verb_forms": {
+      "participle": "integriert",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "integriere",
+        "du": "integrierst",
+        "er/sie/es": "integriert",
+        "wir": "integrieren",
+        "ihr": "integriert",
+        "sie/Sie": "integrieren"
+      },
+      "simple_past": {
+        "ich": "integrierte",
+        "du": "integriertest",
+        "er/sie/es": "integrierte",
+        "wir": "integrierten",
+        "ihr": "integriertet",
+        "sie/Sie": "integrierten"
+      },
+      "present_perfect": {
+        "ich": "habe integriert",
+        "du": "hast integriert",
+        "er/sie/es": "hat integriert",
+        "wir": "haben integriert",
+        "ihr": "habt integriert",
+        "sie/Sie": "haben integriert"
+      },
+      "imperative": {
+        "singular": "integrier! / integriere!",
+        "plural": "integriert!",
+        "polite": "integrieren Sie!"
+      },
+      "government": [
+        {
+          "pattern": "sich in etw. (Akkusativ) integrieren",
+          "example": "Sie müssen sich in die Gesellschaft integrieren."
+        },
+        {
+          "pattern": "jdn. in etw. (Akkusativ) integrieren",
+          "example": "Die Schule integriert die neuen Kinder."
+        }
+      ]
+    },
+    "breakdown": [
+      {
+        "part": "integrieren",
+        "meaning": "to integrate"
+      }
+    ],
+    "memory_trick": "integrieren is regular and ends in -ieren: ich integriere, ich integrierte, ich habe integriert. Use sich in + Akkusativ for integrating yourself: sich in die Gesellschaft integrieren.",
+    "common_pairings": [
+      {
+        "phrase": "sich in die Gesellschaft integrieren",
+        "translation": "to integrate into society"
+      },
+      {
+        "phrase": "jdn. in eine Gruppe integrieren",
+        "translation": "to integrate someone into a group"
+      },
+      {
+        "phrase": "gut integriert sein",
+        "translation": "to be well integrated"
+      },
+      {
+        "phrase": "Flüchtlinge integrieren",
+        "translation": "to integrate refugees"
+      }
+    ],
+    "ipa": "ˌɪnteˈɡʁiːrən",
+    "usage_note": "integrieren is a regular verb with the ending -ieren; the participle is integriert, with no ge-. It is often reflexive: sich in + Akkusativ integrieren (to integrate oneself into something): Sie müssen sich in die Gesellschaft integrieren. It can also take an accusative person: jemanden in eine Gruppe integrieren. The noun is die Integration.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "die Integration",
+        "note": "integration"
+      },
+      {
+        "type": "related",
+        "lemma": "die Gesellschaft",
+        "note": "society"
+      },
+      {
+        "type": "related",
+        "lemma": "aufnehmen",
+        "note": "to take in, admit"
+      },
+      {
+        "type": "related",
+        "lemma": "anpassen",
+        "note": "to adapt"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/integrieren"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/integrieren"
+      }
+    ],
+    "content_key": "a2-batch-1-2026-12-28"
+  },
+  {
+    "entryId": "df125ce8-99e2-4993-926f-370395a93124",
+    "lemma": "Karneval",
+    "level": "A2",
+    "where_you_see": "In festivals and regional culture: Karneval feiern, an Karneval, im Karneval, Karneval in Köln, Karneval und Tradition.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Karnevale (auch die Karnevals)",
+      "cases": {
+        "nominative": "der Karneval",
+        "accusative": "den Karneval",
+        "dative": "dem Karneval",
+        "genitive": "des Karnevals"
+      },
+      "note": "Plural die Karnevale or die Karnevals; dative plural den Karnevalen. Often used in the singular for the festival or the carnival season. Masculine der Karneval."
+    },
+    "breakdown": [
+      {
+        "part": "Karneval",
+        "meaning": "carnival"
+      }
+    ],
+    "memory_trick": "Karneval = carnival. Masculine der Karneval; plural die Karnevale or die Karnevals. Think: Karneval in Köln (carnival in Cologne), with costumes, music and parades before Lent.",
+    "common_pairings": [
+      {
+        "phrase": "Karneval feiern",
+        "translation": "to celebrate carnival"
+      },
+      {
+        "phrase": "an Karneval",
+        "translation": "at carnival time"
+      },
+      {
+        "phrase": "im Karneval",
+        "translation": "during the carnival season"
+      },
+      {
+        "phrase": "Karneval in Köln",
+        "translation": "carnival in Cologne"
+      }
+    ],
+    "ipa": "ˈkaʁnəval",
+    "usage_note": "der Karneval is the carnival season and its celebrations, especially in the Rhineland. There are regional words for the same kind of festival: der Fasching in southern Germany and Austria, and die Fastnacht in south-western Germany. The season begins on 11 November and has its main parades before Ash Wednesday. It is masculine: der Karneval, den Karneval, dem Karneval, des Karnevals.",
+    "relations": [
+      {
+        "type": "synonym",
+        "lemma": "der Fasching",
+        "note": "carnival (southern German/Austrian)"
+      },
+      {
+        "type": "synonym",
+        "lemma": "die Fastnacht",
+        "note": "carnival (south-western German)"
+      },
+      {
+        "type": "related",
+        "lemma": "feiern",
+        "note": "to celebrate"
+      },
+      {
+        "type": "related",
+        "lemma": "die Tradition",
+        "note": "tradition"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Karneval"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Karneval"
+      }
+    ],
+    "content_key": "a2-batch-1-2026-12-28"
+  },
+  {
+    "entryId": "662ab7d5-aa84-4a96-b1d5-ac5ee50df51f",
+    "lemma": "Klima",
+    "level": "A2",
+    "where_you_see": "In geography, weather and environmental topics: Das Klima in diesem Land ist sehr mild., das Klima schützen, ein mildes Klima, das Klima in Europa.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "die Klimas (auch Klimata, Klimate)",
+      "cases": {
+        "nominative": "das Klima",
+        "accusative": "das Klima",
+        "dative": "dem Klima",
+        "genitive": "des Klimas"
+      },
+      "note": "Plural die Klimas, die Klimata or die Klimate; dative plural den Klimas or den Klimaten. Usually used in the singular for the climate of a place. Neuter das Klima."
+    },
+    "breakdown": [
+      {
+        "part": "Klima",
+        "meaning": "climate"
+      }
+    ],
+    "memory_trick": "Klima = climate. Neuter das Klima; plural die Klimas, Klimata or Klimate. Remember the difference: das Wetter is the weather today, das Klima is the weather over many years.",
+    "common_pairings": [
+      {
+        "phrase": "Das Klima in diesem Land ist sehr mild.",
+        "translation": "The climate in this country is very mild."
+      },
+      {
+        "phrase": "das Klima schützen",
+        "translation": "to protect the climate"
+      },
+      {
+        "phrase": "ein mildes Klima",
+        "translation": "a mild climate"
+      },
+      {
+        "phrase": "das Klima in Europa",
+        "translation": "the climate in Europe"
+      }
+    ],
+    "ipa": "ˈkliːma",
+    "usage_note": "das Klima means the long-term weather conditions of a region, and also the atmosphere or mood in a group (ein gutes Betriebsklima). It is neuter: das Klima, das Klima, dem Klima, des Klimas. The plural is rare and has several forms: die Klimas, Klimata or Klimate. Do not confuse Klima (climate) with Wetter (weather).",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "der Klimawandel",
+        "note": "climate change"
+      },
+      {
+        "type": "related",
+        "lemma": "die Umwelt",
+        "note": "environment"
+      },
+      {
+        "type": "confusable",
+        "lemma": "das Wetter",
+        "note": "weather (short-term, not climate)"
+      },
+      {
+        "type": "related",
+        "lemma": "die Erderwärmung",
+        "note": "global warming"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Klima"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Klima"
+      }
+    ],
+    "content_key": "a2-batch-1-2026-12-28"
+  },
+  {
+    "entryId": "b3a137d3-7b18-42fb-86cf-7747f2043f95",
+    "lemma": "Klimawandel",
+    "level": "A2",
+    "where_you_see": "In environmental and political discussions: der Klimawandel, etwas gegen den Klimawandel tun, die Folgen des Klimawandels, den Klimawandel stoppen.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "meist Singular",
+      "cases": {
+        "nominative": "der Klimawandel",
+        "accusative": "den Klimawandel",
+        "dative": "dem Klimawandel",
+        "genitive": "des Klimawandels"
+      },
+      "note": "Usually used only in the singular. A rare plural is die Klimawandel (unchanged), dative plural den Klimawandeln. Compound of das Klima + der Wandel (change)."
+    },
+    "breakdown": [
+      {
+        "part": "Klima",
+        "meaning": "climate"
+      },
+      {
+        "part": "Wandel",
+        "meaning": "change, transformation"
+      }
+    ],
+    "memory_trick": "Klimawandel = climate change. From Klima (climate) + Wandel (change). Masculine der Klimawandel; usually singular. Think: etwas gegen den Klimawandel tun (to do something against climate change).",
+    "common_pairings": [
+      {
+        "phrase": "der Klimawandel",
+        "translation": "climate change"
+      },
+      {
+        "phrase": "etwas gegen den Klimawandel tun",
+        "translation": "to take action against climate change"
+      },
+      {
+        "phrase": "die Folgen des Klimawandels",
+        "translation": "the consequences of climate change"
+      },
+      {
+        "phrase": "den Klimawandel stoppen",
+        "translation": "to stop climate change"
+      }
+    ],
+    "ipa": "ˈkliːmaˌvandl̩",
+    "usage_note": "der Klimawandel means climate change, especially the current global warming caused by human activity. It is masculine and usually singular: der Klimawandel, den Klimawandel, dem Klimawandel, des Klimawandels. Use gegen + Akkusativ with tun: etwas gegen den Klimawandel tun. Related terms are die Erderwärmung and der Umweltschutz.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "das Klima",
+        "note": "climate"
+      },
+      {
+        "type": "word_family",
+        "lemma": "der Wandel",
+        "note": "change"
+      },
+      {
+        "type": "related",
+        "lemma": "die Umwelt",
+        "note": "environment"
+      },
+      {
+        "type": "related",
+        "lemma": "der Umweltschutz",
+        "note": "environmental protection"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Klimawandel"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Klimawandel"
+      }
+    ],
+    "content_key": "a2-batch-1-2026-12-28"
+  },
+  {
+    "entryId": "3dc9138f-3042-4251-aca4-fe64ab002b83",
+    "lemma": "Lernen",
+    "level": "A2",
+    "where_you_see": "In school, study and language-learning contexts: Es ist nie zu spät zum Lernen., viel zum Lernen haben, das Lernen fällt mir schwer, lebenslanges Lernen.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "meist Singular",
+      "cases": {
+        "nominative": "das Lernen",
+        "accusative": "das Lernen",
+        "dative": "dem Lernen",
+        "genitive": "des Lernens"
+      },
+      "note": "No plural. Nominalized infinitive from lernen (to learn): always capitalized and neuter, das Lernen. Genitive des Lernens."
+    },
+    "breakdown": [
+      {
+        "part": "lernen",
+        "meaning": "to learn"
+      },
+      {
+        "part": "-n",
+        "meaning": "noun ending for a nominalized verb"
+      }
+    ],
+    "memory_trick": "Lernen is the noun form of lernen (to learn). All nominalized verbs are neuter: das Lernen. There is no plural. Think: Es ist nie zu spät zum Lernen. (It is never too late to learn.)",
+    "common_pairings": [
+      {
+        "phrase": "zum Lernen",
+        "translation": "for learning"
+      },
+      {
+        "phrase": "viel zum Lernen haben",
+        "translation": "to have a lot to study"
+      },
+      {
+        "phrase": "das Lernen fällt mir schwer",
+        "translation": "learning is difficult for me"
+      },
+      {
+        "phrase": "lebenslanges Lernen",
+        "translation": "lifelong learning"
+      }
+    ],
+    "ipa": "ˈlɛʁnən",
+    "usage_note": "das Lernen is the activity of learning or studying, formed from the verb lernen. It is neuter and has no plural: das Lernen, das Lernen, dem Lernen, des Lernens. Use zum Lernen for for learning or in order to learn. The verb is lernen (to learn); die Wiederholung is repetition or revision.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "lernen",
+        "note": "to learn"
+      },
+      {
+        "type": "related",
+        "lemma": "die Wiederholung",
+        "note": "repetition, revision"
+      },
+      {
+        "type": "related",
+        "lemma": "die Übung",
+        "note": "exercise, practice"
+      },
+      {
+        "type": "related",
+        "lemma": "der Unterricht",
+        "note": "lesson, class"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Lernen"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Lernen"
+      }
+    ],
+    "content_key": "a2-batch-1-2026-12-28"
+  },
+  {
+    "entryId": "d34178ea-0b8e-40d4-b4b2-055e314ea0c3",
+    "lemma": "miteinander",
+    "level": "A2",
+    "where_you_see": "When talking about being together, cooperating and getting along: miteinander reden, miteinander leben, miteinander auskommen, eng miteinander verbunden sein.",
+    "breakdown": [
+      {
+        "part": "mit",
+        "meaning": "with"
+      },
+      {
+        "part": "einander",
+        "meaning": "each other, one another"
+      }
+    ],
+    "memory_trick": "miteinander = with each other or together. From mit + einander. Think: Sie kommen nicht miteinander aus. (They don't get along together.)",
+    "common_pairings": [
+      {
+        "phrase": "miteinander reden",
+        "translation": "to talk with each other"
+      },
+      {
+        "phrase": "miteinander leben",
+        "translation": "to live together"
+      },
+      {
+        "phrase": "miteinander auskommen",
+        "translation": "to get along with each other"
+      },
+      {
+        "phrase": "eng miteinander verbunden sein",
+        "translation": "to be closely connected"
+      }
+    ],
+    "ipa": "ˈmɪtʔaɪ̯ˌnandɐ",
+    "usage_note": "miteinander is an adverb meaning with each other or together. It is a compound of mit and einander. Common verbs are miteinander reden (to talk with each other), miteinander leben (to live together) and miteinander auskommen (to get along with each other). The related reciprocal adverbs are aufeinander (on each other), voneinander (from each other) and füreinander (for each other).",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "aufeinander",
+        "note": "on each other, one another"
+      },
+      {
+        "type": "related",
+        "lemma": "voneinander",
+        "note": "from each other"
+      },
+      {
+        "type": "related",
+        "lemma": "füreinander",
+        "note": "for each other"
+      },
+      {
+        "type": "related",
+        "lemma": "zusammen",
+        "note": "together"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/miteinander"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/miteinander"
+      }
+    ],
+    "content_key": "a2-batch-1-2026-12-28"
+  },
+  {
+    "entryId": "32756b6b-ee78-4fed-adcf-e0ccc1f8cdf6",
+    "lemma": "Neujahr",
+    "level": "A2",
+    "where_you_see": "On calendars and in New Year greetings: Der erste Januar ist Neujahr., an Neujahr, zu Neujahr, Prost Neujahr!",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "meist Singular",
+      "cases": {
+        "nominative": "das Neujahr",
+        "accusative": "das Neujahr",
+        "dative": "dem Neujahr",
+        "genitive": "des Neujahrs"
+      },
+      "note": "No plural. Genitive des Neujahrs, also des Neujahres; dative singular also dem Neujahre (formal). Compound of neu (new) + das Jahr (year)."
+    },
+    "breakdown": [
+      {
+        "part": "neu",
+        "meaning": "new"
+      },
+      {
+        "part": "Jahr",
+        "meaning": "year"
+      }
+    ],
+    "memory_trick": "Neujahr = New Year's Day, January 1. From neu (new) + Jahr (year). Neuter das Neujahr; no plural. Remember: Silvester is December 31, Neujahr is January 1.",
+    "common_pairings": [
+      {
+        "phrase": "an Neujahr",
+        "translation": "on New Year's Day"
+      },
+      {
+        "phrase": "zu Neujahr",
+        "translation": "at New Year's Day"
+      },
+      {
+        "phrase": "Prost Neujahr!",
+        "translation": "Happy New Year! (toast)"
+      },
+      {
+        "phrase": "Der erste Januar ist Neujahr.",
+        "translation": "The first of January is New Year's Day."
+      }
+    ],
+    "ipa": "ˈnɔɪ̯ˌjaːɐ̯",
+    "usage_note": "das Neujahr means New Year's Day, January 1, not the whole new year. It is neuter and has no plural: das Neujahr, das Neujahr, dem Neujahr, des Neujahrs. Use an/zu Neujahr for on New Year's Day. The evening before is Silvester. To wish someone a happy new year, say Frohes neues Jahr!; Prost Neujahr! is a toast.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "Silvester",
+        "note": "New Year's Eve"
+      },
+      {
+        "type": "related",
+        "lemma": "der Feiertag",
+        "note": "public holiday"
+      },
+      {
+        "type": "related",
+        "lemma": "das Jahr",
+        "note": "year"
+      },
+      {
+        "type": "related",
+        "lemma": "wünschen",
+        "note": "to wish"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Neujahr"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Neujahr"
+      }
+    ],
+    "content_key": "a2-batch-1-2026-12-28"
+  },
+  {
+    "entryId": "89d72500-0931-4627-945d-4a82655ff4ec",
+    "lemma": "Oktoberfest",
+    "level": "A2",
+    "where_you_see": "When talking about festivals, Bavaria and Munich: Das Oktoberfest ist eine große kulturelle Veranstaltung., auf dem Oktoberfest, das Oktoberfest in München, ein Oktoberfest besuchen.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "die Oktoberfeste",
+      "cases": {
+        "nominative": "das Oktoberfest",
+        "accusative": "das Oktoberfest",
+        "dative": "dem Oktoberfest",
+        "genitive": "des Oktoberfests"
+      },
+      "note": "Plural die Oktoberfeste; dative plural den Oktoberfesten. Genitive des Oktoberfests, also des Oktoberfestes. Compound of Oktober + das Fest. The Munich festival is also called die Wiesn."
+    },
+    "breakdown": [
+      {
+        "part": "Oktober",
+        "meaning": "October"
+      },
+      {
+        "part": "Fest",
+        "meaning": "festival, celebration"
+      }
+    ],
+    "memory_trick": "Oktoberfest = the Munich beer festival, held in September and October. From Oktober + Fest. Neuter das Oktoberfest; plural die Oktoberfeste. Think: auf dem Oktoberfest (at the Oktoberfest).",
+    "common_pairings": [
+      {
+        "phrase": "das Oktoberfest in München",
+        "translation": "the Oktoberfest in Munich"
+      },
+      {
+        "phrase": "auf dem Oktoberfest",
+        "translation": "at the Oktoberfest"
+      },
+      {
+        "phrase": "das Oktoberfest besuchen",
+        "translation": "to visit the Oktoberfest"
+      },
+      {
+        "phrase": "Das Oktoberfest ist eine große kulturelle Veranstaltung.",
+        "translation": "The Oktoberfest is a big cultural event."
+      }
+    ],
+    "ipa": "ɔkˈtoːbɐˌfɛst",
+    "usage_note": "das Oktoberfest is the famous festival in Munich, also called die Wiesn in local Bavarian. It is neuter: das Oktoberfest, das Oktoberfest, dem Oktoberfest, des Oktoberfests. Use auf dem Oktoberfest for being at the festival and zum Oktoberfest for going to it. The plural die Oktoberfeste refers to Oktoberfest celebrations in other places or in different years.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "das Fest",
+        "note": "festival, celebration"
+      },
+      {
+        "type": "related",
+        "lemma": "das Volksfest",
+        "note": "folk festival"
+      },
+      {
+        "type": "related",
+        "lemma": "München",
+        "note": "Munich"
+      },
+      {
+        "type": "related",
+        "lemma": "die Tradition",
+        "note": "tradition"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Oktoberfest"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Oktoberfest"
+      }
+    ],
+    "content_key": "a2-batch-1-2026-12-28"
+  },
+  {
+    "entryId": "5472b87c-5460-4ed2-9ce0-c4b74495f6cc",
+    "lemma": "Ostern",
+    "level": "A2",
+    "where_you_see": "On the calendar and in spring greetings: An Weihnachten und Ostern ist die Kirche voll., zu Ostern, an Ostern, Frohe Ostern!",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "die Ostern (meist Singular)",
+      "cases": {
+        "nominative": "das Ostern",
+        "accusative": "das Ostern",
+        "dative": "dem Ostern",
+        "genitive": "des Ostern"
+      },
+      "note": "Plural die Ostern, unchanged; dative plural den Ostern. Usually used in the singular or without an article: zu Ostern, an Ostern. Neuter das Ostern."
+    },
+    "breakdown": [
+      {
+        "part": "Ostern",
+        "meaning": "Easter"
+      }
+    ],
+    "memory_trick": "Ostern = Easter. Neuter das Ostern; often used without an article: zu Ostern, an Ostern. The plural is also die Ostern, as in Frohe Ostern! (Happy Easter!). Think of eggs and the Osterhase.",
+    "common_pairings": [
+      {
+        "phrase": "zu Ostern",
+        "translation": "at Easter"
+      },
+      {
+        "phrase": "an Ostern",
+        "translation": "at Easter"
+      },
+      {
+        "phrase": "Frohe Ostern!",
+        "translation": "Happy Easter!"
+      },
+      {
+        "phrase": "Ostern ist im Frühling.",
+        "translation": "Easter is in spring."
+      }
+    ],
+    "ipa": "ˈoːstɐn",
+    "usage_note": "Ostern is the Christian Easter festival and the spring holiday around Easter Sunday and Monday. It is neuter: das Ostern, das Ostern, dem Ostern, des Ostern, but it is usually used without an article: Ostern ist im Frühling, zu Ostern, an Ostern. The plural die Ostern is used in greetings such as Frohe Ostern! and for Easter celebrations. The Easter bunny is der Osterhase.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "das Fest",
+        "note": "festival, celebration"
+      },
+      {
+        "type": "related",
+        "lemma": "der Frühling",
+        "note": "spring"
+      },
+      {
+        "type": "related",
+        "lemma": "der Feiertag",
+        "note": "public holiday"
+      },
+      {
+        "type": "related",
+        "lemma": "der Osterhase",
+        "note": "Easter bunny"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Ostern"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Ostern"
+      }
+    ],
+    "content_key": "a2-batch-1-2026-12-28"
+  },
+  {
+    "entryId": "76bfe325-5c2c-446c-9125-09c0698d07a2",
+    "lemma": "Plastik",
+    "level": "A2",
+    "where_you_see": "In environmental topics and everyday descriptions: Dieser Stuhl ist aus Plastik., Plastik vermeiden, Plastik recyceln, viel Plastik, aus Plastik.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "meist Singular",
+      "cases": {
+        "nominative": "die Plastik",
+        "accusative": "die Plastik",
+        "dative": "der Plastik",
+        "genitive": "der Plastik"
+      },
+      "note": "In the material sense usually singular and without a plural. The vocabulary list stores feminine die Plastik. In careful standard German, plastic as a material is usually das Plastik (neuter; also der Plastik regionally), while feminine die Plastik often means a sculpture, plural die Plastiken."
+    },
+    "breakdown": [
+      {
+        "part": "Plastik",
+        "meaning": "plastic; sculpture"
+      }
+    ],
+    "memory_trick": "Plastik = plastic. Remember aus Plastik (made of plastic). The vocabulary list gives die Plastik; in standard German the material is often das Plastik, while die Plastik can also mean a sculpture. The more precise word for the material is der Kunststoff.",
+    "common_pairings": [
+      {
+        "phrase": "aus Plastik",
+        "translation": "made of plastic"
+      },
+      {
+        "phrase": "Plastik vermeiden",
+        "translation": "to avoid plastic"
+      },
+      {
+        "phrase": "Plastik recyceln",
+        "translation": "to recycle plastic"
+      },
+      {
+        "phrase": "viel Plastik",
+        "translation": "a lot of plastic"
+      }
+    ],
+    "ipa": "ˈplastɪk",
+    "usage_note": "Plastik means plastic, the material. Use aus Plastik for made of plastic: Dieser Stuhl ist aus Plastik. In this sense it has no plural. The vocabulary list stores feminine die Plastik, but in standard German the material is often neuter das Plastik (or masculine der Plastik in some regions); feminine die Plastik usually means a sculpture (plural die Plastiken). The formal synonym is der Kunststoff. Related: recyceln and die Umwelt.",
+    "relations": [
+      {
+        "type": "synonym",
+        "lemma": "der Kunststoff",
+        "note": "plastic (material, formal)"
+      },
+      {
+        "type": "related",
+        "lemma": "recyceln",
+        "note": "to recycle"
+      },
+      {
+        "type": "related",
+        "lemma": "die Umwelt",
+        "note": "environment"
+      },
+      {
+        "type": "related",
+        "lemma": "das Recycling",
+        "note": "recycling"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Plastik"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Plastik"
+      }
+    ],
+    "content_key": "a2-batch-1-2026-12-28"
+  },
+  {
+    "entryId": "906c5c2f-06fb-4920-af00-16acc3a379bf",
+    "lemma": "recyceln",
+    "level": "A2",
+    "where_you_see": "In environmental topics and everyday actions: Papier recyceln, Müll recyceln, Glas und Plastik recyceln, Wir sollten mehr recyceln.",
+    "verb_forms": {
+      "participle": "recycelt",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "recycle",
+        "du": "recycelst",
+        "er/sie/es": "recycelt",
+        "wir": "recyceln",
+        "ihr": "recycelt",
+        "sie/Sie": "recyceln"
+      },
+      "simple_past": {
+        "ich": "recycelte",
+        "du": "recyceltest",
+        "er/sie/es": "recycelte",
+        "wir": "recycelten",
+        "ihr": "recyceltet",
+        "sie/Sie": "recycelten"
+      },
+      "present_perfect": {
+        "ich": "habe recycelt",
+        "du": "hast recycelt",
+        "er/sie/es": "hat recycelt",
+        "wir": "haben recycelt",
+        "ihr": "habt recycelt",
+        "sie/Sie": "haben recycelt"
+      },
+      "imperative": {
+        "singular": "recycle! / recycel!",
+        "plural": "recycelt!",
+        "polite": "recyceln Sie!"
+      },
+      "government": [
+        {
+          "pattern": "etw. recyceln (Akkusativ)",
+          "example": "Wir recyceln Papier und Glas."
+        }
+      ]
+    },
+    "breakdown": [
+      {
+        "part": "recyceln",
+        "meaning": "to recycle"
+      }
+    ],
+    "memory_trick": "recyceln = to recycle. It is regular: ich recycle (also recycele), du recycelst, er recycelt; ich recycelte, ich habe recycelt. The spelling recyclen is also correct. Think: Papier und Glas recyceln.",
+    "common_pairings": [
+      {
+        "phrase": "Papier recyceln",
+        "translation": "to recycle paper"
+      },
+      {
+        "phrase": "Müll recyceln",
+        "translation": "to recycle rubbish"
+      },
+      {
+        "phrase": "Glas und Plastik recyceln",
+        "translation": "to recycle glass and plastic"
+      },
+      {
+        "phrase": "Wir sollten mehr recyceln.",
+        "translation": "We should recycle more."
+      }
+    ],
+    "ipa": "ˌʁiˈsaɪ̯kl̩n",
+    "usage_note": "recyceln is a regular verb borrowed from English; the alternative spelling recyclen is also correct. The participle is recycelt, with no ge-: Wir haben das Papier recycelt. In the present, ich recycle or ich recycele are both used; du recycelst, er recycelt. It takes the accusative: Papier recyceln, Müll recyceln. The noun is das Recycling; a synonym is wiederverwerten.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "das Recycling",
+        "note": "recycling"
+      },
+      {
+        "type": "related",
+        "lemma": "der Müll",
+        "note": "rubbish, waste"
+      },
+      {
+        "type": "related",
+        "lemma": "die Umwelt",
+        "note": "environment"
+      },
+      {
+        "type": "related",
+        "lemma": "vermeiden",
+        "note": "to avoid"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/recyceln"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/recyceln"
+      }
+    ],
+    "content_key": "a2-batch-1-2026-12-28"
+  },
+  {
+    "entryId": "87be6bab-b18b-4f24-9f52-906c425a3640",
+    "lemma": "Respekt",
+    "level": "A2",
+    "where_you_see": "In relationships, behaviour and opinions: Respekt haben, Respekt vor jdm/etw haben, jdm Respekt zeigen, mit Respekt, Ihr Handeln verdient Respekt.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "meist Singular",
+      "cases": {
+        "nominative": "der Respekt",
+        "accusative": "den Respekt",
+        "dative": "dem Respekt",
+        "genitive": "des Respekts"
+      },
+      "note": "Usually used only in the singular in this sense. Genitive des Respekts, also des Respektes. Masculine der Respekt."
+    },
+    "breakdown": [
+      {
+        "part": "Respekt",
+        "meaning": "respect"
+      }
+    ],
+    "memory_trick": "Respekt = respect. Masculine der Respekt; usually singular. The preposition is vor + Dativ: Respekt vor den Eltern (respect for parents). Think: jdm Respekt zeigen (to show someone respect).",
+    "common_pairings": [
+      {
+        "phrase": "Respekt haben",
+        "translation": "to have respect"
+      },
+      {
+        "phrase": "Respekt vor jdm/etw haben",
+        "translation": "to respect someone/something"
+      },
+      {
+        "phrase": "jdm Respekt zeigen",
+        "translation": "to show someone respect"
+      },
+      {
+        "phrase": "mit Respekt",
+        "translation": "with respect"
+      }
+    ],
+    "ipa": "ʁeˈspɛkt",
+    "usage_note": "der Respekt means respect. Use Respekt vor + Dativ for respect for someone or something: Respekt vor der Natur, Respekt vor den Großeltern. Common phrases are Respekt haben, jdm Respekt zeigen and mit Respekt. The verb is respektieren (to respect), the adjective is respektvoll (respectful), and the opposite is die Respektlosigkeit. It is usually singular.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "respektieren",
+        "note": "to respect"
+      },
+      {
+        "type": "synonym",
+        "lemma": "die Achtung",
+        "note": "respect, esteem"
+      },
+      {
+        "type": "related",
+        "lemma": "die Toleranz",
+        "note": "tolerance"
+      },
+      {
+        "type": "related",
+        "lemma": "die Höflichkeit",
+        "note": "politeness"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Respekt"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Respekt"
+      }
+    ],
+    "content_key": "a2-batch-1-2026-12-28"
+  },
+  {
+    "entryId": "11b35811-8081-43f9-97fc-acd808d87fa7",
+    "lemma": "respektieren",
+    "level": "A2",
+    "where_you_see": "In relationships and opinions: jdn. respektieren, die Meinung anderer respektieren, Ich respektiere deine Entscheidung., sich selbst respektieren.",
+    "verb_forms": {
+      "participle": "respektiert",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "respektiere",
+        "du": "respektierst",
+        "er/sie/es": "respektiert",
+        "wir": "respektieren",
+        "ihr": "respektiert",
+        "sie/Sie": "respektieren"
+      },
+      "simple_past": {
+        "ich": "respektierte",
+        "du": "respektiertest",
+        "er/sie/es": "respektierte",
+        "wir": "respektierten",
+        "ihr": "respektiertet",
+        "sie/Sie": "respektierten"
+      },
+      "present_perfect": {
+        "ich": "habe respektiert",
+        "du": "hast respektiert",
+        "er/sie/es": "hat respektiert",
+        "wir": "haben respektiert",
+        "ihr": "habt respektiert",
+        "sie/Sie": "haben respektiert"
+      },
+      "imperative": {
+        "singular": "respektier! / respektiere!",
+        "plural": "respektiert!",
+        "polite": "respektieren Sie!"
+      },
+      "government": [
+        {
+          "pattern": "jdn./etw. respektieren (Akkusativ)",
+          "example": "Ich respektiere deine Meinung."
+        }
+      ]
+    },
+    "breakdown": [
+      {
+        "part": "respektieren",
+        "meaning": "to respect"
+      }
+    ],
+    "memory_trick": "respektieren is regular and ends in -ieren: ich respektiere, ich respektierte, ich habe respektiert. It takes a direct object: jemanden respektieren, eine Meinung respektieren. The noun is der Respekt.",
+    "common_pairings": [
+      {
+        "phrase": "jdn. respektieren",
+        "translation": "to respect someone"
+      },
+      {
+        "phrase": "die Meinung anderer respektieren",
+        "translation": "to respect other people's opinions"
+      },
+      {
+        "phrase": "Ich respektiere deine Entscheidung.",
+        "translation": "I respect your decision."
+      },
+      {
+        "phrase": "sich selbst respektieren",
+        "translation": "to respect yourself"
+      }
+    ],
+    "ipa": "ʁespɛkˈtiːrən",
+    "usage_note": "respektieren is a regular verb with the ending -ieren; the participle is respektiert, with no ge-. It takes the accusative: jemanden respektieren, die Meinung anderer respektieren. The noun is der Respekt (respect), and the adjective respektvoll means respectful. A weaker synonym is achten; the opposite is verachten.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "der Respekt",
+        "note": "respect"
+      },
+      {
+        "type": "synonym",
+        "lemma": "achten",
+        "note": "to respect, esteem"
+      },
+      {
+        "type": "related",
+        "lemma": "die Toleranz",
+        "note": "tolerance"
+      },
+      {
+        "type": "related",
+        "lemma": "akzeptieren",
+        "note": "to accept"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/respektieren"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/respektieren"
+      }
+    ],
+    "content_key": "a2-batch-1-2026-12-28"
+  },
+  {
+    "entryId": "12743b8f-f4f5-49c2-8c36-dc7eb0885eac",
+    "lemma": "Rückblick",
+    "level": "A2",
+    "where_you_see": "When reviewing the past, a year or an event: Im Rückblick war es eine gute Zeit., ein Rückblick auf das Jahr, der Rückblick auf die Vergangenheit, einen Rückblick geben.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Rückblicke",
+      "cases": {
+        "nominative": "der Rückblick",
+        "accusative": "den Rückblick",
+        "dative": "dem Rückblick",
+        "genitive": "des Rückblicks"
+      },
+      "note": "Plural die Rückblicke; dative plural den Rückblicken. Genitive des Rückblicks, also des Rückblickes. Compound of zurück (back) + der Blick (look)."
+    },
+    "breakdown": [
+      {
+        "part": "Rück-",
+        "meaning": "back, backward"
+      },
+      {
+        "part": "Blick",
+        "meaning": "look, view"
+      }
+    ],
+    "memory_trick": "Rückblick = a look back, a review. From zurück (back) + Blick (look). Masculine der Rückblick; plural die Rückblicke. Think: Im Rückblick war es eine gute Zeit. (In retrospect, it was a good time.)",
+    "common_pairings": [
+      {
+        "phrase": "im Rückblick",
+        "translation": "in retrospect"
+      },
+      {
+        "phrase": "ein Rückblick auf das Jahr",
+        "translation": "a look back at the year"
+      },
+      {
+        "phrase": "der Rückblick auf die Vergangenheit",
+        "translation": "a look back at the past"
+      },
+      {
+        "phrase": "einen Rückblick geben",
+        "translation": "to give a review/retrospective"
+      }
+    ],
+    "ipa": "ˈʁʏkˌblɪk",
+    "usage_note": "der Rückblick means a look back, review or retrospective. Use Rückblick auf + Akkusativ: ein Rückblick auf das Jahr. The phrase im Rückblick means in retrospect. The opposite direction is der Ausblick (view, outlook); the verb is zurückblicken (to look back). It is masculine: der Rückblick, den Rückblick, dem Rückblick, des Rückblicks.",
+    "relations": [
+      {
+        "type": "antonym",
+        "lemma": "der Ausblick",
+        "note": "view, outlook"
+      },
+      {
+        "type": "related",
+        "lemma": "die Erinnerung",
+        "note": "memory, recollection"
+      },
+      {
+        "type": "related",
+        "lemma": "zurückblicken",
+        "note": "to look back"
+      },
+      {
+        "type": "related",
+        "lemma": "die Vergangenheit",
+        "note": "past"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Rückblick"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Rückblick"
+      }
+    ],
+    "content_key": "a2-batch-1-2026-12-28"
+  },
+  {
+    "entryId": "25818a7e-2904-4fc3-b7f2-d51ba93cac93",
+    "lemma": "schenken",
+    "level": "A2",
+    "where_you_see": "When giving a present: jdm etwas schenken, Blumen schenken, jdm ein Buch zu Weihnachten schenken, sich gegenseitig etwas schenken.",
+    "verb_forms": {
+      "participle": "geschenkt",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "schenke",
+        "du": "schenkst",
+        "er/sie/es": "schenkt",
+        "wir": "schenken",
+        "ihr": "schenkt",
+        "sie/Sie": "schenken"
+      },
+      "simple_past": {
+        "ich": "schenkte",
+        "du": "schenktest",
+        "er/sie/es": "schenkte",
+        "wir": "schenkten",
+        "ihr": "schenktet",
+        "sie/Sie": "schenkten"
+      },
+      "present_perfect": {
+        "ich": "habe geschenkt",
+        "du": "hast geschenkt",
+        "er/sie/es": "hat geschenkt",
+        "wir": "haben geschenkt",
+        "ihr": "habt geschenkt",
+        "sie/Sie": "haben geschenkt"
+      },
+      "imperative": {
+        "singular": "schenk! / schenke!",
+        "plural": "schenkt!",
+        "polite": "schenken Sie!"
+      },
+      "government": [
+        {
+          "pattern": "jdm etw. schenken (Dativ + Akkusativ)",
+          "example": "Sie hat mir ein Buch zu Weihnachten geschenkt."
+        },
+        {
+          "pattern": "jdm etw. zu etw. schenken",
+          "example": "Er schenkt ihr Blumen zum Geburtstag."
+        }
+      ]
+    },
+    "breakdown": [
+      {
+        "part": "schenken",
+        "meaning": "to give (as a gift)"
+      }
+    ],
+    "memory_trick": "schenken is related to das Geschenk (present): to give a gift. It is regular: ich schenkte, ich habe geschenkt. The person is in the dative and the gift is in the accusative: Ich schenke dir ein Buch.",
+    "common_pairings": [
+      {
+        "phrase": "jdm etwas schenken",
+        "translation": "to give someone something (as a gift)"
+      },
+      {
+        "phrase": "Blumen schenken",
+        "translation": "to give flowers"
+      },
+      {
+        "phrase": "etwas zum Geburtstag schenken",
+        "translation": "to give something for a birthday"
+      },
+      {
+        "phrase": "Sie hat mir ein Buch zu Weihnachten geschenkt.",
+        "translation": "She gave me a book for Christmas."
+      }
+    ],
+    "ipa": "ˈʃɛŋkən",
+    "usage_note": "schenken is a regular verb: ich schenke, du schenkst, er schenkt; ich schenkte, ich habe geschenkt. It takes a dative person and an accusative thing: Ich schenke meiner Mutter (Dativ) Blumen (Akkusativ). The noun is das Geschenk (present). Do not confuse schenken (to give as a gift) with spenden (to donate) or geben (to give in general).",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "das Geschenk",
+        "note": "present, gift"
+      },
+      {
+        "type": "related",
+        "lemma": "geben",
+        "note": "to give (in general)"
+      },
+      {
+        "type": "related",
+        "lemma": "bekommen",
+        "note": "to receive"
+      },
+      {
+        "type": "confusable",
+        "lemma": "spenden",
+        "note": "to donate (not a gift)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/schenken"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/schenken"
+      }
+    ],
+    "content_key": "a2-batch-1-2026-12-28"
+  },
+  {
+    "entryId": "7740efba-f823-4207-b1b4-b77ee9253742",
+    "lemma": "Silvester",
+    "level": "A2",
+    "where_you_see": "On the calendar and when making New Year's Eve plans: Wir werden Silvester in Polen feiern., an Silvester, zu Silvester, Silvester feiern.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "die Silvester (meist Singular)",
+      "cases": {
+        "nominative": "der Silvester",
+        "accusative": "den Silvester",
+        "dative": "dem Silvester",
+        "genitive": "des Silvesters"
+      },
+      "note": "Plural die Silvester (unchanged); dative plural den Silvestern. Usually used in the singular. Both der Silvester (stored in the vocabulary list) and das Silvester occur; genitive des Silvesters."
+    },
+    "breakdown": [
+      {
+        "part": "Silvester",
+        "meaning": "New Year's Eve"
+      }
+    ],
+    "memory_trick": "Silvester = New Year's Eve, December 31. Masculine der Silvester (also neuter das Silvester); usually singular. Remember: Silvester is the last day of the year, Neujahr is January 1. Think: Silvester feiern, an Silvester.",
+    "common_pairings": [
+      {
+        "phrase": "Silvester feiern",
+        "translation": "to celebrate New Year's Eve"
+      },
+      {
+        "phrase": "an Silvester",
+        "translation": "on New Year's Eve"
+      },
+      {
+        "phrase": "zu Silvester",
+        "translation": "at New Year's Eve"
+      },
+      {
+        "phrase": "Wir werden Silvester in Polen feiern.",
+        "translation": "We're going to celebrate New Year's Eve in Poland."
+      }
+    ],
+    "ipa": "zɪlˈvɛstɐ",
+    "usage_note": "der Silvester is December 31, New Year's Eve. The vocabulary list gives masculine der Silvester; neuter das Silvester is also common. Use an or zu Silvester: an Silvester, zu Silvester. It is named after Pope Sylvester I, whose feast day is December 31. The next day is Neujahr. It is usually singular; the plural die Silvester is rare.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "Neujahr",
+        "note": "New Year's Day"
+      },
+      {
+        "type": "related",
+        "lemma": "das Feuerwerk",
+        "note": "fireworks"
+      },
+      {
+        "type": "related",
+        "lemma": "feiern",
+        "note": "to celebrate"
+      },
+      {
+        "type": "related",
+        "lemma": "der Dezember",
+        "note": "December"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Silvester"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Silvester"
+      }
+    ],
+    "content_key": "a2-batch-1-2026-12-28"
+  },
+  {
+    "entryId": "f22a859b-617d-4199-ab3e-4130a71f0c9e",
+    "lemma": "sparen",
+    "level": "A2",
+    "where_you_see": "When saving money or resources: Geld sparen, Strom und Wasser sparen, für ein Fahrrad sparen, Wir müssen Energie sparen.",
+    "verb_forms": {
+      "participle": "gespart",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "spare",
+        "du": "sparst",
+        "er/sie/es": "spart",
+        "wir": "sparen",
+        "ihr": "spart",
+        "sie/Sie": "sparen"
+      },
+      "simple_past": {
+        "ich": "sparte",
+        "du": "spartest",
+        "er/sie/es": "sparte",
+        "wir": "sparten",
+        "ihr": "spartet",
+        "sie/Sie": "sparten"
+      },
+      "present_perfect": {
+        "ich": "habe gespart",
+        "du": "hast gespart",
+        "er/sie/es": "hat gespart",
+        "wir": "haben gespart",
+        "ihr": "habt gespart",
+        "sie/Sie": "haben gespart"
+      },
+      "imperative": {
+        "singular": "spare!",
+        "plural": "spart!",
+        "polite": "sparen Sie!"
+      },
+      "government": [
+        {
+          "pattern": "etw. sparen (Akkusativ)",
+          "example": "Wir sparen Strom und Wasser."
+        },
+        {
+          "pattern": "für etw. (Akkusativ) sparen",
+          "example": "Ich spare für ein neues Fahrrad."
+        },
+        {
+          "pattern": "an etw. (Dativ) sparen",
+          "example": "Wir sparen am Strom."
+        }
+      ]
+    },
+    "breakdown": [
+      {
+        "part": "sparen",
+        "meaning": "to save, economize"
+      }
+    ],
+    "memory_trick": "sparen = to save. It is regular: ich spare, ich sparte, ich habe gespart. Think of money in a bank: Geld sparen, and of resources: Strom und Wasser sparen. The opposite is ausgeben (to spend).",
+    "common_pairings": [
+      {
+        "phrase": "Geld sparen",
+        "translation": "to save money"
+      },
+      {
+        "phrase": "Strom und Wasser sparen",
+        "translation": "to save electricity and water"
+      },
+      {
+        "phrase": "für etwas sparen",
+        "translation": "to save up for something"
+      },
+      {
+        "phrase": "Energie sparen",
+        "translation": "to save energy"
+      }
+    ],
+    "ipa": "ˈʃpaːʁən",
+    "usage_note": "sparen is a regular verb: ich spare, du sparst, er spart; ich sparte, ich habe gespart. It takes the accusative for the thing you save: Geld sparen, Zeit sparen, Strom und Wasser sparen. Use für + Akkusativ for a goal: für ein Fahrrad sparen, and an + Dativ for the thing you spend less on: am Strom sparen. Do not confuse sparen (to save, keep) with speichern (to store) or ausgeben (to spend).",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "das Geld",
+        "note": "money"
+      },
+      {
+        "type": "related",
+        "lemma": "die Bank",
+        "note": "bank"
+      },
+      {
+        "type": "antonym",
+        "lemma": "ausgeben",
+        "note": "to spend"
+      },
+      {
+        "type": "related",
+        "lemma": "der Strom",
+        "note": "electricity"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/sparen"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/sparen"
+      }
+    ],
+    "content_key": "a2-batch-1-2026-12-28"
+  },
+  {
+    "entryId": "4963aa4c-edde-49e0-9eb3-1adca8b6c041",
+    "lemma": "Spende",
+    "level": "A2",
+    "where_you_see": "When giving money or goods to help others: eine Spende machen, eine Spende an die Schule, eine Spende für die Umwelt, Geld spenden.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Spenden",
+      "cases": {
+        "nominative": "die Spende",
+        "accusative": "die Spende",
+        "dative": "der Spende",
+        "genitive": "der Spende"
+      },
+      "note": "Plural die Spenden; dative plural den Spenden. Feminine die Spende."
+    },
+    "breakdown": [
+      {
+        "part": "Spende",
+        "meaning": "donation"
+      }
+    ],
+    "memory_trick": "Spende = donation. Feminine die Spende; plural die Spenden. It belongs to the verb spenden (to donate). Think: eine Spende machen (to make a donation) and eine Spende an die Schule (a donation to the school).",
+    "common_pairings": [
+      {
+        "phrase": "eine Spende machen",
+        "translation": "to make a donation"
+      },
+      {
+        "phrase": "eine Spende an die Schule",
+        "translation": "a donation to the school"
+      },
+      {
+        "phrase": "eine Spende für die Umwelt",
+        "translation": "a donation for the environment"
+      },
+      {
+        "phrase": "Geld spenden",
+        "translation": "to donate money"
+      }
+    ],
+    "ipa": "ˈʃpɛndə",
+    "usage_note": "die Spende is a donation of money or goods. Use eine Spende machen or geben (to make/give a donation), and eine Spende an + Akkusativ (a donation to someone) or für + Akkusativ (for a cause). The verb is spenden (to donate); do not confuse it with ausgeben (to spend money). It is feminine: die Spende, die Spende, der Spende, der Spende.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "spenden",
+        "note": "to donate"
+      },
+      {
+        "type": "related",
+        "lemma": "die Spendenaktion",
+        "note": "fundraising campaign"
+      },
+      {
+        "type": "related",
+        "lemma": "das Geld",
+        "note": "money"
+      },
+      {
+        "type": "related",
+        "lemma": "die Hilfe",
+        "note": "help"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Spende"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Spende"
+      }
+    ],
+    "content_key": "a2-batch-1-2026-12-28"
+  },
+  {
+    "entryId": "afd04005-a055-4628-a1a4-9524b37bc79d",
+    "lemma": "spenden",
+    "level": "A2",
+    "where_you_see": "When giving money, blood or goods to help others: Geld spenden, Blut spenden, für die Schule spenden, jdm etwas spenden.",
+    "verb_forms": {
+      "participle": "gespendet",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "spende",
+        "du": "spendest",
+        "er/sie/es": "spendet",
+        "wir": "spenden",
+        "ihr": "spendet",
+        "sie/Sie": "spenden"
+      },
+      "simple_past": {
+        "ich": "spendete",
+        "du": "spendetest",
+        "er/sie/es": "spendete",
+        "wir": "spendeten",
+        "ihr": "spendetet",
+        "sie/Sie": "spendeten"
+      },
+      "present_perfect": {
+        "ich": "habe gespendet",
+        "du": "hast gespendet",
+        "er/sie/es": "hat gespendet",
+        "wir": "haben gespendet",
+        "ihr": "habt gespendet",
+        "sie/Sie": "haben gespendet"
+      },
+      "imperative": {
+        "singular": "spende!",
+        "plural": "spendet!",
+        "polite": "spenden Sie!"
+      },
+      "government": [
+        {
+          "pattern": "etw. spenden (Akkusativ)",
+          "example": "Ich habe heute Blut gespendet."
+        },
+        {
+          "pattern": "jdm etw. spenden (Dativ + Akkusativ)",
+          "example": "Sie spendet der Schule Geld."
+        },
+        {
+          "pattern": "etw. für jdn./etw. spenden",
+          "example": "Wir spenden Geld für die Schule."
+        }
+      ]
+    },
+    "breakdown": [
+      {
+        "part": "spenden",
+        "meaning": "to donate"
+      }
+    ],
+    "memory_trick": "spenden = to donate. It is regular with an extra -e- after the stem: du spendest, er spendet; past spendete; perfect hat gespendet. It belongs to die Spende (donation). Think: Blut spenden (to donate blood) and Geld für die Schule spenden.",
+    "common_pairings": [
+      {
+        "phrase": "Geld spenden",
+        "translation": "to donate money"
+      },
+      {
+        "phrase": "Blut spenden",
+        "translation": "to donate blood"
+      },
+      {
+        "phrase": "für die Schule spenden",
+        "translation": "to donate to the school"
+      },
+      {
+        "phrase": "jdm etwas spenden",
+        "translation": "to donate something to someone"
+      }
+    ],
+    "ipa": "ˈʃpɛndn̩",
+    "usage_note": "spenden is a regular verb: du spendest, er spendet; ich spendete, ich habe gespendet. It takes the accusative for what is given: Geld spenden, Blut spenden, Kleidung spenden. A person who receives can be in the dative: Sie spendet der Schule Geld, or use für + Akkusativ: Geld für die Schule spenden. The noun is die Spende. Do not confuse spenden (to donate) with schenken (to give a gift) or ausgeben (to spend money).",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "die Spende",
+        "note": "donation"
+      },
+      {
+        "type": "related",
+        "lemma": "schenken",
+        "note": "to give as a gift"
+      },
+      {
+        "type": "related",
+        "lemma": "das Blut",
+        "note": "blood"
+      },
+      {
+        "type": "related",
+        "lemma": "die Hilfe",
+        "note": "help"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/spenden"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/spenden"
+      }
+    ],
+    "content_key": "a2-batch-1-2026-12-28"
+  },
+  {
+    "entryId": "1db9a5d5-810f-47b2-b90d-77b82e50610c",
+    "lemma": "stolz",
+    "level": "A2",
+    "where_you_see": "When talking about pride in achievements, family or possessions: stolz sein auf jdn./etw., sehr stolz, ein stolzer Preis, Ich bin sehr stolz auf meine Familie.",
+    "adjective_forms": {
+      "comparative": "stolzer",
+      "superlative": "am stolzesten",
+      "predicative": "stolz",
+      "note": "Regular comparison: stolz – stolzer – am stolzesten."
+    },
+    "breakdown": [
+      {
+        "part": "stolz",
+        "meaning": "proud"
+      }
+    ],
+    "memory_trick": "stolz = proud. Regular comparison: stolzer, am stolzesten. The preposition is auf + Akkusativ: stolz auf meine Familie (proud of my family).",
+    "common_pairings": [
+      {
+        "phrase": "stolz auf jdn./etw. sein",
+        "translation": "to be proud of someone/something"
+      },
+      {
+        "phrase": "sehr stolz",
+        "translation": "very proud"
+      },
+      {
+        "phrase": "ein stolzer Preis",
+        "translation": "a steep price"
+      },
+      {
+        "phrase": "Ich bin sehr stolz auf meine Familie.",
+        "translation": "I am very proud of my family."
+      }
+    ],
+    "ipa": "ʃtɔlt͡s",
+    "usage_note": "stolz means proud or, of a price, steep. Use stolz auf + Akkusativ for proud of: Ich bin stolz auf meine Familie. It is a regular adjective: stolz – stolzer – am stolzesten. The noun is der Stolz (pride). Related: zufrieden, sich freuen and die Ehre.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "der Stolz",
+        "note": "pride"
+      },
+      {
+        "type": "related",
+        "lemma": "zufrieden",
+        "note": "satisfied, content"
+      },
+      {
+        "type": "related",
+        "lemma": "sich freuen",
+        "note": "to be glad, be pleased"
+      },
+      {
+        "type": "related",
+        "lemma": "die Ehre",
+        "note": "honour"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/stolz"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/stolz"
+      }
+    ],
+    "content_key": "a2-batch-1-2026-12-28"
+  },
+  {
+    "entryId": "cc7ea1ef-96d4-4a29-a979-b9025e61aeb0",
+    "lemma": "tolerant",
+    "level": "A2",
+    "where_you_see": "In discussions about opinions, religion and living together: tolerant sein, tolerant gegenüber anderen, ein toleranter Mensch, Tom ist sehr tolerant.",
+    "adjective_forms": {
+      "comparative": "toleranter",
+      "superlative": "am tolerantesten",
+      "predicative": "tolerant",
+      "note": "Regular comparison: tolerant – toleranter – am tolerantesten."
+    },
+    "breakdown": [
+      {
+        "part": "tolerant",
+        "meaning": "tolerant, accepting"
+      }
+    ],
+    "memory_trick": "tolerant = tolerant. The noun is die Toleranz. Use gegenüber + Dativ: tolerant gegenüber anderen (tolerant towards others). Regular comparison: toleranter, am tolerantesten.",
+    "common_pairings": [
+      {
+        "phrase": "tolerant sein",
+        "translation": "to be tolerant"
+      },
+      {
+        "phrase": "tolerant gegenüber anderen",
+        "translation": "tolerant towards others"
+      },
+      {
+        "phrase": "ein toleranter Mensch",
+        "translation": "a tolerant person"
+      },
+      {
+        "phrase": "Tom ist sehr tolerant.",
+        "translation": "Tom is very tolerant."
+      }
+    ],
+    "ipa": "toləˈʁant",
+    "usage_note": "tolerant means tolerant, accepting other opinions, beliefs and ways of life. Use tolerant gegenüber + Dativ for tolerant towards someone or something: tolerant gegenüber anderen. The noun is die Toleranz; the opposite is intolerant. Regular comparison: tolerant – toleranter – am tolerantesten.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "die Toleranz",
+        "note": "tolerance"
+      },
+      {
+        "type": "antonym",
+        "lemma": "intolerant",
+        "note": "intolerant"
+      },
+      {
+        "type": "related",
+        "lemma": "der Respekt",
+        "note": "respect"
+      },
+      {
+        "type": "related",
+        "lemma": "akzeptieren",
+        "note": "to accept"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/tolerant"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/tolerant"
+      }
+    ],
+    "content_key": "a2-batch-1-2026-12-28"
+  },
+  {
+    "entryId": "761f1584-ca96-4b3a-9741-3b6fcc787b56",
+    "lemma": "Toleranz",
+    "level": "A2",
+    "where_you_see": "In discussions about respect, opinions and living together: Toleranz zeigen, Toleranz gegenüber anderen, Integration und Toleranz, gegenseitige Toleranz.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Toleranzen",
+      "cases": {
+        "nominative": "die Toleranz",
+        "accusative": "die Toleranz",
+        "dative": "der Toleranz",
+        "genitive": "der Toleranz"
+      },
+      "note": "Plural die Toleranzen; dative plural den Toleranzen. In the social sense it is usually singular; the plural Toleranzen is mainly used for technical tolerances. Feminine die Toleranz."
+    },
+    "breakdown": [
+      {
+        "part": "Toleranz",
+        "meaning": "tolerance"
+      }
+    ],
+    "memory_trick": "Toleranz = tolerance. Feminine die Toleranz; the adjective is tolerant. The preposition is gegenüber + Dativ: Toleranz gegenüber anderen (tolerance towards others). Think: Toleranz ist wichtig für das Zusammenleben.",
+    "common_pairings": [
+      {
+        "phrase": "Toleranz zeigen",
+        "translation": "to show tolerance"
+      },
+      {
+        "phrase": "Toleranz gegenüber anderen",
+        "translation": "tolerance towards others"
+      },
+      {
+        "phrase": "Integration und Toleranz",
+        "translation": "integration and tolerance"
+      },
+      {
+        "phrase": "gegenseitige Toleranz",
+        "translation": "mutual tolerance"
+      }
+    ],
+    "ipa": "toləˈʁant͡s",
+    "usage_note": "die Toleranz means tolerance, accepting other opinions, beliefs and ways of life. Use Toleranz gegenüber + Dativ for tolerance towards someone or something. The adjective is tolerant, and the opposite is die Intoleranz. In the social sense it is usually singular; the plural die Toleranzen is mainly a technical term for allowed deviations.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "tolerant",
+        "note": "tolerant"
+      },
+      {
+        "type": "related",
+        "lemma": "der Respekt",
+        "note": "respect"
+      },
+      {
+        "type": "related",
+        "lemma": "die Akzeptanz",
+        "note": "acceptance"
+      },
+      {
+        "type": "related",
+        "lemma": "die Offenheit",
+        "note": "openness"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Toleranz"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Toleranz"
+      }
+    ],
+    "content_key": "a2-batch-1-2026-12-28"
+  },
+  {
+    "entryId": "790d1cbe-4e5e-49ab-b689-2ab7b5df62f7",
+    "lemma": "Tradition",
+    "level": "A2",
+    "where_you_see": "In culture, family and festivals: Das ist eine türkische Tradition., eine alte Tradition, Traditionen und Bräuche, einer Tradition folgen.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Traditionen",
+      "cases": {
+        "nominative": "die Tradition",
+        "accusative": "die Tradition",
+        "dative": "der Tradition",
+        "genitive": "der Tradition"
+      },
+      "note": "Plural die Traditionen; dative plural den Traditionen. Feminine die Tradition; the ending -ion takes -en in the plural."
+    },
+    "breakdown": [
+      {
+        "part": "Tradition",
+        "meaning": "tradition"
+      }
+    ],
+    "memory_trick": "Tradition is feminine: die Tradition. It ends in -ion like Diskussion and Integration, so the plural is die Traditionen. Think: eine alte Tradition (an old tradition) and der Brauch (custom).",
+    "common_pairings": [
+      {
+        "phrase": "eine alte Tradition",
+        "translation": "an old tradition"
+      },
+      {
+        "phrase": "eine Tradition pflegen",
+        "translation": "to keep a tradition alive"
+      },
+      {
+        "phrase": "Traditionen und Bräuche",
+        "translation": "traditions and customs"
+      },
+      {
+        "phrase": "einer Tradition folgen",
+        "translation": "to follow a tradition"
+      }
+    ],
+    "ipa": "tʁadiˈt͡si̯oːn",
+    "usage_note": "die Tradition means a tradition, a custom or belief passed down through generations. Use eine Tradition pflegen for to keep a tradition alive. The adjective is traditionell (traditional), and der Brauch is a close synonym for a custom. It is feminine: die Tradition, die Tradition, der Tradition, der Tradition.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "traditionell",
+        "note": "traditional"
+      },
+      {
+        "type": "synonym",
+        "lemma": "der Brauch",
+        "note": "custom"
+      },
+      {
+        "type": "related",
+        "lemma": "das Fest",
+        "note": "festival, celebration"
+      },
+      {
+        "type": "related",
+        "lemma": "die Gewohnheit",
+        "note": "habit"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Tradition"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Tradition"
+      }
+    ],
+    "content_key": "a2-batch-1-2026-12-28"
+  },
+  {
+    "entryId": "43b306af-5622-4e5b-9888-5ef51f267a3a",
+    "lemma": "traditionell",
+    "level": "A2",
+    "where_you_see": "In culture, festivals, food and family: traditionell feiern, ein traditionelles Fest, traditionell heiraten, Wir haben traditionell in der Kirche geheiratet.",
+    "adjective_forms": {
+      "comparative": "traditioneller",
+      "superlative": "am traditionellsten",
+      "predicative": "traditionell",
+      "note": "Regular comparison: traditionell – traditioneller – am traditionellsten."
+    },
+    "breakdown": [
+      {
+        "part": "Tradition",
+        "meaning": "tradition"
+      },
+      {
+        "part": "-ell",
+        "meaning": "adjectival suffix, as in offiziell"
+      }
+    ],
+    "memory_trick": "traditionell = traditional. From die Tradition + -ell. Regular comparison: traditioneller, am traditionellsten. Think: Wir haben traditionell in der Kirche geheiratet. (We had a traditional church wedding.)",
+    "common_pairings": [
+      {
+        "phrase": "traditionell feiern",
+        "translation": "to celebrate traditionally"
+      },
+      {
+        "phrase": "ein traditionelles Fest",
+        "translation": "a traditional festival"
+      },
+      {
+        "phrase": "traditionell heiraten",
+        "translation": "to have a traditional wedding"
+      },
+      {
+        "phrase": "Wir haben traditionell in der Kirche geheiratet.",
+        "translation": "We had a traditional church wedding."
+      }
+    ],
+    "ipa": "tʁadit͡si̯oˈnɛl",
+    "usage_note": "traditionell means traditional, following old customs or conventions. It comes from die Tradition + -ell. It is a regular adjective: traditionell – traditioneller – am traditionellsten. Use etwas traditionell feiern or ein traditionelles Fest. Related: die Tradition, der Brauch, das Fest and der Feiertag.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "die Tradition",
+        "note": "tradition"
+      },
+      {
+        "type": "related",
+        "lemma": "der Brauch",
+        "note": "custom"
+      },
+      {
+        "type": "related",
+        "lemma": "das Fest",
+        "note": "festival, celebration"
+      },
+      {
+        "type": "related",
+        "lemma": "der Feiertag",
+        "note": "public holiday"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/traditionell"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/traditionell"
+      }
+    ],
+    "content_key": "a2-batch-1-2026-12-28"
+  },
+  {
+    "entryId": "9c5eb22a-31da-4e3b-a5aa-5eef9b8c97f4",
+    "lemma": "überzeugen",
+    "level": "A2",
+    "where_you_see": "In arguments and opinions: jdn. überzeugen, jdn. von etwas überzeugen, sich von etwas überzeugen, Mit guten Argumenten kann sie ihren Chef überzeugen.",
+    "verb_forms": {
+      "participle": "überzeugt",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "überzeuge",
+        "du": "überzeugst",
+        "er/sie/es": "überzeugt",
+        "wir": "überzeugen",
+        "ihr": "überzeugt",
+        "sie/Sie": "überzeugen"
+      },
+      "simple_past": {
+        "ich": "überzeugte",
+        "du": "überzeugtest",
+        "er/sie/es": "überzeugte",
+        "wir": "überzeugten",
+        "ihr": "überzeugtet",
+        "sie/Sie": "überzeugten"
+      },
+      "present_perfect": {
+        "ich": "habe überzeugt",
+        "du": "hast überzeugt",
+        "er/sie/es": "hat überzeugt",
+        "wir": "haben überzeugt",
+        "ihr": "habt überzeugt",
+        "sie/Sie": "haben überzeugt"
+      },
+      "imperative": {
+        "singular": "überzeug! / überzeuge!",
+        "plural": "überzeugt!",
+        "polite": "überzeugen Sie!"
+      },
+      "government": [
+        {
+          "pattern": "jdn. überzeugen (Akkusativ)",
+          "example": "Mit guten Argumenten kann sie ihren Chef überzeugen."
+        },
+        {
+          "pattern": "jdn. von etw. (Dativ) überzeugen",
+          "example": "Er überzeugt sie von seiner Idee."
+        },
+        {
+          "pattern": "sich von etw. (Dativ) überzeugen",
+          "example": "Überzeugen Sie sich von unserer Qualität."
+        }
+      ]
+    },
+    "breakdown": [
+      {
+        "part": "überzeugen",
+        "meaning": "to convince"
+      }
+    ],
+    "memory_trick": "überzeugen = to convince. The prefix über- is inseparable, so the participle is überzeugt, with no ge-: ich habe ihn überzeugt. The person is accusative: jemanden überzeugen; the thing is von + Dativ: jemanden von einer Idee überzeugen.",
+    "common_pairings": [
+      {
+        "phrase": "jdn. überzeugen",
+        "translation": "to convince someone"
+      },
+      {
+        "phrase": "jdn. von etwas überzeugen",
+        "translation": "to convince someone of something"
+      },
+      {
+        "phrase": "sich von etwas überzeugen",
+        "translation": "to see/check something for oneself"
+      },
+      {
+        "phrase": "Mit guten Argumenten überzeugen",
+        "translation": "to convince with good arguments"
+      }
+    ],
+    "ipa": "yːbɐˈt͡sɔɪ̯ɡn̩",
+    "usage_note": "überzeugen is a regular verb with the inseparable prefix über-; the participle is überzeugt, with no ge-. It takes an accusative person: jemanden überzeugen. The thing you convince someone of uses von + Dativ: jemanden von einer Idee überzeugen. Reflexive sich von + Dativ überzeugen means to check or see something for oneself. Do not confuse überzeugen (to convince by arguments) with überreden (to persuade or talk someone into something). The noun is die Überzeugung; überzeugend means convincing.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "die Überzeugung",
+        "note": "conviction"
+      },
+      {
+        "type": "related",
+        "lemma": "das Argument",
+        "note": "argument, point"
+      },
+      {
+        "type": "confusable",
+        "lemma": "überreden",
+        "note": "to persuade, talk into"
+      },
+      {
+        "type": "related",
+        "lemma": "überzeugend",
+        "note": "convincing"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/überzeugen"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/überzeugen"
+      }
+    ],
+    "content_key": "a2-batch-1-2026-12-28"
+  },
+  {
+    "entryId": "2c5ee3d7-905b-492f-ba69-e04cfe0ea806",
+    "lemma": "Umwelt",
+    "level": "A2",
+    "where_you_see": "In environmental topics and everyday actions: die Umwelt schützen, für die Umwelt, die Umwelt belasten, eine saubere Umwelt, Wir müssen mehr für den Umweltschutz tun.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Umwelten (meist Singular)",
+      "cases": {
+        "nominative": "die Umwelt",
+        "accusative": "die Umwelt",
+        "dative": "der Umwelt",
+        "genitive": "der Umwelt"
+      },
+      "note": "Plural die Umwelten, but usually used in the singular for the natural environment. Feminine die Umwelt. Compound of um- (around) + die Welt (world)."
+    },
+    "breakdown": [
+      {
+        "part": "um-",
+        "meaning": "around, surrounding"
+      },
+      {
+        "part": "Welt",
+        "meaning": "world"
+      }
+    ],
+    "memory_trick": "Umwelt = environment, the world around us. From um- (around) + Welt (world). Feminine die Umwelt; usually singular. Think: die Umwelt schützen (to protect the environment) and der Umweltschutz.",
+    "common_pairings": [
+      {
+        "phrase": "die Umwelt schützen",
+        "translation": "to protect the environment"
+      },
+      {
+        "phrase": "die Umwelt belasten",
+        "translation": "to harm the environment"
+      },
+      {
+        "phrase": "für die Umwelt",
+        "translation": "for the environment"
+      },
+      {
+        "phrase": "eine saubere Umwelt",
+        "translation": "a clean environment"
+      }
+    ],
+    "ipa": "ˈʊmˌvɛlt",
+    "usage_note": "die Umwelt means the environment, especially nature and the conditions around us. It is feminine: die Umwelt, die Umwelt, der Umwelt, der Umwelt, and usually singular; the plural die Umwelten exists but is less common. The compound der Umweltschutz means environmental protection, and umweltfreundlich means environmentally friendly. Use für die Umwelt for for the environment.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "der Umweltschutz",
+        "note": "environmental protection"
+      },
+      {
+        "type": "related",
+        "lemma": "das Klima",
+        "note": "climate"
+      },
+      {
+        "type": "related",
+        "lemma": "die Natur",
+        "note": "nature"
+      },
+      {
+        "type": "related",
+        "lemma": "umweltfreundlich",
+        "note": "environmentally friendly"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Umwelt"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Umwelt"
+      }
+    ],
+    "content_key": "a2-batch-1-2026-12-28"
+  },
+  {
+    "entryId": "399a02f8-cb87-4b82-b283-291ac445093e",
+    "lemma": "Umweltschutz",
+    "level": "A2",
+    "where_you_see": "In environmental discussions and actions: etwas für den Umweltschutz tun, Umweltschutz und Klimaschutz, im Umweltschutz arbeiten, Umweltschutz beginnt im Alltag.",
+    "noun_forms": {
+      "gender": "der",
+      "plural": "meist Singular",
+      "cases": {
+        "nominative": "der Umweltschutz",
+        "accusative": "den Umweltschutz",
+        "dative": "dem Umweltschutz",
+        "genitive": "des Umweltschutzes"
+      },
+      "note": "No plural. Genitive des Umweltschutzes; dative singular also dem Umweltschutze (formal). Compound of die Umwelt + der Schutz (protection). Masculine der Umweltschutz."
+    },
+    "breakdown": [
+      {
+        "part": "Umwelt",
+        "meaning": "environment"
+      },
+      {
+        "part": "Schutz",
+        "meaning": "protection"
+      }
+    ],
+    "memory_trick": "Umweltschutz = environmental protection. From Umwelt (environment) + Schutz (protection). Masculine der Umweltschutz; no plural. Think: Wir müssen mehr für den Umweltschutz tun. (We must do more to protect the environment.)",
+    "common_pairings": [
+      {
+        "phrase": "etwas für den Umweltschutz tun",
+        "translation": "to do something for environmental protection"
+      },
+      {
+        "phrase": "Umweltschutz und Klimaschutz",
+        "translation": "environmental protection and climate protection"
+      },
+      {
+        "phrase": "im Umweltschutz arbeiten",
+        "translation": "to work in environmental protection"
+      },
+      {
+        "phrase": "Umweltschutz beginnt im Alltag",
+        "translation": "environmental protection starts in everyday life"
+      }
+    ],
+    "ipa": "ˈʊmvɛltˌʃʊt͡s",
+    "usage_note": "der Umweltschutz means environmental protection, all actions and rules that protect nature and the environment. It is masculine and has no plural: der Umweltschutz, den Umweltschutz, dem Umweltschutz, des Umweltschutzes. Use für den Umweltschutz (accusative) after tun: etwas für den Umweltschutz tun. Related: die Umwelt, der Klimaschutz, der Naturschutz and recyceln.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "die Umwelt",
+        "note": "environment"
+      },
+      {
+        "type": "word_family",
+        "lemma": "der Schutz",
+        "note": "protection"
+      },
+      {
+        "type": "related",
+        "lemma": "der Klimawandel",
+        "note": "climate change"
+      },
+      {
+        "type": "related",
+        "lemma": "recyceln",
+        "note": "to recycle"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Umweltschutz"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Umweltschutz"
+      }
+    ],
+    "content_key": "a2-batch-1-2026-12-28"
+  },
+  {
+    "entryId": "5fe84e68-a71d-4401-aa95-884674fd844a",
+    "lemma": "vermeiden",
+    "level": "A2",
+    "where_you_see": "When trying to prevent problems, waste or mistakes: Müll vermeiden, Fehler vermeiden, Stress vermeiden, etwas vermeiden.",
+    "verb_forms": {
+      "participle": "vermieden",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "vermeide",
+        "du": "vermeidest",
+        "er/sie/es": "vermeidet",
+        "wir": "vermeiden",
+        "ihr": "vermeidet",
+        "sie/Sie": "vermeiden"
+      },
+      "simple_past": {
+        "ich": "vermied",
+        "du": "vermiedest",
+        "er/sie/es": "vermied",
+        "wir": "vermieden",
+        "ihr": "vermiedet",
+        "sie/Sie": "vermieden"
+      },
+      "present_perfect": {
+        "ich": "habe vermieden",
+        "du": "hast vermieden",
+        "er/sie/es": "hat vermieden",
+        "wir": "haben vermieden",
+        "ihr": "habt vermieden",
+        "sie/Sie": "haben vermieden"
+      },
+      "imperative": {
+        "singular": "vermeide!",
+        "plural": "vermeidet!",
+        "polite": "vermeiden Sie!"
+      },
+      "government": [
+        {
+          "pattern": "etw. vermeiden (Akkusativ)",
+          "example": "Wir sollten Müll vermeiden."
+        },
+        {
+          "pattern": "es vermeiden, etw. zu tun",
+          "example": "Sie vermeidet es, über das Problem zu sprechen."
+        }
+      ]
+    },
+    "breakdown": [
+      {
+        "part": "vermeiden",
+        "meaning": "to avoid"
+      }
+    ],
+    "memory_trick": "vermeiden = to avoid. It is a strong verb: present er vermeidet, past er vermied, perfect er hat vermieden. The prefix ver- is inseparable, so there is no ge- in the perfect. Think: Müll vermeiden (to avoid waste).",
+    "common_pairings": [
+      {
+        "phrase": "Müll vermeiden",
+        "translation": "to avoid rubbish/waste"
+      },
+      {
+        "phrase": "Fehler vermeiden",
+        "translation": "to avoid mistakes"
+      },
+      {
+        "phrase": "Stress vermeiden",
+        "translation": "to avoid stress"
+      },
+      {
+        "phrase": "etwas vermeiden",
+        "translation": "to avoid something"
+      }
+    ],
+    "ipa": "fɛɐ̯ˈmaɪ̯dn̩",
+    "usage_note": "vermeiden is a strong verb with an inseparable prefix ver-: present du vermeidest, er vermeidet; simple past er vermied; perfect er hat vermieden. It takes the accusative: Müll vermeiden, Fehler vermeiden, Risiken vermeiden. Use es vermeiden, ... zu + Infinitiv for to avoid doing something. The adjective vermeidbar means avoidable; verhindern means to prevent, and die Vermeidung means avoidance.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "verhindern",
+        "note": "to prevent"
+      },
+      {
+        "type": "related",
+        "lemma": "vermeidbar",
+        "note": "avoidable"
+      },
+      {
+        "type": "related",
+        "lemma": "die Vermeidung",
+        "note": "avoidance"
+      },
+      {
+        "type": "related",
+        "lemma": "reduzieren",
+        "note": "to reduce"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/vermeiden"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/vermeiden"
+      }
+    ],
+    "content_key": "a2-batch-1-2026-12-28"
+  },
+  {
+    "entryId": "cb5f2beb-e486-42d0-ab13-6aa931f1f5be",
+    "lemma": "Weihnachten",
+    "level": "A2",
+    "where_you_see": "On the calendar and in winter greetings: Was hast du zu Weihnachten bekommen?, zu Weihnachten, an Weihnachten, Frohe Weihnachten!, Weihnachten ist im Dezember.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "die Weihnachten (meist Singular)",
+      "cases": {
+        "nominative": "das Weihnachten",
+        "accusative": "das Weihnachten",
+        "dative": "dem Weihnachten",
+        "genitive": "des Weihnachten"
+      },
+      "note": "Plural die Weihnachten, unchanged; dative plural den Weihnachten. Usually used in the singular, often without an article: zu Weihnachten, an Weihnachten. Neuter das Weihnachten."
+    },
+    "breakdown": [
+      {
+        "part": "Weihnachten",
+        "meaning": "Christmas"
+      }
+    ],
+    "memory_trick": "Weihnachten = Christmas. Neuter das Weihnachten; often used without an article: zu Weihnachten, an Weihnachten. Think of presents: Was hast du zu Weihnachten bekommen? (What did you get for Christmas?)",
+    "common_pairings": [
+      {
+        "phrase": "zu Weihnachten",
+        "translation": "at Christmas"
+      },
+      {
+        "phrase": "an Weihnachten",
+        "translation": "at Christmas"
+      },
+      {
+        "phrase": "Frohe Weihnachten!",
+        "translation": "Merry Christmas!"
+      },
+      {
+        "phrase": "Was hast du zu Weihnachten bekommen?",
+        "translation": "What did you get for Christmas?"
+      }
+    ],
+    "ipa": "ˈvaɪ̯naxtn̩",
+    "usage_note": "Weihnachten is the Christmas festival. It is neuter: das Weihnachten, das Weihnachten, dem Weihnachten, des Weihnachten, and it is usually used without an article: Weihnachten ist im Dezember, zu Weihnachten, an Weihnachten. The plural die Weihnachten is used for several Christmas seasons or celebrations. Christmas Eve is der Heiligabend (24 December); the next major holiday is Silvester and then Neujahr.",
+    "relations": [
+      {
+        "type": "related",
+        "lemma": "das Fest",
+        "note": "festival, celebration"
+      },
+      {
+        "type": "related",
+        "lemma": "der Dezember",
+        "note": "December"
+      },
+      {
+        "type": "related",
+        "lemma": "schenken",
+        "note": "to give a present"
+      },
+      {
+        "type": "related",
+        "lemma": "der Weihnachtsbaum",
+        "note": "Christmas tree"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Weihnachten"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Weihnachten"
+      }
+    ],
+    "content_key": "a2-batch-1-2026-12-28"
+  },
+  {
+    "entryId": "98c492ab-b65c-4b42-b6aa-c2cdadb21862",
+    "lemma": "Wiederholung",
+    "level": "A2",
+    "where_you_see": "In school, study and practice: Wiederholung ist die Mutter der Erinnerung., eine Wiederholung machen, zur Wiederholung, die Wiederholung von Grammatik.",
+    "noun_forms": {
+      "gender": "die",
+      "plural": "die Wiederholungen",
+      "cases": {
+        "nominative": "die Wiederholung",
+        "accusative": "die Wiederholung",
+        "dative": "der Wiederholung",
+        "genitive": "der Wiederholung"
+      },
+      "note": "Plural die Wiederholungen; dative plural den Wiederholungen. Feminine die Wiederholung. Derived from wiederholen (to repeat), literally wieder (again) + holen (to fetch)."
+    },
+    "breakdown": [
+      {
+        "part": "wieder-",
+        "meaning": "again"
+      },
+      {
+        "part": "holen",
+        "meaning": "to fetch, get; wiederholen = to repeat"
+      }
+    ],
+    "memory_trick": "Wiederholung = repetition or revision. From wiederholen (to repeat). Feminine die Wiederholung; plural die Wiederholungen. The proverb says: Wiederholung ist die Mutter der Erinnerung. (Repetition is the mother of memory.)",
+    "common_pairings": [
+      {
+        "phrase": "Wiederholung ist die Mutter der Erinnerung.",
+        "translation": "Repetition is the mother of memory."
+      },
+      {
+        "phrase": "zur Wiederholung",
+        "translation": "for review/revision"
+      },
+      {
+        "phrase": "eine Wiederholung machen",
+        "translation": "to do a review/revision"
+      },
+      {
+        "phrase": "die Wiederholung von Grammatik",
+        "translation": "the revision of grammar"
+      }
+    ],
+    "ipa": "ˌviːdɐˈhoːlʊŋ",
+    "usage_note": "die Wiederholung means repetition, or revision/review of material you have learned. Use zur Wiederholung for as a review or for revision: Zur Wiederholung lese ich die Grammatik noch einmal. The verb is wiederholen (to repeat, to revise). It is feminine: die Wiederholung, die Wiederholung, der Wiederholung, der Wiederholung.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "wiederholen",
+        "note": "to repeat, to revise"
+      },
+      {
+        "type": "related",
+        "lemma": "die Übung",
+        "note": "exercise, practice"
+      },
+      {
+        "type": "related",
+        "lemma": "das Lernen",
+        "note": "learning"
+      },
+      {
+        "type": "related",
+        "lemma": "die Prüfung",
+        "note": "exam"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Wiederholung"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Wiederholung"
+      }
+    ],
+    "content_key": "a2-batch-1-2026-12-28"
+  },
+  {
+    "entryId": "72ff38a3-8321-4679-a4cf-91f2ed8b4fcf",
+    "lemma": "wünschen",
+    "level": "A2",
+    "where_you_see": "When expressing wishes and greetings: sich etwas wünschen, jdm alles Gute wünschen, jdm eine gute Reise wünschen, Alles Gute wünschen.",
+    "verb_forms": {
+      "participle": "gewünscht",
+      "auxiliary": "haben",
+      "present": {
+        "ich": "wünsche",
+        "du": "wünschst",
+        "er/sie/es": "wünscht",
+        "wir": "wünschen",
+        "ihr": "wünscht",
+        "sie/Sie": "wünschen"
+      },
+      "simple_past": {
+        "ich": "wünschte",
+        "du": "wünschtest",
+        "er/sie/es": "wünschte",
+        "wir": "wünschten",
+        "ihr": "wünschtet",
+        "sie/Sie": "wünschten"
+      },
+      "present_perfect": {
+        "ich": "habe gewünscht",
+        "du": "hast gewünscht",
+        "er/sie/es": "hat gewünscht",
+        "wir": "haben gewünscht",
+        "ihr": "habt gewünscht",
+        "sie/Sie": "haben gewünscht"
+      },
+      "imperative": {
+        "singular": "wünsch! / wünsche!",
+        "plural": "wünscht!",
+        "polite": "wünschen Sie!"
+      },
+      "government": [
+        {
+          "pattern": "sich (Dativ) etw. wünschen",
+          "example": "Ich wünsche mir ein Fahrrad."
+        },
+        {
+          "pattern": "jdm etw. wünschen (Dativ + Akkusativ)",
+          "example": "Ich wünsche dir eine gute Reise."
+        },
+        {
+          "pattern": "jdm etw. zu etw. wünschen",
+          "example": "Wir wünschen dir alles Gute zum Geburtstag."
+        }
+      ]
+    },
+    "breakdown": [
+      {
+        "part": "wünschen",
+        "meaning": "to wish"
+      }
+    ],
+    "memory_trick": "wünschen belongs to der Wunsch (wish): to wish. It is regular: ich wünschte, ich habe gewünscht. Remember the reflexive pattern sich etwas wünschen (to wish for something): Ich wünsche mir ein Fahrrad.",
+    "common_pairings": [
+      {
+        "phrase": "sich etwas wünschen",
+        "translation": "to wish for something"
+      },
+      {
+        "phrase": "jdm gute Reise wünschen",
+        "translation": "to wish someone a good trip"
+      },
+      {
+        "phrase": "Ich wünsche mir ein Fahrrad.",
+        "translation": "I wish for a bicycle."
+      },
+      {
+        "phrase": "Alles Gute wünschen",
+        "translation": "to wish all the best"
+      }
+    ],
+    "ipa": "ˈvʏnʃn̩",
+    "usage_note": "wünschen is a regular verb: ich wünsche, du wünschst, er wünscht; ich wünschte, ich habe gewünscht. To say you want something for yourself, use the reflexive dative: Ich wünsche mir eine Reise. To wish someone something, use the person in the dative without sich: Ich wünsche dir viel Glück. The noun is der Wunsch (wish); use wünschen with greetings at Christmas, New Year and birthdays.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "der Wunsch",
+        "note": "wish"
+      },
+      {
+        "type": "related",
+        "lemma": "hoffen",
+        "note": "to hope"
+      },
+      {
+        "type": "related",
+        "lemma": "gratulieren",
+        "note": "to congratulate"
+      },
+      {
+        "type": "related",
+        "lemma": "möchten",
+        "note": "would like"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/wünschen"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/wünschen"
+      }
+    ],
+    "content_key": "a2-batch-1-2026-12-28"
+  },
+  {
+    "entryId": "7f3adef0-58e9-4e86-aeec-3b2c6e850746",
+    "lemma": "Zusammenleben",
+    "level": "A2",
+    "where_you_see": "In social and personal topics: das Zusammenleben in der Gesellschaft, ein friedliches Zusammenleben, das Zusammenleben mit anderen, Regeln für das Zusammenleben.",
+    "noun_forms": {
+      "gender": "das",
+      "plural": "meist Singular",
+      "cases": {
+        "nominative": "das Zusammenleben",
+        "accusative": "das Zusammenleben",
+        "dative": "dem Zusammenleben",
+        "genitive": "des Zusammenlebens"
+      },
+      "note": "No plural. Nominalized form of zusammenleben (to live together): neuter das Zusammenleben. Genitive des Zusammenlebens."
+    },
+    "breakdown": [
+      {
+        "part": "zusammen",
+        "meaning": "together"
+      },
+      {
+        "part": "Leben",
+        "meaning": "life, living"
+      }
+    ],
+    "memory_trick": "Zusammenleben = living together, coexistence. From zusammen (together) + Leben (life/living). Neuter das Zusammenleben; no plural. Think: ein friedliches Zusammenleben (a peaceful coexistence).",
+    "common_pairings": [
+      {
+        "phrase": "das Zusammenleben in der Gesellschaft",
+        "translation": "living together in society"
+      },
+      {
+        "phrase": "ein friedliches Zusammenleben",
+        "translation": "a peaceful coexistence"
+      },
+      {
+        "phrase": "das Zusammenleben mit anderen",
+        "translation": "living together with others"
+      },
+      {
+        "phrase": "Regeln für das Zusammenleben",
+        "translation": "rules for living together"
+      }
+    ],
+    "ipa": "t͡suˈzamənˌleːbn̩",
+    "usage_note": "das Zusammenleben means living together or coexistence, especially in a family, a community or a society. It is a nominalized form of the verb zusammenleben (to live together): neuter, no plural, genitive des Zusammenlebens. Use mit + Dativ for the people: das Zusammenleben mit anderen. Related are das Miteinander and die Gesellschaft.",
+    "relations": [
+      {
+        "type": "word_family",
+        "lemma": "zusammenleben",
+        "note": "to live together"
+      },
+      {
+        "type": "related",
+        "lemma": "miteinander",
+        "note": "with each other, together"
+      },
+      {
+        "type": "related",
+        "lemma": "die Gesellschaft",
+        "note": "society"
+      },
+      {
+        "type": "related",
+        "lemma": "das Miteinander",
+        "note": "coexistence, togetherness"
+      }
+    ],
+    "sources": [
+      {
+        "label": "English Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/Zusammenleben"
+      },
+      {
+        "label": "DWDS",
+        "url": "https://www.dwds.de/wb/Zusammenleben"
+      }
+    ],
+    "content_key": "a2-batch-1-2026-12-28"
+  }
+]
