@@ -30,7 +30,7 @@ recently, the vocabulary-details feature added an optional published word
 guide (IPA, full forms, usage notes, pairings, relations and more) to the
 word detail page and revealed study/flashcard cards, backed by the additive
 `vocabulary_details` table; all 1,723 A1 entries are published and A2 rollout
-has started (50 / 1,236) — see §11.
+has started (100 / 1,236) — see §11.
 
 ---
 
@@ -139,7 +139,7 @@ including dynamically-built classes (`rating-${…}`, `article-${…}`,
 | Books | 2 — *Netzwerk Neu A1*, *Netzwerk Neu A2* |
 | Chapters | 27 |
 | Vocabulary entries | 2,521 — unique on `(book_id, chapter_id, lemma)` with `nulls not distinct` |
-| Published vocabulary details | 1,773 — all 1,723 A1 entries (100%) + 50 / 1,236 A2 entries |
+| Published vocabulary details | 1,823 — all 1,723 A1 entries (100%) + 100 / 1,236 A2 entries |
 | Orphan entries (no book) | 0 — leftover test rows were deleted |
 | Leftover test book *M51 Live E2E* | removed (its rows and chapter were deleted) |
 | Test account `test@example.com` | deleted (it had accumulated per-run progress rows) |
@@ -175,7 +175,7 @@ the unique index is per `(book, chapter, lemma)`.
 - `20261221150000_fix_a2_vocabulary_content.sql` — same fixes for A2.
 - `20261228120000_vocabulary_details.sql` — optional one-to-one
   `vocabulary_details` table, `updated_at` trigger and published-only RLS
-  select policy. All 1,723 A1 rows and 50 A2 rows are published (1,773 total);
+  select policy. All 1,723 A1 rows and 100 A2 rows are published (1,823 total);
   A2 rollout continues.
 
 **Not yet applied:** `20261222120000_query_performance_indexes.sql` —
@@ -229,7 +229,7 @@ against the additive `vocabulary_details` table.
 - [x] ~~Apply all migrations~~ — applied (see §4).
 - [ ] Apply `20261222120000_query_performance_indexes.sql` to the live
   Supabase project (written, not applied).
-- [ ] Vocabulary details: continue A2 enrichment (50 / 1,236 published; 1,186
+- [ ] Vocabulary details: continue A2 enrichment (100 / 1,236 published; 1,136
   open; A1 is complete at 1,723 / 1,723).
 - [ ] Optional: update the live e2e test setup for fresh accounts. A fresh
   user redirects to `/onboarding` before `/dashboard`, so
@@ -257,7 +257,7 @@ against the additive `vocabulary_details` table.
 | 2026-12-17 | Onboarding/settings (P0-1), study new-word counting (P0-2), dashboard/nav/study setup fixes (P1-3/P1-4/P1-5), detail badge/quiz/dashboard polish (P1-6/P1-7/P2-8); Part B content-fix migrations written, applied to the live project and spot-checked in the browser (B-8 left for editorial review) |
 | 2026-12-21 | Learning calculation fixes (audit I-1..I-16): stored weak flag + one rule everywhere, unified quiz/study/daily activity + goal + sessions counter, quiz-only words scheduled in daily sessions, wrong-only quiz words not introduced, quiz context question type, mastery hysteresis, completed-session progress, vocabulary weak badge/filter, study "not due yet" label; migration applied; progress page gets a 12-week streak calendar |
 | 2026-12-22 | Query performance pass (branch `perf/query-performance-improvements`): cached `getClaims()` auth, parallel independent queries and writes, nested reads, single snapshot for dashboard/progress, dev-only timing logs, planned index migration (not applied) |
-| 2026-12-28 → 30 | Vocabulary details feature (`feat/vocabulary-details`): additive `vocabulary_details` migration applied, 40 content batches / 1,723 A1 words published, then A2 batch 1 / 50 A2 words (Miteinander leben) on 2026-12-30; detail-page word guide + study/flashcard guide, service-role importer; rollback file removed after live verification |
+| 2026-12-28 → 30 | Vocabulary details feature (`feat/vocabulary-details`): additive `vocabulary_details` migration applied, 40 content batches / 1,723 A1 words published, then A2 batch 1 / 50 A2 words (Miteinander leben) and batch 2 / 50 A2 words (Und was machst du?) on 2026-12-30; detail-page word guide + study/flashcard guide, service-role importer; rollback file removed after live verification |
 
 ---
 
@@ -454,12 +454,13 @@ changing `vocabulary_entries` or the shared-content model.
   `content_key`, `review_status` (`draft` / `reviewed` / `published`),
   `reviewed_at`, `updated_at` trigger and published-only RLS select policy.
   It is applied to the live project.
-- All **1,723 A1 entries** and the first **50 A2 entries** (Miteinander leben)
-  have published details (1,773 total; 41 content files in
-  `content/vocabulary-details/`). Batch 40 (35 words) was the final A1 batch;
-  A2 batch 1 (50 words) started A2 on 2026-12-30 and 1,186 A2 words remain
-  open. The rollout detail lives in the local `docs/VOCABULARY_DETAILS_PLAN.md`
-  (`docs/` is ignored).
+- All **1,723 A1 entries** and the first **100 A2 entries** (Miteinander leben,
+  plus the first 50 words in Und was machst du?) have published details
+  (1,823 total; 42 content files in `content/vocabulary-details/`). Batch 40
+  (35 words) was the final A1 batch; A2 batch 1 (50 words) started A2 on
+  2026-12-30 and batch 2 (50 words) continued Und was machst du? (50/69, 19
+  open); 1,136 A2 words remain open. The rollout detail lives in the local
+  `docs/VOCABULARY_DETAILS_PLAN.md` (`docs/` is ignored).
 - Data rules verified in the live DB: `review_status = 'published'`, exact
   lemma source URLs, snake_case JSONB keys, noun gender aligned with the
   stored article, no self-relations. `sources` are stored for editorial use
@@ -498,10 +499,10 @@ changing `vocabulary_entries` or the shared-content model.
 
 After cleanup: `npm test` passed (72 tests, including 8 for
 `details-schema.test.ts`), `npm run lint` passed, `npx tsc --noEmit` passed,
-`npm run build` passed. After A2 batch 1: `npm test` passed (72 tests) and the
-importer `--dry-run` validated A2 batch 1 (50 items). Live database
-verification after A2 batch 1: 1,773 / 1,773
-published rows (A1 1,723 / 1,723; A2 50 / 1,236), Miteinander leben 50 / 50,
-0 article mismatches, 0 bad source URLs, 0 self-relations, 0 camelCase JSONB
-keys. UI was checked with Playwright screenshots on detail pages and study
-cards.
+`npm run build` passed. After A2 batch 1 and batch 2: `npm test` passed (72
+tests) and the importer `--dry-run` validated each batch (50 items). Live
+database verification after A2 batch 2: 1,823 / 1,823 published rows (A1
+1,723 / 1,723; A2 100 / 1,236), Miteinander leben 50 / 50 and Und was machst
+du? 50 / 69 (19 open), 0 article mismatches, 0 bad source URLs, 0
+self-relations, 0 camelCase JSONB keys. UI was checked with Playwright
+screenshots on detail pages and study cards.
