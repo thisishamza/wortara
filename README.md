@@ -35,7 +35,8 @@ Built with **Next.js 15 (App Router)** + **Supabase** + **ts-fsrs**.
 | **Quiz** | `/quiz` — pick the same scope, a length (5/10/15/20) and the types (**German → English**, **English → German**, **fill-the-article**), then answer the questions one at a time; choice questions advance on the first pick. Attempts are stored in `quiz_attempts`; the quiz measures recall and never touches FSRS scheduling. |
 | **Scheduling** | Every answer is fed through FSRS (`ts-fsrs`) and persisted to `fsrs_states` + append-only `review_history`. |
 | **Dashboard** | Streak, daily goal, queue counts, today's activity. |
-| **Vocabulary browser** | Search + level/POS filters over the shared word list; every row links to a detail page with mastery dimensions. |
+| **Vocabulary browser** | Search + level/POS filters over the shared word list; every row links to its detail page. |
+| **Word details** | `/vocabulary/[entryId]` shows the word card plus an optional **Word guide** when published enrichment exists: IPA, full verb/noun/adjective forms, example, usage note, breakdown, pairings, memory trick and related words. Reference links stay stored for editorial use and are not rendered. A1 enrichment is complete (1,723 words); A2 is in progress (1,010 of 1,236 words). |
 | **Progress** | Metrics, CEFR level distribution, per-day activity log. |
 | **Auth** | Email/password sign-up, login, password reset. Session is refreshed in middleware; everything except `/login`, `/register` and `/forgot-password` requires a session. |
 
@@ -45,7 +46,7 @@ This is the single most important thing to understand about the schema:
 
 | Global — every signed-in user sees the same rows | Per user |
 | --- | --- |
-| `books`, `chapters`, `vocabulary_entries` | `profiles`, `study_preferences` |
+| `books`, `chapters`, `vocabulary_entries`, `vocabulary_details` | `profiles`, `study_preferences` |
 | | `learning_sessions`, `learning_session_items` |
 | | `user_vocabulary_progress`, `fsrs_states`, `review_history` |
 | | `learning_dimensions`, `daily_study_plans`, `daily_study_activity` |
@@ -53,9 +54,10 @@ This is the single most important thing to understand about the schema:
 
 The content layer **has no `user_id`** and no client write policies. The app
 reads it; the service-role key bypasses RLS. There is deliberately no "add
-word", "edit word", "create book" or "import CSV" UI. To provision content,
-apply the SQL in `supabase/migrations/` with the service role (for example
-`npx supabase db push`).
+word", "edit word", "create book" or "import CSV" UI. To provision schema
+changes, apply the SQL in `supabase/migrations/` with the service role (for
+example `npx supabase db push`); vocabulary enrichment can be loaded with the
+service-role importer described below.
 
 ---
 
@@ -133,7 +135,7 @@ off in production unless `SUPABASE_TIMING=1` is set.
 | `/quiz` | protected | Quiz setup + recent attempt history |
 | `/quiz/run` | protected | Quiz player — one question at a time, scored on submit |
 | `/vocabulary` | protected | Searchable shared word list |
-| `/vocabulary/[entryId]` | protected | Word detail + mastery panel |
+| `/vocabulary/[entryId]` | protected | Word details + optional word guide + mastery panel |
 | `/progress` | protected | Metrics, distribution, activity log |
 
 ---
@@ -159,6 +161,7 @@ Migrations live in `supabase/migrations/`:
 | `20261221140000_fix_a1_vocabulary_content_ch4_12.sql` | Same content fixes for A1 chapters 4-12 |
 | `20261221150000_fix_a2_vocabulary_content.sql` | Same content fixes for A2 vocabulary entries |
 | `20261222120000_query_performance_indexes.sql` | Additive indexes for the filters and orders the app uses, plus drops of 4 indexes that repeat a primary key prefix. **Not applied to the live project yet.** |
+| `20261228120000_vocabulary_details.sql` | Optional one-to-one enrichment table `vocabulary_details` (where you see it, breakdown, memory trick, pairings, full verb/noun/adjective forms, IPA, usage notes, relations, sources). RLS: signed-in users read published rows only; no client writes. Applied to the live project; all 1,723 A1 entries and all 1,236 A2 entries have published details (2,959 total). |
 
 RLS policy shape for the content layer:
 
@@ -168,7 +171,24 @@ create policy "vocabulary_entries_select_all" on public.vocabulary_entries
 -- no insert / update / delete policies on purpose
 ```
 
-Row types are hand-maintained in `src/types/database.ts` — regenerate with
+### Vocabulary details import
+
+`vocabulary_details` is optional one-to-one enrichment kept off
+`vocabulary_entries` so list queries (which select `*`) stay small. Content is
+validated and written with the service-role key by an idempotent importer
+keyed by `vocabulary_entry_id`. Only rows with `review_status = 'published'`
+are visible to learners. The app treats details as optional and hides missing
+or malformed blocks, so the core vocabulary flows never depend on them.
+
+All 1,723 A1 entries and all 1,236 A2 entries now have published details
+(2,959 total). The enrichment rollout is complete. The batch importer lives in `scripts/import-vocabulary-details.ts`
+and its source files in `content/vocabulary-details/`; both are gitignored
+(local-only) and no longer have an npm script. `sources` are stored for
+editorial traceability and are never rendered.
+
+Row types are hand-maintained in `src/types/database.ts`; vocabulary-details
+content and import shapes live in
+`src/lib/vocabulary/details-schema.ts`. Regenerate core types with
 `supabase gen types typescript` after future schema changes.
 
 The Part B content corrections live in the three migrations dated 2026-12-17:
@@ -211,9 +231,10 @@ feedback and a "Next" action.
 
 `/study` lets you pick a scope (level, book, chapter), a word count and a mode
 (`all` or `hard to recall only`). `/study/run` shows one full vocabulary card
-at a time: reveal shows the meaning, optional translation and example
-sentence, then you rate recall with **Easy / Know it / Hard to recall /
-Needs review**. Each rating is written through FSRS before the next card is
+at a time: reveal shows the meaning, optional translation, example sentence
+and optional vocabulary-details guide, then you rate recall with **Easy /
+Know it / Hard to recall / Needs review**. Each rating is written through
+FSRS before the next card is
 shown, and the run ends on a summary with per-rating counts.
 
 ### Quiz
@@ -244,11 +265,17 @@ question set.
 Quiz attempts are stored in `quiz_attempts` (questions + answers on the row)
 and can be reviewed after submission.
 
-### Vocabulary browser
+### Vocabulary browser and word details
 
 `/vocabulary` lists the shared entries with search and filters (level, book,
-chapter, pos). `/vocabulary/[entryId]` shows the entry details plus mastery
-dimensions for that word.
+chapter, pos). `/vocabulary/[entryId]` shows the word card plus mastery
+dimensions. When published enrichment exists it also renders a **Word guide**
+with verb/noun/adjective form tables, example, usage note, where you'll see
+the word, breakdown, common pairings, memory trick, IPA and related words.
+Source links are stored in the database but not shown. The revealed study and
+flashcard views reuse the compact version of the guide. A missing or
+malformed detail row simply hides that block; mastery stays usable either way.
+All 1,723 A1 entries and all 1,236 A2 entries are enriched (2,959 total).
 
 ### Progress
 
@@ -352,6 +379,12 @@ exceed the 1,000-row PostgREST cap. All calls use a stable order.
   (FSRS state → review history → progress → mastery dimensions).
 - `src/components/ui/session-topbar.tsx`, `complete-metrics.tsx` and
   `src/components/learning/word-card.tsx` — shared session UI.
+- `src/lib/vocabulary/details-schema.ts` — vocabulary-details types, strict
+  import validation, snake_case row serialization and lenient read conversion.
+- `src/lib/vocabulary/details-query.ts` — published-only detail reads used by
+  the detail page, study cards and daily flashcards.
+- `src/lib/vocabulary/details-display.ts` — shared case/relation labels and
+  IPA formatting for the guide components.
 
 ```
 src/
@@ -361,14 +394,16 @@ src/
 ├── components/
 │   ├── auth/                  auth-aside.tsx, logout-button.tsx
 │   ├── learning/              session-player.tsx (session UI),
-│   │                          word-card.tsx (shared flip card)
+│   │                          word-card.tsx (shared flip card),
+│   │                          vocabulary-details.tsx (compact guide)
 │   ├── navigation/nav-links.tsx       Nav links
 │   ├── quiz/                  quiz-setup.tsx, quiz-runner.tsx
 │   ├── study/                 study-setup.tsx, study-runner.tsx
 │   ├── theme/theme-toggle.tsx Theme toggle
 │   ├── ui/                    audio-play-button.tsx, filter-select.tsx,
 │   │                          session-topbar.tsx, complete-metrics.tsx
-│   └── vocabulary/           mastery-panel.tsx, vocabulary-list.tsx
+│   └── vocabulary/           mastery-panel.tsx, vocabulary-list.tsx,
+│                              vocabulary-detail-view.tsx
 ├── lib/
 │   ├── auth/                 Sign-up / sign-in / sign-out / reset,
 │   │                        server.ts (requireUserId)
@@ -384,7 +419,8 @@ src/
 │   ├── supabase/             server.ts (cached server client + timing),
 │   │                        paging.ts (fetchAllRows), timing.ts
 │   ├── shuffle.ts            Shared array shuffle
-│   └── vocabulary/           Read-only vocabulary queries
+│   └── vocabulary/           Read-only vocabulary queries, details schema,
+│                             query and display helpers
 └── types/database.ts         Hand-written Supabase row types
 
 supabase/migrations/           Ordered SQL migrations (source of truth)

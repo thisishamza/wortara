@@ -26,7 +26,6 @@ import {
   sentenceAnswerForms,
 } from "./answer-check";
 import {
-  applicableOverallScore,
   evaluateMastered,
   nextWeakFlag,
   updateDimensionsForExercise,
@@ -34,6 +33,8 @@ import {
   type DimensionScores,
 } from "./mastery";
 import { recordDailyActivity } from "./activity";
+import { loadPublishedDetail } from "../vocabulary/details-query";
+import type { VocabularyDetailContent } from "../vocabulary/details-schema";
 import { planSession, type SessionCandidate } from "./session";
 import {
   CEFR_LEVEL_OPTIONS,
@@ -65,6 +66,8 @@ export interface ExercisePayload {
     pos: string | null;
     audioUrl: string | null;
     imageUrl: string | null;
+    /** Optional published enrichment; null when the entry has none. */
+    detail?: VocabularyDetailContent | null;
   };
   /** Question shown to the learner (never contains the answer). */
   prompt: string;
@@ -432,13 +435,16 @@ export async function loadExercise(itemId: string): Promise<{
     return { ok: false, error: "Not authorised." };
   }
 
-  const { data: entry, error: entryError } = await supabase
-    .from("vocabulary_entries")
-    .select(
-      "id, lemma, article, plural, meaning, translation, example_sentence, example_translation, pos, audio_url, image_url",
-    )
-    .eq("id", item.vocabulary_entry_id)
-    .single();
+  const [{ data: entry, error: entryError }, detailResult] = await Promise.all([
+    supabase
+      .from("vocabulary_entries")
+      .select(
+        "id, lemma, article, plural, meaning, translation, example_sentence, example_translation, pos, audio_url, image_url",
+      )
+      .eq("id", item.vocabulary_entry_id)
+      .single(),
+    loadPublishedDetail(supabase, item.vocabulary_entry_id),
+  ]);
 
   if (entryError || !entry) return { ok: false, error: entryError?.message ?? "Entry not found." };
 
@@ -460,6 +466,7 @@ export async function loadExercise(itemId: string): Promise<{
       pos: e.pos,
       audioUrl: e.audio_url,
       imageUrl: e.image_url,
+      detail: detailResult.detail,
     },
   };
 
@@ -1363,7 +1370,6 @@ export async function getEntryMastery(vocabularyEntryId: string): Promise<{
   error?: string;
   data?: {
     scores: DimensionScores;
-    overall: number;
     noun: boolean;
     /** Whether article knowledge is a dimension this word can exercise. */
     hasArticle: boolean;
@@ -1371,9 +1377,6 @@ export async function getEntryMastery(vocabularyEntryId: string): Promise<{
     hasExample: boolean;
     mastered: boolean;
     weak: boolean;
-    sessionsSuccessful: number;
-    consecutiveCorrect: number;
-    nextDue: string | null;
     reviews: number;
   };
 }> {
@@ -1382,7 +1385,7 @@ export async function getEntryMastery(vocabularyEntryId: string): Promise<{
   const supabase = await createClient();
   const userId = auth.userId!;
 
-  const [dimsRes, progressRes, fsrsRes, entryRes, historyRes] = await Promise.all([
+  const [dimsRes, progressRes, entryRes, historyRes] = await Promise.all([
     supabase
       .from("learning_dimensions")
       .select("*")
@@ -1392,12 +1395,6 @@ export async function getEntryMastery(vocabularyEntryId: string): Promise<{
     supabase
       .from("user_vocabulary_progress")
       .select("*")
-      .eq("user_id", userId)
-      .eq("vocabulary_entry_id", vocabularyEntryId)
-      .maybeSingle(),
-    supabase
-      .from("fsrs_states")
-      .select("due_at")
       .eq("user_id", userId)
       .eq("vocabulary_entry_id", vocabularyEntryId)
       .maybeSingle(),
@@ -1450,18 +1447,11 @@ export async function getEntryMastery(vocabularyEntryId: string): Promise<{
     ok: true,
     data: {
       scores,
-      overall:
-        Math.round(
-          applicableOverallScore(scores, noun, hasArticle, hasExample) * 10,
-        ) / 10,
       noun,
       hasArticle,
       hasExample,
       mastered,
       weak,
-      sessionsSuccessful,
-      consecutiveCorrect,
-      nextDue: fsrsRes.data?.due_at ?? null,
       reviews: historyRes.count ?? 0,
     },
   };

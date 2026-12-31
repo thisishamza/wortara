@@ -16,29 +16,20 @@ interface MasteryState {
     articleKnowledge: number;
     contextualUsage: number;
   };
-  overall: number;
   noun: boolean;
   hasArticle: boolean;
   hasExample: boolean;
   mastered: boolean;
   weak: boolean;
-  sessionsSuccessful: number;
-  consecutiveCorrect: number;
-  nextDue: string | null;
   reviews: number;
 }
-
-// Fixed locale keeps SSR and client render identical (no hydration mismatch).
-const dateFormatter = new Intl.DateTimeFormat("en-GB", { dateStyle: "medium" });
 
 function DimensionTile({ label, value }: { label: string; value: number }) {
   const rounded = Math.round(value);
   return (
     <div className="mastery-metric-card">
-      <div className="mastery-metric-top">
-        <span className="mastery-metric-label">{label}</span>
-        <span className="mastery-metric-pct">{rounded}%</span>
-      </div>
+      <span className="mastery-metric-label">{label}</span>
+      <span className="mastery-metric-pct">{rounded}%</span>
       <div
         className="progress-track"
         role="progressbar"
@@ -101,7 +92,7 @@ export function MasteryPanel({ entryId }: { entryId: string }) {
   const notStarted = state.reviews === 0;
 
   return (
-    <section className="surface stack" aria-labelledby="mastery-panel-heading">
+    <section className="surface stack mastery-panel" aria-labelledby="mastery-panel-heading">
       <div className="row">
         <h2 id="mastery-panel-heading">Mastery</h2>
         <span
@@ -125,46 +116,11 @@ export function MasteryPanel({ entryId }: { entryId: string }) {
         </span>
       </div>
 
-      <div
-        className={`mastery-dimensions-grid ${
-          tiles.length === 3 ? "is-standard-grid" : "is-noun-grid"
-        }`}
-      >
+      <div className={`mastery-dimensions-grid cols-${tiles.length}`}>
         {tiles.map((tile) => (
           <DimensionTile key={tile.label} label={tile.label} value={tile.value} />
         ))}
       </div>
-
-      <div className="mastery-stats-bar">
-        <div className="mastery-stat-chip">
-          <span className="meta-key">Overall (supplementary)</span>
-          <strong>{Math.round(state.overall)}%</strong>
-        </div>
-        <div className="mastery-stat-chip">
-          <span className="meta-key">Reviews</span>
-          <strong>{state.reviews}</strong>
-        </div>
-        <div className="mastery-stat-chip">
-          <span className="meta-key">Successful sessions</span>
-          <strong>{state.sessionsSuccessful}</strong>
-        </div>
-        <div className="mastery-stat-chip">
-          <span className="meta-key">Streak</span>
-          <strong>{state.consecutiveCorrect} in a row</strong>
-        </div>
-        {state.nextDue ? (
-          <div className="mastery-stat-chip">
-            <span className="meta-key">Next review</span>
-            <strong>{dateFormatter.format(new Date(state.nextDue))}</strong>
-          </div>
-        ) : null}
-      </div>
-
-      {!state.mastered ? (
-        <p className="muted" style={{ fontSize: 13 }}>
-          Mastery builds through consistent recall across multiple study sessions.
-        </p>
-      ) : null}
     </section>
   );
 }

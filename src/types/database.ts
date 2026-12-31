@@ -71,6 +71,26 @@ export interface VocabularyEntry {
   updated_at: string;
 }
 
+export interface VocabularyDetail {
+  vocabulary_entry_id: string;
+  where_you_see: string | null;
+  breakdown: unknown;
+  memory_trick: string | null;
+  common_pairings: unknown;
+  verb_forms: unknown;
+  noun_forms: unknown;
+  adjective_forms: unknown;
+  ipa: string | null;
+  usage_note: string | null;
+  relations: unknown;
+  sources: unknown;
+  content_key: string | null;
+  review_status: "draft" | "reviewed" | "published";
+  reviewed_at: string | null;
+  created_at: string;
+  updated_at: string;
+}
+
 export interface UserVocabularyProgress {
   id: string;
   user_id: string;
