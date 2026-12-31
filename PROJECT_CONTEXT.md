@@ -1,6 +1,6 @@
 # Wortara — project context
 
-> **Where the project stands, and why.** Last updated 2026-12-30.
+> **Where the project stands, and why.** Last updated 2026-12-31.
 > New to the codebase? Read [`README.md`](README.md) first — this file is the
 > "what changed recently and what's left" record.
 
@@ -29,8 +29,8 @@ measured page times 34-74% lower and no change in behaviour — see §10. Most
 recently, the vocabulary-details feature added an optional published word
 guide (IPA, full forms, usage notes, pairings, relations and more) to the
 word detail page and revealed study/flashcard cards, backed by the additive
-`vocabulary_details` table; all 1,723 A1 entries are published and A2 rollout
-has started (100 / 1,236) — see §11.
+`vocabulary_details` table; all 1,723 A1 entries and all 1,236 A2 entries are
+published (2,959 total) — see §11.
 
 ---
 
@@ -58,7 +58,7 @@ can be shown to every account without per-user query filtering.
 
 Content is therefore provisioned directly in the Supabase project with the
 service role: the migrations plus service-role import scripts when needed
-(such as `scripts/import-vocabulary-details.ts` for vocabulary enrichment).
+(vocabulary details are now fully published; the batch importer is in `scripts/`, gitignored).
 The legacy seed/CSV/JSON import tooling is gone.
 
 ### What this touched in the app
@@ -139,7 +139,7 @@ including dynamically-built classes (`rating-${…}`, `article-${…}`,
 | Books | 2 — *Netzwerk Neu A1*, *Netzwerk Neu A2* |
 | Chapters | 27 |
 | Vocabulary entries | 2,521 — unique on `(book_id, chapter_id, lemma)` with `nulls not distinct` |
-| Published vocabulary details | 1,823 — all 1,723 A1 entries (100%) + 100 / 1,236 A2 entries |
+| Published vocabulary details | 2,959 — all 1,723 A1 entries (100%) + all 1,236 A2 entries (100%) |
 | Orphan entries (no book) | 0 — leftover test rows were deleted |
 | Leftover test book *M51 Live E2E* | removed (its rows and chapter were deleted) |
 | Test account `test@example.com` | deleted (it had accumulated per-run progress rows) |
@@ -175,7 +175,7 @@ the unique index is per `(book, chapter, lemma)`.
 - `20261221150000_fix_a2_vocabulary_content.sql` — same fixes for A2.
 - `20261228120000_vocabulary_details.sql` — optional one-to-one
   `vocabulary_details` table, `updated_at` trigger and published-only RLS
-  select policy. All 1,723 A1 rows and 100 A2 rows are published (1,823 total);
+  select policy. All 1,723 A1 rows and all 1,236 A2 rows are published (2,959 total);
   A2 rollout continues.
 
 **Not yet applied:** `20261222120000_query_performance_indexes.sql` —
@@ -191,8 +191,8 @@ examples). All are applied to the live project. The backup copy is
 
 `src/lib/csv`, `src/lib/json` and `src/lib/import/plan.ts` are **gone**;
 the legacy import tooling that used them no longer exists. Vocabulary details
-use their own service-role importer (`scripts/import-vocabulary-details.ts`)
-against the additive `vocabulary_details` table.
+were published through the service-role importer in `scripts/`
+(gitignored, local-only).
 
 ---
 
@@ -229,8 +229,7 @@ against the additive `vocabulary_details` table.
 - [x] ~~Apply all migrations~~ — applied (see §4).
 - [ ] Apply `20261222120000_query_performance_indexes.sql` to the live
   Supabase project (written, not applied).
-- [ ] Vocabulary details: continue A2 enrichment (100 / 1,236 published; 1,136
-  open; A1 is complete at 1,723 / 1,723).
+- [x] Vocabulary details: A1 and A2 enrichment complete (2,959 / 2,959 published).
 - [ ] Optional: update the live e2e test setup for fresh accounts. A fresh
   user redirects to `/onboarding` before `/dashboard`, so
   `tests/e2e/practice-live.spec.ts` fails at login on any code version.
@@ -257,7 +256,7 @@ against the additive `vocabulary_details` table.
 | 2026-12-17 | Onboarding/settings (P0-1), study new-word counting (P0-2), dashboard/nav/study setup fixes (P1-3/P1-4/P1-5), detail badge/quiz/dashboard polish (P1-6/P1-7/P2-8); Part B content-fix migrations written, applied to the live project and spot-checked in the browser (B-8 left for editorial review) |
 | 2026-12-21 | Learning calculation fixes (audit I-1..I-16): stored weak flag + one rule everywhere, unified quiz/study/daily activity + goal + sessions counter, quiz-only words scheduled in daily sessions, wrong-only quiz words not introduced, quiz context question type, mastery hysteresis, completed-session progress, vocabulary weak badge/filter, study "not due yet" label; migration applied; progress page gets a 12-week streak calendar |
 | 2026-12-22 | Query performance pass (branch `perf/query-performance-improvements`): cached `getClaims()` auth, parallel independent queries and writes, nested reads, single snapshot for dashboard/progress, dev-only timing logs, planned index migration (not applied) |
-| 2026-12-28 → 30 | Vocabulary details feature (`feat/vocabulary-details`): additive `vocabulary_details` migration applied, 40 content batches / 1,723 A1 words published, then A2 batch 1 / 50 A2 words (Miteinander leben) and batch 2 / 50 A2 words (Und was machst du?) on 2026-12-30; detail-page word guide + study/flashcard guide, service-role importer; rollback file removed after live verification |
+| 2026-12-28 → 30 | Vocabulary details feature (`feat/vocabulary-details`): additive `vocabulary_details` migration applied, 40 content batches / 1,723 A1 words published, then A2 batch 1 / 50 A2 words (Miteinander leben), batch 2 / 50 A2 words (Und was machst du?), batch 3 / 50 A2 words (finishes Und was machst du?, starts Nach der Schulzeit), batch 4 / 50 A2 words (Nach der Schulzeit), batch 5 / 50 A2 words (finishes Nach der Schulzeit, starts Immer online?) on 2026-12-30, batch 6 / 50 A2 words (Immer online?) on 2026-12-31 and batch 7 / 70 A2 words (finishes Immer online?, starts Auf die Plätze, fertig, los!; 70-word batch size from batch 7) batch 8 / 70 A2 words (Auf die Plätze, fertig, los!) on 2026-12-31 and batch 9 / 70 A2 words (finishes Auf die Plätze, fertig, los!, starts Alles neu!) on 2026-12-31 and batch 10 / 100 A2 words (finishes Alles neu!, completes Gute Reise! and Ganz schön mobil, starts Rund ums Wohnen; 100-word batch size from batch 10; 2,333 total) on 2026-12-31 and batch 11 / 100 A2 words (completes Rund ums Wohnen, Gelernt ist gelernt! and Unter Kollegen, starts Virtuelle Welten) and batch 12 / 100 A2 words (completes Virtuelle Welten, Alles Arbeit? and Kultur und Kunst, starts Goethe A2 Wortliste – Ergänzung) and batch 13 / 100 A2 words (Goethe A2 Wortliste – Ergänzung; 2,633 total) and batch 14 / 100 A2 words (Goethe A2 Wortliste – Ergänzung; 2,733 total) on 2026-12-31 and batch 15 / 100 A2 words, batch 16 / 100 A2 words and batch 17 / 26 A2 words (completes Häufiger Alltagswortschatz A2; 2,959 total) on 2026-12-31; detail-page word guide + study/flashcard guide, service-role importer; rollback file removed after live verification |
 
 ---
 
@@ -441,7 +440,7 @@ behaviour, not caused by this pass.
 
 ---
 
-## 11. Vocabulary details (2026-12-28 → 2026-12-30)
+## 11. Vocabulary details (2026-12-28 → 2026-12-31)
 
 Branch `feat/vocabulary-details`. Adds an optional vocabulary guide without
 changing `vocabulary_entries` or the shared-content model.
@@ -454,13 +453,35 @@ changing `vocabulary_entries` or the shared-content model.
   `content_key`, `review_status` (`draft` / `reviewed` / `published`),
   `reviewed_at`, `updated_at` trigger and published-only RLS select policy.
   It is applied to the live project.
-- All **1,723 A1 entries** and the first **100 A2 entries** (Miteinander leben,
-  plus the first 50 words in Und was machst du?) have published details
-  (1,823 total; 42 content files in `content/vocabulary-details/`). Batch 40
-  (35 words) was the final A1 batch; A2 batch 1 (50 words) started A2 on
-  2026-12-30 and batch 2 (50 words) continued Und was machst du? (50/69, 19
-  open); 1,136 A2 words remain open. The rollout detail lives in the local
-  `docs/VOCABULARY_DETAILS_PLAN.md` (`docs/` is ignored).
+- All **1,723 A1 entries** and **all 1,236 A2 entries** have published details
+  (2,959 total). The A2 rollout is complete (batches 1–17).
+  Netzwerk Neu A2 chapters through Kultur und Kunst are complete; Goethe A2
+  Wortliste – Ergänzung is 213/244 (31 open) and Häufiger Alltagswortschatz
+  A2 is 0/195 (195 open).
+  Batch 40 (35 words) was the final A1 batch; A2 batch 1 (50 words) started A2
+  on 2026-12-30, batch 2 (50 words) continued Und was machst du?, batch 3 (50
+  words) finished Und was machst du? (69/69) and started Nach der Schulzeit,
+  batch 4 (50 words) moved Nach der Schulzeit to 81/128, batch 5 (50 words)
+  finished Nach der Schulzeit (128/128) and started Immer online? (3/115, 112
+  open), batch 6 (50 words, 2026-12-31) moved Immer online? to 53/115 (62
+  open), batch 7 (70 words, 2026-12-31; batch size increased from 50 to 70)
+  finished Immer online? (115/115) and started Auf die Plätze, fertig, los!
+  (8/81, 73 open), batch 8 (70 words, 2026-12-31) moved Auf die Plätze,
+  fertig, los! to 78/81 (3 open), batch 9 (70 words, 2026-12-31) finished Auf
+  die Plätze, fertig, los! (81/81) and started Alles neu! (67/74, 7 open),
+  batch 10 (100 words, 2026-12-31; batch size increased from 70 to 100 from
+  batch 10) finished Alles neu! (74/74), completed Gute Reise! (77/77) and
+  Ganz schön mobil (3/3), and started Rund ums Wohnen (13/44, 31 open),
+  batch 11 (100 words) completed Rund ums Wohnen (44/44), Gelernt ist gelernt!
+  (5/5) and Unter Kollegen (41/41) and moved Virtuelle Welten to 23/33,
+  batch 12 (100 words) completed Virtuelle Welten (33/33), Alles Arbeit?
+  (35/35) and Kultur und Kunst (42/42) and started Goethe A2 Wortliste –
+  Ergänzung (13/244), and batch 13 (100 words) moved Goethe A2 Wortliste –
+  Ergänzung to 113/244, and batch 14 (100 words) moved Goethe A2 Wortliste –
+  Ergänzung to 213/244; 226 A2 words remain open. 3 planned batches remain
+  (15–17; the last has 26 words), with every word, entryId, POS, article and
+  chapter listed in the rollout plan. The rollout detail lives in
+  the local `docs/VOCABULARY_DETAILS_PLAN.md` (`docs/` is ignored).
 - Data rules verified in the live DB: `review_status = 'published'`, exact
   lemma source URLs, snake_case JSONB keys, noun gender aligned with the
   stored article, no self-relations. `sources` are stored for editorial use
@@ -486,9 +507,10 @@ changing `vocabulary_entries` or the shared-content model.
   payload (flashcards); `src/lib/study/actions.ts` batch-loads details for the
   selected study words; `src/lib/vocabulary/actions.ts` loads the detail with
   `getVocabularyEntry`.
-- `scripts/import-vocabulary-details.ts` — service-role validated importer
-  (`--dry-run`, `--status`), exposed as `npm run import:vocabulary-details`.
   Writes are idempotent upserts chunked by 50 rows.
+- `scripts/import-vocabulary-details.ts` — service-role validated importer
+  (`--dry-run`, `--status`); the script and `content/vocabulary-details/`
+  are gitignored (local-only), with no npm script.
 - `src/components/vocabulary/mastery-panel.tsx` simplified to the dimension
   tiles used on the detail page; `getEntryMastery` no longer reads FSRS due
   dates or returns unused summary chips.
@@ -499,10 +521,17 @@ changing `vocabulary_entries` or the shared-content model.
 
 After cleanup: `npm test` passed (72 tests, including 8 for
 `details-schema.test.ts`), `npm run lint` passed, `npx tsc --noEmit` passed,
-`npm run build` passed. After A2 batch 1 and batch 2: `npm test` passed (72
-tests) and the importer `--dry-run` validated each batch (50 items). Live
-database verification after A2 batch 2: 1,823 / 1,823 published rows (A1
-1,723 / 1,723; A2 100 / 1,236), Miteinander leben 50 / 50 and Und was machst
-du? 50 / 69 (19 open), 0 article mismatches, 0 bad source URLs, 0
-self-relations, 0 camelCase JSONB keys. UI was checked with Playwright
-screenshots on detail pages and study cards.
+`npm run build` passed. After A2 batches 1–14: the importer `--dry-run`
+validated each batch (batches 1–6: 50 items; batches 7–9: 70 items; batches
+10–14: 100 items) and live database verification after batch 14 (with batch
+11) shows 2,959 / 2,959 published rows (A1 1,723 / 1,723; A2 1,236 / 1,236),
+Miteinander leben 50 / 50, Und was machst du? 69 / 69, Nach der Schulzeit
+128 / 128, Immer online? 115 / 115, Auf die Plätze, fertig, los! 81 / 81,
+Alles neu! 74 / 74, Gute Reise! 77 / 77, Ganz schön mobil 3 / 3, Rund ums
+Wohnen 44 / 44, Gelernt ist gelernt! 5 / 5, Unter Kollegen 41 / 41, Virtuelle
+Welten 33 / 33, Alles Arbeit? 35 / 35, Kultur und Kunst 42 / 42, Goethe A2
+Wortliste – Ergänzung 213 / 244 (31 open) and Häufiger Alltagswortschatz A2
+0 / 195 (195 open), with 0 article mismatches, 0 bad source URLs,
+0 self-relations and 0 camelCase JSONB keys. UI was checked with Playwright
+screenshots on detail pages and study cards after the feature work; batch
+3–14 content was not re-checked in the UI.

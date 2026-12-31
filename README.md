@@ -36,7 +36,7 @@ Built with **Next.js 15 (App Router)** + **Supabase** + **ts-fsrs**.
 | **Scheduling** | Every answer is fed through FSRS (`ts-fsrs`) and persisted to `fsrs_states` + append-only `review_history`. |
 | **Dashboard** | Streak, daily goal, queue counts, today's activity. |
 | **Vocabulary browser** | Search + level/POS filters over the shared word list; every row links to its detail page. |
-| **Word details** | `/vocabulary/[entryId]` shows the word card plus an optional **Word guide** when published enrichment exists: IPA, full verb/noun/adjective forms, example, usage note, breakdown, pairings, memory trick and related words. Reference links stay stored for editorial use and are not rendered. A1 enrichment is complete (1,723 words); A2 is in progress (100 of 1,236 words). |
+| **Word details** | `/vocabulary/[entryId]` shows the word card plus an optional **Word guide** when published enrichment exists: IPA, full verb/noun/adjective forms, example, usage note, breakdown, pairings, memory trick and related words. Reference links stay stored for editorial use and are not rendered. A1 enrichment is complete (1,723 words); A2 is in progress (1,010 of 1,236 words). |
 | **Progress** | Metrics, CEFR level distribution, per-day activity log. |
 | **Auth** | Email/password sign-up, login, password reset. Session is refreshed in middleware; everything except `/login`, `/register` and `/forgot-password` requires a session. |
 
@@ -161,7 +161,7 @@ Migrations live in `supabase/migrations/`:
 | `20261221140000_fix_a1_vocabulary_content_ch4_12.sql` | Same content fixes for A1 chapters 4-12 |
 | `20261221150000_fix_a2_vocabulary_content.sql` | Same content fixes for A2 vocabulary entries |
 | `20261222120000_query_performance_indexes.sql` | Additive indexes for the filters and orders the app uses, plus drops of 4 indexes that repeat a primary key prefix. **Not applied to the live project yet.** |
-| `20261228120000_vocabulary_details.sql` | Optional one-to-one enrichment table `vocabulary_details` (where you see it, breakdown, memory trick, pairings, full verb/noun/adjective forms, IPA, usage notes, relations, sources). RLS: signed-in users read published rows only; no client writes. Applied to the live project; all 1,723 A1 entries and 100 A2 entries have published details (1,823 total). |
+| `20261228120000_vocabulary_details.sql` | Optional one-to-one enrichment table `vocabulary_details` (where you see it, breakdown, memory trick, pairings, full verb/noun/adjective forms, IPA, usage notes, relations, sources). RLS: signed-in users read published rows only; no client writes. Applied to the live project; all 1,723 A1 entries and all 1,236 A2 entries have published details (2,959 total). |
 
 RLS policy shape for the content layer:
 
@@ -180,26 +180,11 @@ keyed by `vocabulary_entry_id`. Only rows with `review_status = 'published'`
 are visible to learners. The app treats details as optional and hides missing
 or malformed blocks, so the core vocabulary flows never depend on them.
 
-```bash
-# Validate one batch without writing
-npm run import:vocabulary-details -- content/vocabulary-details/batch-a2-2-2026-12-28.json --status published --dry-run
-
-# Write / refresh rows
-npm run import:vocabulary-details -- content/vocabulary-details/batch-a2-2-2026-12-28.json --status published
-```
-
-Import file keys match the table columns (`where_you_see`, `breakdown`,
-`memory_trick`, `common_pairings`, `verb_forms`, `noun_forms`,
-`adjective_forms`, `ipa`, `usage_note`, `relations`, `sources`, `content_key`).
-Each item needs `entryId` or `lemma` (+ optional `level`); a file is a JSON
-array or `{ "items": [...] }`. Unknown keys and incomplete structures fail
-validation before any write. The 42 files in `content/vocabulary-details/`
-cover all 1,723 A1 entries and the first 100 A2 entries (Miteinander leben and
-the first 50 in Und was machst du?); A2 rollout continues in 50-word batches
-(1,136 open). `sources` are stored for
-editorial traceability and are never rendered. See
-`content/vocabulary-details/pilot-a1-2026-12-28.json` for examples of every
-field.
+All 1,723 A1 entries and all 1,236 A2 entries now have published details
+(2,959 total). The enrichment rollout is complete. The batch importer lives in `scripts/import-vocabulary-details.ts`
+and its source files in `content/vocabulary-details/`; both are gitignored
+(local-only) and no longer have an npm script. `sources` are stored for
+editorial traceability and are never rendered.
 
 Row types are hand-maintained in `src/types/database.ts`; vocabulary-details
 content and import shapes live in
@@ -290,8 +275,7 @@ the word, breakdown, common pairings, memory trick, IPA and related words.
 Source links are stored in the database but not shown. The revealed study and
 flashcard views reuse the compact version of the guide. A missing or
 malformed detail row simply hides that block; mastery stays usable either way.
-All 1,723 A1 entries and 100 A2 entries are enriched; A2 rollout is in
-progress (1,136 open).
+All 1,723 A1 entries and all 1,236 A2 entries are enriched (2,959 total).
 
 ### Progress
 
@@ -440,8 +424,6 @@ src/
 └── types/database.ts         Hand-written Supabase row types
 
 supabase/migrations/           Ordered SQL migrations (source of truth)
-content/vocabulary-details/    Published enrichment batches (40 A1 + 2 A2 JSON files)
-scripts/import-vocabulary-details.ts  Service-role validated upsert importer
 tests/e2e/                     Browser tests (smoke, practice-live, complete-flows)
 ```
 
