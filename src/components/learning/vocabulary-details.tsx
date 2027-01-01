@@ -12,7 +12,11 @@ import {
   isDetailEmpty,
   type VocabularyDetailContent,
 } from "../../lib/vocabulary/details-schema";
-import { NOUN_CASE_LABELS, RELATION_LABELS } from "../../lib/vocabulary/details-display";
+import {
+  NOUN_CASE_LABELS,
+  RELATION_LABELS,
+  toRespelling,
+} from "../../lib/vocabulary/details-display";
 
 interface VocabularyDetailsPanelProps {
   detail?: VocabularyDetailContent | null;
@@ -37,6 +41,8 @@ export function VocabularyDetailsPanel({
     usageNote,
     relations,
   } = detail;
+
+  const pronunciation = ipa ? toRespelling(ipa) : null;
 
   const hasForms = Boolean(verbForms || nounForms || adjectiveForms);
   const hasNotes = Boolean(
@@ -251,12 +257,10 @@ export function VocabularyDetailsPanel({
             </section>
           ) : null}
 
-          {ipa ? (
+          {pronunciation ? (
             <section className="vdetail-block">
               <h3 className="vdetail-title">Pronunciation</h3>
-              <p className="vdetail-ipa" lang="de">
-                {ipa}
-              </p>
+              <p className="vdetail-ipa">{pronunciation}</p>
             </section>
           ) : null}
 
