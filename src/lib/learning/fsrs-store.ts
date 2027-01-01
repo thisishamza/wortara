@@ -6,7 +6,7 @@
 // ============================================================================
 
 import { State, type Card } from "ts-fsrs";
-import type { FSRSRatingName } from "./types.ts";
+import type { FSRSRatingName } from "./types";
 
 /** DB row shape for public.fsrs_states (M5 columns included). */
 export interface FSRSStateRow {

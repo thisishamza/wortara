@@ -1,4 +1,5 @@
 import { FSRS, Rating, State, createEmptyCard, type Card, type Grade, type ReviewLog } from "ts-fsrs";
+import type { FSRSRatingName } from "../learning/types";
 
 /**
  * Wortara — FSRS service (scheduling behind a dedicated service interface).
@@ -11,8 +12,6 @@ import { FSRS, Rating, State, createEmptyCard, type Card, type Grade, type Revie
  * learning_steps, due, last_review) lives on the `Card` object and is
  * persisted as-is by the caller.
  */
-
-export type FSRSRatingName = "Again" | "Hard" | "Good" | "Easy";
 
 /** Maps Wortara rating names to the ts-fsrs Grade (1..4) values. */
 export const FSRS_RATING: Record<FSRSRatingName, Grade> = {

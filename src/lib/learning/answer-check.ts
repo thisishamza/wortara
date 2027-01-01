@@ -55,25 +55,34 @@ export function checkChoice(userInput: string, expected: string): boolean {
   return normalizeInput(userInput) === normalizeInput(expected);
 }
 
+function escapeRegex(value: string): string {
+  return value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+}
+
 /**
- * Mask the target word inside an example sentence for fill-in exercises.
- * Matches the exact lemma first, then a stem form (lemma minus a common
- * verb/noun ending) with a flexible suffix, so "entscheiden" masks the
- * inflected "entscheide". Returns null when no form occurs (caller falls
- * back to another exercise format).
+ * Regex patterns for finding a lemma in a sentence: the exact lemma first,
+ * then a stem form (lemma minus a common verb/noun ending) with a flexible
+ * suffix, so "entscheiden" matches the inflected "entscheide".
  */
-export function maskWordInSentence(sentence: string, lemma: string): string | null {
+function wordPatterns(lemma: string): string[] | null {
   const cleanLemma = normalizeInput(lemma);
   if (cleanLemma.length === 0) return null;
-
-  const escape = (value: string) => value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
   const stem = cleanLemma.replace(/(en|n|e)$/, "");
-
-  const patterns = [escape(cleanLemma)];
+  const patterns = [escapeRegex(cleanLemma)];
   if (stem.length >= 3 && stem !== cleanLemma) {
-    patterns.push(escape(stem));
+    patterns.push(escapeRegex(stem));
   }
+  return patterns;
+}
 
+/**
+ * Mask the target word inside an example sentence for fill-in exercises.
+ * Returns null when no form occurs (caller falls back to another exercise
+ * format).
+ */
+export function maskWordInSentence(sentence: string, lemma: string): string | null {
+  const patterns = wordPatterns(lemma);
+  if (!patterns) return null;
   for (const pattern of patterns) {
     const regex = new RegExp(`\\b${pattern}[a-zäöüß]*\\b`, "i");
     if (regex.test(sentence)) {
@@ -89,17 +98,8 @@ export function maskWordInSentence(sentence: string, lemma: string): string | nu
  * lemma does not occur.
  */
 export function extractWordInSentence(sentence: string, lemma: string): string | null {
-  const cleanLemma = normalizeInput(lemma);
-  if (cleanLemma.length === 0) return null;
-
-  const escape = (value: string) => value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-  const stem = cleanLemma.replace(/(en|n|e)$/, "");
-
-  const patterns = [escape(cleanLemma)];
-  if (stem.length >= 3 && stem !== cleanLemma) {
-    patterns.push(escape(stem));
-  }
-
+  const patterns = wordPatterns(lemma);
+  if (!patterns) return null;
   for (const pattern of patterns) {
     const regex = new RegExp(`\\b(${pattern}[a-zäöüß]*)\\b`, "i");
     const match = sentence.match(regex);

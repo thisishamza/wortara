@@ -362,7 +362,7 @@ export async function startQuiz(config: QuizConfig): Promise<{
   const types = normalizeTypes(config.types);
 
   const entriesRes = await fetchAllRows<QuizEntryRow>((from, to) => {
-          let query = supabase
+    let query = supabase
         .from("vocabulary_entries")
         .select(
           "id, lemma, article, plural, meaning, translation, pos, example_sentence, example_translation",

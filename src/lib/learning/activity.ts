@@ -48,7 +48,7 @@ async function loadTodaySessionItemKinds(
 }
 
 /**
- * Load today's goal targets.
+ * Goal targets for a day.
  *
  * Rule (one rule for the dashboard, the goal check and the progress page):
  *   - If a daily session was started today, its planned new and review counts
@@ -57,19 +57,14 @@ async function loadTodaySessionItemKinds(
  *   - With no daily session today (study-only day), the target is the saved
  *     daily new-word preference and 0 planned reviews.
  */
-export async function loadDailyGoalTargets(
-  supabase: SupabaseClient,
-  userId: string,
-  today: string,
-  dailyNewTarget: number,
-): Promise<DailyGoalTargets> {
-  const items = await loadTodaySessionItemKinds(supabase, userId, today);
-  if (!items) {
-    return { plannedNew: dailyNewTarget, plannedReviews: 0 };
-  }
+function goalTargetsFromSessionItems(
+  sessionItems: Array<{ item_kind: string }> | null,
+  fallbackNewTarget: number,
+): DailyGoalTargets {
+  if (!sessionItems) return { plannedNew: fallbackNewTarget, plannedReviews: 0 };
   return {
-    plannedNew: items.filter((i) => i.item_kind === "new").length,
-    plannedReviews: items.filter((i) => i.item_kind !== "new").length,
+    plannedNew: sessionItems.filter((i) => i.item_kind === "new").length,
+    plannedReviews: sessionItems.filter((i) => i.item_kind !== "new").length,
   };
 }
 
@@ -125,12 +120,10 @@ export async function refreshDailyGoal(
 
   if (!activity || activity.goal_completed) return null;
 
-  const targets: DailyGoalTargets = sessionItems
-    ? {
-        plannedNew: sessionItems.filter((i) => i.item_kind === "new").length,
-        plannedReviews: sessionItems.filter((i) => i.item_kind !== "new").length,
-      }
-    : { plannedNew: prefs?.daily_new_words_target ?? 10, plannedReviews: 0 };
+  const targets = goalTargetsFromSessionItems(
+    sessionItems,
+    prefs?.daily_new_words_target ?? 10,
+  );
 
   const goalDone = isDailyGoalCompleted({
     correct: activity.correct_count,
