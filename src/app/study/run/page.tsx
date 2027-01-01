@@ -26,23 +26,30 @@ export default async function StudyRunPage({ searchParams }: { searchParams: Sea
   const level = first(params, "level") || undefined;
   const bookId = first(params, "bookId") || undefined;
   const chapterId = first(params, "chapterId") || undefined;
-  const limit = Math.max(1, Math.min(100, Number(first(params, "limit")) || 10));
-  const mode: StudyMode = first(params, "mode") === "hard" ? "hard" : "all";
+  const entryId = first(params, "entryId") || undefined;
+  const limit = entryId
+    ? 1
+    : Math.max(1, Math.min(100, Number(first(params, "limit")) || 10));
+  const mode: StudyMode =
+    !entryId && first(params, "mode") === "hard" ? "hard" : "all";
 
   const [wordsResult, catalogResult] = await Promise.all([
-    getStudyWords({ level, bookId, chapterId, limit, mode }),
+    getStudyWords({ entryId, level, bookId, chapterId, limit, mode }),
     getPracticeCatalog(),
   ]);
 
   // Restart links rebuild the same scope with a fresh card order.
   const scopeQuery = new URLSearchParams();
+  if (entryId) scopeQuery.set("entryId", entryId);
   if (level) scopeQuery.set("level", level);
   if (bookId) scopeQuery.set("bookId", bookId);
   if (chapterId) scopeQuery.set("chapterId", chapterId);
   scopeQuery.set("limit", String(limit));
   scopeQuery.set("mode", mode);
 
-  const scopeLabel = buildScopeLabel(catalogResult.catalog ?? null, { level, bookId, chapterId });
+  const scopeLabel = entryId
+    ? "Single word practice"
+    : buildScopeLabel(catalogResult.catalog ?? null, { level, bookId, chapterId });
 
   if (!wordsResult.ok || !wordsResult.result) {
     return (

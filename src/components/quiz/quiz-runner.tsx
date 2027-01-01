@@ -36,6 +36,7 @@ export function QuizRunner({ attemptId }: QuizRunnerProps) {
   const [error, setError] = useState<string | null>(null);
   const [result, setResult] = useState<QuizResult | null>(null);
   const [reviewFilter, setReviewFilter] = useState<ReviewFilter>("all");
+  const [hoverReady, setHoverReady] = useState(false);
   const advanceTimer = useRef<number | null>(null);
 
   useEffect(() => {
@@ -81,12 +82,20 @@ export function QuizRunner({ attemptId }: QuizRunnerProps) {
   const goTo = useCallback(
     (next: number) => {
       clearAdvanceTimer();
+      setHoverReady(false);
       setIndex(Math.max(0, Math.min(total - 1, next)));
     },
     [clearAdvanceTimer, total],
   );
 
   useEffect(() => clearAdvanceTimer, [clearAdvanceTimer]);
+
+  // A new question must not show a hovered option just because the pointer is
+  // still resting where the previous answer was clicked.
+  const questionId = question?.id;
+  useEffect(() => {
+    setHoverReady(false);
+  }, [questionId]);
 
   const submit = useCallback(async () => {
     if (pending) return;
@@ -353,6 +362,7 @@ export function QuizRunner({ attemptId }: QuizRunnerProps) {
       clearAdvanceTimer();
       advanceTimer.current = window.setTimeout(() => {
         advanceTimer.current = null;
+        setHoverReady(false);
         setIndex((prev) => Math.min(prev + 1, total - 1));
       }, 260);
     }
@@ -391,13 +401,18 @@ export function QuizRunner({ attemptId }: QuizRunnerProps) {
         ) : null}
 
         {question.options ? (
-          <div key={question.id} className="option-list quiz-options">
+          <div
+            key={question.id}
+            className={`option-list quiz-options${hoverReady ? "" : " no-hover"}`}
+            onMouseMove={() => {
+              if (!hoverReady) setHoverReady(true);
+            }}
+          >
             {question.options.map((option) => (
               <button
                 key={`${question.id}:${option}`}
                 type="button"
-                className={`btn btn-secondary option ${given === option ? "is-selected" : ""}`}
-                aria-pressed={given === option}
+                className="btn btn-secondary option"
                 onClick={() => choose(option)}
               >
                 {option}

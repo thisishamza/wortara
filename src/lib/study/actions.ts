@@ -48,6 +48,8 @@ export interface StudyScope {
 export type StudyMode = "all" | "hard";
 
 export interface GetStudyWordsInput extends StudyScope {
+  /** Restrict the run to one specific vocabulary entry ("Study this word"). */
+  entryId?: string;
   /** How many cards the learner wants to study (5–100). */
   limit: number;
   /** "hard" restricts the run to words flagged as hard to recall. */
@@ -143,6 +145,7 @@ export async function getStudyWords(
         .select("*, books(title), chapters(title)")
         .order("id", { ascending: true })
         .range(from, to);
+      if (input.entryId) query = query.eq("id", input.entryId);
       if (input.level) query = query.eq("level", input.level);
       if (input.bookId) query = query.eq("book_id", input.bookId);
       if (input.chapterId) query = query.eq("chapter_id", input.chapterId);
@@ -207,6 +210,19 @@ export async function getStudyWords(
   });
 
   const hardCount = words.filter((w) => w.isHard).length;
+
+  if (input.entryId) {
+    const word = words[0];
+    if (!word) return { ok: false, error: "Vocabulary entry not found." };
+    return {
+      ok: true,
+      result: {
+        words: await attachStudyDetails(supabase, [word]),
+        matched: 1,
+        hardCount,
+      },
+    };
+  }
 
   if (input.mode === "hard") {
     const hard = shuffle(words.filter((w) => w.isHard)).slice(0, limit);

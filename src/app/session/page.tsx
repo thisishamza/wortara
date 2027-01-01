@@ -18,8 +18,16 @@ export default async function SessionEntryPage() {
 
   return (
     <div className="container">
+      <div className="page-head" style={{ marginBottom: 4 }}>
+        <div>
+          <span className="eyebrow">Today&apos;s session</span>
+          <h1 style={{ marginTop: 8 }}>Nothing to study</h1>
+        </div>
+        <span className="badge badge-teal" style={{ marginTop: 8 }}>
+          No words available
+        </span>
+      </div>
       <div className="card stack">
-        <h1>Nothing to study</h1>
         <div className="alert-info" role="status">{result.error ?? "No session could be started."}</div>
         <a className="btn btn-secondary" href="/dashboard">
           Back to dashboard

@@ -36,13 +36,11 @@ export default async function StudyPage() {
   }
 
   return (
-    <div className="container practice-page">
-      <StudySetup
-        catalog={result.catalog}
-        defaultLevel={
-          preferencesResult.ok ? preferencesResult.preferences?.currentCefrLevel : undefined
-        }
-      />
-    </div>
+    <StudySetup
+      catalog={result.catalog}
+      defaultLevel={
+        preferencesResult.ok ? preferencesResult.preferences?.currentCefrLevel : undefined
+      }
+    />
   );
 }

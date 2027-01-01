@@ -66,6 +66,7 @@ export function SessionPlayer({ sessionId }: { sessionId: string }) {
   const [pending, setPending] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [isDesktop, setIsDesktop] = useState(false);
+  const [hoverReady, setHoverReady] = useState(false);
 
   useEffect(() => {
     const mediaQuery = window.matchMedia("(pointer: fine)");
@@ -104,6 +105,7 @@ export function SessionPlayer({ sessionId }: { sessionId: string }) {
         return;
       }
       setExercise(result.exercise);
+      setHoverReady(false);
       setRevealed(false);
       setAnswer("");
       setFeedback(null);
@@ -360,7 +362,12 @@ export function SessionPlayer({ sessionId }: { sessionId: string }) {
           <h2>{exercise.prompt}</h2>
 
           {!feedback ? (
-            <div className="option-list">
+            <div
+              className={`option-list${hoverReady ? "" : " no-hover"}`}
+              onMouseMove={() => {
+                if (!hoverReady) setHoverReady(true);
+              }}
+            >
               {(exercise.options ?? []).map((option) => (
                 <button
                   key={option}
@@ -428,7 +435,12 @@ export function SessionPlayer({ sessionId }: { sessionId: string }) {
             {exercise.entry.meaning}
           </p>
           {!feedback ? (
-            <div className="option-list article-options">
+            <div
+              className={`option-list article-options${hoverReady ? "" : " no-hover"}`}
+              onMouseMove={() => {
+                if (!hoverReady) setHoverReady(true);
+              }}
+            >
               {["der", "die", "das"].map((option) => (
                 <button
                   key={option}
