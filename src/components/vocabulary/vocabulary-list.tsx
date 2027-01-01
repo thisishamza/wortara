@@ -15,6 +15,7 @@ import {
 } from "../../lib/vocabulary/actions";
 import type { VocabularyEntry } from "../../types/database";
 import { FilterSelect, type FilterOption } from "../ui/filter-select";
+import { VOCAB_LIST_URL_KEY } from "./vocabulary-back-link";
 
 const LEVEL_OPTIONS: FilterOption[] = [
   { value: "", label: "All levels" },
@@ -52,9 +53,11 @@ const STATUS_LABELS: Record<VocabularyUserState, string> = {
 interface VocabularyListProps {
   initialLevel?: string;
   initialPos?: string;
+  initialStatus?: string;
   initialBookId?: string;
   initialChapterId?: string;
   initialSearch?: string;
+  initialOffset?: number;
 }
 
 interface ListState {
@@ -64,7 +67,7 @@ interface ListState {
   error?: string;
 }
 
-const PAGE_SIZE = 20;
+const PAGE_SIZE = 10;
 // Fixed locale keeps SSR and client render identical (no hydration mismatch).
 const numberFormat = new Intl.NumberFormat("en-GB");
 
@@ -89,20 +92,44 @@ function getArticleClass(article: string | null): string {
 export function VocabularyList({
   initialLevel,
   initialPos,
+  initialStatus,
   initialBookId,
   initialChapterId,
   initialSearch,
+  initialOffset,
 }: VocabularyListProps) {
   const [level, setLevel] = useState(initialLevel ?? "");
   const [pos, setPos] = useState(initialPos ?? "");
   const [bookId, setBookId] = useState(initialBookId ?? "");
   const [chapterId, setChapterId] = useState(initialChapterId ?? "");
   const [search, setSearch] = useState(initialSearch ?? "");
-  const [status, setStatus] = useState<VocabularyUserState | "">("");
+  const [status, setStatus] = useState<VocabularyUserState | "">(
+    (initialStatus as VocabularyUserState | "") ?? "",
+  );
   const [state, setState] = useState<ListState>({ entries: [] });
   const [loading, setLoading] = useState(false);
-  const [offset, setOffset] = useState(0);
+  const [offset, setOffset] = useState(Math.max(0, initialOffset ?? 0));
   const limit = PAGE_SIZE;
+
+  // Keep the filters in the URL so they survive opening a word and coming back.
+  useEffect(() => {
+    const params = new URLSearchParams();
+    if (level) params.set("level", level);
+    if (pos) params.set("pos", pos);
+    if (status) params.set("status", status);
+    if (bookId) params.set("bookId", bookId);
+    if (chapterId) params.set("chapterId", chapterId);
+    if (search) params.set("search", search);
+    if (offset > 0) params.set("offset", String(offset));
+    const query = params.toString();
+    const url = query ? `/vocabulary?${query}` : "/vocabulary";
+    window.history.replaceState(null, "", url);
+    try {
+      window.sessionStorage.setItem(VOCAB_LIST_URL_KEY, url);
+    } catch {
+      // Storage can be unavailable (private mode); the Back link then uses the plain list.
+    }
+  }, [level, pos, status, bookId, chapterId, search, offset]);
 
   const load = useCallback(async () => {
     setLoading(true);
@@ -161,78 +188,86 @@ export function VocabularyList({
         (hasFilters ? ` · ${state.entries.length} shown` : "");
 
   return (
-    <div className="stack">
-      <div className="card stack">
-        <div className="row vocab-head">
-          <div>
+    <div className="rd-vocab-body">
+      <section className="rd-vocab-filter" aria-label="Vocabulary filters">
+        <div className="rd-vocab-filter-head">
+          <div className="rd-vocab-filter-title">
             <h2>Vocabulary</h2>
-            <p className="vocab-count" aria-live="polite">
+            <span className="rd-vocab-count" aria-live="polite">
               {countLine}
-            </p>
+            </span>
           </div>
-          <div className="btn-group">
+          <div className="rd-vocab-filter-tools">
             {hasFilters ? (
-              <button type="button" className="btn btn-secondary" onClick={clearFilters}>
+              <button
+                type="button"
+                className="rd-vocab-clear"
+                onClick={clearFilters}
+              >
                 Clear filters
               </button>
             ) : null}
+            <span className="rd-vocab-filter-note">
+              Filters update the list instantly
+            </span>
           </div>
         </div>
 
-        <div className="filter-bar">
-          <div className="filter-grid">
-            <div className="field filter-field">
-              <label className="label" htmlFor="vocab-search">
-                Search
-              </label>
-              <input
-                id="vocab-search"
-                className="input"
-                type="search"
-                autoComplete="off"
-                value={search}
-                onChange={(e) => {
-                  setSearch(e.target.value);
-                  setOffset(0);
-                }}
-                placeholder="Search word or meaning…"
-              />
-            </div>
-
-            <FilterSelect
-              id="vocab-level"
-              label="Level"
-              value={level}
-              options={LEVEL_OPTIONS}
-              onChange={(nextLevel) => {
-                setLevel(nextLevel);
+        <div className="rd-vocab-fields">
+          <div className="field filter-field rd-vocab-field rd-vocab-field--search">
+            <label className="label" htmlFor="vocab-search">
+              Search
+            </label>
+            <input
+              id="vocab-search"
+              className="input"
+              type="search"
+              autoComplete="off"
+              value={search}
+              onChange={(e) => {
+                setSearch(e.target.value);
                 setOffset(0);
               }}
-            />
-
-            <FilterSelect
-              id="vocab-pos"
-              label="Part of speech"
-              value={pos}
-              options={POS_OPTIONS}
-              onChange={(nextPos) => {
-                setPos(nextPos);
-                setOffset(0);
-              }}
-            />
-
-            <FilterSelect
-              id="vocab-status"
-              label="My status"
-              value={status}
-              options={STATUS_OPTIONS}
-              onChange={(nextStatus) => {
-                setStatus(nextStatus as VocabularyUserState | "");
-                setOffset(0);
-              }}
+              placeholder="Search word or meaning..."
             />
           </div>
+
+          <FilterSelect
+            id="vocab-level"
+            label="Level"
+            value={level}
+            options={LEVEL_OPTIONS}
+            onChange={(nextLevel) => {
+              setLevel(nextLevel);
+              setOffset(0);
+            }}
+          />
+
+          <FilterSelect
+            id="vocab-pos"
+            label="Part of speech"
+            value={pos}
+            options={POS_OPTIONS}
+            onChange={(nextPos) => {
+              setPos(nextPos);
+              setOffset(0);
+            }}
+          />
+
+          <FilterSelect
+            id="vocab-status"
+            label="My status"
+            value={status}
+            options={STATUS_OPTIONS}
+            onChange={(nextStatus) => {
+              setStatus(nextStatus as VocabularyUserState | "");
+              setOffset(0);
+            }}
+          />
         </div>
+      </section>
+
+      <div className="rd-vocab-list-card">
         {state.entries.length === 0 ? (
           <div className="stack empty-state">
             <p className="muted">
@@ -250,15 +285,15 @@ export function VocabularyList({
           </div>
         ) : (
           <ul
-            className={`entry-list ${loading ? "is-loading" : ""}`}
+            className={`entry-list rd-entry-list ${loading ? "is-loading" : ""}`}
             aria-busy={loading}
           >
             {state.entries.map((entry) => (
               <li key={entry.id}>
                 {/* Whole row is the link: one target, no separate "Open" button. */}
-                <a className="entry-row" href={`/vocabulary/${entry.id}`}>
-                  <span className="entry-body">
-                    <span className="entry-word" lang="de">
+                <a className="entry-row rd-entry-row" href={`/vocabulary/${entry.id}`}>
+                  <span className="entry-body rd-entry-body">
+                    <span className="entry-word rd-entry-word" lang="de">
                       {entry.article ? (
                         <span className={getArticleClass(entry.article)}>
                           {entry.article}
@@ -266,27 +301,31 @@ export function VocabularyList({
                       ) : null}
                       {entry.lemma}
                       {entry.plural ? (
-                        <span className="entry-plural">· {entry.plural}</span>
+                        <span className="entry-plural rd-entry-plural">· {entry.plural}</span>
                       ) : null}
                     </span>
-                    <span className="entry-meaning">{entry.meaning}</span>
+                    <span className="entry-meaning rd-entry-meaning">{entry.meaning}</span>
                   </span>
-                  <span className="entry-side">
+                  <span className="entry-side rd-entry-side">
                     {entry.pos ? (
-                      <span className="entry-pos">{formatPos(entry.pos)}</span>
+                      <span className="entry-pos rd-entry-pos">{formatPos(entry.pos)}</span>
                     ) : null}
                     {state.states?.[entry.id] ? (
                       <span
-                        className={`badge entry-state badge-${state.states[entry.id]}`}
+                        className={`entry-state rd-entry-badge rd-entry-badge--${state.states[entry.id]} badge-${state.states[entry.id]}`}
                       >
                         {STATUS_LABELS[state.states[entry.id]]}
                       </span>
                     ) : null}
                     {entry.level ? (
-                      <span className="badge badge-goal entry-level">{entry.level}</span>
+                      <span className="entry-level rd-entry-badge rd-entry-level badge badge-goal">
+                        {entry.level}
+                      </span>
                     ) : null}
-                    <span className="entry-chevron" aria-hidden="true">
-                      ›
+                    <span className="entry-chevron rd-entry-chevron" aria-hidden="true">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                        <path d="m9 18 6-6-6-6" />
+                      </svg>
                     </span>
                   </span>
                 </a>
@@ -294,31 +333,39 @@ export function VocabularyList({
             ))}
           </ul>
         )}
-
-        {totalPages > 1 ? (
-          <nav className="row pagination" aria-label="Vocabulary pages">
-            <button
-              type="button"
-              className="btn btn-secondary"
-              disabled={loading || offset === 0}
-              onClick={() => setOffset(Math.max(0, offset - limit))}
-            >
-              Previous
-            </button>
-            <span className="pagination-status" aria-live="polite">
-              Page {page} of {totalPages} · {numberFormat.format(total)} words
-            </span>
-            <button
-              type="button"
-              className="btn btn-secondary"
-              disabled={loading || offset + limit >= total}
-              onClick={() => setOffset(offset + limit)}
-            >
-              Next
-            </button>
-          </nav>
-        ) : null}
       </div>
+
+      {totalPages > 1 ? (
+        <nav className="row pagination rd-vocab-pagination" aria-label="Vocabulary pages">
+          <button
+            type="button"
+            className="btn btn-secondary rd-vocab-page-btn"
+            disabled={loading || offset === 0}
+            onClick={() => setOffset(Math.max(0, offset - limit))}
+          >
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <path d="M19 12H5" />
+              <path d="m12 19-7-7 7-7" />
+            </svg>
+            Previous
+          </button>
+          <span className="pagination-status rd-vocab-page-status" aria-live="polite">
+            Page {page} of {totalPages} · {numberFormat.format(total)} words
+          </span>
+          <button
+            type="button"
+            className="btn btn-secondary rd-vocab-page-btn"
+            disabled={loading || offset + limit >= total}
+            onClick={() => setOffset(offset + limit)}
+          >
+            Next
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <path d="M5 12h14" />
+              <path d="m12 5 7 7-7 7" />
+            </svg>
+          </button>
+        </nav>
+      ) : null}
     </div>
   );
 }

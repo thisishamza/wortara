@@ -2,8 +2,7 @@
 
 // ============================================================================
 // Wortara — M5 Vocabulary Mastery Indicators (Phase 5/7)
-// Shows the four approved learning dimensions separately; overall is
-// supplementary.
+// Slim summary card on the redesigned word detail page.
 // ============================================================================
 
 import { useEffect, useState } from "react";
@@ -24,25 +23,12 @@ interface MasteryState {
   reviews: number;
 }
 
-function DimensionTile({ label, value }: { label: string; value: number }) {
-  const rounded = Math.round(value);
-  return (
-    <div className="mastery-metric-card">
-      <span className="mastery-metric-label">{label}</span>
-      <span className="mastery-metric-pct">{rounded}%</span>
-      <div
-        className="progress-track"
-        role="progressbar"
-        aria-valuenow={rounded}
-        aria-valuemin={0}
-        aria-valuemax={100}
-        aria-label={`${label} score`}
-      >
-        <div className="progress-fill" style={{ width: `${rounded}%` }} />
-      </div>
-    </div>
-  );
-}
+const STATUS_CLASS: Record<string, string> = {
+  Mastered: "is-mastered",
+  Weak: "is-weak",
+  Learning: "is-learning",
+  "Not started": "is-new",
+};
 
 export function MasteryPanel({ entryId }: { entryId: string }) {
   const [state, setState] = useState<MasteryState | null>(null);
@@ -67,60 +53,43 @@ export function MasteryPanel({ entryId }: { entryId: string }) {
       </div>
     );
   }
+
   if (!state) {
     return (
-      <section className="surface" aria-label="Mastery">
-        <p className="muted">Loading mastery…</p>
+      <section className="rd-card rd-vdetail-mastery" aria-label="Mastery">
+        <p className="rd-vdetail-mastery-text">Loading mastery…</p>
       </section>
     );
   }
 
-  // Only show dimensions the word can actually exercise: a noun without a
-  // stored article, or a word without an example sentence, is not penalised
-  // for a score it can never raise (see the mastery gate).
-  const tiles = [
-    { label: "Recognition", value: state.scores.recognition },
-    { label: "Active recall", value: state.scores.activeRecall },
-    ...(state.noun && state.hasArticle
-      ? [{ label: "Article knowledge", value: state.scores.articleKnowledge }]
-      : []),
-    ...(state.hasExample
-      ? [{ label: "Contextual usage", value: state.scores.contextualUsage }]
-      : []),
-  ];
+  const status = state.mastered
+    ? "Mastered"
+    : state.weak
+      ? "Weak"
+      : state.reviews === 0
+        ? "Not started"
+        : "Learning";
 
-  const notStarted = state.reviews === 0;
+  const summary = state.mastered
+    ? "You know this word well. It will come back for occasional review."
+    : state.weak
+      ? "This word needs more practice. It comes back sooner in your rotation."
+      : state.reviews === 0
+        ? "You have not practised this word yet."
+        : "This word is still in your learning rotation.";
 
   return (
-    <section className="surface stack mastery-panel" aria-labelledby="mastery-panel-heading">
-      <div className="row">
-        <h2 id="mastery-panel-heading">Mastery</h2>
-        <span
-          className={`badge ${
-            state.mastered
-              ? "badge-mastered"
-              : state.weak
-                ? "badge-weak"
-                : notStarted
-                  ? ""
-                  : "badge-learning"
-          }`}
-        >
-          {state.mastered
-            ? "Mastered"
-            : state.weak
-              ? "Weak"
-              : notStarted
-                ? "Not started"
-                : "Learning"}
-        </span>
+    <section
+      className="rd-card rd-vdetail-mastery"
+      aria-labelledby="mastery-panel-heading"
+    >
+      <div className="rd-vdetail-mastery-main">
+        <h2 id="mastery-panel-heading" className="rd-vdetail-mastery-title">
+          Your mastery
+        </h2>
+        <p className="rd-vdetail-mastery-text">{summary}</p>
       </div>
-
-      <div className={`mastery-dimensions-grid cols-${tiles.length}`}>
-        {tiles.map((tile) => (
-          <DimensionTile key={tile.label} label={tile.label} value={tile.value} />
-        ))}
-      </div>
+      <span className={`rd-vdetail-status ${STATUS_CLASS[status]}`}>{status}</span>
     </section>
   );
 }

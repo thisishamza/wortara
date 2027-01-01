@@ -70,10 +70,6 @@ export function StudyRunner({ words, scopeLabel, mode, scopeQuery }: StudyRunner
     setIndex((prev) => Math.min(prev + 1, total));
   }, [total]);
 
-  const skip = useCallback(() => {
-    advance();
-  }, [advance]);
-
   const rate = useCallback(
     async (rating: StudyRating) => {
       if (!word || pending) return;
@@ -97,62 +93,38 @@ export function StudyRunner({ words, scopeLabel, mode, scopeQuery }: StudyRunner
 
   // ---------------- Summary ----------------
   if (finished) {
-    const counts = STUDY_RATINGS.map((option) => ({
-      ...option,
-      count: records.filter((r) => r.rating === option.value).length,
-    }));
-    const recalled = counts
-      .filter((c) => c.value !== "review")
-      .reduce((sum, c) => sum + c.count, 0);
+    const countFor = (value: StudyRating) =>
+      records.filter((r) => r.rating === value).length;
+    const recalled = records.filter((r) => r.rating !== "review").length;
 
     return (
       <div className="surface stack session-complete">
-        <h1>Study complete</h1>
-        <p className="muted">
-          {total} {total === 1 ? "card" : "cards"} studied in {scopeLabel}.
+        <span className="rd-complete-badge">Session complete</span>
+        <h1 className="rd-complete-title">Good work. You showed up.</h1>
+        <p className="rd-complete-sub">
+          {total} {total === 1 ? "card" : "cards"} studied in {scopeLabel}
         </p>
 
         <CompleteMetrics
           metrics={[
             { value: recalled, label: "Recalled" },
-            {
-              value: counts.find((c) => c.value === "hard")?.count ?? 0,
-              label: "Hard to recall",
-            },
-            {
-              value: counts.find((c) => c.value === "review")?.count ?? 0,
-              label: "Needs review",
-            },
+            { value: countFor("easy"), label: "Easy" },
+            { value: countFor("hard"), label: "Hard to recall" },
+            { value: countFor("review"), label: "Needs review" },
           ]}
         />
 
-        <div className="rating-breakdown">
-          {counts.map((option) => (
-            <span key={option.value} className="rating-chip">
-              <strong>{option.count}</strong> {option.label}
-            </span>
-          ))}
-        </div>
-
-        <p className="muted" style={{ fontSize: 13 }}>
-          Next reviews are scheduled with FSRS — the words you flagged come back sooner.
+        <p className="rd-complete-note">
+          FSRS schedules your next reviews based on the ratings you gave each word.
         </p>
 
         <div className="complete-actions">
-          <button
-            type="button"
-            className="btn btn-primary"
-            onClick={() => router.push(`/study/run?${againQuery}`)}
-          >
+          <a className="btn btn-primary" href={`/study/run?${againQuery}`}>
             Study again
-          </button>
-          <button
-            type="button"
-            className="btn btn-secondary"
-            onClick={() => router.push(`/study/run?${hardParams}`)}
-          >
+          </a>
+          <a className="btn btn-secondary" href={`/study/run?${hardParams}`}>
             Practise hard words
-          </button>
+          </a>
           <button
             type="button"
             className="btn btn-secondary"
@@ -186,12 +158,12 @@ export function StudyRunner({ words, scopeLabel, mode, scopeQuery }: StudyRunner
 
       <SessionTopbar
         left={
-          <>
+          <span className="session-topbar-left">
             <span className={`badge ${mode === "hard" ? "badge-hard" : "badge-new"}`}>
               {mode === "hard" ? "Hard to recall" : "Study"}
             </span>
             <span className="muted scope-label">{scopeLabel}</span>
-          </>
+          </span>
         }
         counter={`${index + 1} of ${total} · ${percent}%`}
         percent={percent}
@@ -208,7 +180,7 @@ export function StudyRunner({ words, scopeLabel, mode, scopeQuery }: StudyRunner
         word={word}
         revealed={revealed}
         onReveal={() => setRevealed(true)}
-        onSkip={skip}
+        onSkip={advance}
         tags={
           <div className="word-tags">
             {word.pos ? <span className="entry-pos">{word.pos}</span> : null}

@@ -13,6 +13,14 @@ import { AudioPlayButton } from "../ui/audio-play-button";
 import type { VocabularyDetailContent } from "../../lib/vocabulary/details-schema";
 import { VocabularyDetailsPanel } from "./vocabulary-details";
 
+function articleClass(article: string): string {
+  const a = article.toLowerCase();
+  if (a === "der") return "der";
+  if (a === "die") return "die";
+  if (a === "das") return "das";
+  return "";
+}
+
 export interface WordCardWord {
   lemma: string;
   article: string | null;
@@ -60,24 +68,24 @@ export function WordCard({
 }: WordCardProps) {
   return (
     <div className="surface stack study-card">
-      <div className="study-word-stage">
-        <div className="study-lemma-row">
-          <h2 className="study-lemma" lang="de">
-            {word.article ? <span className="detail-article">{word.article}</span> : null}
-            {word.lemma}
-          </h2>
-          <AudioPlayButton
-            src={word.audioUrl ?? null}
-            fallbackText={word.lemma}
-            label={`Listen to ${word.lemma}`}
-          />
+      <div className="flash-stage">
+        <div className="flash-word" lang="de">
+          {word.article ? (
+            <span className={`art ${articleClass(word.article)}`}>{word.article}</span>
+          ) : null}
+          {word.lemma}
         </div>
         {word.plural ? (
-          <p className="muted study-plural" lang="de">
+          <p className="flash-plural" lang="de">
             Plural: {word.plural}
           </p>
         ) : null}
         {tags}
+        <AudioPlayButton
+          src={word.audioUrl ?? null}
+          fallbackText={word.lemma}
+          label={`Listen to ${word.lemma}`}
+        />
       </div>
 
       {!revealed ? (
@@ -93,31 +101,31 @@ export function WordCard({
         </div>
       ) : (
         <div className="stack">
-          <div className="study-answer-panel stack">
-            <div>
+          <div className="answer-panel stack">
+            <div className="answer-box">
               <span className="meta-key">Meaning</span>
-              <p className="study-meaning-text">{word.meaning}</p>
-            </div>
-
-            {/* Most entries carry the same gloss twice; only show a
-                translation when it adds something to the meaning. */}
-            {word.translation &&
-            word.translation.trim().toLowerCase() !== word.meaning.trim().toLowerCase() ? (
-              <p className="muted">{word.translation}</p>
-            ) : null}
-
-            {word.exampleSentence ? (
-              <div className="study-example-box">
-                <p className="example-quote" lang="de">
-                  {word.exampleSentence}
+              <p className="answer-meaning">{word.meaning}</p>
+              {/* Most entries carry the same gloss twice; only show a
+                  translation when it adds something to the meaning. */}
+              {word.translation &&
+              word.translation.trim().toLowerCase() !== word.meaning.trim().toLowerCase() ? (
+                <p className="muted" style={{ fontSize: 13, marginTop: 4 }}>
+                  {word.translation}
                 </p>
-                {word.exampleTranslation ? (
-                  <p className="muted" style={{ fontSize: 13, marginTop: 4 }}>
-                    {word.exampleTranslation}
+              ) : null}
+              {word.exampleSentence ? (
+                <div className="example-box">
+                  <p className="de" lang="de">
+                    {word.exampleSentence}
                   </p>
-                ) : null}
-              </div>
-            ) : null}
+                  {word.exampleTranslation ? (
+                    <p className="muted" style={{ fontSize: 13, marginTop: 4 }}>
+                      {word.exampleTranslation}
+                    </p>
+                  ) : null}
+                </div>
+              ) : null}
+            </div>
           </div>
 
           <VocabularyDetailsPanel detail={word.detail} className="vdetail-embedded" />
@@ -131,12 +139,12 @@ export function WordCard({
                 <button
                   key={item.key}
                   type="button"
-                  className={`rating-btn rating-${item.tone}`}
+                  className={`rating ${item.tone}`}
                   disabled={pending}
                   onClick={item.onSelect}
                 >
-                  <span className="rating-btn-label">{item.label}</span>
-                  <span className="rating-btn-hint">{item.hint}</span>
+                  <b>{item.label}</b>
+                  <span>{item.hint}</span>
                 </button>
               ))}
             </div>

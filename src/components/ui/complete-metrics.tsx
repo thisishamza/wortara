@@ -11,8 +11,8 @@ export function CompleteMetrics({ metrics }: { metrics: CompleteMetric[] }) {
     <div className="complete-metrics">
       {metrics.map((metric) => (
         <div key={metric.label} className="complete-metric">
-          <span className="complete-metric-value">{metric.value}</span>
           <span className="complete-metric-label">{metric.label}</span>
+          <span className="complete-metric-value">{metric.value}</span>
         </div>
       ))}
     </div>

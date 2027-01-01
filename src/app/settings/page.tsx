@@ -33,8 +33,6 @@ export default async function SettingsPage() {
   }
 
   return (
-    <div className="container">
-      <PreferencesForm mode="settings" initial={result.preferences} />
-    </div>
+    <PreferencesForm mode="settings" initial={result.preferences} />
   );
 }

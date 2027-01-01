@@ -1,18 +1,12 @@
 // ============================================================================
 // Wortara — auth brand panel (login / register / password reset).
-// Decorative support content: every element is text or aria-hidden SVG.
+// Unboxed editorial value proposition: floats directly on the page canvas.
 // ============================================================================
 
 const POINTS = [
-  {
-    text: "Focused German study across nouns, articles, verbs, and everyday phrases.",
-  },
-  {
-    text: "Spaced repetition that resurfaces tricky words before you forget them.",
-  },
-  {
-    text: "Daily goals, streaks, and multi-dimension mastery from A1 to A2.",
-  },
+  "Focused German study across nouns, articles, verbs, and everyday phrases.",
+  "Spaced repetition that resurfaces tricky words before you forget them.",
+  "Daily goals, streaks, and multi-dimension mastery from A1 to A2.",
 ];
 
 const SAMPLE_WORDS = [
@@ -23,32 +17,32 @@ const SAMPLE_WORDS = [
 
 export function AuthAside() {
   return (
-    <div className="auth-aside">
-      <span className="badge badge-new">A1 – A2 German</span>
-      <h2 className="auth-aside-title">German vocabulary that stays with you.</h2>
-      <p className="muted auth-aside-copy">
+    <div className="auth-editorial">
+      <span className="badge auth-badge">A1–A2 German</span>
+      <h2 className="auth-editorial-title">
+        German vocabulary that stays with you.
+      </h2>
+      <p className="auth-editorial-copy">
         Build steady recall through structured sessions, gender awareness, and
         consistent daily practice.
       </p>
 
-      <div className="auth-samples" aria-hidden="true">
+      <div className="auth-specimen-strip" aria-hidden="true">
         {SAMPLE_WORDS.map((item) => (
-          <div key={item.term} className="auth-sample-card">
-            <span className="auth-sample-word" lang="de">
-              {item.term}
-            </span>
-            <span className="auth-sample-note">{item.note}</span>
+          <div key={item.term} className="auth-specimen-card">
+            <b lang="de">{item.term}</b>
+            <span>{item.note}</span>
           </div>
         ))}
       </div>
 
-      <ul className="auth-points">
+      <ul className="auth-feature-list">
         {POINTS.map((point) => (
-          <li key={point.text} className="auth-point">
-            <span className="auth-point-icon" aria-hidden="true">
+          <li key={point} className="auth-feature-row">
+            <span className="auth-feature-check" aria-hidden="true">
               <svg
-                width="15"
-                height="15"
+                width="14"
+                height="14"
                 viewBox="0 0 24 24"
                 fill="none"
                 stroke="currentColor"
@@ -59,7 +53,7 @@ export function AuthAside() {
                 <path d="m5 13 4 4L19 7" />
               </svg>
             </span>
-            <span>{point.text}</span>
+            {point}
           </li>
         ))}
       </ul>

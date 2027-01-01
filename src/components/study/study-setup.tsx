@@ -3,23 +3,24 @@
 // ============================================================================
 // Wortara — Study session setup
 // ----------------------------------------------------------------------------
-// The learner scopes a study run: CEFR level → book → chapter, how many
-// cards, and whether to run through the scope or only the words they keep
-// forgetting. Everything is submitted as query params so /study/run can
-// render the cards server-side with no client loading flash.
-// ============================================================================
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import { FilterSelect, type FilterOption } from "../ui/filter-select";
 import type { PracticeCatalog } from "../../lib/practice/actions";
+import {
+  getChapterOptions,
+  getSelectedBook,
+  getVisibleBooks,
+  getWordsInScope,
+} from "../../lib/practice/scope";
 import { getStudyHardCount, type StudyMode } from "../../lib/study/actions";
 
 const WORD_COUNT_OPTIONS = [5, 10, 20, 30, 50];
+const nf = new Intl.NumberFormat("en-GB");
 
 interface StudySetupProps {
   catalog: PracticeCatalog;
-  /** Learner's saved CEFR level (P0-1 onboarding/settings). */
   defaultLevel?: string;
 }
 
@@ -53,18 +54,14 @@ export function StudySetup({ catalog, defaultLevel = "" }: StudySetupProps) {
     };
   }, [level, bookId, chapterId]);
 
-  const visibleBooks = useMemo(
-    () => catalog.books.filter((book) => !level || book.level === level),
-    [catalog.books, level],
-  );
-
-  const selectedBook = visibleBooks.find((book) => book.id === bookId) ?? null;
+  const visibleBooks = getVisibleBooks(catalog, level);
+  const selectedBook = getSelectedBook(visibleBooks, bookId);
 
   const levelOptions: FilterOption[] = [
     { value: "", label: "All levels" },
     ...catalog.levels.map((l) => ({
       value: l.value,
-      label: `${l.label} (${l.wordCount})`,
+      label: `${l.label} (${nf.format(l.wordCount)})`,
     })),
   ];
 
@@ -76,25 +73,9 @@ export function StudySetup({ catalog, defaultLevel = "" }: StudySetupProps) {
     })),
   ];
 
-  const chapterOptions: FilterOption[] = [
-    { value: "", label: "All chapters" },
-    ...(selectedBook?.chapters ?? []).map((chapter) => ({
-      value: chapter.id,
-      label: `${chapter.number ? `${chapter.number}. ` : ""}${chapter.title} (${chapter.wordCount})`,
-    })),
-  ];
+  const chapterOptions = getChapterOptions(selectedBook);
+  const wordsInScope = getWordsInScope(catalog, { level, bookId, chapterId });
 
-  // Words in the current scope — the chapter count is exact, the wider scopes
-  // are the sum of their chapters.
-  const wordsInScope = selectedBook
-    ? chapterId
-      ? (selectedBook.chapters.find((c) => c.id === chapterId)?.wordCount ?? 0)
-      : selectedBook.wordCount
-    : level
-      ? (catalog.levels.find((l) => l.value === level)?.wordCount ?? catalog.totalWords)
-      : catalog.totalWords;
-
-  const hardWordsLabel = `${hardCount ?? 0} ${hardCount === 1 ? "word" : "words"}`;
   const hardLimit = Math.min(limit, hardCount ?? 0);
   const startCount = mode === "hard" ? hardLimit : limit;
 
@@ -109,123 +90,133 @@ export function StudySetup({ catalog, defaultLevel = "" }: StudySetupProps) {
   };
 
   return (
-    <div className="stack practice-setup">
-      <header className="editorial-header">
-        <h1>Study session</h1>
-        <p className="muted">
-          Flip through German vocabulary cards at your own pace and rate how well you recall each one.
-        </p>
-      </header>
-
-      <section className="surface stack" aria-labelledby="scope-heading">
-        <div className="row">
-          <h2 id="scope-heading">What do you want to study?</h2>
-          <span className="muted scope-count">
-            {wordsInScope} {wordsInScope === 1 ? "word" : "words"} in scope
-          </span>
+    <div className="wrap rd-study">
+      <div className="page-head">
+        <div>
+          <h1>Study session</h1>
+          <p>Choose a scope and a short practice session.</p>
         </div>
+      </div>
 
-        <div className="filter-grid">
-          <FilterSelect
-            label="Level"
-            value={level}
-            options={levelOptions}
-            onChange={(next) => {
-              setLevel(next);
-              setBookId("");
-              setChapterId("");
-            }}
-          />
-          <FilterSelect
-            label="Book"
-            value={bookId}
-            options={bookOptions}
-            onChange={(next) => {
-              setBookId(next);
-              setChapterId("");
-            }}
-          />
-          <FilterSelect
-            label="Chapter"
-            value={chapterId}
-            options={chapterOptions}
-            onChange={setChapterId}
-          />
-        </div>
-
-        {!bookId ? (
-          <p className="hint">Pick a book to choose a single chapter.</p>
-        ) : null}
-      </section>
-
-      <section className="surface stack" aria-labelledby="length-heading">
-        <h2 id="length-heading">How many words?</h2>
-        <div className="chip-row" role="group" aria-label="Number of words">
-          {WORD_COUNT_OPTIONS.map((option) => (
-            <button
-              key={option}
-              type="button"
-              className={`chip ${limit === option ? "is-selected" : ""}`}
-              aria-pressed={limit === option}
-              onClick={() => setLimit(option)}
-            >
-              {option}
-            </button>
-          ))}
-        </div>
-        <p className="hint">
-          {mode === "hard"
-            ? `You will see up to ${hardLimit} hard-to-recall ${hardLimit === 1 ? "card" : "cards"} (shuffled).`
-            : `You will see up to ${limit} cards: new words first, then due reviews, then learned words that are not due yet (shuffled in each group).`}
-        </p>
-      </section>
-
-      <section className="surface stack" aria-labelledby="mode-heading">
-        <h2 id="mode-heading">Which words?</h2>
-        <div className="mode-grid">
-          <button
-            type="button"
-            className={`mode-card ${mode === "all" ? "is-selected" : ""}`}
-            aria-pressed={mode === "all"}
-            onClick={() => setMode("all")}
-          >
-            <span className="mode-title">Full scope</span>
-            <span className="muted mode-desc">
-              New words first, then what is due, then words that are not due yet.
+      <div className="rd-study-stack">
+        <section className="rd-card rd-study-card rd-study-card--scope" aria-labelledby="scope-heading">
+          <div className="rd-study-card-head">
+            <div>
+              <span className="rd-card-kicker">01 · Scope</span>
+              <h2 id="scope-heading">What do you want to study?</h2>
+            </div>
+            <span className="rd-count-pill">
+              {nf.format(wordsInScope)} {wordsInScope === 1 ? "word" : "words"} in scope
             </span>
-          </button>
-          <button
-            type="button"
-            className={`mode-card ${mode === "hard" ? "is-selected" : ""}`}
-            aria-pressed={mode === "hard"}
-            disabled={hardCount === 0 || hardCount === null}
-            onClick={() => setMode("hard")}
-          >
-            <span className="mode-title">
-              Hard to recall only
-              {hardCount !== null ? ` (${hardWordsLabel})` : ""}
-            </span>
-            <span className="muted mode-desc">
-              Just the words flagged weak (answered wrong or rated “Hard to recall”).
-            </span>
-          </button>
-        </div>
-        {hardCount === 0 ? (
-          <p className="hint">
-            No weak words in this scope yet. Study a few cards and mark the tricky ones
-            “Needs review” or “Hard to recall”.
+          </div>
+
+          <div className="rd-study-filters">
+            <FilterSelect
+              label="Level"
+              value={level}
+              options={levelOptions}
+              onChange={(next) => {
+                setLevel(next);
+                setBookId("");
+                setChapterId("");
+              }}
+            />
+            <FilterSelect
+              label="Book"
+              value={bookId}
+              options={bookOptions}
+              onChange={(next) => {
+                setBookId(next);
+                setChapterId("");
+              }}
+            />
+            <FilterSelect
+              label="Chapter"
+              value={chapterId}
+              options={chapterOptions}
+              onChange={setChapterId}
+            />
+          </div>
+          <p className="rd-study-hint">
+            {!bookId
+              ? "Choose a book to narrow the selection to a single chapter."
+              : "Choose a chapter to narrow the selection further."}
           </p>
-        ) : null}
-      </section>
+        </section>
 
-      <div className="setup-actions">
+        <section className="rd-card rd-study-card" aria-labelledby="length-heading">
+          <span className="rd-card-kicker">02 · Session length</span>
+          <h2 id="length-heading">How many words?</h2>
+          <div className="rd-study-pills" role="group" aria-label="Number of words">
+            {WORD_COUNT_OPTIONS.map((option) => (
+              <button
+                key={option}
+                type="button"
+                className="rd-pick-pill"
+                aria-pressed={limit === option}
+                onClick={() => setLimit(option)}
+              >
+                {option}
+                {limit === option ? <span className="check" aria-hidden="true">✓</span> : null}
+              </button>
+            ))}
+          </div>
+          <p className="rd-study-hint">
+            {mode === "hard"
+              ? `Up to ${hardLimit} hard-to-recall ${hardLimit === 1 ? "card" : "cards"} · shuffled.`
+              : `Up to ${limit} cards · new words first, then due reviews, then learned words.`}
+          </p>
+        </section>
+
+        <section className="rd-card rd-study-card" aria-labelledby="mode-heading">
+          <span className="rd-card-kicker">03 · Practice mode</span>
+          <h2 id="mode-heading">Which words?</h2>
+          <div className="rd-mode-grid">
+            <button
+              type="button"
+              className="rd-mode-card"
+              aria-pressed={mode === "all"}
+              onClick={() => setMode("all")}
+            >
+              <span className="rd-mode-title">Full scope</span>
+              <span className="rd-mode-desc">
+                New words first, then due reviews and learned words.
+              </span>
+            </button>
+            <button
+              type="button"
+              className="rd-mode-card"
+              aria-pressed={mode === "hard"}
+              disabled={hardCount === 0 || hardCount === null}
+              onClick={() => setMode("hard")}
+            >
+              <span className="rd-mode-title">Hard to recall only</span>
+              <span className="rd-mode-desc">
+                Words you flagged as weak or answered incorrectly.
+              </span>
+            </button>
+          </div>
+          {hardCount === 0 ? (
+            <p className="rd-study-hint rd-study-hint--warn">
+              No weak words in this scope yet. Study a few cards and mark the tricky ones
+              “Needs review” or “Hard to recall”.
+            </p>
+          ) : null}
+        </section>
+      </div>
+
+      <div className="rd-study-foot">
+        <span className="rd-study-ready">
+          Your session is ready · {level || "All levels"} · {startCount}{" "}
+          {startCount === 1 ? "word" : "words"}
+        </span>
         <button
           type="button"
-          className="btn btn-primary"
+          className="rd-btn-teal rd-study-start"
           onClick={start}
           disabled={mode === "hard" && (hardCount === null || hardCount === 0)}
         >
-          Start studying {startCount} {startCount === 1 ? "word" : "words"}
+          {`Start studying ${startCount} ${startCount === 1 ? "word" : "words"} →`}
         </button>
       </div>
     </div>

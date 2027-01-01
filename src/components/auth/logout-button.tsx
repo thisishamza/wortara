@@ -16,7 +16,7 @@ export function LogoutButton() {
   return (
     <button
       type="button"
-      className="btn btn-secondary btn-block"
+      className="btn"
       disabled={pending}
       onClick={() => {
         startTransition(async () => {

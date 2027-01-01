@@ -26,5 +26,12 @@ export default async function VocabularyDetailPage({
     );
   }
 
-  return <VocabularyDetailView entry={result.entry} detail={result.detail} />;
+  return (
+    <VocabularyDetailView
+      entry={result.entry}
+      detail={result.detail}
+      bookTitle={result.bookTitle}
+      chapterTitle={result.chapterTitle}
+    />
+  );
 }

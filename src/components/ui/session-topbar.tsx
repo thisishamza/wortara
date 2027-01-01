@@ -12,10 +12,12 @@ interface SessionTopbarProps {
 /** Shared top bar for session, study and quiz runners: label + progress bar. */
 export function SessionTopbar({ left, counter, percent, ariaLabel }: SessionTopbarProps) {
   return (
-    <div className="surface session-topbar">
-      <div className="row">
-        <span className="session-topbar-left">{left}</span>
-        <span className="session-counter">{counter}</span>
+    <div className="card stack gap14" style={{ padding: "18px 22px" }}>
+      <div className="row between">
+        <span>{left}</span>
+        <span className="muted" style={{ fontSize: 13, fontWeight: 600, fontVariantNumeric: "tabular-nums" }}>
+          {counter}
+        </span>
       </div>
       <div
         className="progress-track"
