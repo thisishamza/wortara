@@ -1,12 +1,10 @@
 import type { Metadata } from "next";
-import { Geist } from "next/font/google";
+import { Inter } from "next/font/google";
 import "./globals.css";
 import { getUser } from "../lib/auth/server";
-import { LogoutButton } from "../components/auth/logout-button";
-import { NavLinks } from "../components/navigation/nav-links";
-import { ThemeToggle } from "../components/theme/theme-toggle";
+import { SiteHeader } from "../components/navigation/site-header";
 
-const sansFont = Geist({
+const sansFont = Inter({
   subsets: ["latin", "latin-ext"],
   weight: "variable",
   variable: "--font-sans",
@@ -52,32 +50,7 @@ export default async function RootLayout({
       </head>
       <body>
         <a className="skip-link" href="#main">Skip to content</a>
-        <header className="site-header">
-          <div className="site-header-inner">
-            <a className="brand" href={user ? "/dashboard" : "/login"}>
-              <span className="brand-mark" aria-hidden="true">W</span>
-              <span translate="no">Wortara</span>
-            </a>
-            {user ? (
-              <nav className="site-nav" aria-label="Main">
-                <NavLinks />
-              </nav>
-            ) : null}
-            {user ? (
-              <div className="header-auth">
-                <span className="muted header-email">{user.email}</span>
-                <LogoutButton />
-                <ThemeToggle />
-              </div>
-            ) : (
-              <div className="header-auth">
-                <a className="nav-link" href="/login">Log in</a>
-                <a className="btn btn-primary nav-cta" href="/register">Create account</a>
-                <ThemeToggle />
-              </div>
-            )}
-          </div>
-        </header>
+        <SiteHeader user={user ? { email: user.email } : null} />
         <main id="main">{children}</main>
       </body>
     </html>
