@@ -9,7 +9,7 @@ import {
   type VerbFormsDetail,
   type VocabularyDetailContent,
 } from "../../lib/vocabulary/details-schema";
-import { NOUN_CASE_LABELS, formatIpa } from "../../lib/vocabulary/details-display";
+import { NOUN_CASE_LABELS, toRespelling } from "../../lib/vocabulary/details-display";
 import { AudioPlayButton } from "../ui/audio-play-button";
 import { MasteryPanel } from "./mastery-panel";
 import { VocabularyBackLink } from "./vocabulary-back-link";
@@ -176,7 +176,7 @@ export function VocabularyDetailView({
 
   const hasDetail = Boolean(detail && !isDetailEmpty(detail));
   const content = hasDetail ? detail : null;
-  const ipa = content?.ipa ? formatIpa(content.ipa) : null;
+  const pronunciation = content?.ipa ? toRespelling(content.ipa) : null;
 
   const hasForms = Boolean(
     content?.nounForms || content?.verbForms || content?.adjectiveForms,
@@ -223,16 +223,16 @@ export function VocabularyDetailView({
           />
         </div>
 
-        {plural || ipa || sourceLine ? (
+        {plural || pronunciation || sourceLine ? (
           <div className="rd-vdetail-meta">
             {plural ? (
               <p className="rd-vdetail-plural" lang="de">
                 Plural: {plural}
               </p>
             ) : null}
-            {ipa ? (
-              <p className="rd-vdetail-ipa" lang="de" aria-label="Pronunciation">
-                {ipa}
+            {pronunciation ? (
+              <p className="rd-vdetail-ipa" aria-label="Pronunciation">
+                {pronunciation}
               </p>
             ) : null}
             {sourceLine ? (
