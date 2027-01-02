@@ -5986,3 +5986,563 @@ main#main {
     font-size: 12px;
   }
 }
+
+/* ============================================================================
+   Mobile & tablet responsiveness fixes
+   These come last so they win over the redesigned desktop rules above.
+   ========================================================================== */
+
+@media (max-width: 1024px) {
+  .site-header-inner {
+    padding: 0 20px;
+    gap: 12px;
+    flex-wrap: nowrap;
+  }
+
+  .site-header .brand {
+    font-size: 20px;
+    gap: 8px;
+  }
+
+  .site-nav {
+    order: 0;
+    flex: 0 1 auto;
+    margin-left: 2px;
+    gap: 2px;
+  }
+
+  .site-nav .nav-link,
+  .nav-link {
+    padding: 0 8px;
+    font-size: 13px;
+  }
+
+  .header-auth {
+    gap: 6px;
+  }
+
+  .header-auth .btn {
+    padding: 0 10px;
+  }
+
+  .container,
+  .wrap {
+    padding-left: 32px;
+    padding-right: 32px;
+  }
+}
+
+@media (max-width: 768px) {
+  .container,
+  .wrap {
+    padding: 20px 16px 96px; /* room for the bottom tab bar */
+  }
+
+  .site-header-inner {
+    padding: 8px 16px;
+    gap: 8px;
+    height: 76px;
+  }
+
+  .page-head {
+    flex-wrap: wrap;
+    gap: 10px 16px;
+  }
+
+  .page-head h1 {
+    font-size: clamp(26px, 7vw, 34px);
+    line-height: 1.15;
+  }
+
+  /* Mobile main navigation stays a fixed bottom tab bar. */
+  .site-nav {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    top: auto;
+    z-index: 60;
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: space-around;
+    align-items: stretch;
+    gap: 0;
+    margin: 0;
+    padding: 6px 4px calc(6px + env(safe-area-inset-bottom, 0px));
+    background: var(--card);
+    border-top: 1px solid var(--border);
+  }
+
+  .site-nav .nav-link {
+    flex: 1 1 0;
+    min-width: 0;
+    height: auto;
+    min-height: 48px;
+    padding: 6px 2px;
+    justify-content: center;
+    font-size: clamp(10px, 2.9vw, 12px);
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    text-align: center;
+    white-space: nowrap;
+  }
+
+  .header-auth .nav-link {
+    flex: none;
+    padding: 8px 10px;
+    font-size: 13px;
+  }
+
+  /* ---- Dashboard ---- */
+  .rd-dash-top {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .rd-dash-top .rd-card {
+    min-height: 0;
+  }
+
+  .rd-session-top {
+    flex-wrap: wrap;
+  }
+
+  .rd-meta {
+    white-space: normal;
+  }
+
+  .rd-session-title {
+    font-size: clamp(24px, 6.2vw, 30px);
+    line-height: 1.2;
+  }
+
+  .rd-session-cta {
+    flex-wrap: wrap;
+  }
+
+  .rd-week {
+    gap: 2px;
+  }
+
+  .rd-day {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+
+  .rd-day-label {
+    font-size: 10.5px;
+  }
+
+  .rd-vocab-head {
+    flex-wrap: wrap;
+  }
+
+  .rd-vocab-stats {
+    gap: 8px;
+  }
+
+  .rd-vocab-stat {
+    height: auto;
+    min-height: 84px;
+    padding: 12px;
+  }
+
+  /* ---- Settings ---- */
+  .rd-settings-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .rd-settings-grid .rd-card,
+  .rd-settings .rd-card-regional {
+    min-height: 0;
+    padding: 18px 16px;
+  }
+
+  .rd-settings-pills {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  /* ---- Study & Quiz setup ---- */
+  .rd-study-card,
+  .rd-quiz-card {
+    padding: 18px 16px;
+  }
+
+  .rd-study-card-head {
+    flex-wrap: wrap;
+  }
+
+  .rd-study-filters,
+  .rd-quiz-filters {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+    margin-top: 16px;
+  }
+
+  .rd-study-pills,
+  .rd-quiz-pills {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .rd-quiz-length-row {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .rd-quiz-note {
+    white-space: normal;
+    margin-top: 0;
+  }
+
+  .rd-mode-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .rd-type-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin-top: 14px;
+  }
+
+  .rd-quiz-history-head {
+    flex-wrap: wrap;
+    gap: 6px 12px;
+  }
+
+  .rd-quiz-history-row {
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 4px;
+    min-height: 0;
+    padding: 10px 16px;
+  }
+
+  .rd-quiz-history-main {
+    flex-wrap: wrap;
+  }
+
+  /* ---- Vocabulary list ---- */
+  .rd-vocab-filter {
+    padding: 14px 12px;
+  }
+
+  .rd-vocab-filter-head {
+    flex-wrap: wrap;
+    gap: 6px 12px;
+  }
+
+  .rd-vocab-filter-title {
+    flex-wrap: wrap;
+  }
+
+  .rd-vocab-count {
+    white-space: normal;
+  }
+
+  .rd-vocab-filter-tools {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .rd-vocab-filter-note {
+    white-space: normal;
+  }
+
+  .rd-vocab-fields {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+    margin-top: 12px;
+  }
+
+  .rd-entry-list .rd-entry-row.entry-row {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 4px;
+    min-height: 0;
+    padding: 10px 12px 10px 14px;
+  }
+
+  .rd-entry-body.entry-body {
+    width: 100%;
+    align-items: flex-start;
+  }
+
+  .rd-entry-side.entry-side {
+    flex-wrap: wrap;
+    align-self: stretch;
+    justify-content: flex-start;
+  }
+
+  .rd-vocab-page-status.pagination-status {
+    text-align: center;
+  }
+
+  /* ---- Progress ---- */
+  .rd-stat-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .rd-stat {
+    height: auto;
+    min-height: 106px;
+  }
+
+  .rd-stat-meta {
+    white-space: normal;
+  }
+
+  .rd-progress-mid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .rd-activity,
+  .rd-vocab-prog {
+    height: auto;
+    min-height: 200px;
+  }
+
+  .rd-card-head {
+    flex-wrap: wrap;
+  }
+
+  .rd-chart-legend {
+    flex-wrap: wrap;
+    white-space: normal;
+  }
+
+  .rd-head-meta {
+    white-space: normal;
+  }
+
+  .rd-chart {
+    padding: 17px 6px 0;
+    gap: 2px;
+  }
+
+  .rd-chart-col {
+    flex: 1 1 0;
+    width: auto;
+    min-width: 0;
+  }
+
+  .rd-chart-bar {
+    width: 42%;
+  }
+
+  .rd-log {
+    padding: 0 16px 14px;
+  }
+
+  .rd-log-row.activity-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px 12px;
+    height: auto;
+    min-height: 44px;
+    padding: 8px 0;
+  }
+
+  .rd-log-date {
+    flex: 1 1 100%;
+  }
+
+  .rd-log-acc-wrap {
+    margin-left: auto;
+  }
+
+  /* ---- Footers ---- */
+  .rd-settings-foot,
+  .rd-study-foot,
+  .rd-quiz-foot {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .rd-vdetail-hero-top {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 640px) {
+  .rd-practice-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .rd-practice-card {
+    min-height: 0;
+    padding: 18px 16px;
+  }
+
+  .rd-vocab-card {
+    padding: 14px;
+  }
+
+  .rd-vocab-stat {
+    min-height: 78px;
+    padding: 10px;
+  }
+
+  .rd-vocab-stat-value {
+    font-size: 24px;
+    line-height: 28px;
+  }
+
+  .rd-vocab-filter-note {
+    display: none;
+  }
+
+  .rd-settings-foot,
+  .rd-study-foot,
+  .rd-quiz-foot {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .rd-save-btn,
+  .rd-study-start,
+  .rd-quiz-start {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  /* Compact header so brand, controls and avatar fit at 320px. */
+  .site-header-inner {
+    padding: 8px 12px;
+    gap: 6px;
+  }
+
+  .site-header .brand {
+    gap: 8px;
+  }
+
+  .site-header .brand-mark {
+    width: 32px;
+    height: 32px;
+    font-size: 16px;
+  }
+
+  .header-auth {
+    gap: 6px;
+  }
+
+  .header-auth .btn {
+    padding: 0 10px;
+    font-size: 12.5px;
+  }
+
+  .theme-toggle {
+    width: 38px;
+    height: 38px;
+  }
+
+  .avatar {
+    width: 32px;
+    height: 32px;
+    font-size: 12px;
+  }
+
+  /* Compact auth top bar. */
+  .auth-topbar-inner {
+    width: calc(100% - 24px);
+    height: 64px;
+    gap: 8px;
+  }
+
+  .auth-topbar-inner .brand {
+    font-size: 19px;
+    gap: 8px;
+    min-height: 0;
+  }
+
+  .auth-topbar-inner .brand-mark {
+    width: 30px;
+    height: 30px;
+    font-size: 15px;
+  }
+
+  .auth-topbar-actions {
+    gap: 4px;
+  }
+
+  .auth-topbar-link {
+    margin-right: 0;
+    padding: 8px 4px;
+    font-size: 12.5px;
+    white-space: nowrap;
+  }
+
+  .auth-topbar-pill {
+    width: auto;
+    padding: 0 10px 2px;
+    height: 36px;
+    min-height: 36px;
+    margin-right: 0;
+    font-size: 12px;
+  }
+
+  .auth-topbar-actions .theme-toggle {
+    width: 36px;
+    height: 36px;
+  }
+
+  .rd-mode-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 380px) {
+  .rd-type-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .rd-vocab-filter-title h2 {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 360px) {
+  .auth-topbar-inner {
+    width: calc(100% - 20px);
+    gap: 6px;
+  }
+
+  .auth-topbar-inner .brand {
+    font-size: 17px;
+    gap: 6px;
+  }
+
+  .auth-topbar-inner .brand-mark {
+    width: 28px;
+    height: 28px;
+    font-size: 14px;
+  }
+
+  .auth-topbar-actions {
+    gap: 2px;
+  }
+
+  .auth-topbar-link {
+    padding: 8px 2px;
+    font-size: 12px;
+  }
+
+  .auth-topbar-pill {
+    height: 34px;
+    min-height: 34px;
+    padding: 0 8px 2px;
+    font-size: 11.5px;
+  }
+
+  .auth-topbar-actions .theme-toggle {
+    width: 32px;
+    height: 32px;
+  }
+}
