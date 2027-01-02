@@ -149,6 +149,50 @@ test("English → German accepts a noun with or without its article", () => {
   assert.equal(isQuizAnswerCorrect(noun!, "Katze"), false);
 });
 
+test("English → German accepts another entry with the same meaning", () => {
+  const entries: QuizEntry[] = [
+    entry({ id: "u1", lemma: "benutzen", meaning: "to use", pos: "verb" }),
+    entry({ id: "u2", lemma: "nutzen", meaning: "to use", pos: "verb" }),
+    entry({ id: "u3", lemma: "Hund", meaning: "dog", article: "der", pos: "noun" }),
+  ];
+  const { questions } = buildQuiz({
+    entries,
+    count: 3,
+    types: ["en_de"],
+    random: seededRandom(9),
+  });
+  const useQuestion = questions.find((q) => q.entryId === "u1" || q.entryId === "u2");
+  assert.ok(useQuestion);
+  assert.equal(isQuizAnswerCorrect(useQuestion!, "benutzen"), true);
+  assert.equal(isQuizAnswerCorrect(useQuestion!, "nutzen"), true);
+  assert.equal(isQuizAnswerCorrect(useQuestion!, "bezahlen"), false);
+});
+
+test("English → German accepts a same-meaning entry outside the quiz scope", () => {
+  const entries: QuizEntry[] = [
+    entry({ id: "s1", lemma: "benutzen", meaning: "to use", pos: "verb" }),
+    entry({ id: "s2", lemma: "Hund", meaning: "dog", article: "der", pos: "noun" }),
+  ];
+  const library: QuizEntry[] = [
+    ...entries,
+    entry({ id: "s3", lemma: "verwenden", meaning: "to use", pos: "verb" }),
+  ];
+  const { questions } = buildQuiz({
+    entries,
+    library,
+    count: 2,
+    types: ["en_de"],
+    random: seededRandom(9),
+  });
+  const useQuestion = questions.find((q) => q.entryId === "s1");
+  assert.ok(useQuestion);
+  assert.equal(isQuizAnswerCorrect(useQuestion!, "benutzen"), true);
+  assert.equal(isQuizAnswerCorrect(useQuestion!, "verwenden"), true);
+  assert.equal(isQuizAnswerCorrect(useQuestion!, "bezahlen"), false);
+  // Library entries never add questions of their own.
+  assert.equal(questions.some((q) => q.entryId === "s3"), false);
+});
+
 test("fill-the-article questions only use nouns that have an article", () => {
   const { questions } = buildQuiz({
     entries: MIXED,

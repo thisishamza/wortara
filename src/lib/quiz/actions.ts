@@ -41,6 +41,7 @@ import {
   buildQuiz,
   isQuizAnswerCorrect,
   quizAnswerDisplay,
+  type QuizEntry,
   type QuizQuestion,
   type QuizQuestionType,
 } from "./generator";
@@ -376,6 +377,44 @@ export async function startQuiz(config: QuizConfig): Promise<{
   });
   if (entriesRes.error) return { ok: false, error: entriesRes.error };
 
+  // Typed English → German answers accept any German word with the same
+  // meaning, even one outside the quiz scope. Load the rest of the library
+  // (minimal columns) when that format is selected.
+  let library: QuizEntry[] = [];
+  if (types.includes("en_de")) {
+    const scopedMeanings = new Set(
+      entriesRes.rows
+        .map((row) => (row.meaning ?? "").trim().toLowerCase())
+        .filter(Boolean),
+    );
+    if (scopedMeanings.size > 0) {
+      const libraryRes = await fetchAllRows<{
+        id: string;
+        lemma: string;
+        article: string | null;
+        meaning: string;
+      }>((from, to) =>
+        supabase
+          .from("vocabulary_entries")
+          .select("id, lemma, article, meaning")
+          .order("id", { ascending: true })
+          .range(from, to),
+      );
+      if (libraryRes.error) return { ok: false, error: libraryRes.error };
+      library = libraryRes.rows
+        .filter((row) => scopedMeanings.has((row.meaning ?? "").trim().toLowerCase()))
+        .map((row) => ({
+          id: row.id,
+          lemma: row.lemma,
+          article: row.article,
+          plural: null,
+          meaning: row.meaning,
+          translation: null,
+          pos: null,
+        }));
+    }
+  }
+
   const built = buildQuiz({
     entries: entriesRes.rows.map((row) => ({
       id: row.id,
@@ -388,6 +427,7 @@ export async function startQuiz(config: QuizConfig): Promise<{
       exampleSentence: row.example_sentence,
       exampleTranslation: row.example_translation,
     })),
+    library,
     count,
     types,
   });

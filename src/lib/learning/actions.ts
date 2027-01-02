@@ -703,7 +703,24 @@ export async function submitAnswer(input: {
     }
     case "active_recall": {
       correctAnswer = e.article ? `${e.article} ${e.lemma}` : e.lemma;
-      correct = checkSpelling(answer, e.lemma);
+      // An English meaning can map to more than one German word ("to use" →
+      // benutzen / verwenden / nutzen), so any entry with the same meaning is
+      // accepted as a correct answer too.
+      const accepted = [e.lemma];
+      if (e.article) accepted.push(`${e.article} ${e.lemma}`);
+      if (e.meaning) {
+        const { data: siblings } = await supabase
+          .from("vocabulary_entries")
+          .select("lemma, article")
+          .eq("meaning", e.meaning)
+          .neq("id", e.id);
+        for (const sibling of (siblings ?? []) as { lemma: string | null; article: string | null }[]) {
+          if (!sibling.lemma) continue;
+          accepted.push(sibling.lemma);
+          if (sibling.article) accepted.push(`${sibling.article} ${sibling.lemma}`);
+        }
+      }
+      correct = accepted.some((form) => checkSpelling(answer, form));
       if (!correct && e.example_sentence) {
         explanation = `Example: ${e.example_sentence}`;
       }
