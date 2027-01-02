@@ -216,11 +216,13 @@ export function VocabularyDetailView({
             {article ? <span className="rd-vdetail-article">{article}</span> : null}
             {entry.lemma}
           </h1>
-          <AudioPlayButton
-            src={entry.audio_url}
-            fallbackText={article ? `${article} ${entry.lemma}` : entry.lemma}
-            label={`Listen to ${article ? `${article} ` : ""}${entry.lemma}`}
-          />
+          {entry.audio_url ? (
+        <AudioPlayButton
+          src={entry.audio_url}
+          fallbackText={article ? `${article} ${entry.lemma}` : entry.lemma}
+          label={`Listen to ${article ? `${article} ` : ""}${entry.lemma}`}
+        />
+      ) : null}
         </div>
 
         {plural || pronunciation || sourceLine ? (

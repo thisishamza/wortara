@@ -350,12 +350,14 @@ export function SessionPlayer({ sessionId }: { sessionId: string }) {
         <div className="surface stack study-card">
           {exercise.exerciseType === "audio" ? (
             <div className="stack">
+              {entry.audioUrl ? (
               <AudioPlayButton
                 src={entry.audioUrl}
                 fallbackText={entry.lemma}
                 label={`Listen to ${entry.lemma}`}
                 variant="pill"
               />
+            ) : null}
             </div>
           ) : null}
 

@@ -81,11 +81,13 @@ export function WordCard({
           </p>
         ) : null}
         {tags}
+        {word.audioUrl ? (
         <AudioPlayButton
-          src={word.audioUrl ?? null}
+          src={word.audioUrl}
           fallbackText={word.lemma}
           label={`Listen to ${word.lemma}`}
         />
+      ) : null}
       </div>
 
       {!revealed ? (
