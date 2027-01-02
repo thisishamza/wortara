@@ -84,6 +84,9 @@ export interface QuizQuestion {
 
 export interface BuildQuizInput {
   entries: QuizEntry[];
+  /** Words from outside the scope that may share a meaning with a scoped
+   *  entry (used only to accept answers, never to add questions). */
+  library?: QuizEntry[];
   count?: number;
   /** Formats the learner wants; defaults to all three, round-robined. */
   types?: QuizQuestionType[];
@@ -175,14 +178,30 @@ function buildDeEn(entry: QuizEntry, pool: QuizEntry[], random: () => number): Q
   };
 }
 
-function buildEnDe(entry: QuizEntry): QuizQuestion | null {
+function buildEnDe(entry: QuizEntry, pool: QuizEntry[]): QuizQuestion | null {
   const lemma = entry.lemma?.trim();
   const meaning = entry.meaning?.trim();
   if (!lemma || !meaning) return null;
 
   // Nouns are accepted with or without the article so "der Hund" and "Hund"
   // both pass — the article has its own question format.
-  const accepted = entry.article ? [lemma, `${entry.article} ${lemma}`] : [lemma];
+  // An English meaning can map to more than one German word ("to use" →
+  // benutzen / verwenden / nutzen), so every known entry with the same
+  // meaning is also a correct answer — inside or outside the quiz scope.
+  const accepted = new Set<string>();
+  const add = (form: string | null | undefined, article: string | null | undefined) => {
+    const clean = form?.trim();
+    if (!clean) return;
+    accepted.add(clean);
+    if (article?.trim()) accepted.add(`${article.trim()} ${clean}`);
+  };
+  const wanted = meaning.toLowerCase();
+  for (const other of pool) {
+    if ((other.meaning ?? "").trim().toLowerCase() === wanted) {
+      add(other.lemma, other.article);
+    }
+  }
+  add(lemma, entry.article);
 
   return {
     id: "",
@@ -191,7 +210,7 @@ function buildEnDe(entry: QuizEntry): QuizQuestion | null {
     prompt: `Type the German word for “${meaning}”`,
     options: null,
     answer: lemma,
-    accepted,
+    accepted: Array.from(accepted),
     // English → German must not reveal the plural: it is extra grammar the
     // learner did not ask for and it visually crowds the answer field.
     context: null,
@@ -244,12 +263,13 @@ function buildByType(
   entry: QuizEntry,
   pool: QuizEntry[],
   random: () => number,
+  answerPool: QuizEntry[] = pool,
 ): QuizQuestion | null {
   switch (type) {
     case "de_en":
       return buildDeEn(entry, pool, random);
     case "en_de":
-      return buildEnDe(entry);
+      return buildEnDe(entry, answerPool);
     case "article":
       return buildArticle(entry);
     case "context":
@@ -288,6 +308,9 @@ export function buildQuiz(input: BuildQuizInput): BuiltQuiz {
 
   const picked = shuffle(eligible, random).slice(0, count);
   const questions: QuizQuestion[] = [];
+  // English → German answers may use any German word with the same meaning,
+  // even when that word sits outside the selected scope.
+  const answerPool = input.library?.length ? [...usable, ...input.library] : usable;
 
   picked.forEach((entry, index) => {
     const preferred = types[index % types.length];
@@ -295,7 +318,7 @@ export function buildQuiz(input: BuildQuizInput): BuiltQuiz {
 
     let question: QuizQuestion | null = null;
     for (const type of fallbackOrder) {
-      question = buildByType(type, entry, usable, random);
+      question = buildByType(type, entry, usable, random, answerPool);
       if (question) break;
     }
 
